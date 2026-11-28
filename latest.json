@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-11-28T16:30:13.000Z",
+  "updatedAt": "2026-11-28T16:35:06.947Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.042Z"
+      "lastSuccess": "2026-11-28T16:35:07.027Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.046Z"
+      "lastSuccess": "2026-11-28T16:35:07.052Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.108Z"
+      "lastSuccess": "2026-11-28T16:35:07.108Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.199Z"
+      "lastSuccess": "2026-11-28T16:35:07.212Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.174Z"
+      "lastSuccess": "2026-11-28T16:35:07.197Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.151Z"
+      "lastSuccess": "2026-11-28T16:35:07.208Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.075Z"
+      "lastSuccess": "2026-11-28T16:35:07.194Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.127Z"
+      "lastSuccess": "2026-11-28T16:35:07.146Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.088Z"
+      "lastSuccess": "2026-11-28T16:35:07.075Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.222Z"
+      "lastSuccess": "2026-11-28T16:35:07.277Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.192Z"
+      "lastSuccess": "2026-11-28T16:35:07.297Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.203Z"
+      "lastSuccess": "2026-11-28T16:35:07.232Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-11-28T16:30:13.229Z"
+      "lastErrorAt": "2026-11-28T16:35:07.298Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.113Z"
+      "lastSuccess": "2026-11-28T16:35:07.269Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.217Z"
+      "lastSuccess": "2026-11-28T16:35:07.228Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.196Z"
+      "lastSuccess": "2026-11-28T16:35:07.033Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.213Z"
+      "lastSuccess": "2026-11-28T16:35:07.265Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.237Z"
+      "lastSuccess": "2026-11-28T16:35:07.308Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.262Z"
+      "lastSuccess": "2026-11-28T16:35:07.325Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.331Z"
+      "lastSuccess": "2026-11-28T16:35:07.393Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.058Z"
+      "lastSuccess": "2026-11-28T16:35:07.117Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.402Z"
+      "lastSuccess": "2026-11-28T16:35:07.407Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-11-28T16:30:13.279Z"
+      "lastSuccess": "2026-11-28T16:35:09.105Z"
     }
   },
   "items": [
+    {
+      "id": "story_0a617805b3651f16",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Hackers breach key Air Force cloud computing platform",
+      "snippet": "Cloud One, a U.S. Air Force computing platform, was breached in a cyberattack, potentially exposing sensitive information.",
+      "link": "https://www.cbsnews.com/video/hackers-breach-key-air-force-computing-platform/",
+      "imageUrl": null,
+      "publishedAt": "2026-11-28T16:25:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6f79bf93c35e70ee",
       "source": "UPI",
@@ -2681,19 +2694,6 @@
       "publishedAt": "2026-11-28T10:45:18.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cd0a0ce6cff971de",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "NHL roundup: Avs overcome 3-goal deficit, edge Wild in SO - Reuters",
-      "snippet": "NHL roundup: Avs overcome 3-goal deficit, edge Wild in SO  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmFZeU9paG53cmt2NjVVZFI0Z19XRTd6MmU2c3ZvMnFmSmhtWXdmaVFqVGdvNmxfTTh2Y19RNzZ0X2JjRllGdkV3LUNDTWMwRktvQ0J6dnV4UkE0U3ZYN3c3dnJtYVBGRVFBSG1WbkJTTm1XWHRuanhtLUVRWF9zUEFuZHBuWWdmamRZeXhrNmg0TndEbnRWQ08tamsxRl9oVWc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-28T10:42:21.000Z",
-      "tier": "major",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
