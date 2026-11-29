@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-11-29T12:55:07.353Z",
+  "updatedAt": "2026-11-29T13:00:15.397Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.461Z"
+      "lastSuccess": "2026-11-29T13:00:15.515Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.479Z"
+      "lastSuccess": "2026-11-29T13:00:15.470Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.817Z"
+      "lastSuccess": "2026-11-29T13:00:15.604Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.561Z"
+      "lastSuccess": "2026-11-29T13:00:15.484Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.518Z"
+      "lastSuccess": "2026-11-29T13:00:15.622Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.638Z"
+      "lastSuccess": "2026-11-29T13:00:15.541Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.544Z"
+      "lastSuccess": "2026-11-29T13:00:15.586Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.579Z"
+      "lastSuccess": "2026-11-29T13:00:15.646Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.621Z"
+      "lastSuccess": "2026-11-29T13:00:15.662Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.583Z"
+      "lastSuccess": "2026-11-29T13:00:15.664Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.601Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-11-29T13:00:15.747Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.605Z"
+      "lastSuccess": "2026-11-29T13:00:15.658Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.690Z"
+      "lastSuccess": "2026-11-29T13:00:15.669Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.642Z"
+      "lastSuccess": "2026-11-29T13:00:15.638Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.609Z"
+      "lastSuccess": "2026-11-29T13:00:15.644Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.683Z"
+      "lastSuccess": "2026-11-29T13:00:15.761Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.710Z"
+      "lastSuccess": "2026-11-29T13:00:15.746Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.715Z"
+      "lastSuccess": "2026-11-29T13:00:15.772Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.669Z"
+      "lastSuccess": "2026-11-29T13:00:15.697Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.803Z"
+      "lastSuccess": "2026-11-29T13:00:15.918Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-11-29T12:55:07.691Z"
+      "lastErrorAt": "2026-11-29T13:00:15.768Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.849Z"
+      "lastSuccess": "2026-11-29T13:00:15.789Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-11-29T12:55:07.835Z"
+      "lastSuccess": "2026-11-29T13:00:15.809Z"
     }
   },
   "items": [
@@ -158,6 +159,19 @@
       "imageUrl": "https://s.france24.com/media/display/e400c560-ebe8-11f1-8183-77d069279b82/w:1024/p:16x9/EN-20261129-100758-101212-CS.jpg",
       "publishedAt": "2026-11-29T12:21:58.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ce44b518f04723c4",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash - Reuters",
+      "snippet": "PODCAST: Netanyahu's power play, Spain election and Japan's data center backlash  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSEMzTmtSVlJMOWcxZmprS0pkei0xOUtBbE1nX2pUYXNWVlJCaXY2YlREaUJKLTFmck1qN1FhOTZoRWpkYk1KMHdEbkhmTnFwUFVwNFd0c3p1UGR4YzI0eW9rVzNGS3ZGNXRYUThtcG1leFc1LXIwajZrMWVWWkpFZmhGMUMxSVR4VnV5Ulh4VHB5aV9EdkZmQnlubmR4NzhvZUdJdXdFd2lSemNYbGc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T12:20:08.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -404,6 +418,19 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOFdxYjNkbGhvMC1zcS1zSEZIVHlQWGxaOVdnQ3lZTUVFa0NvTnJOMXRmcGF0WVpRRGpEdzdtVy1vZ3NhX3QxVkJpdnU3aHJKMW5jUjVjS0p1d2hBWUgzeXBpWG1mRjR3WUU1dlBMMmNBOF90eVc4QkZfMGtZQ24yVEFzcEgzeWpNekdtdFNCVWc2YnZtRFpuMkF3?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-11-29T11:59:53.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d34936e270961c38",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina's announcement to end exile - AP News",
+      "snippet": "2 dead, scores hurt in Bangladesh after ex-premier Sheikh Hasina's announcement to end exile  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdE9SZzJNQnR5UzFfVXN6a1JOUXNHalNFb1Z5YjNadlJTQmFHU2xRN3dINlhQZ3RibnoxbVVId3F5Z1RONnJqNGY2Qk1tanFxNkFWRGlwQnhfeDlVX3o2dlEtMngzVzBPWkh6M2VGakZPTmVoLXpuNlRMVkdJSDNDcDdoUzBKXzFSek9XdU11NnFqSlhab1BqRg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T11:57:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2669,32 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 7
-    },
-    {
-      "id": "story_08cf2898eaac206a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": " - Reuters",
-      "snippet": "Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUmlwRU9HT0FoOGNIeUltR1dVRFdVemNPMWEwaG52S2dpWmNBOHVtcGNHaUd2Z1dKaHZzVHYyWGUxVkwxZjU0M1ZjbVBKTjZqM3FVbVJwM2RvXzVzZkxQUnZmRlBMNHZ5Wk82ZDNnS3lUOHdDY3dzTFlVOXZyUHNzank0Rl9OVk9ZTXpGVVFERVg0dw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T05:39:34.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_62d31c8933423d93",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85 - Reuters",
-      "snippet": "Mike Love, Beach Boys' vocalist on classic hits of endless summer, dies at 85  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcFpYLTNrQVJFdzRUOUxhRG1KN2pEWU9URXNwSTlvaW5mcGdYd2J5WGJYZTlXRXdXemZZMERGTkhOZ0VKcFVpNWF6U2ZzY2I2cW8tZ3cweHJZNlI2ckFURWwyVFhBMHBmQVAzazZ0aDBFak5aaVZOU29PUXMtMHJETDVOVGFYWl9VeldmbjJtdHlJU0QwQ1NjQkw0RDFycFlMd3JQOWJpc0NtRGdwNVlBdG5CbFoxcFgxWVpabnpLM2JXQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T05:37:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 6
     }
   ]
 }
