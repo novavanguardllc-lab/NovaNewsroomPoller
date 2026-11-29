@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-11-29T21:40:09.766Z",
+  "updatedAt": "2026-11-29T21:45:09.005Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.827Z"
+      "lastSuccess": "2026-11-29T21:45:09.119Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.861Z"
+      "lastSuccess": "2026-11-29T21:45:09.152Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.839Z"
+      "lastSuccess": "2026-11-29T21:45:09.158Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.962Z"
+      "lastSuccess": "2026-11-29T21:45:09.070Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.899Z"
+      "lastSuccess": "2026-11-29T21:45:09.104Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.033Z"
+      "lastSuccess": "2026-11-29T21:45:09.226Z"
     },
     "Politico": {
-      "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.887Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-11-29T21:45:19.013Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.008Z"
+      "lastSuccess": "2026-11-29T21:45:09.144Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.944Z"
+      "lastSuccess": "2026-11-29T21:45:09.082Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.013Z"
+      "lastSuccess": "2026-11-29T21:45:09.203Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.984Z"
+      "lastSuccess": "2026-11-29T21:45:09.191Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.037Z"
+      "lastSuccess": "2026-11-29T21:45:09.336Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.970Z"
+      "lastSuccess": "2026-11-29T21:45:09.217Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.992Z"
+      "lastSuccess": "2026-11-29T21:45:09.345Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-11-29T21:40:10.058Z"
+      "lastErrorAt": "2026-11-29T21:45:09.174Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.018Z"
+      "lastSuccess": "2026-11-29T21:45:09.187Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.046Z"
+      "lastSuccess": "2026-11-29T21:45:09.200Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.040Z"
+      "lastSuccess": "2026-11-29T21:45:09.205Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:09.965Z"
+      "lastSuccess": "2026-11-29T21:45:09.163Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.184Z"
+      "lastSuccess": "2026-11-29T21:45:09.389Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.125Z"
+      "lastSuccess": "2026-11-29T21:45:09.266Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.171Z"
+      "lastSuccess": "2026-11-29T21:45:09.450Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-11-29T21:40:10.144Z"
+      "lastSuccess": "2026-11-29T21:45:09.126Z"
     }
   },
   "items": [
@@ -106,6 +107,32 @@
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/06/fitzpatrickbrian_060326gn03_w.jpg?w=900",
       "publishedAt": "2026-11-29T21:37:48.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cdfae4f75682e1bf",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "NatWest to name former BBVA exec Gomez Bravo as finance chief, Sky News reports - Reuters",
+      "snippet": "NatWest to name former BBVA exec Gomez Bravo as finance chief, Sky News reports  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY0Z5VTBVakVtWW9TOExQT2xsTk5DbWR5eGtxem40eXhNekZ6YjF5OVRkODVWbHBDT3dRd2J0QUE4SnpBSUtMWXJITnllcXU0LVpsM3hGSHE4eExXRGxWbDVXS3BteXRaNlJCTGdTRHh0RHhWdDR3MEI3WUktZkV4Z0lUR0I2Q1QtMlpVeVJzMTBwbl90YU4xQlJwVkMxZmdUTGhraURaU0ZWcE9iYzFGclhIVzRLZXo4S1FwZXpudWpHUmM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T21:35:51.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_01974591274602fa",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Bengals make big goal-line stops in win over Saints - Reuters",
+      "snippet": "Bengals make big goal-line stops in win over Saints  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOFEwZExiWkd0X25TenZkX1F4dURSZ1UyLUVyWjMzZGdMbE9QUlVhYmcwZ2p4TG1sdHRpQTBkQ3RiNERWeWpTUU9WVnJrNjZ2MDRIcWpYLWFvUHR5bTByV1ZMRTdyWXpyUTVybG5wNm5TdDVSbjhESEhIemg1V0RTanMwWXNidjdnR2s2bHVjRGowOWFPUnRxU0FxZ2hvRV8zTUE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T21:33:24.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -132,6 +159,19 @@
       "imageUrl": null,
       "publishedAt": "2026-11-29T21:25:49.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8d9f008ed0b62b2b",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "South Africa cry foul over late refereeing call after defeat by France - Reuters",
+      "snippet": "South Africa cry foul over late refereeing call after defeat by France  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPck80MTcyZUx6NXJLVE9FcGVWd3B2M0E5VVNQWlNJdU8xSHJvS0FEQ2c4bU01VWh1Y2RpYlFDZEEwZlhYdExvZmk3R09BM0s2YnV5NlN1Qm00R0dxblY5Y2VaWW91SEI1M2RkdThvdUNTM1VOR3h1Z0NocEVxUEpxVVp5YVlfdk1MMVlVRTRrbGM4QllSSzY2anFSQUVLcFcxbTFwZzFDTlY0eXhsQWRtQWw2VQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T21:25:43.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -692,6 +732,19 @@
       "publishedAt": "2026-11-29T20:15:11.000Z",
       "tier": "major",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a27dc713b03a6e5f",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Avery Howell, Tilda Trygger lead No. 16 Washington women to 82-52 win over UMass - AP News",
+      "snippet": "Avery Howell, Tilda Trygger lead No. 16 Washington women to 82-52 win over UMass  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVW5UanRYMkVHYlNPQ3pTbjA5djhjS2hLSzB6YktreWxiWmphRWhkRWpZYlJVdDNsNXVYSWw0Wm84dVYxU0MxRUE4V3kyeXNYYXBsQVQtdTJURHZ6UF9Penh2bHJwSDRXcWNBd2l2OXRKOUpqMWpHUDB2RjdUQnNZdzZOTUM2VS1tZGc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-29T20:14:00.000Z",
+      "tier": "major",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2640,58 +2693,6 @@
       "link": "https://www.theguardian.com/uk-news/2026/nov/29/man-charged-newham-murder-16-year-old-girl",
       "imageUrl": null,
       "publishedAt": "2026-11-29T16:50:17.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f646c2b80959dc9d",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Van Hollen says there's not \"big disagreement on the first 100 days\" between him and Schumer",
-      "snippet": "Sen. Chris Van Hollen, who is challenging Sen. Chuck Schumer in Democrats' leadership elections this week for the new Congress, told \"Face the Nation with Margaret Brennan\" that there aren't big disagreements between his and Schumer's goals",
-      "link": "https://www.cbsnews.com/video/van-hollen-says-theres-not-big-disagreement-on-the-first-100-days-between-him-and-schumer/",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T16:48:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_76369970e4953dbb",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Israeli far-right minister hails ‘historic’ first death penalty sought against Palestinian",
-      "snippet": "Israel’s far-right caretaker National Security Minister Ben Gvir on Sunday called a prosecutor’s decision to seek the first death penalty for a Palestinian who killed an Israeli soldier as “historic”. In May, a new law went into force makin",
-      "link": "https://www.france24.com/en/middle-east/20261129-israeli-far-right-minister-hails-historic-first-death-penalty-sought-against-palestinian",
-      "imageUrl": "https://s.france24.com/media/display/ee8249f4-ec11-11f1-af10-1991d4929b54/w:1024/p:16x9/AP26089724791501-1.jpg",
-      "publishedAt": "2026-11-29T16:46:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4b0f13c8d2117f27",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "SpaceX launches Northrop Grumman cargo ship on flight to ISS",
-      "snippet": "Carrying 11,000 pounds of supplies and equipment, the Cygnus cargo ship is expected to reach the space station early Tuesday.",
-      "link": "https://www.cbsnews.com/news/spacex-northrop-grumman-cargo-ship-international-space-station/",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T16:46:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f567889fdc1085d0",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Why the families of Mexico’s disappeared search its prisons for answers",
-      "snippet": "Advocates say some 130,000 people have gone missing in Mexico over the last 20 years. Can closure be achieved?",
-      "link": "https://www.aljazeera.com/news/longform/2026/11/29/why-the-families-of-mexicos-disappeared-search-its-prisons-for-answers?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-11-29T16:45:48.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
