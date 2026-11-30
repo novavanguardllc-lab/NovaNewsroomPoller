@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-11-30T06:25:06.740Z",
+  "updatedAt": "2026-11-30T06:30:13.444Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.791Z"
+      "lastSuccess": "2026-11-30T06:30:13.485Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-11-30T06:25:07.109Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-11-30T06:30:13.938Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:07.147Z"
+      "lastSuccess": "2026-11-30T06:30:13.523Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.779Z"
+      "lastSuccess": "2026-11-30T06:30:13.498Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.830Z"
+      "lastSuccess": "2026-11-30T06:30:13.530Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.821Z"
+      "lastSuccess": "2026-11-30T06:30:13.580Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.818Z"
+      "lastSuccess": "2026-11-30T06:30:13.557Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.814Z"
+      "lastSuccess": "2026-11-30T06:30:13.540Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.826Z"
+      "lastSuccess": "2026-11-30T06:30:13.578Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.889Z"
+      "lastSuccess": "2026-11-30T06:30:13.589Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.880Z"
+      "lastSuccess": "2026-11-30T06:30:13.654Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.833Z"
+      "lastSuccess": "2026-11-30T06:30:13.607Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.854Z"
+      "lastSuccess": "2026-11-30T06:30:13.682Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.834Z"
+      "lastSuccess": "2026-11-30T06:30:13.500Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.918Z"
+      "lastSuccess": "2026-11-30T06:30:13.622Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.804Z"
+      "lastSuccess": "2026-11-30T06:30:13.516Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.999Z"
+      "lastSuccess": "2026-11-30T06:30:13.693Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.893Z"
+      "lastSuccess": "2026-11-30T06:30:13.604Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-11-30T06:25:06.966Z"
+      "lastErrorAt": "2026-11-30T06:30:13.686Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:07.020Z"
+      "lastSuccess": "2026-11-30T06:30:13.762Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.935Z"
+      "lastSuccess": "2026-11-30T06:30:13.638Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:07.195Z"
+      "lastSuccess": "2026-11-30T06:30:13.753Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-11-30T06:25:06.963Z"
+      "lastSuccess": "2026-11-30T06:30:13.679Z"
     }
   },
   "items": [
@@ -118,6 +119,19 @@
       "link": "https://abcnews.com/US/wireStory/cyber-monday-set-daily-online-spending-record-shoppers-138524673",
       "imageUrl": null,
       "publishedAt": "2026-11-30T06:14:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2beb843ef705bc92",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Kim Jong-un heading to China for state visit hosted by Xi Jinping",
+      "snippet": "North Korean leader may head to China by train as soon as Monday, amid speculation about whether a Kim-Trump meeting is back on the cards\nNorth Korean leader Kim Jong-un will travel to China at Xi Jinping’s invitation, state media in both c",
+      "link": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T06:14:53.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -519,6 +533,19 @@
       "headline": "Trump says he is working on legislation to bring film, TV production back to US - Reuters",
       "snippet": "Trump says he is working on legislation to bring film, TV production back to US  Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZnBBSENzdjU0SFBzdGJyMTFwNVgtVU9vblZSYXF3VU5STHNsaHhTcnFTOTZMampXQnQzS2JIazQ3X3NOazNyWUJrcHZNbEk0bHBZZzlQUENHSmNiTF84ZDZTbE16bzNKM1dES09WQzA2OXlyUU9UXzNrbVVqU2tWTjhSY0MwMnV0ellkMHRMQ3licVZ0V1J6MkNDV1N4amxKN0lQNEp1YU9IVW5SUHR5cnNGSkNESWVvRTl5VHhXOXlHbzE3Tnlj?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-11-30T04:11:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_58de0cbbbc60d300",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Asian markets advance following last week’s rally on Wall Street - AP News",
+      "snippet": "Asian markets advance following last week’s rally on Wall Street  AP News",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdFR5T1daeTNONDl5dlFqX3NsMFJXOExocXhMbU9SYWRKY05lMklNYWlHaHNra0hyUUhIWFpwYzJuTS05RnFjOW5xc2NEcEV0dHZHbDR0WmwzTS1VaFlZcDJTcFc3QzZDWnRFM1hxRks2TlJYU1lIN2F1TUd3THFuWWZVVFM?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-11-30T04:11:00.000Z",
       "tier": "major",
@@ -2666,32 +2693,6 @@
       "link": "https://www.foxnews.com/media/dave-chappelle-defends-charlie-kirk-joke-calls-show-leakers-real-enemies-free-speech",
       "imageUrl": null,
       "publishedAt": "2026-11-30T00:00:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ad687322de585948",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iran war live: Tehran says no progress in US talks; Yemen’s Ras Isa hit",
-      "snippet": "Araghchi says 'no new development' in indirect talks with the US, as Saudi-led coalition and Houthis trade attacks.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0dc59a60905d8937",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "60 Minutes Transcript: Russian indoctrination of Ukrainian children",
-      "snippet": "Russia is estimated to have taken or forcibly relocated at least 35,000 Ukrainian children. Some are put up for adoption in Russia. Others are sent to camps for military training and re-education.",
-      "link": "https://www.cbsnews.com/news/russia-re-education-militarization-of-ukraines-stolen-children-60-minutes-transcript/",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T00:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
