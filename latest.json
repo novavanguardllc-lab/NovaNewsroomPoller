@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-01T02:40:09.437Z",
+  "updatedAt": "2026-12-01T02:45:09.253Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.481Z"
+      "lastSuccess": "2026-12-01T02:45:09.342Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.493Z"
+      "lastSuccess": "2026-12-01T02:45:09.407Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.510Z"
+      "lastSuccess": "2026-12-01T02:45:09.358Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.501Z"
+      "lastSuccess": "2026-12-01T02:45:09.403Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.515Z"
+      "lastSuccess": "2026-12-01T02:45:09.325Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.486Z"
+      "lastSuccess": "2026-12-01T02:45:09.385Z"
     },
     "Politico": {
-      "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.547Z"
+      "online": false,
+      "lastError": "Status code 406",
+      "lastErrorAt": "2026-12-01T02:45:09.386Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.657Z"
+      "lastSuccess": "2026-12-01T02:45:09.370Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.623Z"
+      "lastSuccess": "2026-12-01T02:45:09.411Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.611Z"
+      "lastSuccess": "2026-12-01T02:45:09.391Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.576Z"
+      "lastSuccess": "2026-12-01T02:45:09.440Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.800Z"
+      "lastSuccess": "2026-12-01T02:45:09.424Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.678Z"
+      "lastSuccess": "2026-12-01T02:45:09.451Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.645Z"
+      "lastSuccess": "2026-12-01T02:45:09.447Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.603Z"
+      "lastSuccess": "2026-12-01T02:45:09.382Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.637Z"
+      "lastSuccess": "2026-12-01T02:45:09.462Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.609Z"
+      "lastSuccess": "2026-12-01T02:45:09.390Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-01T02:40:09.635Z"
+      "lastErrorAt": "2026-12-01T02:45:09.630Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.523Z"
+      "lastSuccess": "2026-12-01T02:45:09.374Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:10.089Z"
+      "lastSuccess": "2026-12-01T02:45:10.097Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.630Z"
+      "lastSuccess": "2026-12-01T02:45:09.468Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.666Z"
+      "lastSuccess": "2026-12-01T02:45:09.509Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:40:09.776Z"
+      "lastSuccess": "2026-12-01T02:45:09.577Z"
     }
   },
   "items": [
+    {
+      "id": "story_64d4d968b5088605",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+      "snippet": "She recently served as the department’s principal deputy commissioner before becoming a senior counselor to RFK Jr\nSara Brenner, a self-described “Maha Mom” with ties to health secretary Robert F Kennedy Jr, has been named the temporary cha",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:39:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_039f49cb6c7f9452",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Air Force conducts live-fire missile test with YFQ-42A Vengeance combat drone",
+      "snippet": "The Air Force's YFQ-42A Vengeance fired an AIM-120 at a digital target over the Mojave Desert, a milestone General Atomics calls key for the CCA program.",
+      "link": "https://www.foxnews.com/us/air-force-conducts-live-fire-missile-test-yfq-42a-vengeance-combat-drone",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:38:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_7fa58de0a292b9bc",
       "source": "Fox News",
@@ -108,6 +135,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_6c8939cc12912475",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "US military kills six people in latest strike on boat in Caribbean",
+      "snippet": "Officials claim vessel was involved in narco-trafficking as strikes carried out under Trump have killed more than 240\nThe US military killed six people traveling by boat in the Caribbean on Monday, in the latest of the Trump administration’",
+      "link": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:30:40.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_ff2bf7a289b85e3c",
@@ -1096,6 +1136,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_589e10f81ababf07",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Sara Brenner to serve as acting commissioner of FDA, RFK Jr. says - Reuters",
+      "snippet": "Sara Brenner to serve as acting commissioner of FDA, RFK Jr. says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUGNKOWFPSFotVGNpQ0pSZ3ZUSjFWNnZzNVFRMnFOUmFpaHJsTEJCV24tcEJHNjNBdHVTamZJRURsTUNxWFZDN1dRNlVPRVdwdXl3b3N4RnpOX2M2NzgwMjltLWVHbUx2NXhaRmwtUnJMbUF2UV9qM2pZQVdxcGs3d2I3Z3dBYkI5T21MZ3FiX0lEWlJYQ1h3TU9wYy00UGFSRVZfajEwTWxKS3VVZW82Ny1DNlcyWkozM3EwbWNDT25rWkVD?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:02:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_3a0f83a4c04c6fcc",
@@ -2640,58 +2693,6 @@
       "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261130-what-we-know-spanish-journalist-assaulted-by-israeli-settler-in-the-west-bank",
       "imageUrl": "https://s.france24.com/media/display/cf791406-ed07-11f1-8aaa-2196f73d5710/w:1024/p:16x9/Anglais-2026-11-30T19-43-45-744Z.jpg",
       "publishedAt": "2026-11-30T21:57:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b557d1e0f1ab0c8c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "2026 Missouri Midterm Election Results - AP News",
-      "snippet": "2026 Missouri Midterm Election Results  AP News",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mS2l6TkJDTGFkMUJVd3BicElFSnBmeHJxNGdHaUwwNUR0cFlmeUlLUWdwX01HWDFYdUlhbjBiU1Q0bDdabDd6R1hVaFlCd1hEX3VvaF9na0VFS0hYeWphZkhCZTVTc2tyYm00OQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:53:30.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4774fae2b869e132",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "San Diego Padres obliterate case for looming MLB lockout by signing every free agent in sight | Ian Miller",
-      "snippet": "The San Diego Padres' free agency spree on Michael King and Seiya Suzuki undercuts Major League Baseball's salary cap push as the CBA expires.",
-      "link": "https://www.foxnews.com/outkick-sports/san-diego-padres-obliterate-case-looming-mlb-lockout-signing-every-free-agent-sight-ian-miller",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:53:11.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_37976c95a3a80423",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Tariffs and global trade - AP News",
-      "snippet": "Tariffs and global trade  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xaE5zb1c3N0hDYmpHMWNMazZZc2dRREQyQmw3MGROYzNDbUtFbFNVSXNGb0xWSHppYWM0cDZQbUNpZGhB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:52:28.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_47b7abe9cbd64288",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "NATO ally shuts border with Russia, warns other European nations could soon follow suit",
-      "snippet": "Estonia closed its border crossings with Russia Monday, citing alleged sabotage, as NATO foreign ministers prepare to meet in Brussels on Wednesday.",
-      "link": "https://www.foxnews.com/world/nato-ally-shuts-border-russia-warns-european-nations-follow-suit",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:51:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
