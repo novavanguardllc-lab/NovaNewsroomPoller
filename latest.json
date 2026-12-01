@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-01T14:55:06.122Z",
+  "updatedAt": "2026-12-01T15:00:19.356Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.284Z"
+      "lastSuccess": "2026-12-01T15:00:19.467Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.255Z"
+      "lastSuccess": "2026-12-01T15:00:19.559Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.335Z"
+      "lastSuccess": "2026-12-01T15:00:19.547Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.600Z"
+      "lastSuccess": "2026-12-01T15:00:20.115Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.419Z"
+      "lastSuccess": "2026-12-01T15:00:19.682Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.341Z"
+      "lastSuccess": "2026-12-01T15:00:19.664Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.383Z"
+      "lastSuccess": "2026-12-01T15:00:19.696Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.402Z"
+      "lastSuccess": "2026-12-01T15:00:19.582Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.205Z"
+      "lastSuccess": "2026-12-01T15:00:19.877Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.398Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-01T15:00:19.683Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.482Z"
+      "lastSuccess": "2026-12-01T15:00:19.849Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.365Z"
+      "lastSuccess": "2026-12-01T15:00:19.609Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.385Z"
+      "lastSuccess": "2026-12-01T15:00:19.601Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.427Z"
+      "lastSuccess": "2026-12-01T15:00:19.783Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.404Z"
+      "lastSuccess": "2026-12-01T15:00:19.779Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-01T14:55:06.500Z"
+      "lastErrorAt": "2026-12-01T15:00:19.867Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.500Z"
+      "lastSuccess": "2026-12-01T15:00:19.889Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.494Z"
+      "lastSuccess": "2026-12-01T15:00:19.824Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.456Z"
+      "lastSuccess": "2026-12-01T15:00:19.757Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:08.432Z"
+      "lastSuccess": "2026-12-01T15:00:19.867Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.439Z"
+      "lastSuccess": "2026-12-01T15:00:19.647Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.592Z"
+      "lastSuccess": "2026-12-01T15:00:19.942Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:55:06.556Z"
+      "lastSuccess": "2026-12-01T15:00:19.751Z"
     }
   },
   "items": [
+    {
+      "id": "story_08afe4bf284f3a1f",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "House panel issues JFK files report, recommends Congress rebuke CIA",
+      "snippet": "The House task force pushing for the release of long-secret records related to the killing of President John F. Kennedy called on Congress to rebuke the CIA over the assassination.",
+      "link": "https://www.cbsnews.com/news/jfk-files-report-house-task-force-congress-cia/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:55:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_42135c3c20bb365b",
       "source": "CBS News",
@@ -110,6 +124,58 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_48a7518612949f7b",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israeli settler attacks on churches in the occupied West Bank: What we know",
+      "snippet": "US ambassador condemns settler attacks on churches as terrorism, as Israeli pogroms continue unabated.",
+      "link": "https://www.aljazeera.com/news/2026/12/1/israeli-settler-attacks-on-churches-in-the-occupied-west-bank-what-we-know?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:52:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ae515624c5256bd2",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Authorities continue search for suspects in deadly Florida camping trip shooting",
+      "snippet": "Carey Vinson, a college sophomore, was killed last month when someone opened fire on the Florida site where he and his friends were camping. Tom Hanson reports.",
+      "link": "https://www.cbsnews.com/video/authorities-continue-search-for-suspects-in-deadly-florida-camping-trip-shooting/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:52:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a1dbbad15ad6db6e",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Brazil’s Lula picks vice president to lead new security ministry",
+      "snippet": "Brazilian President Lula has picked Vice President Geraldo Alckmin to lead a new Public Security Ministry. It will coordinate the fight against organized crime across state lines.",
+      "link": "https://www.dw.com/en/brazil-s-lula-picks-vice-president-to-lead-new-security-ministry/a-80108372?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:52:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3ac670102d00188e",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Israel’s Eisenkot Poised to Form New Government Without Netanyahu",
+      "snippet": "Gadi Eisenkot said he had struck coalition agreements with parties opposed to Prime Minister Benjamin Netanyahu. A vote, and a transfer of power, could come within days.",
+      "link": "https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:51:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b8520ead4f8c1b31",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -118,6 +184,32 @@
       "link": "https://www.cbsnews.com/news/car-insurance-discounts-you-could-be-missing-out-on/",
       "imageUrl": null,
       "publishedAt": "2026-12-01T14:51:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0bde213e989a2dc2",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Bombshell report claims CIA was lying about Oswald intelligence before JFK's assassination",
+      "snippet": "A new report from the House Oversight and Government Reform Committee's Task Force on the Declassification of Federal Secrets denounces several moves by the CIA related to President John F. Kennedy's assassination. CBS News' Matt Gutman rep",
+      "link": "https://www.cbsnews.com/video/bombshell-report-claims-cia-was-lying-about-oswald-intelligence-before-jfks-assassination/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:49:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5636714c342cfc99",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "UPS Pokémon card theft alleged when shop offers $46,000 worth of packs back to owner",
+      "snippet": "The victim and store owner ‘were smart enough to put two and two together’, Florida sheriff says\nA Florida postal worker’s alleged theft of more than $45,000 worth of highly collectible Pokémon cards was exposed when the pawn shop he sold t",
+      "link": "https://www.theguardian.com/us-news/2026/dec/01/pokemon-card-theft-florida",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:49:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -222,6 +314,19 @@
       "link": "https://www.cbsnews.com/video/new-report-claims-cia-cover-up-in-jfk-assassination/",
       "imageUrl": null,
       "publishedAt": "2026-12-01T14:44:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8790508d44734da6",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Think you know primary school spelling and grammar? Try our quiz and find out",
+      "snippet": "To mark the government’s decision to scrap KS2 tests for 10 and 11-year-olds, we’ve put our own together for you\nNews that the government is scrapping compulsory spelling and grammar tests for primary school leavers in England has prompted ",
+      "link": "https://www.theguardian.com/education/2026/dec/01/primary-school-spelling-grammar-quiz",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:43:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1185,6 +1290,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-01T13:34:29.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_791f6332531f6489",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Cerebras shares jump on Nvidia tie-up to speed up AI agents - Reuters",
+      "snippet": "Cerebras shares jump on Nvidia tie-up to speed up AI agents  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T13:31:43.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2578,123 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
-    },
-    {
-      "id": "story_aaa9b9f4a918e09b",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Anthropic delays AI development for six weeks after encryption breakthrough | First Thing",
-      "snippet": "Company says it has developed algorithm that can crack encryption designed to be secure against future quantum computers. Plus a first look at Ryan Gosling in the Star Wars universe\nGood morning. Anthropic has said it is delaying developmen",
-      "link": "https://www.theguardian.com/us-news/2026/dec/01/first-thing-anthropic-delays-ai-development-for-six-weeks-after-encryption-breakthrough",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:54:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0e32a492eb7becb9",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Estonia closes land border with Russia; four dead in Kyiv after attacks on Ukrainian cities – Europe live",
-      "snippet": "Kremlin promises ‘political and diplomatic measures’ against Estonia as border closes for six months\nRutte claims that Russia is “not doing well” in its war against Ukraine, saying the Russian president, Vladimir Putin, is “sacrificing” abo",
-      "link": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:54:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8d7425d9f802ba0f",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Channel 4 News boss says it considered ‘harm to victims’ with Huw Edwards documentary",
-      "snippet": "Louisa Compton appears to concede survivors were not directly consulted but denies broadcaster has pitched itself against them\nThe head of Channel 4 News has denied that the broadcaster has pitched itself against victims and survivors of ab",
-      "link": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:54:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f1ba9a5d9413861b",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "‘Slopaganda’ wins Oxford word of the year amid rising fears of AI influence",
-      "snippet": "Oxford language experts say the word's usage increased by 1,300 percent in relative frequency compared with last year.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/slopaganda-wins-oxford-word-of-the-year-amid-rising-fears-of-ai-influence?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:53:47.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c25a45483aac0234",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Mike Macdonald sticks with Sam Darnold for Cowboys game after a testy exchange about Seattle’s offense",
-      "snippet": "Sam Darnold threw three touchdowns to send Seattle to the Super Bowl in January, and by November his coach was fielding questions about giving Drew Lock his job.",
-      "link": "https://www.foxnews.com/outkick-sports/mike-macdonald-sticks-sam-darnold-cowboys-game-testy-exchange-seattles-offense",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:53:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_51c2d94170098bec",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  Real-life 'Truman Show' sparks uproar",
-      "snippet": "Danish broadcaster TV 2 has pulled the Truman Show-style reality series \"Everybody Loves Rasmus\" after intense backlash over deceiving comedian Rasmus Wallbridge for four months.",
-      "link": "https://abcnews.com/video/138558594/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:52:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_44c1a519a5e3d5d7",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "North Korea's Kim Jong Un meets China's Xi in Beijing",
-      "snippet": "Kim's armored train earlier pulled into Beijing Railway Station. The North Korean leader met with Chinese President Xi Jinping during the state visit.",
-      "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-meets-china-s-xi-in-beijing/a-80103010?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:52:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_b8e4ce55c2fd2a14",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Aaron Rodgers chosen as emissary failed as diplomat; Jack Campbell update; not NFL journalism's finest hour",
-      "snippet": "Aaron Rodgers delivered Steelers players' grievances to Mike McCarthy, but sources say his ultimatum backfired, leading to his benching and deactivation.",
-      "link": "https://www.foxnews.com/outkick-sports/aaron-rodgers-chosen-emissary-failed-diplomat-jack-campbell-update-not-nfl-journalisms-finest-hour",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:48:55.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_998f39ec0d99688b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Schumer faces verdict in US Senate Democratic leadership election - Reuters",
-      "snippet": "Schumer faces verdict in US Senate Democratic leadership election  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T11:46:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
