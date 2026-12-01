@@ -1,101 +1,193 @@
 {
-  "updatedAt": "2026-12-01T14:00:14.884Z",
+  "updatedAt": "2026-12-01T14:05:07.523Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.940Z"
+      "lastSuccess": "2026-12-01T14:05:07.607Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.950Z"
+      "lastSuccess": "2026-12-01T14:05:07.825Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.926Z"
+      "lastSuccess": "2026-12-01T14:05:07.733Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.975Z"
+      "lastSuccess": "2026-12-01T14:05:07.670Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.001Z"
+      "lastSuccess": "2026-12-01T14:05:07.808Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.018Z"
+      "lastSuccess": "2026-12-01T14:05:07.827Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.025Z"
+      "lastSuccess": "2026-12-01T14:05:07.783Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.982Z"
+      "lastSuccess": "2026-12-01T14:05:07.793Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.965Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-01T14:05:07.842Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.012Z"
+      "lastSuccess": "2026-12-01T14:05:07.967Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.066Z"
+      "lastSuccess": "2026-12-01T14:05:07.951Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.994Z"
+      "lastSuccess": "2026-12-01T14:05:07.848Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:14.985Z"
+      "lastSuccess": "2026-12-01T14:05:07.831Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.003Z"
+      "lastSuccess": "2026-12-01T14:05:07.963Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.028Z"
+      "lastSuccess": "2026-12-01T14:05:07.952Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-01T14:00:15.009Z"
+      "lastErrorAt": "2026-12-01T14:05:07.980Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.017Z"
+      "lastSuccess": "2026-12-01T14:05:08.015Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.093Z"
+      "lastSuccess": "2026-12-01T14:05:07.882Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.037Z"
+      "lastSuccess": "2026-12-01T14:05:07.903Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.132Z"
+      "lastSuccess": "2026-12-01T14:05:10.153Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.008Z"
+      "lastSuccess": "2026-12-01T14:05:07.976Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.196Z"
+      "lastSuccess": "2026-12-01T14:05:08.060Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-01T14:00:15.156Z"
+      "lastSuccess": "2026-12-01T14:05:08.007Z"
     }
   },
   "items": [
+    {
+      "id": "story_a8dea714d8e36787",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Russia launches massive missile attack on Ukraine, killing five and hitting key bridge",
+      "snippet": "At least five people have been killed in Kyiv in a heavy Russian missile and drone attack. Separately, a key bridge over the Dnieper River was hit as Moscow targeted transport infrastructure across Ukraine.",
+      "link": "https://www.dw.com/en/russia-launches-massive-missile-attack-on-ukraine-killing-five-and-hitting-key-bridge/a-80107531?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:01:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_aea1e3d802ab8048",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Israeli opposition leader says deal reached to form new government",
+      "snippet": "Israeli opposition leader Gadi Eizenkot says coalition agreements have been signed and he will \"move quickly\" to form a government to oust Netanyahu.",
+      "link": "https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:00:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f0091c8d38404dd5",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
+      "snippet": "GOP advisor Sean Dollman's No to Newsom PAC aims to build a massive opposition research file against Democratic California Gov. Gavin Newsom.",
+      "link": "https://www.foxnews.com/politics/gavin-newsom-faces-growing-takedown-blitz-before-hes-even-entered-2028-race",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:00:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b8a3f31b2de8ba2e",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "The dog ate my homework: How the government wears down whistleblowers",
+      "snippet": "In 2018, ATCS, a prime contractor for the Federal Emergency Management Agency, brought my team of seven to Puerto Rico to improve Hurricane Maria recovery efforts. We included combat veterans and former General Electric and Verizon executiv",
+      "link": "https://www.washingtonexaminer.com/op-eds/4817888/government-playbook-wear-down-whistleblowers/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c00652e6386d961b",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Listen live: Supreme Court weighs whether Alaska can seize plane over beer bust",
+      "snippet": "The Supreme Court on Tuesday will hear arguments over whether Alaska violated a private pilot’s constitutional right by seeking to seize his plane after a passenger attempted to bring beer into a remote, dry village. Ken Jouppi argues the f",
+      "link": "https://thehill.com/regulation/court-battles/6250380-listen-live-supreme-court-alaska-case-ken-jouppi-beer-bust/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/scotus_082626gn07_w.jpg?w=900",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d503654cce9b6df2",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "The invisible pay cut in your office commute",
+      "snippet": "Compensation extends beyond salary, bonus and benefits — it includes the hours a job claims from a worker’s life.",
+      "link": "https://thehill.com/opinion/technology/6249063-commute-time-invisible-pay-cut/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AdobeStock_542622277.jpeg?w=900",
+      "publishedAt": "2026-12-01T14:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_05b1d6c8c2585e46",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Victims of Rodrigo Duterte’s drug war watch his ICC trial",
+      "snippet": "Former Philippine President Rodrigo Duterte appeared before the International Criminal Court on crimes against humanity.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/victims-of-rodrigo-dutertes-drug-war-watch-his-icc-trial?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T13:59:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_942b219e92b37136",
       "source": "France24",
@@ -2604,97 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_49face30e31223fa",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US postpones execution of Fort Hood shooter Nidal Hasan",
-      "snippet": "A federal judge in ​Kansas on Monday temporarily halted this week's scheduled execution of Nidal Hasan, the former US Army major convicted of killing 13 people in 2009 at Fort Hood in Texas, in what would have been the first US military exe",
-      "link": "https://www.france24.com/en/video/20261201-us-postpones-execution-of-fort-hood-shooter-nidal-hasan",
-      "imageUrl": "https://s.france24.com/media/display/66f7a93e-ed74-11f1-be23-1991d4929b54/w:1024/p:16x9/EN-20261201-103931-104115-CS.jpg",
-      "publishedAt": "2026-12-01T10:58:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_020e8f2d56a48285",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill",
-      "snippet": "Nvidia's reinstated CEO Jensen Huang is expected on Capitol Hill Tuesday for the start of back-to-back appearances as lawmakers probe the potential national security risks of his affair with a suspected Chinese spy and question President Do",
-      "link": "https://www.france24.com/en/video/20261201-nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill",
-      "imageUrl": "https://s.france24.com/media/display/c763397c-ed70-11f1-a627-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261201-103656-103850-CS.jpg",
-      "publishedAt": "2026-12-01T10:56:36.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_5135cef63d575a4c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity - AP News",
-      "snippet": "Duterte defense tells International Criminal Court drug war killings aren't crimes against humanity  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaDRsV01fOTJGWTlfQ0xSNjRJRWpVMlJNYk02WW1JUEkyYkh0VDFQeHNlUUpwVXc0cjJvb0NwM2Faakg1S2NmUWs1ZlJoYzNMMTQyOWEtNFlGYzVqb3RfeVA4OHdOWEhRRzNKOW84Tmp0bmY5aHBla1ctbFJwdkNOUl9GVHd3OEFpS2tTYUxEYkd0LUlOaW5kc3cycElQRVpHUUhz?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T10:56:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b6fcc3b688699958",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
-      "snippet": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-      "link": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T10:55:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_028b8fbfbd643ab4",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
-      "snippet": "Chinese President Xi Jinping held talks with visiting North Korean leader Kim Jong Un on Tuesday, state media said, as Beijing emerges as a possible intermediary between Pyongyang and Washington. Kim arrived just hours earlier aboard his bu",
-      "link": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
-      "imageUrl": "https://s.france24.com/media/display/b649d074-ed70-11f1-b341-2196f73d5710/w:1024/p:16x9/EN-20261201-103140-103619-CS.jpg",
-      "publishedAt": "2026-12-01T10:54:44.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_3fbffb0d31059198",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US investors seek protection from market falls as tech risks multiply​ - Reuters",
-      "snippet": "US investors seek protection from market falls as tech risks multiply​  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObmttVnNDcHh5cFV1Um1jVng0Zl9QbUFwandlMzdZNldZQTdveDljQjExOGhodFp0RHhWT0FOS2V6NEJwYmY3RFJ0YkhQcklhUC1XVmVIX293Vnh3dlRtdC00bklub0JlUzdmLVhMQnpOUXRGNUk4MTZSeFdMZUpYNk40NVZkWGtJOW84ZUtsRElMN2NEVWpGSFlqLU5Rb1RWQlQ5THBXaWJ3bWRlb3E5a0JZLUMwaXg2?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T10:53:59.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_55f0b4bf0068ed7c",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "This Is What Republicans Should Stand For",
-      "snippet": "Will the party’s future be based on the politics of resentment or the politics of aspiration?",
-      "link": "https://www.nytimes.com/2026/12/01/opinion/trump-maga-republicans-midterms.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T10:53:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
