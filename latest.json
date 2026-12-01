@@ -1,101 +1,127 @@
 {
-  "updatedAt": "2026-12-01T03:25:06.697Z",
+  "updatedAt": "2026-12-01T03:30:12.084Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.768Z"
+      "lastSuccess": "2026-12-01T03:30:12.125Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.773Z"
+      "lastSuccess": "2026-12-01T03:30:12.152Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:07.361Z"
+      "lastSuccess": "2026-12-01T03:30:12.159Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:07.097Z"
+      "lastSuccess": "2026-12-01T03:30:12.137Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.743Z"
+      "lastSuccess": "2026-12-01T03:30:12.130Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.783Z"
+      "lastSuccess": "2026-12-01T03:30:12.163Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.792Z"
+      "lastSuccess": "2026-12-01T03:30:12.193Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.758Z"
+      "lastSuccess": "2026-12-01T03:30:12.149Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.808Z"
+      "lastSuccess": "2026-12-01T03:30:12.180Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.813Z"
+      "lastSuccess": "2026-12-01T03:30:12.211Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.864Z"
+      "lastSuccess": "2026-12-01T03:30:12.210Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.841Z"
+      "lastSuccess": "2026-12-01T03:30:12.304Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.926Z"
+      "lastSuccess": "2026-12-01T03:30:12.312Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.904Z"
+      "lastSuccess": "2026-12-01T03:30:12.426Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.780Z"
+      "lastSuccess": "2026-12-01T03:30:12.314Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.909Z"
+      "lastSuccess": "2026-12-01T03:30:12.241Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.868Z"
+      "lastSuccess": "2026-12-01T03:30:12.263Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-01T03:25:07.125Z"
+      "lastErrorAt": "2026-12-01T03:30:12.381Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.818Z"
+      "lastSuccess": "2026-12-01T03:30:12.187Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.971Z"
+      "lastSuccess": "2026-12-01T03:30:12.413Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:06.977Z"
+      "lastSuccess": "2026-12-01T03:30:12.326Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:07.025Z"
+      "lastSuccess": "2026-12-01T03:30:12.380Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-01T03:25:07.079Z"
+      "lastSuccess": "2026-12-01T03:30:12.423Z"
     }
   },
   "items": [
+    {
+      "id": "story_f5f91d6cd990874f",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "North Korean Leaders Usually Travel Abroad by Train — and in Style",
+      "snippet": "​Kim Jong-un is taking a slow-moving, bulletproof train dubbed “The Sun” to China. Luxurious rail trips are something of a family tradition for the Kim dynasty.",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T03:21:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1cc2c03e628335f8",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+      "snippet": "Intrusion into the country’s digital networks was found over the past several weeks and comes amid a surge in AI-driven hacking disclosures\nThe Canadian government has said it has detected unauthorised activity in its digital networks, appa",
+      "link": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T03:19:08.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_01f2db38bd4608fb",
       "source": "France24",
@@ -1119,6 +1145,19 @@
       "link": "https://www.pbs.org/newshour/politics/rfk-jr-names-ally-and-maha-supporter-dr-sara-brenner-as-temporary-head-of-fda",
       "imageUrl": null,
       "publishedAt": "2026-12-01T00:31:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_08474c89615a51e1",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Why Is Kim Jong-un Going to China, and What’s in It for Xi?",
+      "snippet": "The North Korean leader remains heavily dependent on Beijing. His Chinese counterpart, Xi Jinping, can build leverage from being a conduit between Mr. Kim and President Trump.",
+      "link": "https://www.nytimes.com/2026/11/30/world/asia/north-korea-kim-jong-un-china-summit.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T00:30:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2653,45 +2692,6 @@
       "link": "https://www.washingtonexaminer.com/policy/technology/4818151/trump-family-cryptocurrency-world-liberty-financial-looses-significant-value/",
       "imageUrl": null,
       "publishedAt": "2026-11-30T22:13:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c72ba6467726fb0a",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "School buses, hazmats wouldn't have to stop at many rail crossings under DOT plan",
-      "snippet": "The U.S. Department of Transportation is considering removing a requirement that school buses and trucks hauling hazardous materials stop at more than 70,000 railroad crossings nationwide.",
-      "link": "https://www.npr.org/2026/11/30/nx-s1-6051020-e1/school-buses-hazmats-wouldnt-have-to-stop-at-many-rail-crossings-under-dot-plan",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T22:12:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a50e379892e60858",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US House Democratic leader says permitting bill concerns most party members - Reuters",
-      "snippet": "US House Democratic leader says permitting bill concerns most party members  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVG03ZWQ5ZXZhUHFzZWZ4TnRjZl9VR3B2SjRuQXpMVXUxcGNJb3gtc3JSb1AxZVJ6ejBJdDdqaW04WTVuOWhLQzdfUXlXMFdoNW9keERueFhJNk9LMFFlMVI4NXZCaDVfaGEwbXotRFF5Y00yZ0NUOS04NklKWlFjUE43MmVTQnBpRHFhV21QRWZKbTdBa3BrVlF1anh1NmV3R3RsSi11UW5hZUo0YUtUWTV5V1RZTnBUWWVadDFRb1RrSmc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T22:11:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_07affb46835674ac",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US warns of ‘significant deterioration in China’s investment climate’",
-      "snippet": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
-      "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T22:10:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
