@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-01T02:30:12.654Z",
+  "updatedAt": "2026-12-01T02:35:06.849Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.791Z"
+      "lastSuccess": "2026-12-01T02:35:06.957Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.884Z"
+      "lastSuccess": "2026-12-01T02:35:06.983Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.146Z"
+      "lastSuccess": "2026-12-01T02:35:06.945Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.159Z"
+      "lastSuccess": "2026-12-01T02:35:06.893Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.872Z"
+      "lastSuccess": "2026-12-01T02:35:07.043Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.889Z"
+      "lastSuccess": "2026-12-01T02:35:06.997Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.913Z"
+      "lastSuccess": "2026-12-01T02:35:06.995Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.849Z"
+      "lastSuccess": "2026-12-01T02:35:07.122Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.972Z"
+      "lastSuccess": "2026-12-01T02:35:06.989Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.967Z"
+      "lastSuccess": "2026-12-01T02:35:06.978Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.066Z"
+      "lastSuccess": "2026-12-01T02:35:07.019Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.050Z"
+      "lastSuccess": "2026-12-01T02:35:07.036Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.076Z"
+      "lastSuccess": "2026-12-01T02:35:07.005Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.169Z"
+      "lastSuccess": "2026-12-01T02:35:07.054Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.931Z"
+      "lastSuccess": "2026-12-01T02:35:07.093Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.975Z"
+      "lastSuccess": "2026-12-01T02:35:07.045Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.948Z"
+      "lastSuccess": "2026-12-01T02:35:06.973Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-01T02:30:13.077Z"
+      "lastErrorAt": "2026-12-01T02:35:07.046Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:12.943Z"
+      "lastSuccess": "2026-12-01T02:35:07.052Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.035Z"
+      "lastSuccess": "2026-12-01T02:35:07.442Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.088Z"
+      "lastSuccess": "2026-12-01T02:35:07.058Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.178Z"
+      "lastSuccess": "2026-12-01T02:35:07.086Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-01T02:30:13.193Z"
+      "lastSuccess": "2026-12-01T02:35:07.167Z"
     }
   },
   "items": [
+    {
+      "id": "story_ff2bf7a289b85e3c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike",
+      "snippet": "SOUTHCOM says a strike on a go-fast vessel along a Caribbean drug route killed six \"narco-terrorists,\" with video showing the boat erupt in a fireball.",
+      "link": "https://www.foxnews.com/us/us-forces-hit-suspected-drug-running-speedboat-caribbean-killing-six-latest-strike",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:28:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_d9381736f088528c",
       "source": "The Hill",
@@ -108,6 +121,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_2825609402163676",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Canadian government says its networks were hit by malicious actor using AI tools",
+      "snippet": "The Canadian government on Monday night said that its digital networks had been impacted by “malicious cyber threat actors” that had appeared to be causing problems using artificial intelligence systems.",
+      "link": "https://www.nbcnews.com/tech/security/canadian-government-hit-malicious-actor-using-ai-tools-rcna612113",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T02:24:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_d0c5ecac3d371ebe",
@@ -2669,32 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_d6165be85de181a9",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump administration warns American CEOs of ‘elevated risks’ in China amid Nvidia scandal",
-      "snippet": "The Trump administration warned American business executives on Monday of mounting risks associated with doing business in China, as an alleged espionage scandal involving Nvidia CEO Jensen Huang continues to raise questions about vulnerabi",
-      "link": "https://www.washingtonexaminer.com/policy/national-security/4817997/trump-administration-warns-american-ceo-china-risks/",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:46:12.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_78abb8bea19001f7",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Top Democrat accuses House Republicans of ‘trying to bury’ Jensen Huang ‘scandal’ – US politics live",
-      "snippet": "Hakeem Jeffries comment comes on eve of  closed-door questioning of reinstalled Nvidia CEO whose affair with alleged Chinese spy caused uproar\n\nSign up for the Breaking News US email\n\nAhead of Melania Trump’s event welcoming children adopte",
-      "link": "https://www.theguardian.com/us-news/live/2026/nov/30/donald-trump-nvidia-jensen-huang-republicans-democrats-senate-majority-leader-latest-news-updates",
-      "imageUrl": null,
-      "publishedAt": "2026-11-30T21:45:41.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
