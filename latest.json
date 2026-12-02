@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-02T21:55:06.810Z",
+  "updatedAt": "2026-12-02T22:00:14.361Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.849Z"
+      "lastSuccess": "2026-12-02T22:00:14.465Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.934Z"
+      "lastSuccess": "2026-12-02T22:00:14.546Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:07.242Z"
+      "lastSuccess": "2026-12-02T22:00:14.568Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.879Z"
+      "lastSuccess": "2026-12-02T22:00:14.700Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.883Z"
+      "lastSuccess": "2026-12-02T22:00:14.595Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.914Z"
+      "lastSuccess": "2026-12-02T22:00:14.657Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.922Z"
+      "lastSuccess": "2026-12-02T22:00:14.601Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.916Z"
+      "lastSuccess": "2026-12-02T22:00:14.662Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.875Z"
+      "lastSuccess": "2026-12-02T22:00:14.582Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.852Z"
+      "lastSuccess": "2026-12-02T22:00:14.579Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.949Z"
+      "lastSuccess": "2026-12-02T22:00:14.726Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.910Z"
+      "lastSuccess": "2026-12-02T22:00:14.623Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.969Z"
+      "lastSuccess": "2026-12-02T22:00:14.809Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.976Z"
+      "lastSuccess": "2026-12-02T22:00:14.781Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.902Z"
+      "lastSuccess": "2026-12-02T22:00:14.915Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.944Z"
+      "lastSuccess": "2026-12-02T22:00:14.863Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.995Z"
+      "lastSuccess": "2026-12-02T22:00:14.895Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T21:55:06.980Z"
+      "lastErrorAt": "2026-12-02T22:00:14.924Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.973Z"
+      "lastSuccess": "2026-12-02T22:00:14.775Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:07.043Z"
+      "lastSuccess": "2026-12-02T22:00:14.980Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-02T21:55:06.866Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-02T22:00:14.662Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:07.077Z"
+      "lastSuccess": "2026-12-02T22:00:14.859Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T21:55:08.484Z"
+      "lastSuccess": "2026-12-02T22:00:16.405Z"
     }
   },
   "items": [
+    {
+      "id": "story_3b714eaa9511a2ca",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Justice Department says schools must share gender identity records with parents",
+      "snippet": "The Justice Department’s Office of Legal Counsel issued an opinion saying a federal privacy law requires schools to furnish parents with such information upon request.",
+      "link": "https://www.washingtonpost.com/education/2026/12/02/justice-department-says-schools-must-share-gender-identity-records-with-parents/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T21:56:08.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_128d8cb63b8976b9",
       "source": "Wash Examiner",
@@ -108,6 +122,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_0de23e69e51ef75d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Bernie Sanders calls AI a national emergency, urges bold action",
+      "snippet": "The US senator pushes for AI guardrails amid warnings of risks to humanity, employment and critical infrastructure.",
+      "link": "https://www.aljazeera.com/economy/2026/12/2/bernie-sanders-calls-ai-a-national-emergency-urges-bold-action?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T21:54:19.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_5ade5d4e8b7b2e66",
@@ -183,6 +210,32 @@
       "link": "https://www.nytimes.com/2026/12/02/us/politics/trump-calls-schumer.html",
       "imageUrl": null,
       "publishedAt": "2026-12-02T21:51:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_556a62532dbfaed2",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Taking Ozempic after common cancer surgery tied to lower recurrence risk",
+      "snippet": "Researchers found no rise in fractures or serious heart problems among breast cancer survivors taking GLP-1 drugs like Wegovy.",
+      "link": "https://www.foxnews.com/health/taking-ozempic-after-common-cancer-surgery-tied-lower-recurrence-risk",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T21:48:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6a204fb89c137016",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Sadness mixes with joy as Haloti Ngata's son commits to playing football for Oregon, speaks of deceased father",
+      "snippet": "Sam Ngata, son of Haloti Ngata, committed to Oregon football days after his father's death, saying he nearly flipped to Utah to support his family.",
+      "link": "https://www.foxnews.com/outkick-sports/sadness-mixes-joy-haloti-ngata-son-commits-playing-football-oregon-speaks-deceased-father",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T21:47:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -467,6 +520,19 @@
       "headline": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
       "snippet": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
       "link": "https://www.nytimes.com/2026/12/02/world/middleeast/two-elderly-israeli-rabbis-may-decide-if-netanyahu-is-ousted.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T21:06:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_38bac0c6b228b019",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+      "snippet": "Gadi Eiskenkot’s bid to unseat Benjamin Netanyahu as prime minister could depend on striking a deal with an ultra-Orthodox Jewish party.",
+      "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
       "imageUrl": null,
       "publishedAt": "2026-12-02T21:06:36.000Z",
       "tier": "routine",
@@ -2629,71 +2695,6 @@
       "publishedAt": "2026-12-02T18:09:04.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cda175a8e1a454ce",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "OpenAI pushes deeper into consumer business",
-      "snippet": "While enterprise is the biggest source of AI revenue today — including for OpenAI itself — consumer represents the largest long-term opportunity.",
-      "link": "https://www.semafor.com/article/12/02/2026/openai-pushes-deeper-into-consumer-business",
-      "imageUrl": "https://img.semafor.com/2e09a98ecfe16f731e039cc85841cb888189f628-3840x2160.png",
-      "publishedAt": "2026-12-02T18:08:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2adfe6c2c5fbdcac",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Republicans refuse to block Epstein files bill after White House asks",
-      "snippet": "The legislation passed the Senate unanimously on Wednesday.",
-      "link": "https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks",
-      "imageUrl": "https://img.semafor.com/29d4284956c99d1f39974cbfc0d8dfd4ea27f477-5347x3565.jpg",
-      "publishedAt": "2026-12-02T18:08:33.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_8a05d2dd8b43efbf",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Meghan McCain takes aim at Savannah Guthrie for dancing at Thanksgiving parade",
-      "snippet": "Meghan said she underwent major grief counseling to help lead her out of depression over Sen. John McCain's death.",
-      "link": "https://thehill.com/blogs/in-the-know/6254235-meghan-mccain-savannah-guthrie-thanksgiving-parade-criticism/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Savannah-Guthrie-Meghan-McCain-side-by-side-e1796234385920.png?w=900",
-      "publishedAt": "2026-12-02T18:07:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9d96e6b3db9f5a56",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "The American right debates Huang and chip exports",
-      "snippet": "Forum, a right-leaning group, hosted an event in DC for conservatives to discuss how the American right should handle chip exports to China in the final two years of President Donald Trump's term.",
-      "link": "https://www.semafor.com/article/12/02/2026/the-american-right-debates-huang-and-chip-exports",
-      "imageUrl": "https://img.semafor.com/4880833b294e4082af887f125d36bc03e2e73165-3409x2316.jpg",
-      "publishedAt": "2026-12-02T18:07:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1d42f31c31a2e3c7",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "BBC to launch review of its coverage of Israel-Palestine conflict",
-      "snippet": "Corporation says ‘independent’ and ‘thorough’ scrutiny will be applied to its reporting on Israel, Gaza, West Bank and southern Lebanon\nThe BBC board has announced an “independent, impartial, transparent, thorough and balanced” review of th",
-      "link": "https://www.theguardian.com/media/2026/dec/02/bbc-announces-independent-review-israel-palestine-lebanon-conflict",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T18:06:56.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
