@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-02T11:50:09.151Z",
+  "updatedAt": "2026-12-02T11:55:06.948Z",
   "sourceStatus": {
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.195Z"
+      "lastSuccess": "2026-12-02T11:55:07.009Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.413Z"
+      "lastSuccess": "2026-12-02T11:55:07.196Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.365Z"
+      "lastSuccess": "2026-12-02T11:55:07.075Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.370Z"
+      "lastSuccess": "2026-12-02T11:55:07.029Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.325Z"
+      "lastSuccess": "2026-12-02T11:55:07.113Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.328Z"
+      "lastSuccess": "2026-12-02T11:55:07.129Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.421Z"
+      "lastSuccess": "2026-12-02T11:55:07.136Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.514Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-02T11:55:07.117Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.417Z"
+      "lastSuccess": "2026-12-02T11:55:07.163Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.459Z"
+      "lastSuccess": "2026-12-02T11:55:07.218Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.438Z"
+      "lastSuccess": "2026-12-02T11:55:07.251Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.425Z"
+      "lastSuccess": "2026-12-02T11:55:07.168Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.395Z"
+      "lastSuccess": "2026-12-02T11:55:07.160Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.509Z"
+      "lastSuccess": "2026-12-02T11:55:07.176Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.392Z"
+      "lastSuccess": "2026-12-02T11:55:07.428Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.253Z"
+      "lastSuccess": "2026-12-02T11:55:07.386Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.493Z"
+      "lastSuccess": "2026-12-02T11:55:07.256Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.490Z"
+      "lastSuccess": "2026-12-02T11:55:07.237Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.524Z"
+      "lastSuccess": "2026-12-02T11:55:07.241Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T11:50:09.545Z"
+      "lastErrorAt": "2026-12-02T11:55:07.231Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.608Z"
+      "lastSuccess": "2026-12-02T11:55:07.277Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:09.596Z"
+      "lastSuccess": "2026-12-02T11:55:07.415Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T11:50:11.237Z"
+      "lastSuccess": "2026-12-02T11:55:09.153Z"
     }
   },
   "items": [
@@ -121,6 +122,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
+    },
+    {
+      "id": "story_f08731d99afbafb0",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Kim Jong Un enjoys tea and a tour in China as neighbors vow to deepen cooperation",
+      "snippet": "China and North Korea vowed to deepen cooperation — and the neighbors put on a show of their growing closeness Wednesday as Kim Jong Un joined President Xi Jinping for tea with their wives at a former imperial compound in Beijing.",
+      "link": "https://www.nbcnews.com/world/asia/kim-jong-un-china-xi-tea-tianjin-cooperation-north-korea-nuclear-trump-rcna612323",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T11:42:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_cf4ea6dd27408ece",
@@ -706,6 +720,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 4
+    },
+    {
+      "id": "story_ceda3283f34f9589",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian - AP News",
+      "snippet": "Pope condemns Israeli settler attacks on West Bank churches as racist and anti-Christian  AP News",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeE1ISmxjbTVxUmpPTk9LNUtFNFNxSm5CRFRWOTRDZ0xFdEtZZFEtZ1NsZlBPX1dZbC1DTjRScnRJelRQdHBmQ2I2OGlFVXdNZklscWkxUk0zdkRJNmFOZ0R5cm16T0sySm56WjNuS05BTFpicEVtMlpDMXh6YUdsNXQ5OWFBaEZSdWIyN2hUNkEtaFJI?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T10:28:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_3ccc62ec7ab72373",
@@ -2669,32 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_15b03375911d43eb",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Florida carries out 21st execution in a record-setting year for the state - AP News",
-      "snippet": "Florida carries out 21st execution in a record-setting year for the state  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ0VsWlAzVm5QV2RSN2k0MXZITXQwOXJTSF9meTdDRGoxMGRpcnllZE1WVmVBdjhoWF9aRWpxem54YkNRMmNBT0RJaGl5VFpwRVEwMFV0eGtHMlZBNG4zbTZRV2VyYjkzdmNteEpDTTEtaXBVTmlhcXpBZTh5akVyb3dIMmdQRERlSmxlYWQ3TUVETXJ3WFJUei1lakFXYndKX1dIc0FnNi1kWTRhSDE0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T05:33:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6ee046f293774748",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "MLB locks out its players in salary cap fight that risks 2027 season",
-      "snippet": "Major League Baseball locked out its players in pursuit of a salary cap the union vows to fight, starting the sport's 10th work stoppage in a dispute that threatens opening day and the 2027 season.",
-      "link": "https://www.npr.org/2026/12/02/g-s1-156560/mlb-lockout-salary-cap",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T05:29:32.000Z",
-      "tier": "developing",
-      "topic": "sports",
-      "corroboratedCount": 3
     }
   ]
 }
