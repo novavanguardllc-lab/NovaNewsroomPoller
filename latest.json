@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-02T00:30:11.333Z",
+  "updatedAt": "2026-12-02T00:35:05.794Z",
   "sourceStatus": {
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.465Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-02T00:35:06.132Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.533Z"
+      "lastSuccess": "2026-12-02T00:35:05.838Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.543Z"
+      "lastSuccess": "2026-12-02T00:35:05.861Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.496Z"
+      "lastSuccess": "2026-12-02T00:35:05.832Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.521Z"
+      "lastSuccess": "2026-12-02T00:35:05.875Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.612Z"
+      "lastSuccess": "2026-12-02T00:35:05.886Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.645Z"
+      "lastSuccess": "2026-12-02T00:35:05.945Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.502Z"
+      "lastSuccess": "2026-12-02T00:35:05.854Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.596Z"
+      "lastSuccess": "2026-12-02T00:35:05.865Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.594Z"
+      "lastSuccess": "2026-12-02T00:35:05.863Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.616Z"
+      "lastSuccess": "2026-12-02T00:35:05.916Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.576Z"
+      "lastSuccess": "2026-12-02T00:35:05.928Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.619Z"
+      "lastSuccess": "2026-12-02T00:35:05.879Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.453Z"
+      "lastSuccess": "2026-12-02T00:35:05.957Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.660Z"
+      "lastSuccess": "2026-12-02T00:35:05.900Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.625Z"
+      "lastSuccess": "2026-12-02T00:35:05.968Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.592Z"
+      "lastSuccess": "2026-12-02T00:35:06.012Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.649Z"
+      "lastSuccess": "2026-12-02T00:35:05.966Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.712Z"
+      "lastSuccess": "2026-12-02T00:35:05.976Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T00:30:11.675Z"
+      "lastErrorAt": "2026-12-02T00:35:05.977Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.792Z"
+      "lastSuccess": "2026-12-02T00:35:06.061Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:13.601Z"
+      "lastSuccess": "2026-12-02T00:35:06.131Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T00:30:11.772Z"
+      "lastSuccess": "2026-12-02T00:35:06.053Z"
     }
   },
   "items": [
+    {
+      "id": "story_613d68980b62639b",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Growth in private markets draws greater scrutiny from SDNY",
+      "snippet": "Jamie McDonald says retail investors’ growing exposure heightens need for enforcement.",
+      "link": "https://www.semafor.com/article/12/01/2026/growth-in-private-markets-draws-greater-scrutiny-from-sdny",
+      "imageUrl": "https://img.semafor.com/669548f49556646637875ca802774ee59d4699c9-3882x2692.jpg",
+      "publishedAt": "2026-12-02T00:33:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e712268ceff93d70",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Carlyle warns concentrated AI credit bets could leave investors ‘devastated’ ",
+      "snippet": "Carlyle hasn’t been chasing the AI or data center debt deals with the same fervor as its peers, Carlyle’s Mark Jenkins said at Semafor’s The Ledger event.",
+      "link": "https://www.semafor.com/article/12/01/2026/carlyle-warns-concentrated-ai-credit-bets-could-leave-investors-devastated",
+      "imageUrl": "https://img.semafor.com/b553f38e9942ad2f961ef13aadc59c0a3408ccca-4032x2268.jpg",
+      "publishedAt": "2026-12-02T00:31:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_0a855fb623d2f464",
       "source": "DW",
@@ -149,6 +176,19 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_a79cde064113c063",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "MLB announces player lockout to begin at midnight after months of labor talks fail to produce a new deal",
+      "snippet": "Major League Baseball will lock out players at 12:01 a.m. ET Wednesday after talks with the players' union ended without a deal, Rob Manfred says.",
+      "link": "https://www.foxnews.com/outkick-sports/mlb-announces-player-lockout-begin-midnight-after-months-labor-talks-fail-produce-new-deal",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T00:22:35.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_63f5db42657315b9",
       "source": "NYT",
       "sourceColor": "#3E3E3E",
@@ -160,6 +200,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_bc44d6e31bd674c0",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Ms Rachel criticizes insults of Mamdani and El-Sayed, suggests everyone 'learn Arabic'",
+      "snippet": "Children's entertainer Ms. Rachel asked why Americans are \"so racist\" toward Muslim politicians like NYC Mayor Zohran Mamdani, saying even preschoolers are taught not to mock names.",
+      "link": "https://www.foxnews.com/media/ms-rachel-says-people-making-fun-mamdani-el-sayeds-names-should-follow-preschool-standards-manners",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T00:18:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_b59df36485c8c8c7",
@@ -381,6 +434,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_0e9df35dd8b95bfa",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "House Passes Another Epstein Files Bill, Defying G.O.P. Leaders",
+      "snippet": "It was the second time that rank-and-file Republicans joined Democrats to force action on a measure to compel the Justice Department to release files related to its inquiry into Jeffrey Epstein.",
+      "link": "https://www.nytimes.com/2026/12/01/us/politics/epstein-files-bill-house.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-01T23:52:49.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_4243b1554377336b",
@@ -2630,71 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_2d575112ba8d0190",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets - AP News",
-      "snippet": "Trump says Turkey has agreed to remove Russian defense systems so it can buy F-35 jets  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHVnRnpjdzRWRUpseVVjdS1zT3JJT0VaLUx3bVRZZTUyalZ5azU5SVh3di1xY3BoNUVFLWZaOU9HSjdnd2lPc3FFeDZvLTJ6MkNRR3M1YS0wdkd1UURtdnp5UVk0OUl1VklMbzRLa2Foakg3MTVyUEhrSUFpZ2xtU1lVX3VyRzBzV1pSbkNlRFpTVTV4MUxRNi1JbWc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T21:19:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9309965f4177f066",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Minnesota final report on Trump immigration surge says federal agents ‘violated a wide range’ of laws",
-      "snippet": "A council established by Minnesota Gov. Tim Walz (D) released a final report on Tuesday surrounding the Trump administration’s immigration crackdown in the state, finding that federal agents allegedly broke the law. The 332-page report from",
-      "link": "https://thehill.com/homenews/state-watch/6252254-walz-council-immigration-report/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/01/AP26006684710802-e1767730288486.jpg?w=900",
-      "publishedAt": "2026-12-01T21:17:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2db6b5bce71485a0",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Army quietly deactivates Apache helicopter squadron in South Korea",
-      "snippet": "The U.S. Army quietly deactivated an Apache helicopter squadron in South Korea, but the move will not change the military’s posture or commitment to the defense of the ally in East Asia, a spokesman said.  The inactivation of the 5-17 Air C",
-      "link": "https://thehill.com/policy/defense/6252285-us-military-posture-remains-unchanged/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/AP25041223083443-e1786621160255.jpg?w=900",
-      "publishedAt": "2026-12-01T21:17:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_228fcc9649fb9f68",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "FBI launches campaign to help Americans counter cyberattacks after recent incidents",
-      "snippet": "The FBI is launching a new campaign seeking to help organizations combat new cyberattack methods following a series of high-profile incidents that included hacks against an Air Force cloud computing platform and a commercial port in Texas. ",
-      "link": "https://thehill.com/policy/technology/6252143-fbi-launches-countershift-cybersecurity-campaign/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/patelkash_080526nk01_w.jpg?w=900",
-      "publishedAt": "2026-12-01T21:15:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5f643b70963611f5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "UN migration agency to stop assisting US deportees sent to Cameroon - AP News",
-      "snippet": "UN migration agency to stop assisting US deportees sent to Cameroon  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHB6TGg5MFlIWHk2aXYwX1RiQ0hvMDRTbjFGOXE0VjhSd0E4bzVETUJELXJYdEtMMUk4MjVIQk5EX04wMkM0SmpZZ191Rk5nQUZxZ0NBdGpudWRITEJiMlc4OV9HcUdFNVRxalJoUUQ2VjJZalo3SWUtQVZGNktfaXRpV0xjUkVxZk41Vy1lcFR0UjR0RlNsb1Q4Ri0zSnhNZHhz?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-01T21:14:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
