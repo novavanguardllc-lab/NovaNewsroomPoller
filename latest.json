@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-02T13:25:07.169Z",
+  "updatedAt": "2026-12-02T13:30:12.498Z",
   "sourceStatus": {
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.375Z"
+      "lastSuccess": "2026-12-02T13:30:12.714Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.414Z"
+      "lastSuccess": "2026-12-02T13:30:12.735Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.276Z"
+      "lastSuccess": "2026-12-02T13:30:12.697Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.397Z"
+      "lastSuccess": "2026-12-02T13:30:12.673Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.357Z"
+      "lastSuccess": "2026-12-02T13:30:12.615Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.416Z"
+      "lastSuccess": "2026-12-02T13:30:12.651Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.369Z"
+      "lastSuccess": "2026-12-02T13:30:12.711Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.538Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-02T13:30:12.800Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.518Z"
+      "lastSuccess": "2026-12-02T13:30:12.802Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.468Z"
+      "lastSuccess": "2026-12-02T13:30:12.797Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.509Z"
+      "lastSuccess": "2026-12-02T13:30:12.853Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.670Z"
+      "lastSuccess": "2026-12-02T13:30:13.136Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.496Z"
+      "lastSuccess": "2026-12-02T13:30:12.856Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.607Z"
+      "lastSuccess": "2026-12-02T13:30:12.813Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.331Z"
+      "lastSuccess": "2026-12-02T13:30:12.642Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.297Z"
+      "lastSuccess": "2026-12-02T13:30:12.990Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.533Z"
+      "lastSuccess": "2026-12-02T13:30:12.827Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.529Z"
+      "lastSuccess": "2026-12-02T13:30:12.873Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.632Z"
+      "lastSuccess": "2026-12-02T13:30:12.881Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T13:25:07.552Z"
+      "lastErrorAt": "2026-12-02T13:30:12.908Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.675Z"
+      "lastSuccess": "2026-12-02T13:30:12.973Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:07.733Z"
+      "lastSuccess": "2026-12-02T13:30:12.940Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:25:09.537Z"
+      "lastSuccess": "2026-12-02T13:30:14.503Z"
     }
   },
   "items": [
+    {
+      "id": "story_97fc84500d08c457",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Can you get pet insurance for less than $30 a month?",
+      "snippet": "Affordable pet insurance may be easier to find than you think, but there are some important trade-offs to consider.",
+      "link": "https://www.cbsnews.com/news/can-you-get-pet-insurance-for-less-than-30-month/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T13:28:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a9a0239c125eb0b0",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "$50,000 in a 5-year CD vs. a high-yield savings account: How much more could you earn now?",
+      "snippet": "The account you choose for your $50,000 could have a big impact on your earning potential over a five-year stretch.",
+      "link": "https://www.cbsnews.com/news/50000-5-year-cd-vs-high-yield-savings-how-much-more-could-you-earn/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T13:28:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9ddbc40dc810b81b",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Eye Opener: Devastating floods rip through California",
+      "snippet": "Life-threatening floods ripped through California on Tuesday, forcing some people to leave their cars. All that and all that matters in today's Eye Opener.",
+      "link": "https://www.cbsnews.com/video/eye-opener-devastating-floods-rip-through-california/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T13:23:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_90cc24b446c689f1",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Russia’s war against Ukraine could spread across the globe, US warns",
+      "snippet": "US secretary of state, Marco Rubio, tells Nato ministers ongoing war now risks ‘metastasising’ and spreading to other countries\n\nEurope live – latest updates\n\n\nRussia’s war against Ukraine increasingly risks “metastasising” into other count",
+      "link": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T13:22:56.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_4323d87ec483ab84",
       "source": "Wash Examiner",
@@ -1475,6 +1528,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_a138acf967c53524",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Nasdaq futures slip as AI rebound loses momentum - Reuters",
+      "snippet": "Nasdaq futures slip as AI rebound loses momentum  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T11:04:16.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_03cfd4dd6ab80d7a",
       "source": "ABC News",
       "sourceColor": "#3E5A7A",
@@ -2628,71 +2694,6 @@
       "imageUrl": "https://img.semafor.com/44dfa2c425791b13c2585f6b503511c84d329a3d-3000x2000.jpg",
       "publishedAt": "2026-12-02T09:53:06.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_63d2909adbd612b5",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "North Korea's Kim Jong Un seeks stronger strategic ties with China",
-      "snippet": "Kim's rare state visit to Beijing highlights North Korea's focus on its most important ally and comes amid speculations of backchannel diplomacy with the US.",
-      "link": "https://www.dw.com/en/north-korea-s-kim-jong-un-seeks-stronger-strategic-ties-with-china/a-80113986?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T09:53:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9a733a71e740a4d7",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
-      "snippet": "US Secretary of State Marco Rubio will face ​tough questions when he meets allies in Brussels on Wednesday amid frustration over Washington's handling of the nearly five-year-old Ukraine war and a potential US troop reduction in Europe. Rub",
-      "link": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
-      "imageUrl": "https://s.france24.com/media/display/b3bfc4b2-ee33-11f1-9be4-1991d4929b54/w:1024/p:16x9/EN-20261202-100222-100702-CS.jpg",
-      "publishedAt": "2026-12-02T09:49:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_69c76aeaa8bebcf0",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
-      "snippet": "A top Democratic lawmaker has said that Nvidia chief Jensen Huang acknowledged that some of his company's chips were diverted to China. Huang faced questions from lawmakers on Capitol Hill on Tuesday in a marathon closed-door session over a",
-      "link": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
-      "imageUrl": "https://s.france24.com/media/display/ec86f2b0-ee34-11f1-bb07-7f8fe5b7a3f8/w:1024/p:16x9/EN-20261202-100941-101143-CS.jpg",
-      "publishedAt": "2026-12-02T09:48:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_138117eb21de61f9",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Morning news brief",
-      "snippet": "Lawmakers say Jensen Huang's closed-door testimony raises concerns about the CEO's behavior, massive storm triggers flooding in Southern California, investor Warren Buffett dies at 96.",
-      "link": "https://www.npr.org/2026/12/02/nx-s1-6047122/morning-news-brief",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T09:44:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5668c7ec7d5fa31c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "College football | Latest News & Updates - AP News",
-      "snippet": "College football | Latest News & Updates  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T09:41:49.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
