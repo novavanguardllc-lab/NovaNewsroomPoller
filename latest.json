@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-02T04:30:12.216Z",
+  "updatedAt": "2026-12-02T04:35:07.121Z",
   "sourceStatus": {
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.463Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-02T04:35:07.531Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.469Z"
+      "lastSuccess": "2026-12-02T04:35:07.190Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.440Z"
+      "lastSuccess": "2026-12-02T04:35:07.333Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.330Z"
+      "lastSuccess": "2026-12-02T04:35:07.353Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.489Z"
+      "lastSuccess": "2026-12-02T04:35:07.241Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.567Z"
+      "lastSuccess": "2026-12-02T04:35:07.323Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.628Z"
+      "lastSuccess": "2026-12-02T04:35:07.391Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.539Z"
+      "lastSuccess": "2026-12-02T04:35:07.226Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.548Z"
+      "lastSuccess": "2026-12-02T04:35:07.301Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.529Z"
+      "lastSuccess": "2026-12-02T04:35:07.221Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.544Z"
+      "lastSuccess": "2026-12-02T04:35:07.281Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.638Z"
+      "lastSuccess": "2026-12-02T04:35:07.360Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.561Z"
+      "lastSuccess": "2026-12-02T04:35:07.287Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.387Z"
+      "lastSuccess": "2026-12-02T04:35:07.371Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.657Z"
+      "lastSuccess": "2026-12-02T04:35:07.420Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.582Z"
+      "lastSuccess": "2026-12-02T04:35:07.336Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.525Z"
+      "lastSuccess": "2026-12-02T04:35:07.425Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.632Z"
+      "lastSuccess": "2026-12-02T04:35:07.442Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.709Z"
+      "lastSuccess": "2026-12-02T04:35:07.462Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T04:30:12.687Z"
+      "lastErrorAt": "2026-12-02T04:35:07.479Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.792Z"
+      "lastSuccess": "2026-12-02T04:35:07.531Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.941Z"
+      "lastSuccess": "2026-12-02T04:35:07.557Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T04:30:12.740Z"
+      "lastSuccess": "2026-12-02T04:35:07.525Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks",
       "imageUrl": "https://s.france24.com/media/display/b01e1aa2-ee01-11f1-abf6-1991d4929b54/w:1024/p:16x9/AP26335490668594.jpg",
       "publishedAt": "2026-12-02T04:26:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1e9b4c3c4732bbf4",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Origins of Kirk Cousins' Georgia pound cake gift from Falcons staff revealed after Vikings win",
+      "snippet": "Kirk Cousins clutched a Southern pound cake from the Atlanta Falcons equipment staff after leading the Minnesota Vikings past his former team.",
+      "link": "https://www.foxnews.com/outkick-sports/origins-kirk-cousins-georgia-pound-cake-gift-falcons-staff-revealed-vikings-win",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T04:25:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -392,6 +406,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-02T03:16:36.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5c9b0a422900daa6",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Gold drops as dollar firms; US jobs data in focus - Reuters",
+      "snippet": "Gold drops as dollar firms; US jobs data in focus  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1NLQnZqSmVvbDNiZWlqVG9SaEdka0U4U2JneW14dGNMNU5DNXczZFhWam9QR0o2cVkybXVCYUpzU1pIbTJwb05aYTllXzRmN296Z0VyWTQ4dlVaNVk5Y2xIQUhqZF9xV3Nra0JKT0NvUk1tQUxxM0tiUWZqOGVfZzFLLUI4TExnOGVXYTVhSk1fa2lh?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T03:14:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2669,32 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 15
-    },
-    {
-      "id": "story_808fc6f90ff0b09f",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
-      "snippet": "Warren Buffett, the billionaire investor who transformed Berkshire Hathaway from a struggling textile company into a $1.1 trillion conglomerate, has died aged 96, the company said on Tuesday. Known as the “Oracle of Omaha”, Buffett champion",
-      "link": "https://www.france24.com/en/economy/20261201-warren-buffett-legendary-investor-former-berkshire-hathaway-ceo-dies-96",
-      "imageUrl": "https://s.france24.com/media/display/51bcfc7c-eddd-11f1-9947-f3f429403790/w:1024/p:16x9/AP26320535823753.jpg",
-      "publishedAt": "2026-12-01T23:21:11.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 7
-    },
-    {
-      "id": "story_1f6feaf37f0139fc",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
-      "snippet": "Warren Buffett, the billionaire investor who transformed Berkshire Hathaway from a struggling textile company into a $1.1 trillion conglomerate, has died aged 96, the company said on Tuesday. Known as the “Oracle of Omaha”, Buffett champion",
-      "link": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
-      "imageUrl": "https://s.france24.com/media/display/51bcfc7c-eddd-11f1-9947-f3f429403790/w:1024/p:16x9/AP26320535823753.jpg",
-      "publishedAt": "2026-12-01T23:21:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
