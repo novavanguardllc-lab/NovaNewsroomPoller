@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-02T13:45:09.549Z",
+  "updatedAt": "2026-12-02T13:50:08.901Z",
   "sourceStatus": {
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.681Z"
+      "lastSuccess": "2026-12-02T13:50:08.949Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.795Z"
+      "lastSuccess": "2026-12-02T13:50:08.995Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.724Z"
+      "lastSuccess": "2026-12-02T13:50:08.946Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.762Z"
+      "lastSuccess": "2026-12-02T13:50:08.973Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.674Z"
+      "lastSuccess": "2026-12-02T13:50:08.963Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.839Z"
+      "lastSuccess": "2026-12-02T13:50:08.970Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.780Z"
+      "lastSuccess": "2026-12-02T13:50:09.040Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.836Z"
+      "lastSuccess": "2026-12-02T13:50:09.044Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.833Z"
+      "lastSuccess": "2026-12-02T13:50:08.999Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.861Z"
+      "lastSuccess": "2026-12-02T13:50:09.025Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.890Z"
+      "lastSuccess": "2026-12-02T13:50:09.065Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.875Z"
+      "lastSuccess": "2026-12-02T13:50:09.054Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.817Z"
+      "lastSuccess": "2026-12-02T13:50:09.003Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.873Z"
+      "lastSuccess": "2026-12-02T13:50:09.009Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-02T13:45:10.042Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-02T13:50:09.179Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.756Z"
+      "lastSuccess": "2026-12-02T13:50:08.981Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.843Z"
+      "lastSuccess": "2026-12-02T13:50:09.036Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.867Z"
+      "lastSuccess": "2026-12-02T13:50:09.048Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.900Z"
+      "lastSuccess": "2026-12-02T13:50:09.070Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T13:45:09.935Z"
+      "lastErrorAt": "2026-12-02T13:50:09.054Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.982Z"
+      "lastSuccess": "2026-12-02T13:50:09.175Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:09.933Z"
+      "lastSuccess": "2026-12-02T13:50:09.170Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T13:45:11.734Z"
+      "lastSuccess": "2026-12-02T13:50:10.645Z"
     }
   },
   "items": [
+    {
+      "id": "story_e60c7bc40ce4b7ad",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Van Hollen: ‘No regrets’ on Senate leadership bid",
+      "snippet": "Maryland Democratic Sen. Chris Van Hollen, who lost the Senate leadership race on Tuesday, said he has “no regrets” in challenging Senate Minority Leader Chuck Schumer (D-N.Y.) for the top spot. Schumer defeated Van Hollen in a 38-12 vote w",
+      "link": "https://thehill.com/homenews/senate/6253323-chris-van-hollen-senate-leadership-race-loss/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vanhollenchris_120126gn03_w.jpg?w=900",
+      "publishedAt": "2026-12-02T13:43:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_bce5e985ab629b21",
       "source": "Semafor",
@@ -1735,6 +1749,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_268ca1d9765765ea",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China - Reuters",
+      "snippet": "Lawmakers set to grill Nvidia general counsel on chip smuggling to China  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR1doX0lfd1d4aDd4cnJhYWpiRC1VSTZYSVgyV3dxNDFtLUxaOHR3QmJSalN6a1gzVE5BNmtWNExNYVNCcXVkRjFmQVl5QVRYeGk1OXotRmNuYU1Oa1cxQ0tTZFBzdTdvSVdYYS1KdDR6Ulh2TkFwNDh1eW1hWEF1OU4wdnVMeVNoM0gyMDhnN18zblhVbExRenBFa3gyMl9RbU9udGc3ZEhiOGo2?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T11:04:54.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_a138acf967c53524",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2134,6 +2161,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-02T10:40:46.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d7546746db3eb3f8",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Jose Chameleone, pioneer of Uganda's modern music industry, dies at 47 - Reuters",
+      "snippet": "Jose Chameleone, pioneer of Uganda's modern music industry, dies at 47  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYjZvbHZLSjMzNXhIUDNOcG84UWZRcnVCXzN6R1RfTFlyVFg0bllXSTJXSUpZamRjcU5hODBSUWxyWmhpRnRxRXNIcnd4OVpodllXNFluVEFhbl9IWnh2QjFyUTMzb2Z4UUVQdU9ieDI2TUVZRnZTSGVVUnNYOHVxV0JCdUxfVWdYM05VVkUtRkt3REdsQ3RzalJaOUxwMEN6Q2VLT1lJc21uc0xkNmFZ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T10:39:40.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2653,45 +2693,6 @@
       "link": "https://www.theguardian.com/film/2026/dec/02/gaza-documentary-naza-stream-on-guardian-for-free-7-december",
       "imageUrl": null,
       "publishedAt": "2026-12-02T10:00:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ad402dc45c3e79fb",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Supreme Court takes on make-or-break gun test, pitting ‘common use’ against ‘unusually dangerous’ for AR-15s",
-      "snippet": "The Supreme Court hears a major Second Amendment fight over AR-15 bans in Cook County and Connecticut, testing the 2022 Bruen ruling's reach on common use.",
-      "link": "https://www.foxnews.com/politics/supreme-court-takes-make-or-break-gun-test-pitting-common-use-against-unusually-dangerous-ar-15s",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T10:00:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e699b1b379f5dca7",
-      "source": "Politico",
-      "sourceColor": "#A65A2E",
-      "headline": "House Democrat #260 has a warning for his party",
-      "snippet": "Minnesota’s Jake Johnson, awaiting a recount that is expected to confirm him as the 260th Democrat in the House, is already worried about 2028.",
-      "link": "https://www.politico.com/news/2026/12/02/house-democrat-260-has-a-warning-for-his-party-01187948",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7d7ec105864f7c16",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "America doesn’t owe criminal refugees anything",
-      "snippet": "Tamer Wassily and Byron Velasquez Arreaga won’t become as famous as Kilmar Abrego Garcia, but their immigration cases, argued Monday before the Supreme Court, are just as important and are the latest examples of how Democrats fight for even",
-      "link": "https://www.washingtonexaminer.com/opinion/editorials/4818462/criminal-refugees-not-owed-anything/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T10:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
