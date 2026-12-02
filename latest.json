@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-02T12:10:09.394Z",
+  "updatedAt": "2026-12-02T12:15:10.087Z",
   "sourceStatus": {
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.476Z"
+      "lastSuccess": "2026-12-02T12:15:10.160Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.658Z"
+      "lastSuccess": "2026-12-02T12:15:10.335Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.579Z"
+      "lastSuccess": "2026-12-02T12:15:10.260Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.591Z"
+      "lastSuccess": "2026-12-02T12:15:10.320Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.545Z"
+      "lastSuccess": "2026-12-02T12:15:10.222Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.480Z"
+      "lastSuccess": "2026-12-02T12:15:10.313Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.517Z"
+      "lastSuccess": "2026-12-02T12:15:10.355Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.724Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-02T12:15:10.378Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.711Z"
+      "lastSuccess": "2026-12-02T12:15:10.413Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.697Z"
+      "lastSuccess": "2026-12-02T12:15:10.410Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.779Z"
+      "lastSuccess": "2026-12-02T12:15:10.427Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.731Z"
+      "lastSuccess": "2026-12-02T12:15:10.437Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.660Z"
+      "lastSuccess": "2026-12-02T12:15:10.358Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.811Z"
+      "lastSuccess": "2026-12-02T12:15:10.435Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.611Z"
+      "lastSuccess": "2026-12-02T12:15:10.302Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.622Z"
+      "lastSuccess": "2026-12-02T12:15:10.282Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.735Z"
+      "lastSuccess": "2026-12-02T12:15:10.383Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.801Z"
+      "lastSuccess": "2026-12-02T12:15:10.444Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.823Z"
+      "lastSuccess": "2026-12-02T12:15:10.500Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T12:10:09.816Z"
+      "lastErrorAt": "2026-12-02T12:15:10.501Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.918Z"
+      "lastSuccess": "2026-12-02T12:15:10.523Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.862Z"
+      "lastSuccess": "2026-12-02T12:15:10.477Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T12:10:09.902Z"
+      "lastSuccess": "2026-12-02T12:15:10.559Z"
     }
   },
   "items": [
+    {
+      "id": "story_9dc46af7eba1236e",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Florida carries out 21st execution in a record-setting year for the state",
+      "snippet": "Florida carried out its 21st execution of the year Tuesday night, putting to death a man convicted in the fatal shooting of a police officer and extending the state’s record use of the death penalty.",
+      "link": "https://www.nbcnews.com/news/us-news/florida-carries-21st-execution-record-setting-year-state-rcna612334",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:07:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d7c3fed982dcfd30",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+      "snippet": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+      "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:06:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_37c8b3f1ab307fe7",
       "source": "Al Jazeera",
@@ -110,6 +137,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_dac5719ab49bad1e",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Lawmakers frustrated after Jensen Huang’s testimony and business titans pay tribute to Warren Buffett: Morning Rundown",
+      "snippet": "Top lawmakers express frustration after Nvidia CEO Jensen Huang’s closed-door testimony.",
+      "link": "https://www.nbcnews.com/news/us-news/lawmakers-react-jensen-huang-warren-buffett-dies-morning-rundown-rcna612290",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:01:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_89dcb02911efcebb",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -118,6 +158,19 @@
       "link": "https://www.foxnews.com/health/mold-rage-spotlight-deadly-shooting-heres-what-toxicologists-say",
       "imageUrl": null,
       "publishedAt": "2026-12-02T12:00:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2fc9006f493aad88",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "New York extends hotel stays for families displaced by Brooklyn building collapse",
+      "snippet": "Advocates say families ‘irate’ over city’s response to tragedy in Flatbush that killed eight people and left many homeless\nAfter weeks of pressure from city council and local advocates, New York officials have extended hotel accommodations ",
+      "link": "https://www.theguardian.com/us-news/2026/dec/02/new-york-brooklyn-building-collapse",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:00:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -613,6 +666,19 @@
       "imageUrl": "https://s.france24.com/media/display/21915190-ee34-11f1-a54d-2196f73d5710/w:1024/p:16x9/EN-20261202-100741-100906-CS.jpg",
       "publishedAt": "2026-12-02T11:12:00.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7755fb4610d5b309",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Caroline Harvey leads talented draft class, reflecting promising future for PWHL entering 4th season - AP News",
+      "snippet": "Caroline Harvey leads talented draft class, reflecting promising future for PWHL entering 4th season  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTXNtQnBwaWpLWDZmM3h4RXJ0MmdhVUR0UlJBbDJ3eTJqaDRVUElPM2tBSm1rNzlReXAtZ09EVVc4bEZFOW9sNTRGcWVKOGNYRjV5aXpKTnBVcTBmdGJZR2UtVFBkeVh3UEUyNkFzbTZYVHl6UEZ2VDE3c3kzRUlKMkhRc0t6Zlczd2F3VVVWVXk?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T11:10:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1263,6 +1329,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-02T10:04:01.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_889ac080d236cce5",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "UAE quits US-led Sudan peace group, citing lack of consensus as war grinds on - AP News",
+      "snippet": "UAE quits US-led Sudan peace group, citing lack of consensus as war grinds on  AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T10:04:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2614,84 +2693,6 @@
       "link": "https://www.aljazeera.com/opinions/2026/12/2/everyone-can-break-the-middle-east-but-who-can-rebuild-it?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-02T07:07:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a6e83039c2d291c8",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Strictly and Star Wars studio Elstree ‘could shut if homes plan goes ahead’",
-      "snippet": "Exclusive: Developer’s plan for 14-storey block of flats poses ‘direct risk’ to production, says 100-year-old studio\nThe production studio behind Star Wars, EastEnders and Strictly Come Dancing has said it faces closure if plans to build a ",
-      "link": "https://www.theguardian.com/media/2026/dec/02/strictly-star-wars-studio-elstree-shut-homes-plan-flats",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T07:00:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b567bc210d0c7256",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "AI-enabled hack appears to spook Andy Burnham into pushing for safeguards",
-      "snippet": "Cyber-attack on government department compels PM to try to position UK as a global dealmaker on AI controls\nAndy Burnham looked spooked on Monday as he told MPs the moment had come to “draw a line in the sand” over AI risks.\nThe AI-enabled ",
-      "link": "https://www.theguardian.com/technology/2026/dec/02/ai-hack-spook-andy-burnham-safeguards",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T07:00:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7241bf264b345490",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Milan’s La Scala to drop blackface from Otello for first time in its history",
-      "snippet": "Decision to abandon practice in new production of Verdi’s opera reignites debate in Italy\nMilan’s prestigious La Scala will break with tradition by abandoning blackface in Otello when the Giuseppe Verdi opera opens the season next week.\nIt ",
-      "link": "https://www.theguardian.com/world/2026/dec/02/milan-la-scala-drop-blackface-otello-verdi-opera",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T07:00:25.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a490b909f4bdcd74",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "EVs outsell petrol cars in EU over a full year for the first time",
-      "snippet": "Analysts hail milestone in shift to cleaner vehicles as EV sales reach record market shares in 49 countries\nElectric cars have outsold petrol cars in the EU for a full year for the first time, in what analysts have called a milestone in the",
-      "link": "https://www.theguardian.com/environment/2026/dec/02/evs-outsell-petrol-cars-eu-full-year-first-time",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T07:00:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c16f33b226df4ae7",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
-      "snippet": "Victorian government bureaucrat Darren Driscoll received message from organiser Joe Myles in June 2022 \nA Big Build official has been grilled by a royal commission for deleting text messages with a former senior CFMEU organiser.\nVictorian g",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T06:54:25.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7e155d131956859c",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Live: Saudi Arabia strikes cities across Yemen, Houthi media reports",
-      "snippet": "Saudi Arabia launched air strikes against several cities controlled by Yemen’s Houthis, the Iran-aligned group’s media reported early Wednesday, including the capital Sanaa and the strategic port of Hodeidah on the Red Sea. The Saudi-led co",
-      "link": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
-      "imageUrl": "https://s.france24.com/media/display/9bef0548-ee04-11f1-9ad8-f3f429403790/w:1024/p:16x9/AP26334547053618.jpg",
-      "publishedAt": "2026-12-02T06:52:49.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
