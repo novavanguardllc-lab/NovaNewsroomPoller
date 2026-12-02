@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-02T15:10:10.032Z",
+  "updatedAt": "2026-12-02T15:15:09.668Z",
   "sourceStatus": {
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.208Z"
+      "lastSuccess": "2026-12-02T15:15:09.889Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.310Z"
+      "lastSuccess": "2026-12-02T15:15:09.854Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.288Z"
+      "lastSuccess": "2026-12-02T15:15:09.781Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.241Z"
+      "lastSuccess": "2026-12-02T15:15:09.812Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.151Z"
+      "lastSuccess": "2026-12-02T15:15:09.929Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.237Z"
+      "lastSuccess": "2026-12-02T15:15:09.891Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.235Z"
+      "lastSuccess": "2026-12-02T15:15:09.934Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.175Z"
+      "lastSuccess": "2026-12-02T15:15:09.957Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.213Z"
+      "lastSuccess": "2026-12-02T15:15:09.960Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.372Z"
+      "lastSuccess": "2026-12-02T15:15:09.980Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.335Z"
+      "lastSuccess": "2026-12-02T15:15:09.953Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.313Z"
+      "lastSuccess": "2026-12-02T15:15:10.020Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.190Z"
+      "lastSuccess": "2026-12-02T15:15:09.990Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.298Z"
+      "lastSuccess": "2026-12-02T15:15:10.070Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.256Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-02T15:15:10.071Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.351Z"
+      "lastSuccess": "2026-12-02T15:15:09.876Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.316Z"
+      "lastSuccess": "2026-12-02T15:15:10.023Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.355Z"
+      "lastSuccess": "2026-12-02T15:15:10.005Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.392Z"
+      "lastSuccess": "2026-12-02T15:15:10.017Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-02T15:10:10.392Z"
+      "lastErrorAt": "2026-12-02T15:15:10.007Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.435Z"
+      "lastSuccess": "2026-12-02T15:15:10.081Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:10.572Z"
+      "lastSuccess": "2026-12-02T15:15:10.158Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-02T15:10:11.825Z"
+      "lastSuccess": "2026-12-02T15:15:11.905Z"
     }
   },
   "items": [
+    {
+      "id": "story_f6ec15b8b4025bda",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "McCaul: Nvidia chip sales to China ‘borderline treason and espionage’",
+      "snippet": "Rep. Michael McCaul (R-Texas) on Tuesday said that Nvidia’s sale of AI chips to China was “borderline treason and espionage,” citing the high-profile testimony from CEO Jensen Huang before two House committees in a closed-door briefing. “Th",
+      "link": "https://thehill.com/homenews/house/6253458-mccaul-nvidia-ai-chips-china/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/01/mccaulmichael_121125gn01_w.jpg?w=900",
+      "publishedAt": "2026-12-02T15:13:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2c24e30bf90c09d5",
       "source": "France24",
@@ -105,6 +119,32 @@
       "link": "https://www.france24.com/en/africa/20261202-at-least-100-dead-as-migrant-boat-attempts-crossing-to-europe-from-senegal",
       "imageUrl": "https://s.france24.com/media/display/54ab8f8a-ee5e-11f1-ad41-f9cf020caef6/w:1024/p:16x9/AP24232424807145.jpg",
       "publishedAt": "2026-12-02T15:04:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e993456f0d705afb",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Why a screen-free audio platform may be the perfect gift for kids",
+      "snippet": "CBS Mornings Gift List is partnering with tonies, a screen-free audio platform, to share some of the items worth gifting your kids this holiday season. (Sponsored by tonies)",
+      "link": "https://www.cbsnews.com/video/why-a-screen-free-audio-platform-may-be-the-perfect-gift-for-kids/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T15:03:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_43ef806cd7570cb7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Church warden jailed over lecturer’s murder faces retrial after ‘unsafe’ conviction",
+      "snippet": "Benjamin Field, 36, was jailed in 2019 after being found guilty of murdering Peter Farquhar in Buckinghamshire\nA deputy church warden jailed for life over the death of a university lecturer will face a retrial after the supreme court ruled ",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/02/church-warden-jailed-murder-lecturer-retrial",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T15:00:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1033,6 +1073,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_0faee0dbbcd9c517",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Supreme Court hears arguments in case challenging AR-15 bans",
+      "snippet": "Listen to live audio as the Supreme Court hears oral arguments in a case over whether the government can constitutionally ban AR-15-style semiautomatic rifles.",
+      "link": "https://www.nbcnews.com/video/watch-live-supreme-court-hears-arguments-in-case-challenging-ar-15-bans-274492997698",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T13:53:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_85bbf623c6cf1009",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -1767,6 +1820,19 @@
       "headline": "Ukraine: Several killed at Kharkiv bus station after Russian strike",
       "snippet": "Local authorities said at least 6 people were killed and another 12 injured amid intensifying Russian aerial strikes targeting Ukraine's critical infrastructure.",
       "link": "https://www.dw.com/en/ukraine-several-killed-at-kharkiv-bus-station-after-russian-strike/a-80116890?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-02T12:39:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_df17589363af1ed2",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Ukraine: Downed drone sparks fires near German Embassy in Kyiv",
+      "snippet": "Authorities said that falling debris from a drone sparked large fires in central Kyiv. The area is close to Germany's embassy is situated and comes after overnight strikes killed at least 6 people in Kharkiv.",
+      "link": "https://www.dw.com/en/ukraine-downed-drone-sparks-fires-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-02T12:39:00.000Z",
       "tier": "routine",
@@ -2628,71 +2694,6 @@
       "imageUrl": "https://img.semafor.com/7891e63ea2ec6cb864eaa9293560a848c4d55e76-2048x1365.jpg",
       "publishedAt": "2026-12-02T11:31:33.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b2cfe01683ad4c46",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Legendary investor Warren Buffett dies aged 96",
-      "snippet": "The “Oracle of Omaha” was famed for his buy-and-hold philosophy, as well as his pledge to transfer the vast majority of his wealth to charitable causes.",
-      "link": "https://www.semafor.com/article/12/02/2026/legendary-investor-warren-buffett-died-at-the-age-of-96",
-      "imageUrl": "https://img.semafor.com/3a786a9ca41aff71e8a7ec580232cf110ba17373-2048x1413.jpg",
-      "publishedAt": "2026-12-02T11:30:54.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_15014cbf063327ba",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Teen faces ‘long road’ to recovery after mauling by grizzly bear in Montana",
-      "snippet": "Bear mauled college student while he was hunting in relatively rare attack, lacerating his face, neck and head\nA teenaged college student is said to be facing a long recovery after a grizzly bear mauled him – lacerating his face, neck and h",
-      "link": "https://www.theguardian.com/us-news/2026/dec/02/teen-mauling-grizzly-bear-montana",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T11:30:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c69f6ca83419af57",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "PODCAST: Warren Buffett, China space weapon and Alaska's smuggled beers case - Reuters",
-      "snippet": "PODCAST: Warren Buffett, China space weapon and Alaska's smuggled beers case  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc040NnZrLUhEOENBZlZ2UU1YV3hobTA4LWd1TFplLW05dzdjVjFnUmdNNkxPWEM0ajRlSjQzOW1FcjE3UlhLb2VTQ3hmVEtfeVM3bndIMlI1cmk1Z3ZMUFJCN1ZwUmczeHRfdEc0cGxhNzUyZlNsLTFXeGwwSlNVdlZJMi1Sb0phTkFTa1Z3ZHNmUnQ3Q3VtS0R5N0dvdEY0UFdVc042TUFTZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T11:29:01.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c666fa94419b8f0e",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "Billions of stars, new planets and hidden black holes revealed in new map of Milky Way",
-      "snippet": "The latest release from the European Space Agency's Gaia telescope has transformed astronomers' view of the Milky Way and beyond, revealing dormant black holes, two billion stars and other celestial objects.",
-      "link": "https://news.sky.com/story/billions-of-stars-new-planets-and-hidden-black-holes-revealed-in-new-map-of-milky-way-13619113",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7422203.jpg?20261202092154",
-      "publishedAt": "2026-12-02T11:26:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aeb8cb7bfae0c2b5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "A lone voice of dissent against Trump's agenda remains at a civil rights agency. But for how long? - AP News",
-      "snippet": "A lone voice of dissent against Trump's agenda remains at a civil rights agency. But for how long?  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTnE3cWdJV2JiZGZhSkZNMjNBanFpUjZnUUJlWlc0WmV4eDJOd2I4anBfUURpNVJUMUR4a1hCUVQ3T3Z5WjFJLVljalRVQWlEZnNRaEFxb3BFeV9uU0RlRHBzcTdINmJVRFotZW1tdTNJc09pSVZDOVNydGtIbTNINkEwUVJDbGZIMWhPNGVtNkwteWMxcVl3MFVOMA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T11:25:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
