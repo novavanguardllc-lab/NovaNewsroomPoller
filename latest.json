@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-03T16:40:08.921Z",
+  "updatedAt": "2026-12-03T16:45:08.931Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.040Z"
+      "lastSuccess": "2026-12-03T16:45:09.128Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.086Z"
+      "lastSuccess": "2026-12-03T16:45:09.065Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.146Z"
+      "lastSuccess": "2026-12-03T16:45:09.225Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.248Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-03T16:45:09.407Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.187Z"
+      "lastSuccess": "2026-12-03T16:45:08.992Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.205Z"
+      "lastSuccess": "2026-12-03T16:45:09.406Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.203Z"
+      "lastSuccess": "2026-12-03T16:45:09.266Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.240Z"
+      "lastSuccess": "2026-12-03T16:45:09.343Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.223Z"
+      "lastSuccess": "2026-12-03T16:45:09.241Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.405Z"
+      "lastSuccess": "2026-12-03T16:45:09.247Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.362Z"
+      "lastSuccess": "2026-12-03T16:45:09.284Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.343Z"
+      "lastSuccess": "2026-12-03T16:45:09.405Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.408Z"
+      "lastSuccess": "2026-12-03T16:45:09.207Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.403Z"
+      "lastSuccess": "2026-12-03T16:45:09.409Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.424Z"
+      "lastSuccess": "2026-12-03T16:45:09.329Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.440Z"
+      "lastSuccess": "2026-12-03T16:45:09.434Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.426Z"
+      "lastSuccess": "2026-12-03T16:45:09.523Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.464Z"
+      "lastSuccess": "2026-12-03T16:45:09.429Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.547Z"
+      "lastSuccess": "2026-12-03T16:45:09.609Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.449Z"
+      "lastSuccess": "2026-12-03T16:45:09.326Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-03T16:40:09.461Z"
+      "lastErrorAt": "2026-12-03T16:45:09.429Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:12.039Z"
+      "lastSuccess": "2026-12-03T16:45:11.421Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-03T16:40:09.513Z"
+      "lastSuccess": "2026-12-03T16:45:09.501Z"
     }
   },
   "items": [
+    {
+      "id": "story_7406e69149a10251",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Burnham revives idea of levy on all households to replace BBC licence fee",
+      "snippet": "Exclusive: PM believed to have shown fresh interest in funding model previously rejected over concerns it would be seen as new tax\nA new household levy to fund the BBC is back on the table, after a mounting political and grassroots backlash",
+      "link": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:43:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8ad3a1420cf5952a",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Bitcoin is tanking amid quantum computing risks. Here's why.",
+      "snippet": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
+      "link": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:41:17.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_30a4e4595b012b2b",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "'Cheers' actor Tim Cunningham dead at 80",
+      "snippet": "Tim Cunningham, \"Cheers\" bar regular and Northridge Little League coach who reached the Little League World Series, has died at 80 in South Carolina.",
+      "link": "https://www.foxnews.com/entertainment/cheers-actor-tim-cunningham-dead-80",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:38:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_4c7dac1ff034cd22",
       "source": "ABC News",
@@ -105,6 +145,19 @@
       "link": "https://abcnews.com/Politics/wireStory/recount-begins-ohio-county-results-2500-ballots-uncounted-138636950",
       "imageUrl": null,
       "publishedAt": "2026-12-03T16:37:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c16422bf086cbc60",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Senator lambasts Jensen Huang at Nvidia hearing: \"It seems you believe you are above the law\"",
+      "snippet": "Democratic Sen. Jack Reed of Rhode Island blasted Nvidia CEO Jensen Huang at a Senate panel hearing, questioning Huang on his ability to tell the truth and probing whether President Trump had ever asked about Alice Huang, the alleged Chines",
+      "link": "https://www.cbsnews.com/video/senator-lambasts-jensen-huang-at-nvidia-hearing-it-seems-you-believe-you-are-above-the-law/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:36:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -162,6 +215,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_511df65503f05793",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Donald Trump is losing his grip on the Republican Party",
+      "snippet": "Welcome to Thursday’s Washington Secrets. Today, we turn our attention to the future of the MAGA movement and the Republican Party as Donald Trump enters his lame duck era. A fascinating new poll shows that the party may be moving out from ",
+      "link": "https://www.washingtonexaminer.com/news/washington-secrets/4820444/donald-trump-losing-grip-republican-party/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_74fff979251c424f",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -173,6 +239,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_e51fe3daec1fd8d1",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Train travel on track amid AI revolution",
+      "snippet": "High energy prices, environmental concerns and artificial intelligence are transforming the global travel market, with the rail industry poised to benefit. Governments are investing millions in rail infrastructure, and the global rail marke",
+      "link": "https://www.france24.com/en/tv-shows/people-profit/20261203-train-travel-on-track-amid-ai-revolution",
+      "imageUrl": "https://s.france24.com/media/display/68c3eed4-ee65-11f1-a029-2196f73d5710/w:1024/p:16x9/P-P-3-dec-pic-plateau.png",
+      "publishedAt": "2026-12-03T16:28:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_6d03742eb41e989a",
@@ -196,6 +275,19 @@
       "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-03T16:26:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0fb8d67a0c972793",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "US Democrat flips Ohio house seat after 2,567 missing ballots discovered",
+      "snippet": "David Fournier overtakes Edward Schimmel by 312 votes after wife spots ballots absent from certified totals\nA Democrat has flipped an Ohio state house seat that had initially been declared won by his Republican opponent after a local county",
+      "link": "https://www.theguardian.com/us-news/2026/dec/03/ohio-democrat-fournier-schimmel-midterms",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T16:26:31.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2601,97 +2693,6 @@
       "link": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
       "imageUrl": null,
       "publishedAt": "2026-12-03T14:13:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_338467e1d8477c21",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "New federal school lunch rules would cut sugar, boost protein",
-      "snippet": "Federal officials are proposing new requirements for school lunches as part of an effort to combat obesity and other chronic health conditions. Officials also unveiled their first proposed definition of ultraprocessed food.",
-      "link": "https://www.cbsnews.com/news/school-lunch-rules-ultraprocessed-food-definition/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:12:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5d61f5c026c7f346",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
-      "snippet": "International health advocacy groups welcome rapid progress of the vaccine into human trials amid ongoing outbreak.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:11:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fd03e4859679cfee",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "NFL QB's wife is furious with Tampa fans over profanities spewed at Bucs players, Bill's impressed & Fire Whit",
-      "snippet": "Screencaps, America's Best Daily Column, rips NFL wives Emily Mayfield, Kelly Stafford and Brit Brit Mahomes for complaining about mean fans.",
-      "link": "https://www.foxnews.com/outkick-sports/nfl-qbs-wife-furious-tampa-fans-profanities-spewed-bucs-players-bills-impressed-fire-whit",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:11:02.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b07a58210c3f9eda",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Iraq's trade with Iran increasingly under threat",
-      "snippet": "The Iraqi economy is suffering from the near-total halt of its oil exports through the Strait of Hormuz over the past nine months. Despite a gradual recovery, the Iraqi foreign minister estimates losses at $60 billion for 2026. Added to thi",
-      "link": "https://www.france24.com/en/tv-shows/focus/20261203-iraq-s-trade-with-iran-increasingly-under-threat",
-      "imageUrl": "https://s.france24.com/media/display/fc2cd6ac-ee7b-11f1-9138-3d6b480227b1/w:1024/p:16x9/FR-NW-OOV-ECRAN-IRAK-IRAN-BORDER-GOUGEON-Guillaume.jpg",
-      "publishedAt": "2026-12-03T14:08:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_906fa987eeb276e0",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "DOJ withholds memo on Qatari Air Force One, invoking privilege",
-      "snippet": "The Justice Department is refusing to make public the legal analysis that determined President Trump could accept a luxury jumbo jet from the Qatari government, now in use as Air Force One.",
-      "link": "https://www.cbsnews.com/news/justice-department-memo-qatar-air-force-one/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:07:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e17fea0863f7fe51",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "The Trump administration is calling for changes to school lunches. Here's what that means.",
-      "snippet": "The Trump administration has proposed new regulations for school lunches that would overhaul current menus. Nutritionist Keri Glassman breaks it down.",
-      "link": "https://www.cbsnews.com/video/the-trump-administration-is-calling-for-changes-to-school-lunches-heres-what-that-means/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:07:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_21a8214ccfe1d989",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "How Monet invites us to slow down and enjoy the moment",
-      "snippet": "A century after the death of the \"Father of Impressionism,\" Monet's work still has plenty to teach us. He, too, lived in changing times.",
-      "link": "https://www.dw.com/en/how-monet-invites-us-to-slow-down-and-enjoy-the-moment/a-80051011?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T14:05:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
