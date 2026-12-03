@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-03T00:25:06.211Z",
+  "updatedAt": "2026-12-03T00:30:11.824Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.276Z"
+      "lastSuccess": "2026-12-03T00:30:11.860Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.301Z"
+      "lastSuccess": "2026-12-03T00:30:11.934Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.354Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-03T00:30:12.130Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.413Z"
+      "lastSuccess": "2026-12-03T00:30:11.969Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.358Z"
+      "lastSuccess": "2026-12-03T00:30:11.899Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.410Z"
+      "lastSuccess": "2026-12-03T00:30:11.975Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.315Z"
+      "lastSuccess": "2026-12-03T00:30:12.012Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.380Z"
+      "lastSuccess": "2026-12-03T00:30:11.964Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.378Z"
+      "lastSuccess": "2026-12-03T00:30:11.972Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.340Z"
+      "lastSuccess": "2026-12-03T00:30:12.024Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.707Z"
+      "lastSuccess": "2026-12-03T00:30:12.016Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.346Z"
+      "lastSuccess": "2026-12-03T00:30:11.961Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.376Z"
+      "lastSuccess": "2026-12-03T00:30:11.993Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.407Z"
+      "lastSuccess": "2026-12-03T00:30:12.036Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.432Z"
+      "lastSuccess": "2026-12-03T00:30:12.006Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.500Z"
+      "lastSuccess": "2026-12-03T00:30:12.021Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.440Z"
+      "lastSuccess": "2026-12-03T00:30:12.059Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-03T00:25:06.393Z"
+      "lastErrorAt": "2026-12-03T00:30:12.027Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.421Z"
+      "lastSuccess": "2026-12-03T00:30:12.018Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.417Z"
+      "lastSuccess": "2026-12-03T00:30:12.076Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.622Z"
+      "lastSuccess": "2026-12-03T00:30:11.948Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.535Z"
+      "lastSuccess": "2026-12-03T00:30:12.128Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-03T00:25:06.496Z"
+      "lastSuccess": "2026-12-03T00:30:12.291Z"
     }
   },
   "items": [
+    {
+      "id": "story_b735f0bb8aed1531",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "DOJ withholds memo on Qatari-donated Air Force One jet",
+      "snippet": "The Freedom of the Press Foundation (FPF) accused the Department of Justice (DOJ) of asserting presidential communications privileges pertaining to documents related to President Trump’s Qatari-donated Air Force One jet. The foundation requ",
+      "link": "https://thehill.com/regulation/court-battles/6255640-fpf-sues-doj-trump-jet/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Leading-Trump_111926_AP_Mark-Schiefelbein.jpg?w=900",
+      "publishedAt": "2026-12-03T00:25:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_956479d94c6baad8",
       "source": "PBS",
@@ -147,6 +161,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_8ddf37575dad319f",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Lutnick agrees to testify about Nvidia before Senate, says he has nothing to hide",
+      "snippet": "Commerce Secretary Howard Lutnick says he'll testify before the Senate about Nvidia and that he has nothing to hide. Bloomberg's Jeff Mason and the Washington Post's Nancy Cook join \"The Takeout\" to discuss.",
+      "link": "https://www.cbsnews.com/video/lutnick-agrees-to-testify-about-nvidia-before-senate-says-he-has-nothing-to-hide/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T00:14:15.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_72e0dba914a2b993",
@@ -2667,32 +2694,6 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/3791796242579/2026/i/17962441841811/v1.5/French-runners-ordered-to-pay-48450-in-Chile-geoglyph-case.jpg",
       "publishedAt": "2026-12-02T21:01:33.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_79a315681a9ac05e",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US Congress passes a new Epstein files bill. What would it do?",
-      "snippet": "Lawmakers are pushing for more information from the Department of Justice to ensure accountability and justice.",
-      "link": "https://www.aljazeera.com/news/2026/12/2/us-congress-passes-a-new-epstein-files-bill-what-would-it-do?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T21:01:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_80a23d184b427b61",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Lead azide detonation in Iowa shows no toxic plume, says independent research team",
-      "snippet": "The detonation of 5 tons (4.54 metric tons) of dangerous lead azide did not spread a toxic plume of lead dust across southeastern Iowa as many had feared, according to the first set of findings released by a team outside of the federal gove",
-      "link": "https://www.pbs.org/newshour/nation/lead-azide-detonation-in-iowa-shows-no-toxic-plume-says-independent-research-team",
-      "imageUrl": null,
-      "publishedAt": "2026-12-02T21:00:44.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
