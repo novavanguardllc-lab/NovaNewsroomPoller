@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-04T16:35:06.022Z",
+  "updatedAt": "2026-12-04T16:40:09.516Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.104Z"
+      "lastSuccess": "2026-12-04T16:40:09.602Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.175Z"
+      "lastSuccess": "2026-12-04T16:40:09.703Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.160Z"
+      "lastSuccess": "2026-12-04T16:40:09.638Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.093Z"
+      "lastSuccess": "2026-12-04T16:40:09.687Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.072Z"
+      "lastSuccess": "2026-12-04T16:40:09.632Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.065Z"
+      "lastSuccess": "2026-12-04T16:40:09.575Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.153Z"
+      "lastSuccess": "2026-12-04T16:40:09.697Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.109Z"
+      "lastSuccess": "2026-12-04T16:40:09.700Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.123Z"
+      "lastSuccess": "2026-12-04T16:40:09.714Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.122Z"
+      "lastSuccess": "2026-12-04T16:40:09.724Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.136Z"
+      "lastSuccess": "2026-12-04T16:40:09.764Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.132Z"
+      "lastSuccess": "2026-12-04T16:40:09.654Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.173Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-04T16:40:09.768Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.376Z"
+      "lastSuccess": "2026-12-04T16:40:09.756Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.231Z"
+      "lastSuccess": "2026-12-04T16:40:09.759Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.169Z"
+      "lastSuccess": "2026-12-04T16:40:09.733Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.194Z"
+      "lastSuccess": "2026-12-04T16:40:09.680Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.196Z"
+      "lastSuccess": "2026-12-04T16:40:09.766Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.210Z"
+      "lastSuccess": "2026-12-04T16:40:09.739Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T16:35:06.176Z"
+      "lastErrorAt": "2026-12-04T16:40:09.726Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.310Z"
+      "lastSuccess": "2026-12-04T16:40:09.926Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:08.397Z"
+      "lastSuccess": "2026-12-04T16:40:09.942Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T16:35:06.222Z"
+      "lastSuccess": "2026-12-04T16:40:09.780Z"
     }
   },
   "items": [
+    {
+      "id": "story_b0a085d3942aa2dc",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "16 U.S. states will raise their minimum wage in 2027 — see where",
+      "snippet": "While the federal minimum wage remains stuck at 2009 levels, some U.S. states, counties and cities are raising their baseline hourly pay in 2027.",
+      "link": "https://www.cbsnews.com/news/minimum-wage-increase-states-cities-counties-hourly-pay-2027/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T16:36:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_11a551ef9b520f9e",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "WATCH LIVE: Trump speaks at Arizona computer chip factory groundbreaking in wake of Nvidia scrutiny",
+      "snippet": "President Donald Trump plans to visit a computer chip factory in Arizona on Friday to highlight Taiwan Semiconductor Manufacturing Company's ambitious U.S. expansion plans as he stakes his economic policy on growing the artificial intellige",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-trump-speaks-at-arizona-computer-chip-factory-groundbreaking-in-wake-of-nvidia-scrutiny",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T16:35:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8d5a8334f3968470",
       "source": "The Hill",
@@ -209,6 +236,19 @@
       "link": "https://www.pbs.org/newshour/politics/trump-signs-63-pardons-and-commutations-including-for-drug-charges-and-clean-air-act-violations",
       "imageUrl": null,
       "publishedAt": "2026-12-04T16:19:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0f477e6a96c20e48",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "King Charles Urged Tech Giants to Put A.I. in ‘Service to Humanity.’ That May Have to Wait.",
+      "snippet": "A set of 10 principles developed after the king hosted a summit of A.I. leaders in Scotland steers away from calling for tough new regulations on the industry.",
+      "link": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T16:18:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2653,45 +2693,6 @@
       "link": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278",
       "imageUrl": null,
       "publishedAt": "2026-12-04T13:06:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_46c796f098363dee",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "As Trump fails to regulate AI, states are jumping in to lead the fight",
-      "snippet": "Americans are calling for oversight as AI-empowered safety threats, hacking incidents and scamming accelerate. But legislation isn’t on the federal agenda\nEven as some AI safety researchers call unrestricted artificial intelligence developm",
-      "link": "https://www.theguardian.com/us-news/2026/dec/04/ai-safety-state-regulation-trump-hacks-scams-legislation",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T13:06:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_55599d95e2bd44e9",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "The French mother who became the voice of the Islamic State group",
-      "snippet": "A French mother is jailed for 16 years over her Islamic State group propaganda role with the landmark case highlighting growing recognition of women's role in recruiting jihadists.",
-      "link": "https://www.france24.com/en/tv-shows/the-51/20261204-the-french-mother-who-became-the-voice-of-the-islamic-state-group",
-      "imageUrl": "https://s.france24.com/media/display/365bd0b0-efc8-11f1-9268-7347ce762d59/w:1024/p:16x9/konig2.png",
-      "publishedAt": "2026-12-04T13:05:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5fb6eb5d47947d13",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Huge crowd answers Shia scholar Sadr’s call to pray for reform in Baghdad",
-      "snippet": "Influential religious leader offers support to PM al-Zaidi as his anticorruption push sows tension.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/huge-crowd-answers-leader-sadrs-call-to-pray-for-reform-in-baghdad?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T13:05:17.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
