@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-04T20:30:11.914Z",
+  "updatedAt": "2026-12-04T20:35:05.649Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:11.970Z"
+      "lastSuccess": "2026-12-04T20:35:05.794Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.000Z"
+      "lastSuccess": "2026-12-04T20:35:05.772Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.026Z"
+      "lastSuccess": "2026-12-04T20:35:05.769Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:11.978Z"
+      "lastSuccess": "2026-12-04T20:35:05.762Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.010Z"
+      "lastSuccess": "2026-12-04T20:35:05.731Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:11.991Z"
+      "lastSuccess": "2026-12-04T20:35:05.721Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.075Z"
+      "lastSuccess": "2026-12-04T20:35:05.818Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:11.996Z"
+      "lastSuccess": "2026-12-04T20:35:05.881Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.107Z"
+      "lastSuccess": "2026-12-04T20:35:05.799Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.105Z"
+      "lastSuccess": "2026-12-04T20:35:05.804Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.119Z"
+      "lastSuccess": "2026-12-04T20:35:05.823Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.114Z"
+      "lastSuccess": "2026-12-04T20:35:05.809Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.124Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-04T20:35:05.797Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.173Z"
+      "lastSuccess": "2026-12-04T20:35:05.920Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.147Z"
+      "lastSuccess": "2026-12-04T20:35:05.835Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.150Z"
+      "lastSuccess": "2026-12-04T20:35:05.831Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.065Z"
+      "lastSuccess": "2026-12-04T20:35:05.854Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.152Z"
+      "lastSuccess": "2026-12-04T20:35:05.884Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.138Z"
+      "lastSuccess": "2026-12-04T20:35:05.892Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T20:30:12.153Z"
+      "lastErrorAt": "2026-12-04T20:35:05.893Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.276Z"
+      "lastSuccess": "2026-12-04T20:35:05.957Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:14.820Z"
+      "lastSuccess": "2026-12-04T20:35:06.066Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T20:30:12.180Z"
+      "lastSuccess": "2026-12-04T20:35:06.021Z"
     }
   },
   "items": [
+    {
+      "id": "story_83111cd1e11d9a01",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "France, U.K. dismiss Russia's claim of call about annexation",
+      "snippet": "Russia summoned the ambassadors of the United Kingdom and France Friday over a transcript of a call between their leaders widely dismissed as fabricated.",
+      "link": "https://www.cbsnews.com/news/russia-macron-burnham-fake-call-transcript/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T20:31:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_53c0dd69d45f2460",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "FAA will still use John Wayne’s name after Orange County airport renaming, Duffy says",
+      "snippet": "Officials voted this week to rename a Southern California airport after racist and antigay comments the actor made in the 1970s resurfaced.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/04/john-wayne-name-still-used-by-faa-after-orange-county-renamed-airport/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T20:30:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_de5401120ca2143c",
       "source": "France24",
@@ -131,6 +158,19 @@
       "link": "https://www.washingtonexaminer.com/restoring-america/community-family/4823665/woke-dystopia-barrels-full-steam-ahead-in-washington-state-judge-mandate/",
       "imageUrl": null,
       "publishedAt": "2026-12-04T20:23:08.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_721c2c72d2b02369",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Aided by A.I., China Is Said to Have Hacked Several U.S. Agencies",
+      "snippet": "Recent intrusions into systems used by the C.I.A., the F.B.I. and the Agriculture Department appear likely to be the work of China-affiliated hackers, officials said.",
+      "link": "https://www.nytimes.com/2026/12/04/us/politics/ai-china-computer-security.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T20:22:24.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1579,6 +1619,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_b1f7eb035eee6f6f",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year - AP News",
+      "snippet": "World Economic Forum offers Lagarde its top job after she leaves European Central Bank next year  AP News",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVUJaMnBFM2pNd2t4d2xQZjRhbGdWZUR4ZGtMeU1mcTNJNHQwUlZHN2czSFV4ZjFCTmFfeWdRbkJ6Vzg3OHBwbzh2RDNBREFoN3laQlcycS1UUEVPTDVld014eVN5TDRBYjhKTXhhTGktMFpINDFDX2pFYllvR2JQc3djQnpQS0tEWm5nWXlkcHAwQzl0VS1pME1VWjBCZlBkR21VOXYycmhEVzZkcHdsRVZQSkY?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T18:18:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_e0c487f23652add9",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2640,58 +2693,6 @@
       "link": "https://www.pbs.org/newshour/politics/democrat-jake-johnson-wins-minnesota-u-s-house-district-following-recount-flipping-gop-held-seat",
       "imageUrl": null,
       "publishedAt": "2026-12-04T16:59:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_366924180d038416",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Bowie, Madonna, Jagger: Photographer Rankin shares the stories behind his star portraits",
-      "snippet": "From David Bowie and Madonna to Mick Jagger, Björk and Kate Moss, British photographer Rankin has spent decades capturing some of the biggest names in popular culture. Now, he's opening up his archive in \"CONT'ACT\", a 450-page book of conta",
-      "link": "https://www.france24.com/en/tv-shows/arts24/20261204-bowie-madonna-jagger-photographer-rankin-shares-the-stories-behind-his-star-portraits",
-      "imageUrl": "https://s.france24.com/media/display/458cd002-efe6-11f1-8b6a-3d6b480227b1/w:1024/p:16x9/CULTURE04-12-2026-11-15-ING26-CLEAN-A-frame-30212.jpeg",
-      "publishedAt": "2026-12-04T16:58:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6daf259f9880d862",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "UConn retreats on race-focused dorms under federal deal with major strings attached",
-      "snippet": "The University of Connecticut will overhaul housing programs under three years of HUD monitoring after a civil rights complaint alleged racial steering.",
-      "link": "https://www.foxnews.com/politics/uconn-retreats-race-focused-dorms-federal-deal-major-strings-attached",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T16:58:25.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8d63b643b5a67b46",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Adrian Morejon's Record $115M, 5-Year Deal With Blue Jays Won't End Until 2041",
-      "snippet": "Reliever Adrian Morejon’s record-setting $115 million, five-year contract with the Toronto Blue Jays includes $5 million in deferred money payable through 2041.",
-      "link": "https://www.foxnews.com/sports/toronto-blue-jays-adrian-morejon-deferred-contract-padres",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T16:57:41.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b1814777d8ec75bd",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Vance faces scrutiny over role in Huang’s return as Nvidia CEO",
-      "snippet": "US vice-president reached out to Huang to help quell Nvidia board’s fears about CEO being national security risk\n\nWhat’s next for Nvidia and its beleaguered CEO Jensen Huang?\n\nJD Vance is facing growing scrutiny over the role he played in t",
-      "link": "https://www.theguardian.com/us-news/2026/dec/04/vance-jensen-huang-nvidia-senate",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T16:57:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
