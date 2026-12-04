@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-04T09:20:09.219Z",
+  "updatedAt": "2026-12-04T09:25:06.902Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.418Z"
+      "lastSuccess": "2026-12-04T09:25:07.058Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.442Z"
+      "lastSuccess": "2026-12-04T09:25:07.066Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.382Z"
+      "lastSuccess": "2026-12-04T09:25:07.232Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.463Z"
+      "lastSuccess": "2026-12-04T09:25:07.322Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.326Z"
+      "lastSuccess": "2026-12-04T09:25:07.017Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.564Z"
+      "lastSuccess": "2026-12-04T09:25:07.111Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.439Z"
+      "lastSuccess": "2026-12-04T09:25:07.204Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.537Z"
+      "lastSuccess": "2026-12-04T09:25:07.125Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.526Z"
+      "lastSuccess": "2026-12-04T09:25:07.117Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.540Z"
+      "lastSuccess": "2026-12-04T09:25:07.162Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.531Z"
+      "lastSuccess": "2026-12-04T09:25:07.166Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.570Z"
+      "lastSuccess": "2026-12-04T09:25:07.178Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.504Z"
+      "lastSuccess": "2026-12-04T09:25:07.327Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.521Z"
+      "lastSuccess": "2026-12-04T09:25:07.249Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.591Z"
+      "lastSuccess": "2026-12-04T09:25:07.225Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.639Z"
+      "lastSuccess": "2026-12-04T09:25:07.301Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.528Z"
+      "lastSuccess": "2026-12-04T09:25:07.307Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.519Z"
+      "lastSuccess": "2026-12-04T09:25:07.259Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.568Z"
+      "lastSuccess": "2026-12-04T09:25:07.256Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.622Z"
+      "lastSuccess": "2026-12-04T09:25:07.486Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T09:20:09.575Z"
+      "lastErrorAt": "2026-12-04T09:25:07.249Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:09.706Z"
+      "lastSuccess": "2026-12-04T09:25:07.365Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T09:20:11.551Z"
+      "lastSuccess": "2026-12-04T09:25:10.105Z"
     }
   },
   "items": [
+    {
+      "id": "story_fa6d9339718bc1db",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Emergency at Russian nuclear research center kills 5",
+      "snippet": "Five people have been killed in an incident at a production site of Russia’s nuclear research center in the Nizhny Novgorod region, state media reported Friday, citing regional emergency officials.",
+      "link": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T09:18:25.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
+    },
     {
       "id": "story_79d0eb7916804849",
       "source": "UPI",
@@ -118,6 +131,19 @@
       "link": "https://www.semafor.com/article/12/04/2026/circle-puts-south-africa-at-heart-of-africa-push",
       "imageUrl": "https://img.semafor.com/89f86c72b6ffd4f734b3b59b246a7a490047b53e-2048x1366.jpg",
       "publishedAt": "2026-12-04T09:12:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_735f9e0ac6095413",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "UK to allow some countries fewer than 1,500 places on EU youth mobility scheme",
+      "snippet": "Only 15,000 young people from France to come to Britain under scheme, plans show – and just 1,400 from Bulgaria\nFewer than 20,000 young people each from France or Germany and just 1,500 from Bulgaria will be able come to the UK under the ne",
+      "link": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T09:12:47.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -186,6 +212,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_515db68e27a93d78",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Fire at Russian nuclear research centre kills five employees",
+      "snippet": "Details are scarce, but the incident reportedly occurred during routine work. The Russian nuclear research center in Sarov said there was no danger to the environment or public.",
+      "link": "https://www.dw.com/en/fire-at-russian-nuclear-research-centre-kills-five-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T08:55:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
     },
     {
       "id": "story_2490e302c6464f08",
@@ -2654,45 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-04T01:00:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_db7ecfe143fc371c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
-      "snippet": "Charter captain Brock Horner's Peace River conviction could cost him his Coast Guard credential, Florida Guides Association President Dylan Hubbard says.",
-      "link": "https://www.foxnews.com/us/florida-charter-boat-captain-faces-coast-guard-license-fallout-viral-boat-confrontation-felony-verdict",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:59:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a675c70bf98417e7",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
-      "snippet": "Minnesota Democrat Jake Johnson, a high school math teacher running for office for the first time, has defeated Republican Rep.",
-      "link": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:58:19.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_bf689fb2c02a4fb4",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Judge orders immediate release of Princeton student detained by ICE",
-      "snippet": "Eva Yi Xie, a third-year Ph.D. student at Princeton University, was detained by U.S. Immigration and Customs Enforcement last month at Reagan National Airport after attending a neuroscience conference.",
-      "link": "https://www.cbsnews.com/news/eva-yi-xie-release-princeton-student-detained-ice/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T00:57:38.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
