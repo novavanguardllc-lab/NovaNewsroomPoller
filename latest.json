@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-04T14:10:08.582Z",
+  "updatedAt": "2026-12-04T14:15:08.360Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.671Z"
+      "lastSuccess": "2026-12-04T14:15:08.453Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.833Z"
+      "lastSuccess": "2026-12-04T14:15:08.520Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.696Z"
+      "lastSuccess": "2026-12-04T14:15:08.509Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.717Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-04T14:15:08.832Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.730Z"
+      "lastSuccess": "2026-12-04T14:15:08.843Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.829Z"
+      "lastSuccess": "2026-12-04T14:15:08.493Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.875Z"
+      "lastSuccess": "2026-12-04T14:15:08.569Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.835Z"
+      "lastSuccess": "2026-12-04T14:15:08.515Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.849Z"
+      "lastSuccess": "2026-12-04T14:15:08.594Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.878Z"
+      "lastSuccess": "2026-12-04T14:15:08.615Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.863Z"
+      "lastSuccess": "2026-12-04T14:15:08.609Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.868Z"
+      "lastSuccess": "2026-12-04T14:15:08.549Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.892Z"
+      "lastSuccess": "2026-12-04T14:15:08.534Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.950Z"
+      "lastSuccess": "2026-12-04T14:15:08.739Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.881Z"
+      "lastSuccess": "2026-12-04T14:15:08.723Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.908Z"
+      "lastSuccess": "2026-12-04T14:15:08.718Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.929Z"
+      "lastSuccess": "2026-12-04T14:15:08.712Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.936Z"
+      "lastSuccess": "2026-12-04T14:15:08.640Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:08.934Z"
+      "lastSuccess": "2026-12-04T14:15:08.830Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T14:10:08.868Z"
+      "lastErrorAt": "2026-12-04T14:15:08.834Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:09.140Z"
+      "lastSuccess": "2026-12-04T14:15:08.821Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:10.721Z"
+      "lastSuccess": "2026-12-04T14:15:08.948Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:10:09.008Z"
+      "lastSuccess": "2026-12-04T14:15:08.888Z"
     }
   },
   "items": [
+    {
+      "id": "story_398ce836110c5d6b",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "MAGA Inc. blew $479.69 million on midterm losses",
+      "snippet": "The midterm elections whittled down MAGA Inc., President Donald Trump’s super PAC, to less than $3.5 million in cash on hand after the group started the election cycle with over $23.79 million. Republican powerhouse MAGA Inc. spent over $47",
+      "link": "https://www.washingtonexaminer.com/news/campaigns/congressional/4822922/maga-inc-blew-479-million-midterm-election-losses/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:13:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b30fa2d9c2a893ca",
       "source": "Al Jazeera",
@@ -118,6 +132,32 @@
       "link": "https://www.france24.com/en/hiv-aids-treatment-has-greatly-improved-but-the-burden-is-still-on-the-person-because-of-stigma",
       "imageUrl": "https://s.france24.com/media/display/9a925db8-efe8-11f1-846d-6f4f4903fd92/w:1024/p:16x9/EN-20261201-134204-134618-CS.jpg",
       "publishedAt": "2026-12-04T14:05:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fca314e24eb5e81d",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "‘We see you, we feel you’: Barbados honours enslaved men, women and children",
+      "snippet": "Rihanna and Ghana president at opening of ancestral memorial in Newton that PM hails part of country’s process of ‘self-repair’\nWalking through the Newton memorial burial site in Barbados, the atmosphere was akin to that of a Caribbean fune",
+      "link": "https://www.theguardian.com/news/2026/dec/04/barbados-ancestral-memorial-enslaved-newton-colonial-plantation",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:00:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f2e25cb95bc8b31d",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "It’s the powerful body that runs LA – and black representation is at its lowest since 1963",
+      "snippet": "Election shakeup has created sense of waning Black political power – will Black Angelenos be given a meaningful say in the city’s future?\nJose Ugarte’s 66-vote victory in a closely contested Los Angeles council race marks two milestones: Ug",
+      "link": "https://www.theguardian.com/us-news/2026/dec/04/los-angeles-city-council-black-representation",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:00:54.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2653,45 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-04T10:52:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_81298c465c82ccb1",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Ethiopia's Prime Minister Abiy to become president following constitutional changes - Reuters",
-      "snippet": "Ethiopia's Prime Minister Abiy to become president following constitutional changes  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNktEMi1fUExqdzZ1RGRnYTc0M05laWxSODJNSll2U05MdmcyTDhsY1plai03NFljbHN2cWxNRWNva0NQMEhIQVUybGZfS1lrZ3cxNm1DclJyMHZtZXZjQ2Y4N3VvZ2swQ3dHYnBuOHhKQVd0Nk9zdlFQelVqUV9FVG9JeldVYXlqemVKTE1tYllHa2Fib2Nud2ZsNHlUcjVObFFUOUZkQllZOElaOS1ENy1jaXM3NGY2cnpzeEpsT1lhS1FqZDM4?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T10:51:51.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_818da459d63c21e3",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "As France remembers Trappes victims, far-right attacks on the rise across Europe",
-      "snippet": "France on Friday held a ceremony to honour the victims of a racist attack that took place in the Paris suburb of Trappes earlier this year in which the attacker said he had targeting individuals who appeared to be Muslim, African or North A",
-      "link": "https://www.france24.com/en/video/20261204-as-france-remembers-trappes-victims-far-right-attacks-on-the-rise-across-europe",
-      "imageUrl": "https://s.france24.com/media/display/fb861d22-efce-11f1-8bb6-7347ce762d59/w:1024/p:16x9/EN-20261204-104352-104950-CS.jpg",
-      "publishedAt": "2026-12-04T10:51:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_20677f5f48af05e4",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Marco Rubio - AP News",
-      "snippet": "Marco Rubio  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBtWjlsRjNDdHg1clRteTktSlJJT2dJUGloVXhkYjZhcHZyNnNLYlBwVFdaMFdLTzI5UkxYdXd1UnBRRDZJdzlmZWx3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T10:51:04.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
