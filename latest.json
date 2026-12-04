@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-04T12:50:09.649Z",
+  "updatedAt": "2026-12-04T12:55:06.088Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.719Z"
+      "lastSuccess": "2026-12-04T12:55:06.152Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.736Z"
+      "lastSuccess": "2026-12-04T12:55:06.170Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.754Z"
+      "lastSuccess": "2026-12-04T12:55:06.188Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.781Z"
+      "lastSuccess": "2026-12-04T12:55:06.569Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.801Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-04T12:55:06.496Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.816Z"
+      "lastSuccess": "2026-12-04T12:55:06.167Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.838Z"
+      "lastSuccess": "2026-12-04T12:55:06.184Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.844Z"
+      "lastSuccess": "2026-12-04T12:55:06.372Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.856Z"
+      "lastSuccess": "2026-12-04T12:55:06.204Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.860Z"
+      "lastSuccess": "2026-12-04T12:55:06.217Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.874Z"
+      "lastSuccess": "2026-12-04T12:55:06.201Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.919Z"
+      "lastSuccess": "2026-12-04T12:55:06.177Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.939Z"
+      "lastSuccess": "2026-12-04T12:55:06.197Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.960Z"
+      "lastSuccess": "2026-12-04T12:55:06.264Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.975Z"
+      "lastSuccess": "2026-12-04T12:55:06.220Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:09.982Z"
+      "lastSuccess": "2026-12-04T12:55:06.229Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.028Z"
+      "lastSuccess": "2026-12-04T12:55:06.249Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.031Z"
+      "lastSuccess": "2026-12-04T12:55:06.274Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.039Z"
+      "lastSuccess": "2026-12-04T12:55:06.281Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T12:50:10.041Z"
+      "lastErrorAt": "2026-12-04T12:55:06.276Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.115Z"
+      "lastSuccess": "2026-12-04T12:55:06.313Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.128Z"
+      "lastSuccess": "2026-12-04T12:55:06.342Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T12:50:10.143Z"
+      "lastSuccess": "2026-12-04T12:55:06.357Z"
     }
   },
   "items": [
+    {
+      "id": "story_79e189a15087bb5e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
+      "snippet": "Sarah Spain's iHeart Women's Sports Network touted 6.4 million downloads since 2024, but a comparison to Barstool and CBS Sports podcasts raises questions.",
+      "link": "https://www.foxnews.com/outkick-sports/sarah-spain-said-espn-wrong-pass-womens-sports-show-how-doing-iheart",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T12:51:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc40feaead58103d",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Is Germany gearing up for a space war?",
+      "snippet": "Germany is looking to spend nearly €7 billion on space weapons, following developments from Russia, China, and the US. Is this a step towards a new war frontier in space, and what would that mean here on Earth?",
+      "link": "https://www.dw.com/en/is-germany-gearing-up-for-a-space-war/a-80140290?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T12:51:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_36e868463a6fcbb5",
       "source": "Semafor",
@@ -2666,32 +2693,6 @@
       "link": "https://www.theguardian.com/politics/2026/dec/04/uk-eu-youth-mobility-scheme-france-germany-bulgaria",
       "imageUrl": null,
       "publishedAt": "2026-12-04T09:12:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6740b9a586b4e0b8",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Man rescued from railway tracks seconds before train passes in Vietnam",
-      "snippet": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T09:09:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a2eda9cd8e8c2f1c",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
-      "snippet": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
-      "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T09:09:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
