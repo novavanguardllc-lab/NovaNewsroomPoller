@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-04T01:00:18.870Z",
+  "updatedAt": "2026-12-04T01:05:07.050Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.168Z"
+      "lastSuccess": "2026-12-04T01:05:07.326Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.051Z"
+      "lastSuccess": "2026-12-04T01:05:07.207Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.273Z"
+      "lastSuccess": "2026-12-04T01:05:07.483Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.195Z"
+      "lastSuccess": "2026-12-04T01:05:07.262Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.229Z"
+      "lastSuccess": "2026-12-04T01:05:07.429Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.395Z"
+      "lastSuccess": "2026-12-04T01:05:07.607Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.087Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-04T01:05:07.783Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.038Z"
+      "lastSuccess": "2026-12-04T01:05:07.371Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.313Z"
+      "lastSuccess": "2026-12-04T01:05:07.625Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.431Z"
+      "lastSuccess": "2026-12-04T01:05:07.391Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.414Z"
+      "lastSuccess": "2026-12-04T01:05:07.408Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.329Z"
+      "lastSuccess": "2026-12-04T01:05:07.488Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.554Z"
+      "lastSuccess": "2026-12-04T01:05:07.553Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.356Z"
+      "lastSuccess": "2026-12-04T01:05:07.381Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.473Z"
+      "lastSuccess": "2026-12-04T01:05:07.750Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.490Z"
+      "lastSuccess": "2026-12-04T01:05:07.860Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.493Z"
+      "lastSuccess": "2026-12-04T01:05:07.523Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.403Z"
+      "lastSuccess": "2026-12-04T01:05:07.789Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.520Z"
+      "lastSuccess": "2026-12-04T01:05:07.770Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.849Z"
+      "lastSuccess": "2026-12-04T01:05:07.836Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T01:00:19.575Z"
+      "lastErrorAt": "2026-12-04T01:05:07.848Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.628Z"
+      "lastSuccess": "2026-12-04T01:05:07.929Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:00:19.656Z"
+      "lastSuccess": "2026-12-04T01:05:07.944Z"
     }
   },
   "items": [
+    {
+      "id": "story_eeecc1b4e5fa66af",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Nvidia director urged Huang to resign ",
+      "snippet": "Nvidia CEO testified he stepped down on his own.",
+      "link": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
+      "imageUrl": "https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg",
+      "publishedAt": "2026-12-04T01:04:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_06d35e9dbfea6278",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "'The View' hosts call out Jon Ossoff for not showing a 'backbone' in Senate majority leader vote",
+      "snippet": "Whoopi Goldberg and other co-hosts of \"The View\" slammed Sen. Jon Ossoff, D-Ga., for abstaining in the Democratic Senate majority leader vote earlier this week.",
+      "link": "https://www.foxnews.com/media/the-view-hosts-call-out-jon-ossoff-not-showing-backbone-senate-majority-leader-vote",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:00:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_db7ecfe143fc371c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
+      "snippet": "Charter captain Brock Horner's Peace River conviction could cost him his Coast Guard credential, Florida Guides Association President Dylan Hubbard says.",
+      "link": "https://www.foxnews.com/us/florida-charter-boat-captain-faces-coast-guard-license-fallout-viral-boat-confrontation-felony-verdict",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:59:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_bf689fb2c02a4fb4",
       "source": "CBS News",
@@ -108,6 +148,58 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_065e36274e1985e0",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
+      "snippet": "China's proposed humanoid robot standards would mandate a \"one-click\" emotional shutoff and consent before intimate contact to curb emotional dependence.",
+      "link": "https://www.foxnews.com/world/china-targets-humanoid-robot-romance-proposed-one-click-emotional-shutoff-standard",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:53:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_23d9fe559d8752c0",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "More than 260 animals die at ranch in southern California amid flood waters",
+      "snippet": "Grand Topham Ranch in Camarillo, which housed pigs, horses, geese and chickens, got 5in of rain in one day\nMore than 260 animals died at a ranch in southern California this week when parts of the region were deluged by a winter storm, Ventu",
+      "link": "https://www.theguardian.com/us-news/2026/dec/03/animals-die-southern-california-ranch-flood",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:52:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7898ada14ce93e82",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "CDC Director Schwartz lays out 5-point plan for measles",
+      "snippet": "Presented by American Hospital Association {beacon} Healthcare Healthcare   The Big Story  CDC Director Schwartz lays out her 5-point plan for measles The U.S. lost its measles elimination status last month. Centers for Disease Control and ",
+      "link": "https://thehill.com/newsletters/healthcare/6258628-cdc-director-measles-plan/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/Schwartz_091426_Weixel_AP_Mariam-Zuhaib.jpg?w=900",
+      "publishedAt": "2026-12-04T00:52:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c20c638167674336",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing",
+      "snippet": "Sen. Tim Scott claims Nvidia CEO Jensen Huang did not tell the whole story on chip smuggling to China as new subpoenas of Nvidia officials loom.",
+      "link": "https://www.foxnews.com/media/sen-tim-scott-accuses-nvidia-jensen-huang-not-telling-whole-story-fiery-hearing",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:52:12.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_dacc075f7cc052aa",
@@ -2602,97 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-03T21:14:37.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ca345e23646d01f8",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Senate banking committee subpoenas Lutnick after back-and-forth on public hearing",
-      "snippet": "The Senate Banking, Housing, and Urban Affairs Committee on Thursday moved to subpoena Commerce Secretary Howard Lutnick about his department’s handling of Nvidia chip exports that were diverted to China. The panel’s decision to authorize a",
-      "link": "https://www.washingtonexaminer.com/news/senate/4822131/senate-banking-committee-subpoenas-howard-lutnick-public-hearing/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:14:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fc5501d7d0aec57f",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump issues more than 60 pardons, commutations",
-      "snippet": "President Trump granted pardons and commutations to 63 people on Thursday, a White House official told The Hill.  The people who received pardons included Chris Young, who was convicted on drug trafficking charges in 2014 and had his senten",
-      "link": "https://thehill.com/homenews/administration/6258102-trump-pardons-63-people/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337727575024-e1796332382340.jpg?w=900",
-      "publishedAt": "2026-12-03T21:13:36.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_63cb0ffd9ba33d52",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump Said Fed Chairman Called Him to Laud Strong Economy",
-      "snippet": "The Federal Reserve is expected to raise interest rates next week, despite President Trump’s ongoing push for lower borrowing costs.",
-      "link": "https://www.nytimes.com/2026/12/03/business/economy/president-trump-federal-reserve.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:13:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7eb089710c62f6e0",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Gaza hospitals face fuel crisis as patients’ lives hang in the balance",
-      "snippet": "Fuel shortages threaten essential medical services across Gaza, putting patients at risk.",
-      "link": "https://www.aljazeera.com/news/2026/12/3/gaza-hospitals-face-fuel-crisis-as-patients-lives-hang-in-the-balance?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:12:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4f8849dcfecefdae",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Travis Kelce, Taylor Swift sang duet at their and Chiefs star was 'good,' Julian Edelman says",
-      "snippet": "Travis Kelce and Travis Swift sang a duet at their wedding and the Kansas City Chiefs star tight end was good, former New England Patriots star Julian Edelman said.",
-      "link": "https://www.foxnews.com/outkick-sports/travis-kelce-taylor-swift-sang-duet-chiefs-star-good-julian-edelman-says",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:11:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2aa26ac7f2a199fb",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Carney concedes Canada will miss climate targets, shifts to investment-led plan - AP News",
-      "snippet": "Carney concedes Canada will miss climate targets, shifts to investment-led plan  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeERPVUJmZ0t4NWp1d0VycGpZWXIxSDhmTW1MUlV3dnRhWS1tbmZhTHM0MG9jVndWRE1GWXl5TkZ1SEJodnVIRndKSmFwaE9fTDhPNzFVbVhDeXk0c0dkdm5vbGx3TlFYMi00NXN0VzdXNUNFWDJ0MGsyUklkUnFJOE1ZcVJRU3I0ZDVaVTliZEJqUXZ0aEc3TA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:11:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2d77736a62da42f9",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Horse racing announcer hilariously moaning horse's silly name during a race is one of the greatest calls ever",
-      "snippet": "Travis Stone's viral call as 16-1 long shot Mister Mmmmm won at Churchill Downs has fans calling it one of the greatest sports calls of all time.",
-      "link": "https://www.foxnews.com/outkick-sports/horse-racing-announcer-hilariously-moaning-horse-silly-name-during-race-greatest-calls-ever",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:10:35.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
