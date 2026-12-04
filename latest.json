@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-04T01:50:08.823Z",
+  "updatedAt": "2026-12-04T01:55:05.863Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:08.970Z"
+      "lastSuccess": "2026-12-04T01:55:06.309Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:08.890Z"
+      "lastSuccess": "2026-12-04T01:55:06.080Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.012Z"
+      "lastSuccess": "2026-12-04T01:55:05.954Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.407Z"
+      "lastSuccess": "2026-12-04T01:55:06.370Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:08.940Z"
+      "lastSuccess": "2026-12-04T01:55:06.159Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.137Z"
+      "lastSuccess": "2026-12-04T01:55:06.077Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.312Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-04T01:55:06.173Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:08.977Z"
+      "lastSuccess": "2026-12-04T01:55:06.002Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.022Z"
+      "lastSuccess": "2026-12-04T01:55:05.931Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.041Z"
+      "lastSuccess": "2026-12-04T01:55:05.994Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.061Z"
+      "lastSuccess": "2026-12-04T01:55:06.172Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:08.972Z"
+      "lastSuccess": "2026-12-04T01:55:05.935Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.056Z"
+      "lastSuccess": "2026-12-04T01:55:05.977Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.150Z"
+      "lastSuccess": "2026-12-04T01:55:06.263Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.099Z"
+      "lastSuccess": "2026-12-04T01:55:06.102Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.175Z"
+      "lastSuccess": "2026-12-04T01:55:06.131Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.031Z"
+      "lastSuccess": "2026-12-04T01:55:05.942Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.140Z"
+      "lastSuccess": "2026-12-04T01:55:06.013Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.071Z"
+      "lastSuccess": "2026-12-04T01:55:06.019Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.511Z"
+      "lastSuccess": "2026-12-04T01:55:06.257Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T01:50:09.175Z"
+      "lastErrorAt": "2026-12-04T01:55:06.119Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:09.191Z"
+      "lastSuccess": "2026-12-04T01:55:06.166Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:50:12.153Z"
+      "lastSuccess": "2026-12-04T01:55:07.719Z"
     }
   },
   "items": [
+    {
+      "id": "story_2c55a9daceecc1d8",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Trump reveals Warsh call, says Fed chairman touted US economy",
+      "snippet": "President Donald Trump said Federal Reserve Chairman Kevin Warsh called him Thursday morning to praise the strength of the U.S. economy. Trump said Warsh, whom he tapped to lead the central bank earlier this year, offered glowing remarks re",
+      "link": "https://www.washingtonexaminer.com/news/white-house/4822657/trump-kevin-warsh-call-us-economy-strength/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:51:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e171f0c710dfe985",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Mississippi lawmakers approve new state Supreme Court voting districts ",
+      "snippet": "Mississippi's Republican-led Legislature has approved new voting districts for the state Supreme Court",
+      "link": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:51:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0b9419c4b6b43f48",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Salvadorans join Haitian forces to retake strategic sites from gangs",
+      "snippet": "Haitian and El Salvadoran troops have retaken key sites in a gang-controlled area near Port-au-Prince.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/salvadorans-join-haitian-forces-to-retake-strategic-sites-from-gangs?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:47:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_88d61786f1005b89",
       "source": "ABC News",
@@ -108,6 +148,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
+    },
+    {
+      "id": "story_9d57390f77bf2cd6",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
+      "snippet": "Department of Justice says public schools cannot hide a student's gender transition from parents, citing FERPA, the PPRA and constitutional concerns.",
+      "link": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:42:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_3b329d312f6a1f8f",
@@ -2476,6 +2529,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_4ef6e5f8bcf4ed11",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "COMMENTARY: TRADING DAY AI, tech doubts swirl - Reuters",
+      "snippet": "COMMENTARY: TRADING DAY AI, tech doubts swirl  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa2dIOGd4YzRQUF9GaHhYTEdJUVgwcmU3dnhGbnpXajdBMGc0R0d5ZzZTSzRUcTk0dFlFRnU1bjc0U25DV2tBUlNPSnVwczdEc2VmcnVoaVhaOWlvT3Rzb3g3aU1ROUliZTlaYVZ1NGs1cWV2SkFnUEdfUHhqUFlveG1VeFQxajZzQmtYVi10VkZIa3FWUmJMTlF1SlhzSGZaUjU3VDdB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T22:05:45.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_7129039b71518a1b",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -2628,71 +2694,6 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/6651796332952/2026/i/17963336373129/v1.5/Canada-wont-meet-Paris-Agreement-emissions-targets-Carney-says.jpg",
       "publishedAt": "2026-12-03T21:56:10.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f509ceb4628906dc",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Nasa contractor admits to listing stolen $40,000 lunar rover wheel on Facebook",
-      "snippet": "The wheel, from the $450m Viper project rover, was posted on Facebook Marketplace for $2,000\nA man who previously worked as a Nasa contractor has pleaded guilty to stealing a wheel intended for a lunar exploration vehicle and attempting to ",
-      "link": "https://www.theguardian.com/us-news/2026/dec/03/nasa-contractor-stolen-lunar-wheel",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:55:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_798dd84f6e3ebb2e",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
-      "snippet": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
-      "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:55:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8b0bc5be05908001",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Fifth Circuit grills Texas over free-speech concerns with school book sexual rating law",
-      "snippet": "A federal appeals court grilled lawyers representing Texas on Thursday over a state law mandating that book publishers must provide a rating on the sexual content in their books to be allowed to sell materials to schools in the Lone Star St",
-      "link": "https://www.washingtonexaminer.com/news/justice/4821822/fifth-circuit-grills-texas-over-free-speech-concerns-with-school-book-sexual-rating-law/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:53:41.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1f37a80ea934f749",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Americans don't want to stream sports, but the Super Bowl and World Cup could be next",
-      "snippet": "Netflix's NFL Thanksgiving Eve game drew weak ratings, echoing the Home Run Derby's smallest audience in over 20 years as fans resist streaming sports.",
-      "link": "https://www.foxnews.com/outkick-sports/americans-dont-want-stream-sports-super-bowl-world-cup-could-next",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:53:32.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_af368bfdfc3ce6cd",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Brigitte Macron's brother Jean-Michel Trogneux's death reignites false claims",
-      "snippet": "The death this week of Brigitte Macron’s brother, Jean-Michel Trogneux, has reignited a debunked but stubborn and transphobic conspiracy theory online, that Brigitte herself was actually born Jean-Michel. Internet users accuse the Macrons, ",
-      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261203-brigitte-macron-s-brother-jean-michel-trogneux-s-death-reignites-false-claims",
-      "imageUrl": "https://s.france24.com/media/display/1d69e30a-ef62-11f1-957f-3d6b480227b1/w:1024/p:16x9/Anglais-2026-12-03T21-21-16-625Z.jpg",
-      "publishedAt": "2026-12-03T21:51:54.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
