@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-04T01:05:07.050Z",
+  "updatedAt": "2026-12-04T01:10:09.774Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.326Z"
+      "lastSuccess": "2026-12-04T01:10:10.298Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.207Z"
+      "lastSuccess": "2026-12-04T01:10:09.953Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.483Z"
+      "lastSuccess": "2026-12-04T01:10:10.157Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.262Z"
+      "lastSuccess": "2026-12-04T01:10:10.111Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.429Z"
+      "lastSuccess": "2026-12-04T01:10:10.052Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.607Z"
+      "lastSuccess": "2026-12-04T01:10:10.235Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-04T01:05:07.783Z"
+      "online": true,
+      "lastSuccess": "2026-12-04T01:10:10.095Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.371Z"
+      "lastSuccess": "2026-12-04T01:10:10.077Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.625Z"
+      "lastSuccess": "2026-12-04T01:10:10.257Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.391Z"
+      "lastSuccess": "2026-12-04T01:10:10.072Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.408Z"
+      "lastSuccess": "2026-12-04T01:10:10.116Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.488Z"
+      "lastSuccess": "2026-12-04T01:10:09.937Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.553Z"
+      "lastSuccess": "2026-12-04T01:10:10.484Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.381Z"
+      "lastSuccess": "2026-12-04T01:10:10.118Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.750Z"
+      "lastSuccess": "2026-12-04T01:10:10.374Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.860Z"
+      "lastSuccess": "2026-12-04T01:10:10.493Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.523Z"
+      "lastSuccess": "2026-12-04T01:10:10.416Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.789Z"
+      "lastSuccess": "2026-12-04T01:10:10.413Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.770Z"
+      "lastSuccess": "2026-12-04T01:10:10.455Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.836Z"
+      "lastSuccess": "2026-12-04T01:10:10.678Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T01:05:07.848Z"
+      "lastErrorAt": "2026-12-04T01:10:10.507Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.929Z"
+      "lastSuccess": "2026-12-04T01:10:10.568Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T01:05:07.944Z"
+      "lastSuccess": "2026-12-04T01:10:12.448Z"
     }
   },
   "items": [
+    {
+      "id": "story_65920e3de4d905ee",
+      "source": "Politico",
+      "sourceColor": "#A65A2E",
+      "headline": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+      "snippet": "Johnson ousts GOP Rep. Brad Finstad after a recount in Minnesota’s 1st District, the final race in Democrats’ historic Nov. 3 route.",
+      "link": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T01:06:55.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_eeecc1b4e5fa66af",
       "source": "Semafor",
@@ -106,6 +118,19 @@
       "link": "https://www.semafor.com/article/12/03/2026/nvidia-director-urged-huang-to-resign",
       "imageUrl": "https://img.semafor.com/e6a1949504b2c328171e168518de349a06773495-3600x2400.jpg",
       "publishedAt": "2026-12-04T01:04:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bda14854ffa00659",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Senators put the screws on Huang",
+      "snippet": "{beacon} Technology Technology   The Big Story  Senators put the screws on Huang The Senate laid the heat on Nvidia CEO Jensen Huang Thursday, as he publicly answered questions for the first time since his affair with a suspected Chinese sp",
+      "link": "https://thehill.com/newsletters/technology/6258636-nvidia-ceo-jensen-huang-heated-testimony/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120126gn62_w.jpg?w=900",
+      "publishedAt": "2026-12-04T01:02:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -135,6 +160,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_a675c70bf98417e7",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
+      "snippet": "Minnesota Democrat Jake Johnson, a high school math teacher running for office for the first time, has defeated Republican Rep.",
+      "link": "https://www.nbcnews.com/politics/2026-election/democrat-wins-house-recount-minnesota-pushing-partys-majority-260-seat-rcna612407",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:58:19.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_bf689fb2c02a4fb4",
@@ -445,6 +483,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-04T00:18:15.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3fdc286b0e898352",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike - AP News",
+      "snippet": "US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike  AP News",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRWkxSGhCUEJIbkVTYkUxRmpnZmFWMktGYnZXbU40WjdfSklISG5zZWZQVzlZSjc1ZFhrZE5zSVFXUFBka2dySlRKZFR5WkZxOTd5X2VtR0M2MEppRlpSZ3l0NnhXNW5aMkxRdEFSZHFlLW5qaWdYenFNRWJEQ21iQXBfMHRneFNHaGFuWjZsYm9BdFB3bVhYLUJrNGxDb2s?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T00:17:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -941,6 +992,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
+    },
+    {
+      "id": "story_5668c7ec7d5fa31c",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "College football | Latest News & Updates - AP News",
+      "snippet": "College football | Latest News & Updates  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-03T23:28:07.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_81c02965d5b22ded",
@@ -2631,71 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
-    },
-    {
-      "id": "story_360436ab4e42da0c",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Hegseth Faces a Battle Over His Budget Request as Political Reality Shifts",
-      "snippet": "Defense Secretary Pete Hegseth has defended his initial request for $1.5 trillion as a “generational investment.”",
-      "link": "https://www.nytimes.com/2026/12/03/us/politics/hegseth-budget-request.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:21:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2185212fbe234a95",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon - Reuters",
-      "snippet": "BP sets up $6 billion fund investing in US Treasuries to draw line under Deepwater Horizon  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUWRkd3JGczR0UzN3cVhEcXNTRVR0WWJNTlY3d2VhUFMzR3pST1EwSXZBRmlVREhnQmVoVWtFWF96QTJKMUd5ekdCMUVwVlg1SmVmTHVhUkt1ZVpFZ0VHRmlZczVHckdKU2theklYMjdCV2x0dmFXZ0M1UlFoS01RQmotVHM2T0wwQ2xpb0NobGpid2xPeWNuOUtTU2dxanJ2MEZnNHdsUEEtWm5maTVXblJkSGdPWGhmbVh4NHp3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:21:01.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_def72902f20a27af",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Nevada governor-elect to pay $10,000 fine for ethics violations",
-      "snippet": "Incoming Democratic Nevada Gov. Aaron Ford is slated to pay a $10,000 fine for violating the state’s ethics law after going on sponsored trips during his tenure as Nevada’s attorney general. Ford agreed with the Nevada Commission on Ethics ",
-      "link": "https://thehill.com/homenews/state-watch/6258112-nevada-gov-aaron-ford-fine/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a85c3ec097ea2.76579802-e1796332681111.jpeg?w=900",
-      "publishedAt": "2026-12-03T21:18:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fc0a673af5260710",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "California attorney general says death penalty goes against state constitution",
-      "snippet": "California Attorney General Rob Bonta (D) sided with California Gov. Gavin Newsom (D) in attempting to outlaw the state’s death penalty, saying it goes against the Golden State’s constitution and will not be imposed or defended in court. “A",
-      "link": "https://thehill.com/regulation/court-battles/6258063-bonta-death-penalty-unconstitutional/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a554fa9dbbb44.37337668-e1794863381160.jpeg?w=900",
-      "publishedAt": "2026-12-03T21:16:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ba807e622814c85e",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-      "snippet": "Wall Street ends mixed after US senators grill Nvidia CEO  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-03T21:14:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
