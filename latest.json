@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-04T14:25:06.524Z",
+  "updatedAt": "2026-12-04T14:30:12.033Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.695Z"
+      "lastSuccess": "2026-12-04T14:30:12.084Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.700Z"
+      "lastSuccess": "2026-12-04T14:30:12.159Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.638Z"
+      "lastSuccess": "2026-12-04T14:30:12.118Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.609Z"
+      "lastSuccess": "2026-12-04T14:30:12.107Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.739Z"
+      "lastSuccess": "2026-12-04T14:30:12.500Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.799Z"
+      "lastSuccess": "2026-12-04T14:30:12.096Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.836Z"
+      "lastSuccess": "2026-12-04T14:30:12.193Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.849Z"
+      "lastSuccess": "2026-12-04T14:30:12.198Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.915Z"
+      "lastSuccess": "2026-12-04T14:30:12.256Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.753Z"
+      "lastSuccess": "2026-12-04T14:30:12.263Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.951Z"
+      "lastSuccess": "2026-12-04T14:30:12.255Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.857Z"
+      "lastSuccess": "2026-12-04T14:30:12.176Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.840Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-04T14:30:12.250Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.942Z"
+      "lastSuccess": "2026-12-04T14:30:12.217Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.955Z"
+      "lastSuccess": "2026-12-04T14:30:12.297Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.960Z"
+      "lastSuccess": "2026-12-04T14:30:12.286Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.903Z"
+      "lastSuccess": "2026-12-04T14:30:12.154Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.964Z"
+      "lastSuccess": "2026-12-04T14:30:12.315Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.930Z"
+      "lastSuccess": "2026-12-04T14:30:12.279Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T14:25:06.920Z"
+      "lastErrorAt": "2026-12-04T14:30:12.272Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:07.078Z"
+      "lastSuccess": "2026-12-04T14:30:12.376Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:08.734Z"
+      "lastSuccess": "2026-12-04T14:30:14.054Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T14:25:06.984Z"
+      "lastSuccess": "2026-12-04T14:30:12.321Z"
     }
   },
   "items": [
+    {
+      "id": "story_0504aadd889c0cdd",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "East Potomac's future is unclear. Golfers keep showing up, with tees and trash bags",
+      "snippet": "East Potomac Park in D.C. is open under a judge's order, but without a golf course operator. Residents have stepped in to collect trash alongside other efforts to save the beloved park.",
+      "link": "https://www.npr.org/2026/12/04/nx-s1-6062477/east-potomac-golfers-lawsuit-planning-commission",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:25:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_f439934b891193d8",
       "source": "Semafor",
@@ -136,6 +150,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_08d218c27bbd2f1a",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Stunning allegations about Lutnick interfering with Nvidia AI chip probes",
+      "snippet": "Commerce Department investigators became frustrated by interference from Secretary Howard Lutnick on Nvidia chip exports, multiple sources told CBS News, adding that some channeled probes to the FBI. CBS News' Josh Boswell reports.",
+      "link": "https://www.cbsnews.com/video/stunning-allegations-about-lutnick-interfering-with-nvidia-ai-chip-probes/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:19:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_0cdfc20da02e2d33",
       "source": "BBC",
       "sourceColor": "#6A57B8",
@@ -144,6 +171,19 @@
       "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-04T14:19:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8ec7a4616d5422f4",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
+      "snippet": "Microsoft co-founder Bill Gates wrote an open letter to Congress on AI, giving lawmakers a seven-step proposal on what to do next. What do you think? Comment here!",
+      "link": "https://www.foxnews.com/tech/sound-off-bill-gates-ai-warnings-spark-big-reaction",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:19:10.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -183,6 +223,19 @@
       "link": "https://thehill.com/homenews/administration/6259135-donald-trump-east-potomac-park-golf-course-overhaul-advances-national-capital-planning-commission/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337678990199-e1796391170560.jpg?w=900",
       "publishedAt": "2026-12-04T14:15:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d1e859106a5bd913",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Elizabeth Warren blasts Jensen Huang's testimony after Republicans, Democrats scorched him",
+      "snippet": "Massachusetts Democratic Sen. Elizabeth Warren poked holes in Jensen Huang's testimony after his bombastic Capitol Hill hearing on Nvidia and the alleged Chinese spy with whom he had an affair. CBS News' Caitlin Huey-Burns and Joe Zacks hav",
+      "link": "https://www.cbsnews.com/video/elizabeth-warren-reacts-to-jensen-huangs-testimony-after-republicans-democrats-scorched-him/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T14:14:21.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2639,58 +2692,6 @@
       "snippet": "\"Data centers in space would be visible from everybody's backyard,\" one expert said of plans to vastly increase the number of low-orbit satellites.",
       "link": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
       "imageUrl": null,
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_337316914b2dbb57",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "You're Not Setting Boundaries, You're Just a Bad Friend | Straight Up with Vlad and Kelly",
-      "snippet": "A host goes viral after almost nobody shows up to his Friendsgiving: the table is set, the food is out and all but one seat is empty. Vlad and Kelly ask whether this is the latest example of people using therapy speak to get out of the holi",
-      "link": "https://www.cbsnews.com/video/youre-not-setting-boundaries-youre-just-bad-friend-straight-up-with-vlad-and-kelly/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_de7846f78632f87a",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "The Nvidia scandal turned Democrats into China hawks. Good",
-      "snippet": "Much has been made of Republican senators breaking from the White House in the wake of the scandal involving Nvidia CEO Jensen Huang. And that is real news. Rarely in the now decadelong Trump era have Republican officials strayed from the P",
-      "link": "https://www.washingtonexaminer.com/in_focus/4822663/nvidia-scandal-turned-democrats-into-china-hawks/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c73e2605de9d8371",
-      "source": "ProPublica",
-      "sourceColor": "#7A6A4A",
-      "headline": "A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway.",
-      "snippet": "The post A Donald Trump Jr.-Linked Company Didn’t Meet Requirements for Government Money. It Got Paid Anyway. appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/vulcan-elements-donald-trump-jr-government-payment",
-      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/GettyImages-1340149851.jpg?w=1149",
-      "publishedAt": "2026-12-04T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_76de84cf935ebe0f",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Huang meeting kicks up storm between House Intel leaders ",
-      "snippet": "Rep. Jim Himes’s (D-Conn.) decision to meet with Nvidia CEO Jensen Huang spurred a rare public dust-up with his leadership counterpart on the House Intelligence Committee.  Intelligence Chair Rick Crawford (R-Ark.) initially blasted Himes f",
-      "link": "https://thehill.com/national-security/6258246-himes-crawford-huang-house-intel-clash/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MixCollage-03-Dec-2026-05-05-PM-8490.jpg?w=900",
       "publishedAt": "2026-12-04T11:00:00.000Z",
       "tier": "routine",
       "topic": "news",
