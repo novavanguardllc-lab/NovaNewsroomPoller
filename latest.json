@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-04T11:40:08.652Z",
+  "updatedAt": "2026-12-04T11:45:09.020Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.706Z"
+      "lastSuccess": "2026-12-04T11:45:09.101Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.719Z"
+      "lastSuccess": "2026-12-04T11:45:09.107Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.798Z"
+      "lastSuccess": "2026-12-04T11:45:09.183Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:09.031Z"
+      "lastSuccess": "2026-12-04T11:45:09.145Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.690Z"
+      "lastSuccess": "2026-12-04T11:45:09.056Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.822Z"
+      "lastSuccess": "2026-12-04T11:45:09.203Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:09.101Z"
+      "lastSuccess": "2026-12-04T11:45:09.133Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.801Z"
+      "lastSuccess": "2026-12-04T11:45:09.159Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.761Z"
+      "lastSuccess": "2026-12-04T11:45:09.174Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-04T11:40:08.798Z"
+      "online": true,
+      "lastSuccess": "2026-12-04T11:45:09.187Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.744Z"
+      "lastSuccess": "2026-12-04T11:45:09.164Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.764Z"
+      "lastSuccess": "2026-12-04T11:45:09.147Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.742Z"
+      "lastSuccess": "2026-12-04T11:45:09.177Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.731Z"
+      "lastSuccess": "2026-12-04T11:45:09.162Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.848Z"
+      "lastSuccess": "2026-12-04T11:45:09.233Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.835Z"
+      "lastSuccess": "2026-12-04T11:45:09.219Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.938Z"
+      "lastSuccess": "2026-12-04T11:45:09.215Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.852Z"
+      "lastSuccess": "2026-12-04T11:45:09.167Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.860Z"
+      "lastSuccess": "2026-12-04T11:45:09.213Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.928Z"
+      "lastSuccess": "2026-12-04T11:45:09.269Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T11:40:08.860Z"
+      "lastErrorAt": "2026-12-04T11:45:09.205Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.968Z"
+      "lastSuccess": "2026-12-04T11:45:09.322Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T11:40:08.963Z"
+      "lastSuccess": "2026-12-04T11:45:10.884Z"
     }
   },
   "items": [
+    {
+      "id": "story_95517ea0d06754cb",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Model Abby Choi's ex-husband, in-laws found guilty of murder",
+      "snippet": "A court sentenced the former husband and in-laws of model Abby Choi to life in jail for murdering her and dismembering her body in a case the judge likened to \"butchery.\"",
+      "link": "https://www.cbsnews.com/news/abby-choi-murder-ex-husband-in-laws-found-guilty-hong-kong/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T11:40:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ed351eb7f5c4897d",
       "source": "Fox News",
@@ -2682,19 +2694,6 @@
       "publishedAt": "2026-12-04T05:37:45.000Z",
       "tier": "major",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1335d88569b984dc",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low - AP News",
-      "snippet": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low  AP News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODdSRUpPYzQ1SGF1T01UVU8xaUVkYXFka1RfSUdnelBpYWFnVEhxOEo2c3dNRjdkaUlvY1AyclM2Wms3dE5jQlZJaTQzTzgwQndJQS1JME9YQzdTVk5iQUpBQXdmdmRJZWFfSEhPM0hWeVJZYkFpeGtHZkhMWnlmczBJeUR0YTFVeWpVMV9nN2tPUFBRY2g0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T05:36:00.000Z",
-      "tier": "major",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
