@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-04T13:50:09.297Z",
+  "updatedAt": "2026-12-04T13:55:06.590Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.411Z"
+      "lastSuccess": "2026-12-04T13:55:06.874Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.369Z"
+      "lastSuccess": "2026-12-04T13:55:06.834Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.431Z"
+      "lastSuccess": "2026-12-04T13:55:06.769Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.761Z"
+      "lastSuccess": "2026-12-04T13:55:06.783Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.747Z"
+      "lastSuccess": "2026-12-04T13:55:06.803Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.348Z"
+      "lastSuccess": "2026-12-04T13:55:06.733Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.509Z"
+      "lastSuccess": "2026-12-04T13:55:06.830Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.372Z"
+      "lastSuccess": "2026-12-04T13:55:06.810Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.441Z"
+      "lastSuccess": "2026-12-04T13:55:06.951Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.439Z"
+      "lastSuccess": "2026-12-04T13:55:06.997Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.451Z"
+      "lastSuccess": "2026-12-04T13:55:06.993Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.477Z"
+      "lastSuccess": "2026-12-04T13:55:06.916Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.469Z"
+      "lastSuccess": "2026-12-04T13:55:07.010Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.463Z"
+      "lastSuccess": "2026-12-04T13:55:07.049Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.483Z"
+      "lastSuccess": "2026-12-04T13:55:06.958Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.519Z"
+      "lastSuccess": "2026-12-04T13:55:06.978Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.500Z"
+      "lastSuccess": "2026-12-04T13:55:06.909Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.479Z"
+      "lastSuccess": "2026-12-04T13:55:07.052Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.525Z"
+      "lastSuccess": "2026-12-04T13:55:07.057Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-04T13:50:09.514Z"
+      "lastErrorAt": "2026-12-04T13:55:07.032Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.562Z"
+      "lastSuccess": "2026-12-04T13:55:07.272Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:11.469Z"
+      "lastSuccess": "2026-12-04T13:55:07.130Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-04T13:50:09.572Z"
+      "lastSuccess": "2026-12-04T13:55:07.081Z"
     }
   },
   "items": [
+    {
+      "id": "story_4257283b541edbb1",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Democrats have now won 260 House seats — the most since 1990",
+      "snippet": "Math teacher Jake Johnson (D) narrowly beat incumbent Rep. Brad Finstad (R) in southern Minnesota’s 1st District following a vote recount.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/04/democrats-have-now-won-260-house-seats-most-since-1990/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T13:50:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_cc2a53070d20d9ef",
       "source": "Guardian",
@@ -212,6 +225,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 4
+    },
+    {
+      "id": "story_73fb3352270031c9",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "More infant remains recovered at former mother-and-babies home",
+      "snippet": "A total of 130 children's bodies have now been found since the operation started in July 2025.",
+      "link": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T13:37:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_843e4cc33380b5e7",
@@ -2151,6 +2177,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_a8412a5f2bcb6f1a",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "As winter arrives, flooding in Gaza increases health risks for families living in tents - AP News",
+      "snippet": "As winter arrives, flooding in Gaza increases health risks for families living in tents  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-04T11:03:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c6453f876d109fe7",
       "source": "France24",
       "sourceColor": "#3E5C8A",
@@ -2655,45 +2694,6 @@
       "publishedAt": "2026-12-04T10:45:43.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_87b919265af2740b",
-      "source": "Politico",
-      "sourceColor": "#A65A2E",
-      "headline": "Huang’s shadow falls on Vance",
-      "snippet": "",
-      "link": "https://www.politico.com/video/2026/12/04/huangs-shadow-falls-on-vance-2247134",
-      "imageUrl": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/46f3605f-eb73-4242-8243-085c0342b24b/3579a0e7-83ec-4d0c-b23c-190f0f4944d2/1280x720/match/image.jpg",
-      "publishedAt": "2026-12-04T10:45:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5668c7ec7d5fa31c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "College football | Latest News & Updates - AP News",
-      "snippet": "College football | Latest News & Updates  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBscF9PZzh5MHFsTGlQMzFZMkRHaDdBbmdwSFhoMGhRb0pwZzB2b2FDNXZNcUlLVnl6WlpTWFVsRXNmQlphSFd1WTdPSWQ0VUlr?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T10:45:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9920a7b41e7b6450",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Solid Labor Market Gives Fed Flexibility to Focus on Inflation",
-      "snippet": "The Federal Reserve is expected to raise interest rates for the second time this year at its final gathering of 2026, taking place next week.",
-      "link": "https://www.nytimes.com/2026/12/04/business/economy/solid-labor-market-gives-fed-flexibility-to-focus-on-inflation.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T10:44:59.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
