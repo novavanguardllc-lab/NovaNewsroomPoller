@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-05T17:35:06.529Z",
+  "updatedAt": "2026-12-05T17:40:08.229Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.730Z"
+      "lastSuccess": "2026-12-05T17:40:08.406Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.693Z"
+      "lastSuccess": "2026-12-05T17:40:08.315Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.828Z"
+      "lastSuccess": "2026-12-05T17:40:08.769Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:07.164Z"
+      "lastSuccess": "2026-12-05T17:40:08.795Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.749Z"
+      "lastSuccess": "2026-12-05T17:40:08.490Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.616Z"
+      "lastSuccess": "2026-12-05T17:40:08.479Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.741Z"
+      "lastSuccess": "2026-12-05T17:40:08.530Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.872Z"
+      "lastSuccess": "2026-12-05T17:40:08.532Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.792Z"
+      "lastSuccess": "2026-12-05T17:40:08.576Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.772Z"
+      "lastSuccess": "2026-12-05T17:40:08.745Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.806Z"
+      "lastSuccess": "2026-12-05T17:40:08.539Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.751Z"
+      "lastSuccess": "2026-12-05T17:40:08.494Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.858Z"
+      "lastSuccess": "2026-12-05T17:40:08.592Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.888Z"
+      "lastSuccess": "2026-12-05T17:40:08.588Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.757Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-05T17:40:08.593Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.819Z"
+      "lastSuccess": "2026-12-05T17:40:08.740Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.851Z"
+      "lastSuccess": "2026-12-05T17:40:08.647Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.862Z"
+      "lastSuccess": "2026-12-05T17:40:08.567Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-05T17:35:06.876Z"
+      "lastErrorAt": "2026-12-05T17:40:08.577Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:07.017Z"
+      "lastSuccess": "2026-12-05T17:40:08.723Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.876Z"
+      "lastSuccess": "2026-12-05T17:40:08.607Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.933Z"
+      "lastSuccess": "2026-12-05T17:40:08.889Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-05T17:35:06.954Z"
+      "lastSuccess": "2026-12-05T17:40:10.726Z"
     }
   },
   "items": [
@@ -118,6 +119,19 @@
       "link": "https://www.foxnews.com/entertainment/former-family-feud-host-john-ohurley-says-shows-crude-humor-went-too-far",
       "imageUrl": null,
       "publishedAt": "2026-12-05T19:00:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4e44f035975ac21c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trump fires back at James Carville over profanity-laced podcast attack, resignation prediction",
+      "snippet": "Donald Trump blasted James Carville as an \"unhinged lunatic\" on Truth Social after the political strategist claimed the president would resign by spring.",
+      "link": "https://www.foxnews.com/media/trump-fires-back-james-carville-over-profanity-laced-podcast-attack-resignation-prediction",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T17:32:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -149,6 +163,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_22f74353e0c67a6b",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Huang set to appear before House Intelligence Committee",
+      "snippet": "Embattled Nvidia CEO Jensen Huang is set to testify before the House Intelligence Committee next week amid the fallout of a national security scandal surrounding his extramarital affairs. “The American people deserve transparency on this is",
+      "link": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=900",
+      "publishedAt": "2026-12-05T17:29:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_bf260f7e93b6db97",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -157,6 +184,32 @@
       "link": "https://www.washingtonexaminer.com/policy/immigration/4824284/spanberger-mullin-spar-virginia-sanctuary-state-status/",
       "imageUrl": null,
       "publishedAt": "2026-12-05T17:28:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4e384e04758f8caf",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Boise State Head Coach says \"no doubt\" they'll be in the College Football Playoff",
+      "snippet": "Boise State coach Spencer Danielson says his team is College Football Playoff-bound after the Pac-12 title win, with Sire Gaines scoring three TDs.",
+      "link": "https://www.foxnews.com/outkick-sports/boise-state-head-coach-says-no-doubt-theyll-be-college-football-playoff",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T17:26:56.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f7eba27f68806eb1",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trader Joe's new $4.49 ravioli asks shoppers to boil dessert, drawing mixed reviews",
+      "snippet": "Trader Joe's Tiramisu Ravioli has shoppers debating dessert vs. dinner, with the $4.49 cocoa pasta starring mascarpone, ricotta, coffee and vanilla.",
+      "link": "https://www.foxnews.com/food-drink/trader-joes-4-49-ravioli-asks-shoppers-boil-dessert-drawing-mixed-reviews",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T17:26:45.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2640,58 +2693,6 @@
       "link": "https://www.nytimes.com/2026/12/05/opinion/jensen-huang-nvidia-hearing-congress.html",
       "imageUrl": null,
       "publishedAt": "2026-12-05T12:00:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d14c5ec39e159a83",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Nancy Mace reveals what killed her political career, says she would to do it again",
-      "snippet": "South Carolina Republican Congresswoman Nancy Mace says the Trump administration begged her not to push the Epstein files, and she'd do it again.",
-      "link": "https://www.foxnews.com/politics/nancy-mace-reveals-killed-political-career-says-would-do-again",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T12:00:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_86a1855f68b82ccf",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "snippet": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5d4c9863edc75c1a",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump official threatens terrorism charges for migrants who pay border smugglers",
-      "snippet": "The Trump administration is actively trying to discourage migrants outside the United States from hiring cartels to smuggle them over the border with a new legal threat. Not only are non-U.S. citizens who illegally enter the country vulnera",
-      "link": "https://www.washingtonexaminer.com/policy/immigration/4823415/cbp-terrorism-charges-migrants-border-smugglers/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0dee3f8763469f7f",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Trump picks Waltz as press secretary despite Signal chat scandal",
-      "snippet": "US Ambassador to the United Nations Mike Waltz will be the next White House Press Secretary. Donald Trump made the announcement late Friday night on social media. The president had been searching for a new top spokesperson since August. Det",
-      "link": "https://www.france24.com/en/trump-picks-waltz-as-press-secretary-despite-signal-chat-scandal",
-      "imageUrl": "https://s.france24.com/media/display/5d2b40b6-f0a1-11f1-913d-39135063a4e7/w:1024/p:16x9/EN-20261205-110528-110719-CS.jpg",
-      "publishedAt": "2026-12-05T11:59:54.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
