@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-05T03:05:05.955Z",
+  "updatedAt": "2026-12-05T03:10:09.313Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.069Z"
+      "lastSuccess": "2026-12-05T03:10:09.429Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.152Z"
+      "lastSuccess": "2026-12-05T03:10:09.388Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.028Z"
+      "lastSuccess": "2026-12-05T03:10:09.372Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.036Z"
+      "lastSuccess": "2026-12-05T03:10:09.531Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.074Z"
+      "lastSuccess": "2026-12-05T03:10:09.436Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.014Z"
+      "lastSuccess": "2026-12-05T03:10:09.511Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.034Z"
+      "lastSuccess": "2026-12-05T03:10:09.476Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.127Z"
+      "lastSuccess": "2026-12-05T03:10:09.593Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.018Z"
+      "lastSuccess": "2026-12-05T03:10:09.488Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.149Z"
+      "lastSuccess": "2026-12-05T03:10:09.491Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.240Z"
+      "lastSuccess": "2026-12-05T03:10:09.649Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.167Z"
+      "lastSuccess": "2026-12-05T03:10:09.493Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-05T03:05:06.246Z"
+      "lastErrorAt": "2026-12-05T03:10:09.635Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.212Z"
+      "lastSuccess": "2026-12-05T03:10:09.546Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.048Z"
+      "lastSuccess": "2026-12-05T03:10:09.527Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.170Z"
+      "lastSuccess": "2026-12-05T03:10:09.472Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.147Z"
+      "lastSuccess": "2026-12-05T03:10:09.549Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.230Z"
+      "lastSuccess": "2026-12-05T03:10:09.627Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.207Z"
+      "lastSuccess": "2026-12-05T03:10:09.631Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.363Z"
+      "lastSuccess": "2026-12-05T03:10:09.693Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.273Z"
+      "lastSuccess": "2026-12-05T03:10:09.726Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.426Z"
+      "lastSuccess": "2026-12-05T03:10:09.813Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-05T03:05:06.054Z"
+      "lastSuccess": "2026-12-05T03:10:09.450Z"
     }
   },
   "items": [
+    {
+      "id": "story_61c44041e7e65b6e",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "snippet": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T03:04:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_fc0dd9e4ff6330fb",
       "source": "NBC News",
@@ -2679,19 +2692,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/04/trump-bill-epstein-files",
       "imageUrl": null,
       "publishedAt": "2026-12-04T21:31:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f33ea112b7f3238c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Delivery robots are learning sidewalk manners",
-      "snippet": "Serve Robotics' Shared-Space Foundation Model helps delivery robots learn sidewalk etiquette, with CEO Ali Kashani reporting 20% faster moves in crowds.",
-      "link": "https://www.foxnews.com/tech/delivery-robots-learning-sidewalk-manners",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T21:30:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
