@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-05T16:15:08.378Z",
+  "updatedAt": "2026-12-05T16:20:10.535Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.561Z"
+      "lastSuccess": "2026-12-05T16:20:10.612Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.451Z"
+      "lastSuccess": "2026-12-05T16:20:10.641Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.482Z"
+      "lastSuccess": "2026-12-05T16:20:10.774Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.819Z"
+      "lastSuccess": "2026-12-05T16:20:10.737Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.574Z"
+      "lastSuccess": "2026-12-05T16:20:10.659Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.532Z"
+      "lastSuccess": "2026-12-05T16:20:10.674Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.597Z"
+      "lastSuccess": "2026-12-05T16:20:10.858Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.672Z"
+      "lastSuccess": "2026-12-05T16:20:10.779Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.642Z"
+      "lastSuccess": "2026-12-05T16:20:10.798Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.543Z"
+      "lastSuccess": "2026-12-05T16:20:10.757Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.701Z"
+      "lastSuccess": "2026-12-05T16:20:10.784Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.455Z"
+      "lastSuccess": "2026-12-05T16:20:10.692Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.703Z"
+      "lastSuccess": "2026-12-05T16:20:10.824Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.705Z"
+      "lastSuccess": "2026-12-05T16:20:10.822Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.714Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-05T16:20:10.817Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.695Z"
+      "lastSuccess": "2026-12-05T16:20:10.854Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.634Z"
+      "lastSuccess": "2026-12-05T16:20:10.906Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.719Z"
+      "lastSuccess": "2026-12-05T16:20:10.874Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-05T16:15:08.727Z"
+      "lastErrorAt": "2026-12-05T16:20:11.038Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.798Z"
+      "lastSuccess": "2026-12-05T16:20:11.031Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.726Z"
+      "lastSuccess": "2026-12-05T16:20:11.038Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.760Z"
+      "lastSuccess": "2026-12-05T16:20:11.061Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-05T16:15:08.753Z"
+      "lastSuccess": "2026-12-05T16:20:13.553Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5fb34d40f359b830",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Top Rubio adviser leaving State Department ",
+      "snippet": "A top adviser to Secretary of State Marco Rubio announced Friday he is leaving the State Department. Dan Holler shared the news in a statement posted on social platform X, calling his eight years at the department “the honor of a lifetime.”",
+      "link": "https://thehill.com/homenews/administration/6261305-dan-holler-leaving-state-department/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26338789214899-e1796486565280.jpg?w=900",
+      "publishedAt": "2026-12-05T16:12:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2680,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-05T10:27:43.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_12e1b71c9b17f221",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "The far-right AfD has a pathway to power in Saxony-Anhalt",
-      "snippet": "Ulrich Siegmund, of the far-right Alternative for Germany party, is hoping to be elected head of government in the small state of Saxony-Anhalt on Tuesday. But Siegmund doesn't have all the necessary votes — yet.",
-      "link": "https://www.dw.com/en/the-far-right-afd-has-a-pathway-to-power-in-saxony-anhalt/a-80145120?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T10:23:00.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
