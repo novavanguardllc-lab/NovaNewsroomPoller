@@ -1,99 +1,98 @@
 {
-  "updatedAt": "2026-12-05T22:20:08.986Z",
+  "updatedAt": "2026-12-05T22:25:05.427Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.181Z"
+      "lastSuccess": "2026-12-05T22:25:05.601Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.033Z"
+      "lastSuccess": "2026-12-05T22:25:05.481Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.051Z"
+      "lastSuccess": "2026-12-05T22:25:05.559Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.073Z"
+      "lastSuccess": "2026-12-05T22:25:05.473Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.139Z"
+      "lastSuccess": "2026-12-05T22:25:05.485Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.097Z"
+      "lastSuccess": "2026-12-05T22:25:05.534Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.173Z"
+      "lastSuccess": "2026-12-05T22:25:05.675Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.296Z"
+      "lastSuccess": "2026-12-05T22:25:05.671Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.196Z"
+      "lastSuccess": "2026-12-05T22:25:05.635Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.293Z"
+      "lastSuccess": "2026-12-05T22:25:05.553Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.298Z"
+      "lastSuccess": "2026-12-05T22:25:05.677Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.218Z"
+      "lastSuccess": "2026-12-05T22:25:05.483Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.295Z"
+      "lastSuccess": "2026-12-05T22:25:05.693Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.253Z"
+      "lastSuccess": "2026-12-05T22:25:05.670Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Attribute without value\nLine: 9\nColumn: 93\nChar: >",
-      "lastErrorAt": "2026-12-05T22:20:09.370Z"
+      "online": true,
+      "lastSuccess": "2026-12-05T22:25:05.662Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.171Z"
+      "lastSuccess": "2026-12-05T22:25:05.712Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.215Z"
+      "lastSuccess": "2026-12-05T22:25:05.630Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.311Z"
+      "lastSuccess": "2026-12-05T22:25:05.691Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-05T22:20:09.314Z"
+      "lastErrorAt": "2026-12-05T22:25:05.721Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.470Z"
+      "lastSuccess": "2026-12-05T22:25:05.780Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.330Z"
+      "lastSuccess": "2026-12-05T22:25:05.664Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:09.341Z"
+      "lastSuccess": "2026-12-05T22:25:05.718Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-05T22:20:11.133Z"
+      "lastSuccess": "2026-12-05T22:25:06.128Z"
     }
   },
   "items": [
@@ -106,6 +105,45 @@
       "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7da7e72e4f07c3e0",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Iran says 5 tankers 'struck by explosions' in Strait of Hormuz",
+      "snippet": "Tehran has kept the strategic strait largely closed for around ten months since the US and Israel launched their war. While some tankers have gotten through, the number is massively reduced from before the war.",
+      "link": "https://www.dw.com/en/iran-says-5-tankers-struck-by-explosions-in-strait-of-hormuz/a-80151330?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T22:20:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_d1b4e7cd22d9b8fa",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?",
+      "snippet": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+      "link": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T22:16:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_761f901a6494c521",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
+      "snippet": "Fiona the hippo was honored at Washington Park in Cincinnati as fans and city leaders gathered to celebrate the Nile hippo who died after swallowing a hat.",
+      "link": "https://www.foxnews.com/us/crowds-gather-cincinnati-honor-fiona-hippopotamus-habitat-safety-changes",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T22:12:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2654,45 +2692,6 @@
       "link": "https://www.washingtonexaminer.com/restoring-america/patriotism-unity/4823244/social-capital-decline-american-democracy/",
       "imageUrl": null,
       "publishedAt": "2026-12-05T16:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b4b9dcae7b60c3a1",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Congressional hearings grab headlines, but lawsuits are the real risk",
-      "snippet": "History shows the real damage will not be inside the Beltway, and it will not primarily be criminal in nature.",
-      "link": "https://thehill.com/opinion/judiciary/6259147-congressional-investigations-legal-risk/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=900",
-      "publishedAt": "2026-12-05T16:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f8bf814e17e25897",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "UNESCO adds zellige mosaic art to heritage list, reigniting Algerian-Moroccan tensions",
-      "snippet": "UNESCO has added Algeria’s zellige mosaic art to its intangible heritage list. A form of glazed ceramic mosaic art known for its intricate geometric patterns, Zellige has adorned monuments, palaces, and traditional homes across North Africa",
-      "link": "https://www.france24.com/en/unesco-adds-zellige-mosaic-art-to-heritage-list-reigniting-algerian-moroccan-tensions",
-      "imageUrl": "https://s.france24.com/media/display/def95be0-f0c0-11f1-97e0-39135063a4e7/w:1024/p:16x9/EN-20261204-215257-215417-CS.jpg",
-      "publishedAt": "2026-12-05T15:57:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ab85a7c92ae7f5a2",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  A look back at 2026 on TikTok",
-      "snippet": "TikTok revealed the top trends and most-watched videos on the social media app in 2026. Will Ganss shares the buzziest stories of the day in “GMA” Pop News.",
-      "link": "https://abcnews.com/video/138687003/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T15:55:23.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
