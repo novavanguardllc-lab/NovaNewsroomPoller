@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-05T09:05:06.452Z",
+  "updatedAt": "2026-12-05T09:10:08.671Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.666Z"
+      "lastSuccess": "2026-12-05T09:10:08.716Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.729Z"
+      "lastSuccess": "2026-12-05T09:10:08.786Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.561Z"
+      "lastSuccess": "2026-12-05T09:10:08.751Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.734Z"
+      "lastSuccess": "2026-12-05T09:10:08.754Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:07.042Z"
+      "lastSuccess": "2026-12-05T09:10:08.772Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.706Z"
+      "lastSuccess": "2026-12-05T09:10:08.747Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.713Z"
+      "lastSuccess": "2026-12-05T09:10:08.809Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.892Z"
+      "lastSuccess": "2026-12-05T09:10:08.834Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.628Z"
+      "lastSuccess": "2026-12-05T09:10:08.789Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.585Z"
+      "lastSuccess": "2026-12-05T09:10:08.867Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.930Z"
+      "lastSuccess": "2026-12-05T09:10:08.889Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.610Z"
+      "lastSuccess": "2026-12-05T09:10:08.792Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-05T09:05:06.912Z"
+      "lastErrorAt": "2026-12-05T09:10:08.953Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.671Z"
+      "lastSuccess": "2026-12-05T09:10:08.947Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.631Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-05T09:10:08.795Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.589Z"
+      "lastSuccess": "2026-12-05T09:10:08.794Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.732Z"
+      "lastSuccess": "2026-12-05T09:10:08.850Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.811Z"
+      "lastSuccess": "2026-12-05T09:10:08.914Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.907Z"
+      "lastSuccess": "2026-12-05T09:10:08.948Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:07.002Z"
+      "lastSuccess": "2026-12-05T09:10:08.969Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.868Z"
+      "lastSuccess": "2026-12-05T09:10:08.994Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:08.678Z"
+      "lastSuccess": "2026-12-05T09:10:10.971Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-05T09:05:06.954Z"
+      "lastSuccess": "2026-12-05T09:10:09.132Z"
     }
   },
   "items": [
@@ -118,6 +119,19 @@
       "link": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-05T08:57:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3b5e799770fcd5f7",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "snippet": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-05T08:54:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2682,19 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_ff34bdc8ca7477e7",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Trump awards posthumous pardon to singer Billie Holiday for 1940s federal drug conviction",
-      "snippet": "Holiday was one of 63 pardons and commutations that the White House said Trump signed Thursday. The Justice Department did not release a full list of those given clemency until Friday.",
-      "link": "https://www.pbs.org/newshour/politics/trump-awards-posthumous-pardon-to-singer-billie-holiday-for-1940s-federal-drug-conviction",
-      "imageUrl": null,
-      "publishedAt": "2026-12-04T23:31:15.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
