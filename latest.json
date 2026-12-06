@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-06T09:55:06.131Z",
+  "updatedAt": "2026-12-06T10:00:14.184Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.240Z"
+      "lastSuccess": "2026-12-06T10:00:14.238Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.567Z"
+      "lastSuccess": "2026-12-06T10:00:14.295Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.317Z"
+      "lastSuccess": "2026-12-06T10:00:14.255Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.386Z"
+      "lastSuccess": "2026-12-06T10:00:14.328Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.550Z"
+      "lastSuccess": "2026-12-06T10:00:14.305Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.323Z"
+      "lastSuccess": "2026-12-06T10:00:14.243Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.487Z"
+      "lastSuccess": "2026-12-06T10:00:14.373Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.423Z"
+      "lastSuccess": "2026-12-06T10:00:14.369Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.483Z"
+      "lastSuccess": "2026-12-06T10:00:14.349Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.408Z"
+      "lastSuccess": "2026-12-06T10:00:14.324Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.421Z"
+      "lastSuccess": "2026-12-06T10:00:14.376Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.368Z"
+      "lastSuccess": "2026-12-06T10:00:14.260Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.475Z"
+      "lastSuccess": "2026-12-06T10:00:14.421Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.438Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-06T10:00:14.403Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.364Z"
+      "lastSuccess": "2026-12-06T10:00:14.317Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.450Z"
+      "lastSuccess": "2026-12-06T10:00:14.364Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.471Z"
+      "lastSuccess": "2026-12-06T10:00:14.401Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.480Z"
+      "lastSuccess": "2026-12-06T10:00:14.408Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.507Z"
+      "lastSuccess": "2026-12-06T10:00:14.419Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-06T09:55:06.499Z"
+      "lastErrorAt": "2026-12-06T10:00:14.410Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.556Z"
+      "lastSuccess": "2026-12-06T10:00:14.471Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:06.630Z"
+      "lastSuccess": "2026-12-06T10:00:14.534Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-06T09:55:08.792Z"
+      "lastSuccess": "2026-12-06T10:00:14.457Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1d3e0ce2a7e2314e",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "snippet": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T09:54:37.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -292,6 +306,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_288f52414674759f",
+      "source": "Sky News",
+      "sourceColor": "#8A3E5C",
+      "headline": "Can Netanyahu be ousted? Rival faces crucial deadline to form government",
+      "snippet": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance.",
+      "link": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+      "imageUrl": "https://e3.365dm.com/26/10/1920x1080/skynews-gadi-eisenkot-yashar_7380023.jpg?20261018165046",
+      "publishedAt": "2026-12-06T08:28:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c3af7b82fd3cd607",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -300,6 +327,19 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBXTllFQUh1RklaanJvME5aZjcyVWdOMW5tM0xxcV9pQTBWbExzaDJWYmdSUmZYeEpfcjQzdGhjTGlVRTZaWWcxTlRvVXZTWHJmX3g4?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-06T08:24:32.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_72ef8858a275aa3d",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "WSBF.PH - Reuters",
+      "snippet": "WSBF.PH  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QU29jbWl2bGtwa25pT2c3UTU5VjduU2MtcWZaaE05cE5ScVBFcHFSX2QyRjdfV09RcmNpVzNyX3U0Y2t5UUdaTjVVWFhVUE95bnJBbTdBb0lTNENRcTdJazBxWW5jZUIwOEVyV1BxNl8ta1pkYkZ4ak53?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T08:17:38.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2655,45 +2695,6 @@
       "publishedAt": "2026-12-05T23:42:20.000Z",
       "tier": "major",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6cd92ce5da56aad7",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says - AP News",
-      "snippet": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T23:42:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_409a8672e0b0e57e",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Human remains found in search for missing surfer after suspected shark attack on NSW south coast",
-      "snippet": "Police say man in his 20s missing after shark attack at Handkerchief beach, south of Narooma, on Sunday morning\nPolice say they have found human remains and part of a surfboard belonging to a missing man who was reportedly attacked by a sha",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/06/search-underway-after-suspected-shark-attack-on-nsw-south-coast",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T23:41:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ed1a41d113c20c1b",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Two in custody after Minnesota police chief shot, killed confronting suspects allegedly breaking into his car",
-      "snippet": "Elko New Market Chief Craig Bell was shot and killed confronting a suspect in an attempted Minneapolis motor vehicle theft, with two suspects in custody.",
-      "link": "https://www.foxnews.com/us/two-custody-minnesota-police-chief-shot-killed-confronting-suspects-allegedly-breaking-into-car",
-      "imageUrl": null,
-      "publishedAt": "2026-12-05T23:40:38.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
