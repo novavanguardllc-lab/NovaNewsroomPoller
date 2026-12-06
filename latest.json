@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-06T19:10:08.868Z",
+  "updatedAt": "2026-12-06T19:15:07.681Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.065Z"
+      "lastSuccess": "2026-12-06T19:15:07.914Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.235Z"
+      "lastSuccess": "2026-12-06T19:15:07.730Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:08.975Z"
+      "lastSuccess": "2026-12-06T19:15:07.794Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.014Z"
+      "lastSuccess": "2026-12-06T19:15:07.846Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.085Z"
+      "lastSuccess": "2026-12-06T19:15:07.874Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.094Z"
+      "lastSuccess": "2026-12-06T19:15:07.749Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.098Z"
+      "lastSuccess": "2026-12-06T19:15:07.863Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.124Z"
+      "lastSuccess": "2026-12-06T19:15:07.889Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.145Z"
+      "lastSuccess": "2026-12-06T19:15:07.984Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.149Z"
+      "lastSuccess": "2026-12-06T19:15:07.993Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.135Z"
+      "lastSuccess": "2026-12-06T19:15:07.989Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.168Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-06T19:15:07.990Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.261Z"
+      "lastSuccess": "2026-12-06T19:15:07.980Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.299Z"
+      "lastSuccess": "2026-12-06T19:15:08.002Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.153Z"
+      "lastSuccess": "2026-12-06T19:15:07.852Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.232Z"
+      "lastSuccess": "2026-12-06T19:15:08.040Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.192Z"
+      "lastSuccess": "2026-12-06T19:15:07.954Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.266Z"
+      "lastSuccess": "2026-12-06T19:15:08.024Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.295Z"
+      "lastSuccess": "2026-12-06T19:15:08.115Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.315Z"
+      "lastSuccess": "2026-12-06T19:15:08.017Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-06T19:10:09.303Z"
+      "lastErrorAt": "2026-12-06T19:15:08.008Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.360Z"
+      "lastSuccess": "2026-12-06T19:15:08.045Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-06T19:10:09.549Z"
+      "lastSuccess": "2026-12-06T19:15:08.176Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8dfd26bae06ba898",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Arizona deputies launch urgent search for missing 6-year-old boy last seen on hiking trail",
+      "snippet": "The Pima County Sheriff's Department is searching for Genghis Ahmed, 6, last seen Saturday at Pontatoc Trails. Anyone with information should call 911.",
+      "link": "https://www.foxnews.com/us/arizona-deputies-launch-urgent-search-missing-6-year-old-boy-last-seen-hiking-trail",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T19:06:55.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -136,6 +150,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_176d8cfc17cd7eda",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Dee Wallace spotted makeup-free in LA, decades after starring in 'E.T.' and 'Cujo'",
+      "snippet": "Dee Wallace was spotted enjoying a day out in Los Angeles in a comfortable lounge set, decades after earning the scream queen title with \"Cujo\" and \"The Hills Have Eyes.\"",
+      "link": "https://www.foxnews.com/entertainment/dee-wallace-spotted-makeup-free-la-decades-after-starring-et-cujo",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T19:00:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_2a876ccdbd032c5c",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -157,6 +184,32 @@
       "link": "https://www.washingtonexaminer.com/op-eds/4823531/john-wayne-airport-name-removal-we-the-people-exploiting-authority-ideology/",
       "imageUrl": null,
       "publishedAt": "2026-12-06T19:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8a79c7e9e2e5a6c6",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Jayden Daniels suffers another injury scare that forces Commanders to juggle at quarterback",
+      "snippet": "Jayden Daniels left the Commanders-Titans game on a cart after an ankle injury on the opening series, with Marcus Mariota taking over at quarterback.",
+      "link": "https://www.foxnews.com/outkick-sports/jayden-daniels-suffers-another-injury-scare-forces-commanders-juggle-quarterback",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T18:58:26.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_748b5960a1f6715f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Top US military official surprised at China's 'brazenness' in testing space-based weapons",
+      "snippet": "Adm. Samuel Paparo says China's \"brazen\" first-ever use of a space-based weapon for air and missile defense took the veil off on-orbit weapons.",
+      "link": "https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T18:58:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -497,6 +550,19 @@
       "publishedAt": "2026-12-06T18:04:41.000Z",
       "tier": "routine",
       "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fd26025a8e5f4889",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "List of soccer qualifying groups drawn for the 2028 European Championship - AP News",
+      "snippet": "List of soccer qualifying groups drawn for the 2028 European Championship  AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSDhoS3AzOWFWdEllbGdvaVNSR01tQ0Z4RGZuZk4tMWFYby10eUl1WGdrbkR5T3daVW9pMTBYTDFUbFJudFQ0U0NxSjNhRjJ6OEQ5Ylp2M3FxaU84NjFrclozWkowUlM2akNMZkRaZXpTOHo2MkdEUlFXMnI3SWdpbWR2aXpvV1hQU201U2RkYzc5SGN1c09ZcGxIbHdlQQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T18:04:00.000Z",
+      "tier": "major",
+      "topic": "sports",
       "corroboratedCount": 1
     },
     {
@@ -1826,6 +1892,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_ef2a717b8ef206ca",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "12/6: Face the Nation",
+      "snippet": "This week on \"Face the Nation with Margaret Brennan,\" Sen. Mark Warner joins amid a political earthquake in Washington as Democratic leader Sen. Chuck Schumer announces he will not seek reelection in 2028. Plus, interviews with Attorney Gen",
+      "link": "https://www.cbsnews.com/video/120626-face-the-nation/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T15:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c331bfdb1736ba22",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -2617,84 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_978b599000e4a296",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Hospital hit during heavy fighting in southern Somali city of Baidoa - Reuters",
-      "snippet": "Hospital hit during heavy fighting in southern Somali city of Baidoa  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYWV6UEUxUy1hOU9YazFvcTFBeTNCcGNDVjhrQTlSb1czbE8wM3I5SldlQzV5OHBaODZfWWdxZzhBSHZMLTFSTHh1RGtRdmdmY1JuTHRwXzg1QTBhVFJTTkxCam9sT19DQl9sQjJseGdCdExyUktpeGVnM0txVTZmc1pXYl92OGRvMFZZdXVUdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:30:40.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_f81485d090364d2d",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Eisenkot faces deadline to form a new Israeli government and unseat Netanyahu",
-      "snippet": "Israeli opposition leader Gadi Eisenkot has until midnight to cobble together a coalition government if he wants to wrest power from Benjamin Netanyahu, the longest-serving prime minister in Israel’s history.",
-      "link": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu",
-      "imageUrl": "https://s.france24.com/media/display/eb34956c-f180-11f1-b1af-7347ce762d59/w:1024/p:16x9/2026-11-30T101535Z-1578504085-RC2ZBOAITMYJ-RTRMADP-3-ISRAEL-POLITICS-EXPLAINER.jpg",
-      "publishedAt": "2026-12-06T14:29:20.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_ce8ba5da17662277",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Identifying Pearl Harbor's heroes",
-      "snippet": "Kevin Kline's great-uncle Bobby was among the mote than 1,100 sailors and Marines who died aboard the USS Arizona, who remain at rest under the waters of Pearl Harbor. But Kline learned that some of those lost had been brought ashore and bu",
-      "link": "https://www.cbsnews.com/video/identifying-pearl-harbors-heroes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:29:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_da328f7006168746",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "New book recommendations from The Reader and \"Sunday Morning\"",
-      "snippet": "Washington Monthly's online resource for book lovers offers recommendations on new releases by some of the world's top writers.",
-      "link": "https://www.cbsnews.com/news/new-book-recommendations-from-the-reader-fall-2026/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:27:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9b4024173be54f5e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTAxNnBuLUI0X3UzM1ExYngzLWhuOUdfTS00NTlFN0RUUGJ3ZmlnVmdpcW1IbVNMUndCbndhV3FfbmIxSG5MZmpkdU91c282SGI1Tlpjd3hCV1d3V0w5dXBJYURaU1RnckpTRy1OU000X3lkV0V1Nzc2Y196YWFhOFJENzR1aHJ0SnRxSlNHdkNfcTRnbVJvSXpqNkZwWlpFOGNTeHhSbw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:26:17.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4993cfdd36f6196c",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Israel’s Eisenkot Races to Form Government as Deadline Looms",
-      "snippet": "Benjamin Netanyahu, the longest-running prime minister in Israel’s history, could be approaching the end of his decades in power as Sunday’s deadline looms for former military general Gadi Eisenkot, his chief political rival, to assemble a ",
-      "link": "https://www.today.com/video/israel-s-eisenkot-races-to-form-government-as-deadline-looms-274736709793",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T14:25:14.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
