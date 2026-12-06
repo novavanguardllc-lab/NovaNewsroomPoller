@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-06T11:55:05.833Z",
+  "updatedAt": "2026-12-06T12:00:15.846Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.004Z"
+      "lastSuccess": "2026-12-06T12:00:15.878Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.268Z"
+      "lastSuccess": "2026-12-06T12:00:15.931Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.037Z"
+      "lastSuccess": "2026-12-06T12:00:15.905Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:05.954Z"
+      "lastSuccess": "2026-12-06T12:00:15.947Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.282Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-06T12:00:16.150Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:05.928Z"
+      "lastSuccess": "2026-12-06T12:00:15.883Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.160Z"
+      "lastSuccess": "2026-12-06T12:00:15.991Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.039Z"
+      "lastSuccess": "2026-12-06T12:00:15.935Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.143Z"
+      "lastSuccess": "2026-12-06T12:00:15.917Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:05.961Z"
+      "lastSuccess": "2026-12-06T12:00:15.961Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.178Z"
+      "lastSuccess": "2026-12-06T12:00:15.970Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.101Z"
+      "lastSuccess": "2026-12-06T12:00:15.992Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.197Z"
+      "lastSuccess": "2026-12-06T12:00:15.996Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.043Z"
+      "lastSuccess": "2026-12-06T12:00:15.944Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.112Z"
+      "lastSuccess": "2026-12-06T12:00:15.941Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.139Z"
+      "lastSuccess": "2026-12-06T12:00:16.054Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.084Z"
+      "lastSuccess": "2026-12-06T12:00:15.987Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.194Z"
+      "lastSuccess": "2026-12-06T12:00:16.000Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.231Z"
+      "lastSuccess": "2026-12-06T12:00:16.010Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-06T11:55:06.222Z"
+      "lastErrorAt": "2026-12-06T12:00:16.003Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.259Z"
+      "lastSuccess": "2026-12-06T12:00:16.154Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:06.355Z"
+      "lastSuccess": "2026-12-06T12:00:16.043Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-06T11:55:07.608Z"
+      "lastSuccess": "2026-12-06T12:00:16.094Z"
     }
   },
   "items": [
@@ -106,6 +107,32 @@
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6629086b73314053",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "German car industry lags in international comparison",
+      "snippet": "Key German carmakers turned in losses in the third quarter, while international rivals have posted revenue rises, an analysis shows. The industry is facing a multitude of challenges, particularly from China.",
+      "link": "https://www.dw.com/en/german-car-industry-lags-in-international-comparison/a-80152383?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T11:56:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0aedbeda7a2beb69",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Authentic Brands lines up banks for New York IPO, Sky News reports - Reuters",
+      "snippet": "Authentic Brands lines up banks for New York IPO, Sky News reports  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-06T11:51:45.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2669,32 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
-    },
-    {
-      "id": "story_0302f6b43e84220f",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
-      "snippet": "Stephen Baldwin says Sean Penn got him fired from \"Casualties of War\" and mocked his sobriety, telling him he was only sober because he was weak.",
-      "link": "https://www.foxnews.com/entertainment/stephen-baldwin-sean-penn-called-sobriety-sign-weakness-got-fired",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T02:43:35.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_459bbf691b8fa38a",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
-      "snippet": "Nidal Hasan has been executed by the US military firing squad 17 years after he killed 13 unarmed personnel at the Ford Hood army base.",
-      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T02:39:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
