@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-07T14:55:05.969Z",
+  "updatedAt": "2026-12-07T15:00:15.211Z",
   "sourceStatus": {
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.229Z"
+      "lastSuccess": "2026-12-07T15:00:15.358Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.138Z"
+      "lastSuccess": "2026-12-07T15:00:15.404Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.044Z"
+      "lastSuccess": "2026-12-07T15:00:15.283Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.344Z"
+      "lastSuccess": "2026-12-07T15:00:15.428Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.238Z"
+      "lastSuccess": "2026-12-07T15:00:15.461Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.160Z"
+      "lastSuccess": "2026-12-07T15:00:15.469Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.264Z"
+      "lastSuccess": "2026-12-07T15:00:15.407Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.260Z"
+      "lastSuccess": "2026-12-07T15:00:15.467Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.248Z"
+      "lastSuccess": "2026-12-07T15:00:15.487Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.454Z"
+      "lastSuccess": "2026-12-07T15:00:15.491Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.314Z"
+      "lastSuccess": "2026-12-07T15:00:15.699Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.384Z"
+      "lastSuccess": "2026-12-07T15:00:15.445Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.459Z"
+      "lastSuccess": "2026-12-07T15:00:15.482Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.380Z"
+      "lastSuccess": "2026-12-07T15:00:15.506Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.426Z"
+      "lastSuccess": "2026-12-07T15:00:15.602Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.444Z"
+      "lastSuccess": "2026-12-07T15:00:15.479Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.208Z"
+      "lastSuccess": "2026-12-07T15:00:15.382Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.602Z"
+      "lastSuccess": "2026-12-07T15:00:15.597Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.450Z"
+      "lastSuccess": "2026-12-07T15:00:15.513Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.324Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-07T15:00:15.532Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-07T14:55:06.438Z"
+      "lastErrorAt": "2026-12-07T15:00:15.463Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.561Z"
+      "lastSuccess": "2026-12-07T15:00:15.530Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:55:06.510Z"
+      "lastSuccess": "2026-12-07T15:00:15.553Z"
     }
   },
   "items": [
+    {
+      "id": "story_eb36c49d18733689",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Supreme Court turns away detainee wage fight from ICE facility operator",
+      "snippet": "The Supreme Court on Monday declined to take up a dispute over whether Washington state can require a private contractor to pay the state minimum wage to immigrants held at a federal detention center.   The GEO Group, a Florida-based compan",
+      "link": "https://thehill.com/regulation/court-battles/6263166-supreme-court-geo-group-minimum-wage-detainees/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/scotus_111726gn01_w.jpg?w=900",
+      "publishedAt": "2026-12-07T14:59:21.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6174713fae70b38c",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Supreme Court turns away appeal from ex-Illinois House Speaker Michael Madigan over corruption conviction",
+      "snippet": "The Supreme Court on Monday turned away a request from former Illinois House Speaker Michael Madigan (D) to review his conviction on federal corruption charges. Madigan, the longest-serving statehouse speaker in U.S. history, is serving a s",
+      "link": "https://thehill.com/regulation/court-battles/6263150-scotus-denies-madigan-appeal/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2022/10/25bc7268016e4b76b864f005e12535d8-e1749911362357.jpg?w=900",
+      "publishedAt": "2026-12-07T14:55:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d3707a85cca2cbfc",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "LISTEN LIVE: Supreme Court considers parental rights to challenge gender-affirming care for minors",
+      "snippet": "At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended to protect transgender kids — and also those seeking reproductive healthcare — in the state's youth shelter syste",
+      "link": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-parental-rights-to-challenge-gender-affirming-care-for-minors",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T14:54:49.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_37d8b5b1c2d96d57",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Americans observe the 85th anniversary of Pearl Harbor attack that thrust the US into WWII",
+      "snippet": "HONOLULU — Military veterans and other Americans on Monday will mark the 85th anniversary of Japan’s surprise attack on U.S. forces at Pearl Harbor, a pivotal event that compelled the United States to enter World War II.",
+      "link": "https://www.nbcnews.com/news/us-news/americans-observe-85th-anniversary-pearl-harbor-attack-thrust-us-wwii-rcna613286",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T14:50:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9b69abc455dfb1e1",
       "source": "The Hill",
@@ -108,6 +161,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_d243240b4dcb07e4",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Here's the full list of nominees for the 2027 Golden Globes",
+      "snippet": "Christopher Nolan's \"The Odyssey\" emerged with nine nominations Monday, with \"The Invite\" receiving seven.",
+      "link": "https://www.pbs.org/newshour/arts/heres-the-full-list-of-nominees-for-the-2027-golden-globes",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T14:48:38.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_d8b5f5463632e442",
@@ -1176,6 +1242,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_f26466d2d94d4e4d",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "snippet": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T13:43:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_493e54506da35870",
       "source": "Semafor",
       "sourceColor": "#4A6A8A",
@@ -1678,6 +1757,19 @@
       "link": "https://www.washingtonexaminer.com/opinion/4824593/nbc-uses-frosty-the-snowman-cancel-christopher-columbus/",
       "imageUrl": null,
       "publishedAt": "2026-12-07T13:10:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0a11f998244449e0",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "snippet": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T13:10:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2604,97 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 8
-    },
-    {
-      "id": "story_7805b01284179198",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia - AP News",
-      "snippet": "Bomb threat against Turkish Airlines flight forces temporary closure of airport in Croatia  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldmcGpZdzRIYUJ2UTBhOUdlS2k3N0RkS2h3WlpzUnBsT0NXVl9ZMko5alhLSVg4SVVqeEpDUUYxeEJTUHh3YkVLd0psTTRNYzJOVE9SVUlQQmZzUHZBa1B6VFVfbDlhTU5oRkxnTVRDSkZ6YjJaLVM0MDM2a3NjYWU4TkhhS2Y5a2Z3d1NoZHd1NnhrYWhSakRQQy16TzJxeUc3Rg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:58:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_29666f1d90d23038",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Mother swaps with 15-year-old daughter in Belgian prison escape, media reports - Reuters",
-      "snippet": "Mother swaps with 15-year-old daughter in Belgian prison escape, media reports  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXRpRkxmRlZXbWx3b2xFSDJRZFJ3US1MQjFjd3BON2N0a2VQYlIzdzZQSXkyLWNaSTVnSmFmVmcxRzhNSW1DbFk1eUR5c2I1bHJMcVdjTGZWVlNCazQwamxaMTNVUUxfYUFGaUlUcWppYWxOVFhOSWJhVmRVMjNGWms3b0ZmbUNyWlg5Smc5cUNBaGN4RTNiX2VaeTVrZUdjTDhpdE91MVBHQ3YyUDBaSW45UHI3WVU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:57:57.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_78abeab36a45e405",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "When Will Israel’s New Government Take Office? It’s Complicated.",
-      "snippet": "The vote on Gadi Eisenkot’s coalition must be held within the next week. A lot could happen in the interim.",
-      "link": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:57:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_69a8bd31f01a00f8",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "China announces measures to bolster economic growth",
-      "snippet": "Beijing also doubled down on promises to stabilize the country’s equities, which have slumped this year.",
-      "link": "https://www.semafor.com/article/12/07/2026/chinas-politburo-announces-measures-aimed-to-bolster-economic-growth",
-      "imageUrl": "https://img.semafor.com/bfc5d775dd0151280decb5b721f5ea8362b6a0af-6611x4408.jpg",
-      "publishedAt": "2026-12-07T11:57:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_deac5ac79f07a256",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt",
-      "snippet": "Brock Purdy threw four touchdown passes against the Giants as the 49ers won 33-23, putting the 11-1 quarterback back atop the NFL MVP conversation.",
-      "link": "https://www.foxnews.com/outkick-sports/nfl-week-13-sunday-takeaways-bears-exposed-jaguars-eagles-learned-how-cowboys-felt",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:57:19.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5b7ca63d523e3740",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "New 23-hour-a-day Wall Street trading kicks off",
-      "snippet": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:56:44.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_1b2c81726ec05050",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "AI alters US jobs market, though mass cuts remain distant",
-      "snippet": "One CEO told CNBC the unemployment rate for recent college graduates could soon top 30%.",
-      "link": "https://www.semafor.com/article/12/07/2026/ai-upends-us-jobs-market-by-splitting-hiring-trends-based-on-experience",
-      "imageUrl": "https://img.semafor.com/ec4411edf929e1f41205503505480f1ec683a15c-5519x3681.jpg",
-      "publishedAt": "2026-12-07T11:56:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
