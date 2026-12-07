@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-07T10:25:06.140Z",
+  "updatedAt": "2026-12-07T10:30:11.566Z",
   "sourceStatus": {
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.320Z"
+      "lastSuccess": "2026-12-07T10:30:11.823Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.333Z"
+      "lastSuccess": "2026-12-07T10:30:11.801Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.269Z"
+      "lastSuccess": "2026-12-07T10:30:11.838Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.313Z"
+      "lastSuccess": "2026-12-07T10:30:11.699Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.230Z"
+      "lastSuccess": "2026-12-07T10:30:11.721Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.373Z"
+      "lastSuccess": "2026-12-07T10:30:11.851Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.403Z"
+      "lastSuccess": "2026-12-07T10:30:11.935Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.354Z"
+      "lastSuccess": "2026-12-07T10:30:11.845Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.428Z"
+      "lastSuccess": "2026-12-07T10:30:11.912Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.367Z"
+      "lastSuccess": "2026-12-07T10:30:11.886Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.408Z"
+      "lastSuccess": "2026-12-07T10:30:11.914Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.345Z"
+      "lastSuccess": "2026-12-07T10:30:11.858Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.394Z"
+      "lastSuccess": "2026-12-07T10:30:11.881Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.370Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-07T10:30:11.893Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.420Z"
+      "lastSuccess": "2026-12-07T10:30:11.908Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.431Z"
+      "lastSuccess": "2026-12-07T10:30:11.925Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.211Z"
+      "lastSuccess": "2026-12-07T10:30:11.847Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-07T10:25:06.439Z"
+      "lastErrorAt": "2026-12-07T10:30:11.936Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.575Z"
+      "lastSuccess": "2026-12-07T10:30:12.078Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.449Z"
+      "lastSuccess": "2026-12-07T10:30:11.943Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.496Z"
+      "lastSuccess": "2026-12-07T10:30:12.037Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.264Z"
+      "lastSuccess": "2026-12-07T10:30:11.759Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-07T10:25:06.490Z"
+      "lastSuccess": "2026-12-07T10:30:11.978Z"
     }
   },
   "items": [
@@ -444,6 +445,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-07T09:44:51.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_12854c768a334f48",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "French holdout student protesters risk losing a year as they keep up the struggle - Reuters",
+      "snippet": "French holdout student protesters risk losing a year as they keep up the struggle  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVJWZ3NzMXBxbTNCT0t0WTFpeFJxNWwzNTctNGVMS2gyQmpSa0QwTDBveC1ZZGhLWVZCYkF3VXZEUWNrcmFhbEdYYUtsR0pyd0M1Q01mcWlSUWVHb1hqUmpuNk5XcFpQeUJOUS00ZXhRU1pZM2UwRnlDZGxoZHlLSUtISkJhRXNKUy01ZDR0UkNwckV4YzNqV3JxSENYbzdDcmdWMkhjZWRJSmMxV242NHF4YVV6eHNuZE00anFB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T09:43:43.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2680,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-07T03:37:37.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_230a3be572d10a30",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Illinois - AP News",
-      "snippet": "Illinois  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE51N1ZxZXlfd1NxZlZtRGI1LXBtd2dOUmQwY29icXRoVjZiWDNqdHFxcDRGcTd1SDh1VTlRaFZhZ2N5cnI1RkE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T03:36:05.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
