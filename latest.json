@@ -1,101 +1,127 @@
 {
-  "updatedAt": "2026-12-07T14:35:06.170Z",
+  "updatedAt": "2026-12-07T14:40:09.519Z",
   "sourceStatus": {
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.310Z"
+      "lastSuccess": "2026-12-07T14:40:09.743Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.441Z"
+      "lastSuccess": "2026-12-07T14:40:09.642Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.484Z"
+      "lastSuccess": "2026-12-07T14:40:09.709Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.540Z"
+      "lastSuccess": "2026-12-07T14:40:09.761Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.583Z"
+      "lastSuccess": "2026-12-07T14:40:09.738Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.608Z"
+      "lastSuccess": "2026-12-07T14:40:09.765Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.640Z"
+      "lastSuccess": "2026-12-07T14:40:09.718Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.644Z"
+      "lastSuccess": "2026-12-07T14:40:09.769Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.659Z"
+      "lastSuccess": "2026-12-07T14:40:09.658Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.673Z"
+      "lastSuccess": "2026-12-07T14:40:09.819Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.728Z"
+      "lastSuccess": "2026-12-07T14:40:10.097Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.780Z"
+      "lastSuccess": "2026-12-07T14:40:09.683Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.785Z"
+      "lastSuccess": "2026-12-07T14:40:09.884Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.823Z"
+      "lastSuccess": "2026-12-07T14:40:09.803Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.838Z"
+      "lastSuccess": "2026-12-07T14:40:09.887Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.864Z"
+      "lastSuccess": "2026-12-07T14:40:09.860Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.898Z"
+      "lastSuccess": "2026-12-07T14:40:09.680Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.944Z"
+      "lastSuccess": "2026-12-07T14:40:09.985Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.953Z"
+      "lastSuccess": "2026-12-07T14:40:09.865Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:06.963Z"
+      "lastSuccess": "2026-12-07T14:40:10.006Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-07T14:35:06.986Z"
+      "lastErrorAt": "2026-12-07T14:40:09.867Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:07.041Z"
+      "lastSuccess": "2026-12-07T14:40:11.556Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T14:35:07.063Z"
+      "lastSuccess": "2026-12-07T14:40:09.924Z"
     }
   },
   "items": [
+    {
+      "id": "story_0343c78b0248f532",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Murderer escapes prison by swapping clothes with her daughter",
+      "snippet": "Jessica Lancini escaped her prison just outside Brussels by swapping places with her daughter, authorities said.",
+      "link": "https://www.cbsnews.com/news/murderer-escapes-prison-swaps-clothes-teen-daughter-belgium/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T14:38:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2ef2235653683188",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Will Democrats pass promised healthcare reforms?",
+      "snippet": "Following Democratic victories in the midterms, the new congressional majority faces the challenge of passing legislation to address rising healthcare costs, childhood poverty, and the minimum wage amidst opposition from President Trump.",
+      "link": "https://thehill.com/opinion/white-house/6261834-trump-administration-medicaid-cuts/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25345506520626-1.jpg?w=900",
+      "publishedAt": "2026-12-07T14:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2e2e3e95aa0c7bb5",
       "source": "NYT",
@@ -118,6 +144,19 @@
       "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
       "imageUrl": null,
       "publishedAt": "2026-12-07T14:27:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c023833805353e21",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Gadi Eisenkot says he formed a new government without Benjamin Netanyahu",
+      "snippet": "Israeli opposition leader Gadi Eisenkot is seeking parliamentary approval for his newly formed government. CBS News' Courtney Kealy breaks down what's next.",
+      "link": "https://www.cbsnews.com/video/gadi-eisenkot-says-he-formed-a-new-government-without-benjamin-netanyahu/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T14:27:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1067,6 +1106,19 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNek9WOVA2bDg4SXVsLTNJYi16bGU1R3BRN0oydnlhaTVJZTJ0VFcxclRyQk8xazFCSHl0VjhUMmthak9rcG1FeVJMTmRLeUtqVzBSbGhEWmw3MVdxZTh5OXhrc0FldGhreXpqeTBjUUx6TXdUMnBQUlJLd1dSSk5GV3dmMFhrc2lDb0tCeDFlX3d4VVlCMkRyTWNOUHJWZW1nVjdzcmdfSDJTUVhaa3c?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-07T13:31:48.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_aa2e9a33c7644cac",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeHpLcjc2MDRPWnFBY1FzdkFNSDdPRUdaalM0ay0wRm5TbFpzQkk5eWIyX3JMTmhXRUNHUGtaUDNYRkRoejFfbm5PY1lMRmY4bGwxZjhTXzZna2h5alU2S0ZxWFBVU3JfeVdZN1lQaEE3dEhaLXJPRmJWNmY1aFQ3Qmp3YVFYWTJxOGlHaGpDclVBdw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T13:30:13.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2640,58 +2692,6 @@
       "link": "https://www.france24.com/en/video/20261207-lebanon-hezbollah-supporters-block-beirut-airport-road",
       "imageUrl": "https://s.france24.com/media/display/410dedea-f234-11f1-b6d9-6f4f4903fd92/w:1024/p:16x9/Lebanon-thumbnail-1.jpg",
       "publishedAt": "2026-12-07T11:37:55.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_01ac05eaaf0f4ac3",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "What would an Eisenkot government mean for Israeli relations with US?",
-      "snippet": "Gadi Eisenkot, the ex-military chief seeking to oust Prime Minister Benjamin Netanyahu, informed Israel's president on Sunday that he has formed a government, with a confidence vote on the new government expected within days. One relationsh",
-      "link": "https://www.france24.com/en/video/20261207-what-would-an-eisenkot-government-mean-for-israeli-relations-with-us",
-      "imageUrl": "https://s.france24.com/media/display/f4ff64ee-f22c-11f1-bfb4-dbc46eed09f8/w:1024/p:16x9/EN-20261207-103522-103642-CS.jpg",
-      "publishedAt": "2026-12-07T11:37:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8fe72593ad9646aa",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case - AP News",
-      "snippet": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case  AP News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMi1LTkJISnduWG9Ea2htbnVWaDNrcWViX1ZtRG9jTU43aDRoeDF0LUVnS1BnRml3SjZSMFU2eVJIbUxSU29qd1lIaHpBMEk4WmpWU0RQNU4zaWtHTXlOYU84dWF2em5tMnZXQWVQSWtuZU16MjJHLURaa0ZFV0UwOVV3bXFqLVZmcTBwamZ3LVJuNjhVazBGUVRDbTJjYVQ4?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:35:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c2a7a1f84912f8f2",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "History Shows Eisenkot Shouldn’t Celebrate Until His New Government Is Voted In",
-      "snippet": "As Gadi Eisenkot faces a crucial vote in Parliament, the so-called “dirty trick” by a pair of ultra-Orthodox lawmakers in 1990 may offer a warning.",
-      "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-government-history-peres.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:34:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_19dfe3a24196c895",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
-      "snippet": "New York City Mayor Zohran Mamdani says President Donald Trump has agreed to secure temporary visas for the family of a subway homicide victim as well as the families of those who died in a recent building collapse.",
-      "link": "https://www.foxnews.com/politics/mamdani-says-trump-secure-visas-family-nyc-subway-homicide-victim",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T11:34:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
