@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-07T06:25:06.593Z",
+  "updatedAt": "2026-12-07T06:30:11.643Z",
   "sourceStatus": {
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.688Z"
+      "lastSuccess": "2026-12-07T06:30:12.104Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.697Z"
+      "lastSuccess": "2026-12-07T06:30:11.864Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.660Z"
+      "lastSuccess": "2026-12-07T06:30:11.760Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.650Z"
+      "lastSuccess": "2026-12-07T06:30:11.717Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.702Z"
+      "lastSuccess": "2026-12-07T06:30:11.840Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.719Z"
+      "lastSuccess": "2026-12-07T06:30:11.962Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.724Z"
+      "lastSuccess": "2026-12-07T06:30:11.959Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.727Z"
+      "lastSuccess": "2026-12-07T06:30:11.855Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.730Z"
+      "lastSuccess": "2026-12-07T06:30:11.895Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.712Z"
+      "lastSuccess": "2026-12-07T06:30:11.885Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.784Z"
+      "lastSuccess": "2026-12-07T06:30:11.950Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.678Z"
+      "lastSuccess": "2026-12-07T06:30:11.801Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.751Z"
+      "lastSuccess": "2026-12-07T06:30:11.944Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.756Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-07T06:30:11.963Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.852Z"
+      "lastSuccess": "2026-12-07T06:30:11.990Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.763Z"
+      "lastSuccess": "2026-12-07T06:30:11.954Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.671Z"
+      "lastSuccess": "2026-12-07T06:30:11.871Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-07T06:25:06.753Z"
+      "lastErrorAt": "2026-12-07T06:30:11.966Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.827Z"
+      "lastSuccess": "2026-12-07T06:30:12.072Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.769Z"
+      "lastSuccess": "2026-12-07T06:30:11.975Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.791Z"
+      "lastSuccess": "2026-12-07T06:30:12.020Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.636Z"
+      "lastSuccess": "2026-12-07T06:30:11.753Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-07T06:25:06.872Z"
+      "lastSuccess": "2026-12-07T06:30:12.084Z"
     }
   },
   "items": [
@@ -105,6 +106,32 @@
       "link": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas",
       "imageUrl": null,
       "publishedAt": "2026-12-07T10:00:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_99d0684715961830",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Malaysia sends migrants back to war-torn Myanmar",
+      "snippet": "Malaysia has begun a second round of repatriations to war-torn Myanmar.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/malaysia-sends-migrants-back-to-war-torn-myanmar?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T06:18:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_78273725a8fc526d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "US admits F-16 shot down by ‘friendly fire’",
+      "snippet": "The US military has confirmed that an American aircraft accidentally shot down a US F-16.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T06:14:58.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -196,6 +223,19 @@
       "link": "https://www.nytimes.com/2026/12/07/opinion/democrats-control-state-legislatures.html",
       "imageUrl": null,
       "publishedAt": "2026-12-07T06:00:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ff83ad182c5be908",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Athletic Bilbao vs Real Madrid ends in draw as Atletico lose 6-5 to Betis",
+      "snippet": "Atletico Madrid lost an 11-goal thriller to Real Betis at home on the night their rivals dropped points at Bilbao.",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/athletic-bilbao-vs-real-madrid-ends-in-draw-as-atletico-lose-6-5-to-betis?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T06:00:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2655,45 +2695,6 @@
       "publishedAt": "2026-12-06T23:59:51.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0e01d17d3d3add2b",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South - AP News",
-      "snippet": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPXzIxbUJqRlNXdkhaU2tUQk51dFFFbnJ4TXdVQUVobmFia0UyMkV0SnFrSzBNUDVtb2F3alB6ay1ueWQ4YjNORDZ3T2tXRmROa3V6T04tZHVmcEJvRld0N0ZDUFB5eHhabUc3aF9GR3FPeW9EZmd4LWxSVG15eGRmVjg1X2djVm5jSGduSUJB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:59:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_5a59b00dc56a25b5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Washington’s Quinn: QB Jayden Daniels to get Monday tests after left ankle injury vs Titans - AP News",
-      "snippet": "Washington’s Quinn: QB Jayden Daniels to get Monday tests after left ankle injury vs Titans  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOckFPMXZLQ0dfRy0wUmtxeC0xSjI3QjdJV2ZJRTBEa0hrSkxwSVpQcHlkUVZ0di12MFIxaEludmd1cGdVX1dwVEhQZXFDMUtGcV8zSUFLYzBETGNWbGx1MVBMTFRTYkFnY2c5YWhhSmJ5UWRyTnk4alNfUjF0SmZLdEhhOUV0eE01MnpWdUtORkM3cnhRY0Zic0QxcDk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:57:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a7c17ce2581b36dd",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll - AP News",
-      "snippet": "NCAA College Basketball Rankings: AP Top 25 Basketball Poll  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiclRXTGdGRmhNSVBZOEhVMjdaWTFWdXIwOFA4UTd6T0plQTJ0UmZlSUE2WEMwQmYzQ0NJam1KcWhVLVZXY1cwYWNKTU9GRjY4MXJacTlKX3BUdnlCYW1TdnVVX3pHcTQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-06T23:56:31.000Z",
-      "tier": "major",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
