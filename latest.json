@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-07T12:40:08.737Z",
+  "updatedAt": "2026-12-07T12:45:08.169Z",
   "sourceStatus": {
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.411Z"
+      "lastSuccess": "2026-12-07T12:45:08.297Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.218Z"
+      "lastSuccess": "2026-12-07T12:45:08.304Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.890Z"
+      "lastSuccess": "2026-12-07T12:45:08.225Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.854Z"
+      "lastSuccess": "2026-12-07T12:45:08.272Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.949Z"
+      "lastSuccess": "2026-12-07T12:45:08.280Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.961Z"
+      "lastSuccess": "2026-12-07T12:45:08.387Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.129Z"
+      "lastSuccess": "2026-12-07T12:45:08.359Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.943Z"
+      "lastSuccess": "2026-12-07T12:45:08.286Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.073Z"
+      "lastSuccess": "2026-12-07T12:45:08.362Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.069Z"
+      "lastSuccess": "2026-12-07T12:45:08.342Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.202Z"
+      "lastSuccess": "2026-12-07T12:45:08.409Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.970Z"
+      "lastSuccess": "2026-12-07T12:45:08.316Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.060Z"
+      "lastSuccess": "2026-12-07T12:45:08.332Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.879Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-07T12:45:08.389Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.021Z"
+      "lastSuccess": "2026-12-07T12:45:08.384Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.102Z"
+      "lastSuccess": "2026-12-07T12:45:08.406Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.945Z"
+      "lastSuccess": "2026-12-07T12:45:08.282Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-07T12:40:09.085Z"
+      "lastErrorAt": "2026-12-07T12:45:08.385Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.196Z"
+      "lastSuccess": "2026-12-07T12:45:08.472Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.125Z"
+      "lastSuccess": "2026-12-07T12:45:08.434Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:09.149Z"
+      "lastSuccess": "2026-12-07T12:45:08.445Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:08.926Z"
+      "lastSuccess": "2026-12-07T12:45:08.255Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-07T12:40:11.057Z"
+      "lastSuccess": "2026-12-07T12:45:08.490Z"
     }
   },
   "items": [
+    {
+      "id": "story_831c5d77640fe2f1",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Navajo Code Talker Thomas Begay dies, leaving one surviving member",
+      "snippet": "Navajo Code Talkers sent thousands of secret messages on battle tactics and enemy troop movements that the Japanese military couldn't decipher.",
+      "link": "https://www.cbsnews.com/news/thomas-begay-dies-navajo-code-talker-wwii-one-surviving-member/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T12:40:50.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_01549ef386cfb846",
       "source": "BBC",
@@ -108,6 +122,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
+    },
+    {
+      "id": "story_d6a502842572194c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
+      "snippet": "Malaysia's renewed MH370 search deploys the Armada 86-05 in the southern Indian Ocean under a $70 million no-find, no-fee deal with Ocean Infinity.",
+      "link": "https://www.foxnews.com/world/search-malaysia-airlines-jet-restarts-12-years-after-airliner-disappeared-239-board",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T12:35:26.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_b600f03c6dc500fd",
@@ -886,6 +913,19 @@
       "imageUrl": "https://s.france24.com/media/display/f4ff64ee-f22c-11f1-bfb4-dbc46eed09f8/w:1024/p:16x9/EN-20261207-103522-103642-CS.jpg",
       "publishedAt": "2026-12-07T11:37:11.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8fe72593ad9646aa",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case - AP News",
+      "snippet": "Court sentences a German-Iranian man to 9-1/2 years in cybergrooming case  AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMi1LTkJISnduWG9Ea2htbnVWaDNrcWViX1ZtRG9jTU43aDRoeDF0LUVnS1BnRml3SjZSMFU2eVJIbUxSU29qd1lIaHpBMEk4WmpWU0RQNU4zaWtHTXlOYU84dWF2em5tMnZXQWVQSWtuZU16MjJHLURaa0ZFV0UwOVV3bXFqLVZmcTBwamZ3LVJuNjhVazBGUVRDbTJjYVQ4?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T11:35:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2656,45 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
-    },
-    {
-      "id": "story_d36c1cc9885aa692",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Germany news: Merz ally warns against backing far right in state vote",
-      "snippet": "A top conservative says members of his CDU who vote for a far-right candidate in Saxony-Anhalt will be expelled. A court has handed down a verdict in the trial of a man accused of sadistic online crimes. DW has more.",
-      "link": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T08:45:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ae173f609be5e880",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "India: Supreme Court allows Bilkis Bano to join convicts' appeals",
-      "snippet": "The top court allowed Bilkis Bano to be heard in the appeals of convicts granted bail, after she said she got no notice. Meanwhile the Congress has won most seats in Ladakh's first polls since the councils were expanded.",
-      "link": "https://www.dw.com/en/india-supreme-court-allows-bilkis-bano-to-join-convicts-appeals/live-80154444?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T08:42:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e7365d20b2536393",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Thailand: PM Anutin faces no-confidence motion",
-      "snippet": "The opposition has accused PM Anutin Charnvirakul of abusing power and manipulating the 2024 Senate elections.",
-      "link": "https://www.dw.com/en/thailand-pm-anutin-faces-no-confidence-motion/a-80154603?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T08:41:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
