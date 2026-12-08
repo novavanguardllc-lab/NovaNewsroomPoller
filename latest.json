@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-08T15:35:06.505Z",
+  "updatedAt": "2026-12-08T15:40:09.946Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.623Z"
+      "lastSuccess": "2026-12-08T15:40:10.179Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.780Z"
+      "lastSuccess": "2026-12-08T15:40:10.087Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.785Z"
+      "lastSuccess": "2026-12-08T15:40:10.189Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.727Z"
+      "lastSuccess": "2026-12-08T15:40:10.011Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.708Z"
+      "lastSuccess": "2026-12-08T15:40:10.130Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.766Z"
+      "lastSuccess": "2026-12-08T15:40:10.028Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.747Z"
+      "lastSuccess": "2026-12-08T15:40:10.209Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.829Z"
+      "lastSuccess": "2026-12-08T15:40:10.278Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.893Z"
+      "lastSuccess": "2026-12-08T15:40:10.329Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.688Z"
+      "lastSuccess": "2026-12-08T15:40:10.300Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.905Z"
+      "lastSuccess": "2026-12-08T15:40:10.314Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.696Z"
+      "lastSuccess": "2026-12-08T15:40:10.194Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.646Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-08T15:40:10.287Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.820Z"
+      "lastSuccess": "2026-12-08T15:40:10.267Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T15:35:06.837Z"
+      "lastErrorAt": "2026-12-08T15:40:10.292Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.855Z"
+      "lastSuccess": "2026-12-08T15:40:10.431Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.799Z"
+      "lastSuccess": "2026-12-08T15:40:10.372Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.653Z"
+      "lastSuccess": "2026-12-08T15:40:10.196Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.842Z"
+      "lastSuccess": "2026-12-08T15:40:10.297Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.990Z"
+      "lastSuccess": "2026-12-08T15:40:10.415Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.937Z"
+      "lastSuccess": "2026-12-08T15:40:10.349Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:09.026Z"
+      "lastSuccess": "2026-12-08T15:40:13.134Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:35:06.865Z"
+      "lastSuccess": "2026-12-08T15:40:10.302Z"
     }
   },
   "items": [
+    {
+      "id": "story_b8d25545c85dc96f",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
+      "snippet": "The newspaper has been locked in a separate copyright battle with OpenAI and Microsoft since 2023.",
+      "link": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T15:37:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ec2f610a078755a7",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "James Taylor's Massachusetts estate destroyed by fire, home called a 'total loss'",
+      "snippet": "James Taylor's Lenox, Massachusetts, estate was deemed a \"total loss\" after a massive fire, as strong winds challenged crews battling flames for 90 minutes.",
+      "link": "https://www.foxnews.com/entertainment/james-taylor-massachusetts-estate-destroyed-fire-home-total-loss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T15:33:44.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_ea1470576132f562",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "WATCH: Bessent and Clayton announce new sanctions against 'illicit shipping facilitators' helping Iran",
+      "snippet": "\"Iran has no oil on the water,\" Treasury Secretary Scott Bessent said. \"We have proven to the world that it can live without Iranian oil.\"",
+      "link": "https://www.pbs.org/newshour/economy/watch-bessent-and-clayton-announce-new-sanctions-against-illicit-shipping-facilitators-helping-iran",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T15:32:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_3680ae5efe72a30a",
       "source": "Wash Examiner",
@@ -173,6 +213,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_7038e56a2ba25ef2",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "How Rep. Alexandria Ocasio-Cortez’s Senate run will affect the presidential field ",
+      "snippet": "In a video announcement Rep. Alexandria Ocasio-Cortez, D-N.Y., said that she will run for Senate in 2028, forgoing a bid for the White House. NBC News’ Ryan Nobles details the announcement and explains what it means for the presidential fie",
+      "link": "https://www.nbcnews.com/video/how-rep-alexandria-ocasio-cortez-s-senate-run-will-affect-the-presidential-field-274864709528",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T15:28:21.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_fafa95f103cdd5eb",
@@ -2641,58 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-08T12:41:25.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_12d304ce0b67ec1c",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Black New Orleans students 50 times more likely to face public school closures, lawsuit claims",
-      "snippet": "Plaintiff argued that closing schools with Black and Hispanic students violates Brown v Board of Education, which banned racial segregation in public schools\nBlack children studying in New Orleans’ public education system are 50 times more ",
-      "link": "https://www.theguardian.com/education/2026/dec/08/black-new-orleans-public-school-students-likely-face-closures",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:41:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_18928e5f9f520cd5",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Husband named as suspect in death of Ethiopian athlete Firehiwot Gesese",
-      "snippet": "Firehiwot, 20, found dead at home in Addis Ababa is latest in string of murders involving east African female runners\nThe Ethiopian athlete Firehiwot Gesese has been found dead at her home and her husband has been named as a suspect in the ",
-      "link": "https://www.theguardian.com/world/2026/dec/08/husband-named-as-suspect-in-death-of-ethiopian-athlete-firehiwot-gesese",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:40:52.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_ad001ffa25aeb12b",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
-      "snippet": "An American Airlines pilot who was found to be drunk and carrying cocaine before trying to fly an aircraft from the United Kingdom the U.S. was sentenced.",
-      "link": "https://www.foxnews.com/us/judge-sentences-cocaine-carrying-american-airlines-pilot-who-showed-up-busy-airport-drunk",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:40:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fbf917e41bd76de1",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US government plane travels to Russia for second time in three days - Reuters",
-      "snippet": "US government plane travels to Russia for second time in three days  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:39:54.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
