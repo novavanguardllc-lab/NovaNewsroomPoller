@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-08T18:40:08.919Z",
+  "updatedAt": "2026-12-08T18:45:08.795Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:08.962Z"
+      "lastSuccess": "2026-12-08T18:45:08.949Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:08.972Z"
+      "lastSuccess": "2026-12-08T18:45:09.002Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:08.976Z"
+      "lastSuccess": "2026-12-08T18:45:09.006Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.162Z"
+      "lastSuccess": "2026-12-08T18:45:08.923Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.020Z"
+      "lastSuccess": "2026-12-08T18:45:08.971Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.033Z"
+      "lastSuccess": "2026-12-08T18:45:08.902Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.063Z"
+      "lastSuccess": "2026-12-08T18:45:09.043Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.073Z"
+      "lastSuccess": "2026-12-08T18:45:09.016Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.113Z"
+      "lastSuccess": "2026-12-08T18:45:09.129Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.098Z"
+      "lastSuccess": "2026-12-08T18:45:09.024Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.105Z"
+      "lastSuccess": "2026-12-08T18:45:09.164Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.009Z"
+      "lastSuccess": "2026-12-08T18:45:09.085Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.101Z"
+      "lastSuccess": "2026-12-08T18:45:09.092Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.095Z"
+      "lastSuccess": "2026-12-08T18:45:09.078Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T18:40:09.163Z"
+      "lastErrorAt": "2026-12-08T18:45:09.142Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.121Z"
+      "lastSuccess": "2026-12-08T18:45:09.119Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.154Z"
+      "lastSuccess": "2026-12-08T18:45:09.109Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.011Z"
+      "lastSuccess": "2026-12-08T18:45:08.986Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.232Z"
+      "lastSuccess": "2026-12-08T18:45:09.138Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.208Z"
+      "lastSuccess": "2026-12-08T18:45:09.292Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.308Z"
+      "lastSuccess": "2026-12-08T18:45:09.184Z"
     },
     "The Hill": {
-      "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.262Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-08T18:45:18.810Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:40:09.225Z"
+      "lastSuccess": "2026-12-08T18:45:09.125Z"
     }
   },
   "items": [
+    {
+      "id": "story_e0d5977caecb5ddf",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Executive charged with diverting Nvidia tech to China",
+      "snippet": "A federal indictment alleged that Shuwei Shao, the head of an unnamed Chinese electronics company who works with Megaspeed, conspired to divert high-tech computer servers with Nvidia chips to China.",
+      "link": "https://www.cbsnews.com/news/chinese-executive-indictment-megaspeed-diverting-chips-china/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T18:41:47.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
+    },
+    {
+      "id": "story_22edba1ea5756698",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "UK announces ban on social media for children under 16",
+      "snippet": "The U.K. government has announced a ban on children under 16 holding accounts on social media platforms like Instagram, Snapchat, and TikTok starting in May.",
+      "link": "https://www.pbs.org/newshour/world/uk-announces-ban-on-social-media-for-children-under-16",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T18:39:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_42e86092282e00b2",
       "source": "Fox News",
@@ -287,6 +314,19 @@
       "link": "https://thehill.com/opinion/robbys-radar/6266478-pete-hegseth-scraps-friendly-fire-term-woke-nonsense/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/a-block-thumb-12826.jpg?w=900",
       "publishedAt": "2026-12-08T18:19:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6f9310a9b14aa75d",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Govt refers weapons case to top court as Hezbollah seeks ‘renegotiation of entire power structure’",
+      "snippet": "Genie Godula is pleased to welcome Joseph Bahout, Director of the Issam Fares Institute for Public Policy & International Affairs (IFI) at the American University of Beirut. “I think we are now way beyond the discussion of the disarmament o",
+      "link": "https://www.france24.com/en/govt-refers-weapons-case-to-top-court-as-hezbollah-seeks-renegotiation-of-entire-power-structure",
+      "imageUrl": "https://s.france24.com/media/display/52abb6d4-f326-11f1-a203-6f4f4903fd92/w:1024/p:16x9/EN-20261208-130552-131202-CS.jpg",
+      "publishedAt": "2026-12-08T18:17:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1317,6 +1357,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_77a3f118ff2dfb28",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Ohio State star Jeremiah Smith is unanimous pick for AP Big Ten offensive player of year - AP News",
+      "snippet": "Ohio State star Jeremiah Smith is unanimous pick for AP Big Ten offensive player of year  AP News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcVI3YVNxSVFfZFpfSGNyQlphUzhHMzVPUEpsTF96VW0zcDFuc0NyUjNGNzVaa29oQ3lyeEFUSV90Z29xUkxLQTFCcU5hYUlKYjZab05XN1ZHQ3RsQ1djZjFMb2ZCZVU4NUhaUEhtMmYtMXBITlRBUGk2Nzdtand4a2JWNzNoVUU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T16:47:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_5e2baa8af8d0a5a5",
@@ -2642,58 +2695,6 @@
       "publishedAt": "2026-12-08T15:25:40.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c3d7ed961fc56dbc",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Could China hold the key to ending the Russia-Ukraine war?",
-      "snippet": "Could China hold the key to ending the Russia-Ukraine war?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:25:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_09a705a90f29afbd",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Germany treads carefully in 'de-risking' China partnership",
-      "snippet": "For Europe and Germany, China is a critical, but risky, trade and technology partner. A delicate balancing act is underway between protecting markets and not pushing Chinese partners too hard.",
-      "link": "https://www.dw.com/en/germany-treads-carefully-in-de-risking-china-partnership/a-80169369?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:25:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_985ca638d1215f66",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "DC reaches deal with Maryland and Virginia to force drivers to pay traffic fines",
-      "snippet": "Washington reached a deal with Maryland and Virginia on Tuesday to collect unpaid traffic fines and tolls from drivers across state lines. The first-in-the-nation ticket reciprocity agreement, announced by outgoing DC Mayor Muriel Bowser, a",
-      "link": "https://www.washingtonexaminer.com/policy/infrastructure/4826172/dc-deal-maryland-virginia-drivers-unpaid-traffic-fines/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:23:50.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5eaefedfc45730c2",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US third-quarter worker productivity revised sharply higher - Reuters",
-      "snippet": "US third-quarter worker productivity revised sharply higher  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSHRWdVBKNnJvdkU1ZDJUclFqTXVJbk9lZmwtMFE0eXN1X0tzRkRORXdPMVh5NVVuWkR4Rm9oeXhzLTNoOWV4dkxuWjh4T2tOYTd0LThpakF0b181RnltRFVmdEY0Sjk5aVNfaWUxYlFHX2l1MUhDdjFpTDJBUU5xajh4OUlLZ05ONmNJbzY3VjJJN2FDU2hkREhHTm45T19ycnJyeXdEaw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:22:29.000Z",
-      "tier": "major",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
