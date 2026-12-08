@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-08T15:45:09.280Z",
+  "updatedAt": "2026-12-08T15:50:09.972Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.387Z"
+      "lastSuccess": "2026-12-08T15:50:10.079Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.322Z"
+      "lastSuccess": "2026-12-08T15:50:10.055Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.429Z"
+      "lastSuccess": "2026-12-08T15:50:10.028Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.838Z"
+      "lastSuccess": "2026-12-08T15:50:10.019Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.395Z"
+      "lastSuccess": "2026-12-08T15:50:10.115Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-08T15:45:09.800Z"
+      "online": true,
+      "lastSuccess": "2026-12-08T15:50:10.108Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.426Z"
+      "lastSuccess": "2026-12-08T15:50:10.123Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.473Z"
+      "lastSuccess": "2026-12-08T15:50:10.157Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.509Z"
+      "lastSuccess": "2026-12-08T15:50:10.197Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.500Z"
+      "lastSuccess": "2026-12-08T15:50:10.180Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.539Z"
+      "lastSuccess": "2026-12-08T15:50:10.230Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.517Z"
+      "lastSuccess": "2026-12-08T15:50:10.126Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.503Z"
+      "lastSuccess": "2026-12-08T15:50:10.178Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.420Z"
+      "lastSuccess": "2026-12-08T15:50:10.145Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T15:45:09.533Z"
+      "lastErrorAt": "2026-12-08T15:50:10.166Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.521Z"
+      "lastSuccess": "2026-12-08T15:50:10.175Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.444Z"
+      "lastSuccess": "2026-12-08T15:50:10.225Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.512Z"
+      "lastSuccess": "2026-12-08T15:50:10.111Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.537Z"
+      "lastSuccess": "2026-12-08T15:50:10.184Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.599Z"
+      "lastSuccess": "2026-12-08T15:50:10.270Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.637Z"
+      "lastSuccess": "2026-12-08T15:50:10.205Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:11.275Z"
+      "lastSuccess": "2026-12-08T15:50:12.359Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-08T15:45:09.523Z"
+      "lastSuccess": "2026-12-08T15:50:10.214Z"
     }
   },
   "items": [
+    {
+      "id": "story_86d6b40a363591c2",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Photo of Arch Manning's arm in a sling has Texas fans melting down",
+      "snippet": "Arch Manning appeared in a sling days before Texas faces Boise State in the College Football Playoff, but Longhorns insiders call it very minor.",
+      "link": "https://www.foxnews.com/outkick-sports/photo-arch-manning-arm-sling-texas-fans-melting-down",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T15:47:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_4e04df84dabff24e",
       "source": "Al Jazeera",
@@ -769,6 +781,19 @@
       "link": "https://www.cbsnews.com/video/everything-you-need-to-know-about-this-years-golden-globes/",
       "imageUrl": null,
       "publishedAt": "2026-12-08T14:54:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9b4544672709d93d",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "If This Planet Has Life, It May Be Close Enough to Visit",
+      "snippet": "Just four light-years away, the planet Proxima b is a top target for next-generation telescopes — and maybe one day an interstellar mission.",
+      "link": "https://www.nytimes.com/2026/12/08/science/proxima-b-habitable-exoplanet.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T14:52:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2668,32 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-08T12:46:34.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d4a2e859f3609db8",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a women says no’ consent joke about Labour MPs – UK politics live",
-      "snippet": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night \nAdults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in E",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:44:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5af52c8287e17330",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Airline profits set for extended slide on record jet fuel costs, IATA says - Reuters",
-      "snippet": "Airline profits set for extended slide on record jet fuel costs, IATA says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUk1ndDVfM1hIa09YX3hxWm5EOXdzc1hkWW44dmFPNDl2MmJucXlNY0M3VHF0Qy0zNmVIZ1RvNXhrLUNjbUVnaTllV0xLNjl6TllWVnpPb19CcWppeW9reTJhTmRydFpsRDNBUzRoenBibG52Zzl3UkI3WFJpXzl0eFgxX2VxOV9JVHJDUEN1MTJhblZ5WVBVM2c5TFREcVNCMktxaU1rWjhESHg4ZkVKbERkUXp5eE96bXJhb2J5Z3V0Rk0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T12:43:07.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
