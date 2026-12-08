@@ -1,102 +1,127 @@
 {
-  "updatedAt": "2026-12-08T18:45:08.795Z",
+  "updatedAt": "2026-12-08T18:50:10.390Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:08.949Z"
+      "lastSuccess": "2026-12-08T18:50:10.674Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.002Z"
+      "lastSuccess": "2026-12-08T18:50:10.749Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.006Z"
+      "lastSuccess": "2026-12-08T18:50:10.551Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:08.923Z"
+      "lastSuccess": "2026-12-08T18:50:10.774Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:08.971Z"
+      "lastSuccess": "2026-12-08T18:50:10.568Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:08.902Z"
+      "lastSuccess": "2026-12-08T18:50:10.631Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.043Z"
+      "lastSuccess": "2026-12-08T18:50:10.831Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.016Z"
+      "lastSuccess": "2026-12-08T18:50:10.993Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.129Z"
+      "lastSuccess": "2026-12-08T18:50:11.092Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.024Z"
+      "lastSuccess": "2026-12-08T18:50:10.911Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.164Z"
+      "lastSuccess": "2026-12-08T18:50:11.071Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.085Z"
+      "lastSuccess": "2026-12-08T18:50:10.932Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.092Z"
+      "lastSuccess": "2026-12-08T18:50:10.908Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.078Z"
+      "lastSuccess": "2026-12-08T18:50:10.989Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T18:45:09.142Z"
+      "lastErrorAt": "2026-12-08T18:50:12.054Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.119Z"
+      "lastSuccess": "2026-12-08T18:50:11.068Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.109Z"
+      "lastSuccess": "2026-12-08T18:50:10.894Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:08.986Z"
+      "lastSuccess": "2026-12-08T18:50:10.850Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.138Z"
+      "lastSuccess": "2026-12-08T18:50:11.108Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.292Z"
+      "lastSuccess": "2026-12-08T18:50:11.294Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.184Z"
+      "lastSuccess": "2026-12-08T18:50:11.214Z"
     },
     "The Hill": {
-      "online": false,
-      "lastError": "Request timed out after 10000ms",
-      "lastErrorAt": "2026-12-08T18:45:18.810Z"
+      "online": true,
+      "lastSuccess": "2026-12-08T18:50:12.745Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-08T18:45:09.125Z"
+      "lastSuccess": "2026-12-08T18:50:11.075Z"
     }
   },
   "items": [
+    {
+      "id": "story_f32d0acdcb5f63b4",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Anthropic bans using Claude to break encryption",
+      "snippet": "The change comes amid concerns that AI's growing mathematical skills could threaten widely used encryption.",
+      "link": "https://www.cbsnews.com/news/anthropic-claude-encryption-cryptography-ban/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T18:45:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c184b6eb22e8e31e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Biden won more votes than any US president — now his legacy is set to share a century-old library branch",
+      "snippet": "The Joe & Jill Biden Presidential Center will rise inside Wilmington's 1923 Rodney Square library, a $100 million project amid sluggish early fundraising.",
+      "link": "https://www.foxnews.com/politics/biden-won-more-votes-than-any-us-president-legacy-set-share-century-old-library-branch",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T18:43:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_e0d5977caecb5ddf",
       "source": "CBS News",
@@ -122,6 +147,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_beaf111bb88a2275",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Frank Miller, creator of ‘Sin City’ and ‘300,’ dies at 69",
+      "snippet": "Frank Miller, the prolific and influential comic book artist and filmmaker who was a creative force behind such hard-edged favorites as “300,” “Sin City” and “Batman: The Dark Knight Returns,” has died at age 69.",
+      "link": "https://thehill.com/blogs/in-the-know/6266522-frank-miller-creator-of-sin-city-and-300-dies-at-69/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342600683343.jpg?w=900",
+      "publishedAt": "2026-12-08T18:38:45.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_42e86092282e00b2",
@@ -2656,45 +2694,6 @@
       "publishedAt": "2026-12-08T15:27:35.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6eb435d76992be6e",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "FDA approves first-ever drug for rare and aggressive brain lymphoma",
-      "snippet": "Until now, patients with recurrent primary central nervous system lymphoma had no FDA-approved treatment designed specifically for their disease. Regulators say a new drug has changed that.",
-      "link": "https://thehill.com/policy/healthcare/6265019-fda-approval-lymphoma-drug/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25129710166448-e1777652097864_74d45e.jpg?w=900",
-      "publishedAt": "2026-12-08T15:27:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1cdd1a0a545659f3",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Russia protests to Japan over missile deployment, vows response - Reuters",
-      "snippet": "Russia protests to Japan over missile deployment, vows response  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNURlaGhPMmJPSE1CcEltRXl5LWlfS2FTTXRQN2Ffcm9DZjlEdVp5Z2pidEpMYXBMMkZtLTdPMk9EZlFWck1oN29BUkdJSEhBVWhINGRFUWxlQzgzQXpKSTVjMm9Nc0ZNcWVLNklxVWxVRUdNdG9NS2RsMHBQQl9FODZaTWdHbV9LZGJ2RmlPdVJHRWVOUEt4OFdJYmVtQ09kVHBPRWNTUDU1M2N4RjJpZ1I1M0stNjVWYnZHRk1OVQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:26:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3c71d363f31f2799",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Celtics vs Hawks in the First NBA Cup",
-      "snippet": "Fanatics Sportsbook promo code FOXNEWS gives new users up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, ahead of Celtics vs Hawks in the NBA Cup semifinal.",
-      "link": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-ahead-celtics-vs-hawks-first-nba-cup",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T15:25:40.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
