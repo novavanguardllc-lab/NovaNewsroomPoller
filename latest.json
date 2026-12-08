@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-08T07:20:10.101Z",
+  "updatedAt": "2026-12-08T07:25:06.200Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.147Z"
+      "lastSuccess": "2026-12-08T07:25:06.359Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.183Z"
+      "lastSuccess": "2026-12-08T07:25:06.445Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.226Z"
+      "lastSuccess": "2026-12-08T07:25:06.463Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.160Z"
+      "lastSuccess": "2026-12-08T07:25:06.281Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.223Z"
+      "lastSuccess": "2026-12-08T07:25:06.542Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.423Z"
+      "lastSuccess": "2026-12-08T07:25:06.544Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.249Z"
+      "lastSuccess": "2026-12-08T07:25:06.540Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.244Z"
+      "lastSuccess": "2026-12-08T07:25:06.505Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.239Z"
+      "lastSuccess": "2026-12-08T07:25:06.549Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.228Z"
+      "online": false,
+      "lastError": "read ECONNRESET",
+      "lastErrorAt": "2026-12-08T07:25:07.118Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.210Z"
+      "lastSuccess": "2026-12-08T07:25:06.465Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.425Z"
+      "lastSuccess": "2026-12-08T07:25:06.603Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.366Z"
+      "lastSuccess": "2026-12-08T07:25:06.578Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.380Z"
+      "lastSuccess": "2026-12-08T07:25:06.608Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.370Z"
+      "lastSuccess": "2026-12-08T07:25:06.663Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T07:20:10.425Z"
+      "lastErrorAt": "2026-12-08T07:25:06.608Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.320Z"
+      "lastSuccess": "2026-12-08T07:25:06.601Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.281Z"
+      "lastSuccess": "2026-12-08T07:25:06.581Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.442Z"
+      "lastSuccess": "2026-12-08T07:25:06.723Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.201Z"
+      "lastSuccess": "2026-12-08T07:25:06.743Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.207Z"
+      "lastSuccess": "2026-12-08T07:25:06.797Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:10.413Z"
+      "lastSuccess": "2026-12-08T07:25:06.659Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-08T07:20:11.947Z"
+      "lastSuccess": "2026-12-08T07:25:06.705Z"
     }
   },
   "items": [
@@ -730,6 +731,19 @@
       "imageUrl": "https://s.france24.com/media/display/2565785c-f2ba-11f1-bed9-dbc46eed09f8/w:1024/p:16x9/AP26341731115617.jpg",
       "publishedAt": "2026-12-08T04:23:41.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3c45f297ea860cd4",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys - AP News",
+      "snippet": "Zach Charbonnet leads dominant Seahawks running game in 36-10 rout of Cowboys  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTEzTUxOZTFPclJwdWFYUWpzVTlXVWV2dTZhRDBFTFVHQ3ZOaklmaUdGMGtrY3J4VHM3aC1kQU5tUEg2UDdTQ0NQb1NGUkFkYVgwRTZBVGRJQWNyeEJnTVJ6RnJXa2YzWUxMZUVCaXhNSzVaTEZQTDN0QzFGNmY5Zk5oN0p5UE14SFE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T04:22:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2682,19 +2696,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_26af5950c833181a",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Trump seeks to divert TikTok settlement funds to build his triumphal arch",
-      "snippet": "The Trump administration has secretly tapped at least $300 million in settlement payments from TikTok and other defendants to fund the president's controversial makeover of Washington, including the White House ballroom and his proposed tri",
-      "link": "https://www.pbs.org/newshour/show/trump-seeks-to-divert-tiktok-settlement-funds-to-build-his-triumphal-arch",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T23:40:48.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
