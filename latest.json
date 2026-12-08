@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-08T03:15:08.902Z",
+  "updatedAt": "2026-12-08T03:20:08.732Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.004Z"
+      "lastSuccess": "2026-12-08T03:20:08.776Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.044Z"
+      "lastSuccess": "2026-12-08T03:20:08.823Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.063Z"
+      "lastSuccess": "2026-12-08T03:20:08.833Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.054Z"
+      "lastSuccess": "2026-12-08T03:20:08.784Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.025Z"
+      "lastSuccess": "2026-12-08T03:20:08.839Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.016Z"
+      "lastSuccess": "2026-12-08T03:20:08.862Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.020Z"
+      "lastSuccess": "2026-12-08T03:20:08.879Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.050Z"
+      "lastSuccess": "2026-12-08T03:20:08.830Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.060Z"
+      "lastSuccess": "2026-12-08T03:20:08.937Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.007Z"
+      "lastSuccess": "2026-12-08T03:20:08.837Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.012Z"
+      "lastSuccess": "2026-12-08T03:20:08.780Z"
     },
     "Washington Post": {
-      "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.096Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-08T03:20:18.747Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.077Z"
+      "lastSuccess": "2026-12-08T03:20:08.898Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.106Z"
+      "lastSuccess": "2026-12-08T03:20:08.945Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.199Z"
+      "lastSuccess": "2026-12-08T03:20:08.957Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-08T03:15:09.193Z"
+      "lastErrorAt": "2026-12-08T03:20:08.952Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.094Z"
+      "lastSuccess": "2026-12-08T03:20:08.928Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.099Z"
+      "lastSuccess": "2026-12-08T03:20:08.941Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.226Z"
+      "lastSuccess": "2026-12-08T03:20:08.973Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.427Z"
+      "lastSuccess": "2026-12-08T03:20:09.234Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.436Z"
+      "lastSuccess": "2026-12-08T03:20:08.792Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.185Z"
+      "lastSuccess": "2026-12-08T03:20:09.116Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-08T03:15:09.293Z"
+      "lastSuccess": "2026-12-08T03:20:09.068Z"
     }
   },
   "items": [
+    {
+      "id": "story_ef63b480f546a3c6",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Zelensky urges US to pressure Russia as Trump threatens to slash Ukraine aid",
+      "snippet": "Ukrainian President Volodymyr Zelensky urged Washington on Monday to pressure Moscow to end the war as US President Donald Trump threatened to cut aid to Kyiv. Zelensky is seeking European support after being excluded from next week’s G20 s",
+      "link": "https://www.france24.com/en/europe/20261208-zelensky-trump-ukraine-aid-russia-war",
+      "imageUrl": "https://s.france24.com/media/display/7dca912c-f2b4-11f1-8c84-bb901a9e300d/w:1024/p:16x9/4d61b912da2bea680c6b7c28e9c2ea4522362a30.jpg",
+      "publishedAt": "2026-12-08T03:12:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8f6031d48900bae3",
       "source": "Fox News",
@@ -2047,6 +2061,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_0e689b3e1a6ac94b",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Pentagon moves forward on 33 wind farm agreements it had held up - Reuters",
+      "snippet": "Pentagon moves forward on 33 wind farm agreements it had held up  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJpSFAxa1ktSGR4SV8tYkhYUGJzSkZQdnRGRjNZckc1WTZERmstR0RLOTdSeGc4cGRITWxIQ2VoS1dMTGJtbWQtWjVhbjFScm8tT3d5ZHV0S1lSOFI1M2xmWEFyaG9LNk5tVmRkN2o4amFTQUlRd3FSSEhORVVISEkwcm5DUWh1ZlprbW44bTJfQlhRakZtOFJfaEcyMkhmYU9WWlVENmdfTWRXMk1FbGM5czA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-07T22:47:28.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_45f6d1845b904821",
       "source": "DW",
       "sourceColor": "#B08A3E",
@@ -2666,32 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcjlfS2JkMk5RY1RST3NfVFFDM3RvU0N1TldtbFl2dHo4WmZaM2ZvMjhsd1BOSWpxbVlZSjhMRm9EQTV6V0NnVE8zSUpqLXVtTFpab2o5NTVrTngwUW4yOHBvVzBHX1VkamFPYkRoNjlaei1YVkExZENxU2VaRGpjTjJiMmtsc3pxdDNMLThoVThFZ25DdHNEOUw3Nnp2clIwV1pkUm1HWlFhdEZjSmc0OGwwdDk1cU5Pa010ay1WUG55SWxC?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-07T22:05:54.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6809a801dfa9d7fc",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "DC leaders press governors-elect to end ‘wasteful’ National Guard deployment",
-      "snippet": "Members of the District of Columbia Council sent letters to six Democratic governors-elect on Monday, asking they end the “unlawful, unnecessary, and wasteful” deployment of their states’ National Guard to the district. Councilwoman Brooke ",
-      "link": "https://www.washingtonexaminer.com/news/crime/4825500/dc-council-governors-end-national-guard-deployment/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T22:05:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_017f615ed14a46da",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat - Reuters",
-      "snippet": "As shutdown approaches, US House and Senate split over how to keep federal agencies afloat  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb29SSW1fT2xSeWFDNVRXRDVUcXQzVkxzdzlVOGdHT2JMNE5ocXVTNFlXSEtoZURPSFFDNVpMdjlSa05SdThTa3lFc1picGY1a2tJSWw5Z0Q2QzlHYmVjcEdQdFFTYUpEeUhlX0x6NFpCcmI3aV9Xb1l6VExoVnNaSnVXZDhCVEFPMlQyS1o5d2Uzdm53RG9fMmlLWGVQV054aVdnSzQtTy16clMtNDBJTDB1VHBjY2tmak52eHpuMkZNVElTUXZTWEYzQUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-07T22:03:56.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
