@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-09T00:30:12.375Z",
+  "updatedAt": "2026-12-09T00:35:06.520Z",
   "sourceStatus": {
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.855Z"
+      "lastSuccess": "2026-12-09T00:35:06.677Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.597Z"
+      "lastSuccess": "2026-12-09T00:35:06.674Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.936Z"
+      "lastSuccess": "2026-12-09T00:35:06.615Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.762Z"
+      "lastSuccess": "2026-12-09T00:35:06.696Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.871Z"
+      "lastSuccess": "2026-12-09T00:35:06.584Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.725Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-09T00:35:06.973Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.778Z"
+      "lastSuccess": "2026-12-09T00:35:06.724Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.655Z"
+      "lastSuccess": "2026-12-09T00:35:06.991Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.921Z"
+      "lastSuccess": "2026-12-09T00:35:06.832Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.840Z"
+      "lastSuccess": "2026-12-09T00:35:06.763Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.677Z"
+      "lastSuccess": "2026-12-09T00:35:06.701Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.692Z"
+      "lastSuccess": "2026-12-09T00:35:06.776Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-09T00:30:13.070Z"
+      "lastErrorAt": "2026-12-09T00:35:06.782Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.976Z"
+      "lastSuccess": "2026-12-09T00:35:06.818Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.020Z"
+      "lastSuccess": "2026-12-09T00:35:06.794Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.064Z"
+      "lastSuccess": "2026-12-09T00:35:06.810Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.959Z"
+      "lastSuccess": "2026-12-09T00:35:06.790Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.981Z"
+      "lastSuccess": "2026-12-09T00:35:06.800Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.171Z"
+      "lastSuccess": "2026-12-09T00:35:06.893Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.040Z"
+      "lastSuccess": "2026-12-09T00:35:06.796Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:12.714Z"
+      "lastSuccess": "2026-12-09T00:35:06.837Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.140Z"
+      "lastSuccess": "2026-12-09T00:35:08.842Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-09T00:30:13.122Z"
+      "lastSuccess": "2026-12-09T00:35:07.207Z"
     }
   },
   "items": [
+    {
+      "id": "story_8fe8d8c5537cd007",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+      "snippet": "Afghanistan said Wednesday it had carried out airstrikes on Pakistani military and intelligence sites in Balochistan, escalating a cross-border conflict that Islamabad has called an \"open war\". Kabul said the operation was retaliation for a",
+      "link": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies",
+      "imageUrl": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1024/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+      "publishedAt": "2026-12-09T00:33:27.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bc1f1939608e8494",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Top Democratic strategists call for a quick end to the filibuster",
+      "snippet": "Adam Jentleson and Faiz Shakir, both former Senate aides, told Semafor that the move should be made before President Donald Trump leaves office.",
+      "link": "https://www.semafor.com/article/12/08/2026/top-democratic-strategists-call-for-a-quick-end-to-the-filibuster",
+      "imageUrl": "https://img.semafor.com/9825e54c85b2a725175186995eec19771cbc6aa5-3008x1638.png",
+      "publishedAt": "2026-12-09T00:32:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c5edc5479744c9f7",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Senate turns down resolution to reject Trump's nuclear deal with Saudi Arabia",
+      "snippet": "The Republican-led Senate voted to effectively affirm the deal with Saudi Arabia, even as some critics argued that the nuclear agreement lacked adequate safeguards and could set the stage for a nuclear arms race in the Middle East. A joint ",
+      "link": "https://www.pbs.org/newshour/politics/senate-turns-down-resolution-to-reject-trumps-nuclear-deal-with-saudi-arabia",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T00:29:17.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_4d667c07b24fe0f0",
       "source": "Semafor",
@@ -105,6 +145,19 @@
       "link": "https://www.semafor.com/article/12/08/2026/rounds-zeroes-in-on-commerce-department-in-nvidia-probe",
       "imageUrl": "https://img.semafor.com/15091327fb45c56735d0c7c66ac6fed57374cf44-1280x720.png",
       "publishedAt": "2026-12-09T00:25:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_49763d7a86c4f699",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "SI Swimsuit model ignores question about Carlos Alcaraz dating rumors, chose to let her outfit do the talking",
+      "snippet": "Brooks Nader stayed silent on Carlos Alcaraz dating rumors after Deuxmoi shared Art Basel photos and an eyewitness claim the pair left holding hands.",
+      "link": "https://www.foxnews.com/outkick-sports/si-swimsuit-model-ignores-question-carlos-alcaraz-dating-rumors-chose-let-outfit-talking",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T00:24:56.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -576,6 +629,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_16ea648552d143d7",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Live: Hezbollah supporters clash with police in Beirut over explosives case",
+      "snippet": "Hezbollah supporters clashed with police in Beirut on Tuesday night and blocked major roads, as the Iran-backed group mobilised against a judicial investigation into a seizure of explosives. President Joseph Aoun vowed to press ahead with t",
+      "link": "https://www.france24.com/en/middle-east/20261208-live-hezbollah-supporters-clash-with-police-in-beirut-over-explosives-case",
+      "imageUrl": "https://s.france24.com/media/display/232a78c2-f35e-11f1-81f9-6f4f4903fd92/w:1024/p:16x9/2026-12-08T202714Z-1425463416-RC2U3PAIRW0E-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH-PROTESTS.jpg",
+      "publishedAt": "2026-12-08T23:41:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_56edf74cc7b63161",
@@ -1085,6 +1151,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_46cfd435560ee5eb",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Supreme Court heads toward possibly dismantling another federal voting law",
+      "snippet": "The Supreme Court heard a case that could allow states to make it harder for people to register to vote — and easier to purge their voter rolls close to Election Day.",
+      "link": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law",
+      "imageUrl": null,
+      "publishedAt": "2026-12-08T22:56:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_6acb4ce36eb700f2",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -1236,6 +1315,19 @@
       "link": "https://www.cbsnews.com/news/navy-14-suicides-carrier-strike-groups-iran-war/",
       "imageUrl": null,
       "publishedAt": "2026-12-08T22:31:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f5a70e60adb0eb39",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Plateau attack victims say security forces didn't help",
+      "snippet": "In tonight's programme, Nigeria's plateau state struggles to come to terms with the dozens of lives lost in a brutal attack on farming communities. Also, another high-achieving East African sportswoman has been killed in a suspected domesti",
+      "link": "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
+      "imageUrl": "https://s.france24.com/media/display/473d4e40-f356-11f1-b29f-39135063a4e7/w:1024/p:16x9/capture-5e0c51a0.jpg",
+      "publishedAt": "2026-12-08T22:28:15.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1579,6 +1671,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_9fe1e949f44d11f0",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "US indicts Chinese man for diverting Nvidia chips to China on behalf of Megaspeed",
+      "snippet": "US authorities have indicted a Chinese tech executive for illegally shipping Nvidia's advanced AI chips to China on behalf of Megaspeed, a Singaporian data firm previously run by Alice Huang, a suspected Chinese spy with whom Nvidia CEO Jen",
+      "link": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed",
+      "imageUrl": "https://s.france24.com/media/display/4c3f6540-f351-11f1-a5ec-bb901a9e300d/w:1024/p:16x9/EN-NW-IVS-ECO-PHOTOS-OF-THREE-MEN-CHARGED-ROYER-Yuka-transfer.png",
+      "publishedAt": "2026-12-08T21:59:17.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_62912cf165953c6f",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -1644,6 +1749,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_f3f6907d776162c1",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "'A test of the health and of the resilience of German democracy'",
+      "snippet": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. FRANCE 24's Sharon Gaffney speaks with G",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261208-a-test-of-the-health-and-of-the-resilience-of-german-democracy",
+      "imageUrl": "https://s.france24.com/media/display/47c2165c-f351-11f1-a83d-dbc46eed09f8/w:1024/p:16x9/EN-20261208-223110-224256-CS.jpg",
+      "publishedAt": "2026-12-08T21:53:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_cfc64f8c1f18f8ea",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -1665,6 +1783,19 @@
       "link": "https://abcnews.com/Politics/republicans-remain-odds-fund-government-house-plows-ahead/story?id=138762127",
       "imageUrl": null,
       "publishedAt": "2026-12-08T21:51:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_44e22135a6473281",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "'A test of the health and of the resilience of German democracy'",
+      "snippet": "Germany's anti-immigration AfD won a vote Tuesday to make its rising star Ulrich Siegmund premier of a small eastern state, the first time since World War II the far right has taken power in Germany. FRANCE 24's Sharon Gaffney speaks with G",
+      "link": "https://www.france24.com/en/a-test-of-the-health-and-of-the-resilience-of-german-democracy",
+      "imageUrl": "https://s.france24.com/media/display/47c2165c-f351-11f1-a83d-dbc46eed09f8/w:1024/p:16x9/EN-20261208-223110-224256-CS.jpg",
+      "publishedAt": "2026-12-08T21:51:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2562,136 +2693,6 @@
       "link": "https://thehill.com/regulation/court-battles/6267017-soldier-polymarket-insider-trading-trial/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f1171e1c2963.17945327-e1796762056771.jpeg?w=900",
       "publishedAt": "2026-12-08T20:42:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_976b924e28521eca",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Chloe Kim loves Myles Garrett's 'slutty' tank tops, Mariah Carey gets Super Bowl gig & a hero dog",
-      "snippet": "Nightcaps covers Mariah Carey singing the national anthem at Super Bowl LXI, Lainey Wilson's \"America the Beautiful,\" and the best Christmas pop songs.",
-      "link": "https://www.foxnews.com/outkick-sports/chloe-kim-loves-myles-garrett-slutty-tank-tops-mariah-carey-super-bowl-gig-hero-dog",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:41:15.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7b249b9fd13176ad",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump administration lets agencies offer nondisclosure certification in effort to curb media leaks - AP News",
-      "snippet": "Trump administration lets agencies offer nondisclosure certification in effort to curb media leaks  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMUo3MFFnbzdHemZxWk1TWHNvYlRNRXlPUjNXeHVVeFpNaFJRczc0NmI4UUJfcUlZdjM5dGxwSVVOdzEwbWpwOG1xRFNnT1pneXZQclRKNmJOT2p0SFRHTWlSd0dKWWE2bEItaTk2REtfQ1RNc08ydGVXTXVramRQNndvdndIQlhpeV9YdnFiS3VPQUpVTExCUkhUb0o0TkJpZUE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:41:13.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_96de8c8e83b7b347",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
-      "snippet": "Ukrainian President Volodymyr Zelensky urged the United States on Monday to put pressure on Moscow to end the war in his country, as Donald Trump threatened to slash aid for Kyiv in the latest sign of strained relations between the leaders.",
-      "link": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts",
-      "imageUrl": "https://s.france24.com/media/display/3ac32c84-f347-11f1-8def-bb901a9e300d/w:1024/p:16x9/EN-20261208-210601-210919-CS.jpg",
-      "publishedAt": "2026-12-08T20:40:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_54224a63ac8a92c0",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Principal Financial 401(k) plan users locked out of their accounts",
-      "snippet": "Principal Financial, which manages retirement plans for millions of workers, said it has no firm timeline for restoring access to its systems.",
-      "link": "https://www.cbsnews.com/news/principal-financial-outage-401k-access-systems-offline/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:40:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_eb30c35f3b250c80",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "LISTEN LIVE: Supreme Court considers 3rd-country deportations under Trump",
-      "snippet": "About 30,000 people have been deported to countries other than their own since President Donald Trump returned to the White House last year. The Supreme Court is set to hear arguments Wednesday on the practice, which is a key piece of his a",
-      "link": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:38:29.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_633d8d1028f8a589",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
-      "snippet": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
-      "link": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:36:10.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_30d4158867f7ab90",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "MLW star Matt Riddle talks goals for 2027 and beyond, explains why he debuted shorter haircut",
-      "snippet": "Matt Riddle says he plans to wrestle until the wheels fall off as he eyes a Misfits Boxing bout, another child on the way, and life after WWE at 40.",
-      "link": "https://www.foxnews.com/outkick-sports/mlw-star-matt-riddle-talks-goals-2027-beyond-explains-why-debuted-shorter-haircut",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:36:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_39957341533bbfb8",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Trump appears to forget midterm elections have already happened",
-      "snippet": "80-year-old Donald Trump sparked renewed speculation about his cognitive health after appearing to forget that the US midterm elections had already happened. Some internet users even questioned whether the viral clip was AI-generated. But t",
-      "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261208-trump-appears-to-forget-midterm-elections-have-already-happened",
-      "imageUrl": "https://s.france24.com/media/display/37cd20ce-f343-11f1-aa67-39135063a4e7/w:1024/p:16x9/capture-ffca244d.jpg",
-      "publishedAt": "2026-12-08T20:35:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_88f3d606dacf198d",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Obama judge with long history of Trump rulings halts release of more USAID files",
-      "snippet": "Judge Amit P. Mehta, rebuked by the Supreme Court in President Donald Trump's records fight, issued an emergency order pausing USAID file releases.",
-      "link": "https://www.foxnews.com/politics/obama-judge-long-history-trump-rulings-halts-release-more-usaid-files",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:35:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e983a6dd15a954fc",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "'NAZA' filmmakers expose Israeli military's killing of civilians in Gaza",
-      "snippet": "\"NAZA\" is an acronym for the Hebrew term for collateral damage. Israeli filmmakers Yuval Abraham and Rachel Szor say the concept has helped \"normalize\" the killing of civilians in Gaza.",
-      "link": "https://www.npr.org/2026/12/08/nx-s1-6069539/naza-filmmakers",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T20:34:56.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
