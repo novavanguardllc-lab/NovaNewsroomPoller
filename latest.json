@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-09T04:10:08.741Z",
+  "updatedAt": "2026-12-09T04:15:10.097Z",
   "sourceStatus": {
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.818Z"
+      "lastSuccess": "2026-12-09T04:15:10.406Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.805Z"
+      "lastSuccess": "2026-12-09T04:15:10.289Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.837Z"
+      "lastSuccess": "2026-12-09T04:15:10.343Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.782Z"
+      "lastSuccess": "2026-12-09T04:15:10.355Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.788Z"
+      "lastSuccess": "2026-12-09T04:15:10.209Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.812Z"
+      "lastSuccess": "2026-12-09T04:15:10.591Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.828Z"
+      "lastSuccess": "2026-12-09T04:15:10.250Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:09.411Z"
+      "lastSuccess": "2026-12-09T04:15:10.610Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.898Z"
+      "lastSuccess": "2026-12-09T04:15:10.322Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.858Z"
+      "lastSuccess": "2026-12-09T04:15:10.381Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.822Z"
+      "lastSuccess": "2026-12-09T04:15:10.214Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.884Z"
+      "lastSuccess": "2026-12-09T04:15:10.188Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-09T04:10:08.912Z"
+      "lastErrorAt": "2026-12-09T04:15:10.433Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.865Z"
+      "lastSuccess": "2026-12-09T04:15:10.203Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.908Z"
+      "lastSuccess": "2026-12-09T04:15:10.428Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.912Z"
+      "lastSuccess": "2026-12-09T04:15:10.443Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.861Z"
+      "lastSuccess": "2026-12-09T04:15:10.175Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.883Z"
+      "lastSuccess": "2026-12-09T04:15:10.484Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.922Z"
+      "lastSuccess": "2026-12-09T04:15:10.522Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.924Z"
+      "lastSuccess": "2026-12-09T04:15:10.403Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:08.904Z"
+      "lastSuccess": "2026-12-09T04:15:10.241Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:10.646Z"
+      "lastSuccess": "2026-12-09T04:15:10.511Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-09T04:10:09.002Z"
+      "lastSuccess": "2026-12-09T04:15:10.479Z"
     }
   },
   "items": [
+    {
+      "id": "story_7ab74098537dd98e",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "DOJ drops grand jury subpoenas for FBI employees involved in Mar-a-Lago search",
+      "snippet": "The subpoenas were part of a “grand conspiracy” investigation into whether federal officials conspired against Trump in the 2022 search for classified documents.",
+      "link": "https://www.nbcnews.com/politics/justice-department/doj-drops-grand-jury-subpoenas-fbi-employees-trump-mar-lago-search-rcna613626",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T04:02:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_76c7adfd594244c8",
       "source": "Wash Examiner",
@@ -2679,19 +2692,6 @@
       "link": "https://www.pbs.org/newshour/world/lawsuit-says-chatgpt-helped-canada-school-shooter-avoid-detection-as-she-plotted-killings",
       "imageUrl": null,
       "publishedAt": "2026-12-08T22:37:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b9dbf73b50567a05",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Anthropic bans using Claude chatbot to crack encryption systems",
-      "snippet": "Concerns within governments worldwide and tech industry are growing over after worrying security breakthroughs\nAnthropic is banning the use of its flagship chatbot for research into cracking protections for secure communications and transac",
-      "link": "https://www.theguardian.com/technology/2026/dec/08/anthropic-claude-ai-encryption",
-      "imageUrl": null,
-      "publishedAt": "2026-12-08T22:37:46.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
