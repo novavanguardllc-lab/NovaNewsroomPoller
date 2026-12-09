@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-09T15:05:06.194Z",
+  "updatedAt": "2026-12-09T15:10:09.337Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.315Z"
+      "lastSuccess": "2026-12-09T15:10:09.415Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.354Z"
+      "lastSuccess": "2026-12-09T15:10:09.434Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.341Z"
+      "lastSuccess": "2026-12-09T15:10:09.637Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.476Z"
+      "lastSuccess": "2026-12-09T15:10:09.556Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.404Z"
+      "lastSuccess": "2026-12-09T15:10:09.530Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.534Z"
+      "lastSuccess": "2026-12-09T15:10:09.612Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.564Z"
+      "lastSuccess": "2026-12-09T15:10:09.660Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.493Z"
+      "lastSuccess": "2026-12-09T15:10:09.580Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.531Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-09T15:10:09.595Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.482Z"
+      "lastSuccess": "2026-12-09T15:10:09.607Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.498Z"
+      "lastSuccess": "2026-12-09T15:10:09.641Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.460Z"
+      "lastSuccess": "2026-12-09T15:10:09.631Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.524Z"
+      "lastSuccess": "2026-12-09T15:10:09.733Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.555Z"
+      "lastSuccess": "2026-12-09T15:10:09.698Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.560Z"
+      "lastSuccess": "2026-12-09T15:10:09.674Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.571Z"
+      "lastSuccess": "2026-12-09T15:10:09.670Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-09T15:05:06.580Z"
+      "lastErrorAt": "2026-12-09T15:10:09.814Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.576Z"
+      "lastSuccess": "2026-12-09T15:10:09.831Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.758Z"
+      "lastSuccess": "2026-12-09T15:10:09.811Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.685Z"
+      "lastSuccess": "2026-12-09T15:10:09.925Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.430Z"
+      "lastSuccess": "2026-12-09T15:10:09.541Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.701Z"
+      "lastSuccess": "2026-12-09T15:10:10.223Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-09T15:05:06.641Z"
+      "lastSuccess": "2026-12-09T15:10:11.432Z"
     }
   },
   "items": [
+    {
+      "id": "story_f873799ac2ad330d",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Turkish Cypriot election result boosts federal camp ahead of UN talks",
+      "snippet": "What does Sunday's election victory for the Turkish Cypriot left mean for talks at the UN in New York on Thursday that seek to resume negotiations aimed at resolving the Cyprus issue and ending the island's division?",
+      "link": "https://www.dw.com/en/turkish-cypriot-election-result-boosts-federal-camp-ahead-of-un-talks/a-80181485?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T15:04:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_42fd529d2a531a7a",
       "source": "Fox News",
@@ -184,6 +198,19 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/1121796822481/2026/upi_com/4c20d9b744a181c28234e9a0a709c5fc/v1.5/Iran-calls-snap-1-day-shutdown-amid-war-fuel-shortages-flu-outbreak.jpg",
       "publishedAt": "2026-12-09T14:59:44.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_88e32e442c9f4e6c",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "DJ Khaled talks \"Killing Castro,\" reflects on music career, weight loss",
+      "snippet": "DJ Khaled shares the inspiration behind his new movie, \"Killing Castro,\" and reflects on his successful music career and health.",
+      "link": "https://www.cbsnews.com/video/dj-khaled-talks-killing-castro-reflects-on-music-career-weight-loss/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T14:59:22.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -838,6 +865,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_4ec978f3d0648a5a",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Sanofi reviews options for some neurology, cancer programmes in R&D reset - Reuters",
+      "snippet": "Sanofi reviews options for some neurology, cancer programmes in R&D reset  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYTdBSHVyNndUWlpnX0VvZHdISmx5dGdELTBhXzhrdlk1TEZIeTRKVVVLdG42ZXVnbnRoNEtJeWliWmJGZWNDcVlJbmFLODdwSVU1bFZXalVsRmRucEc5X0VGRG1ILW5CX3JmbFlXOXpBcWYtZUhlWHNfRDkyLVJiQmxsZmlOZWtmclgxd1VpaHc0U19kX2xfV0VkdGVQQzM4cEJINUoteWtTNTNFMDZieVVLN1VTZTcwSzgzVy1IcnRnMjA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T14:03:28.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_e3af41030125d7ad",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -951,6 +991,19 @@
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2290901756.jpg?w=900",
       "publishedAt": "2026-12-09T14:00:00.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8475bb6e6db3ad72",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms - Reuters",
+      "snippet": "EXCLUSIVE: Inside the hunger zone in South Sudan as famine looms  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTGp3N012UWFNaUJLbGgzaEpHeWV1MUM0Uk9DbUdSN1hNQWhFdHRsaExmQkpCZjUzLTdhQ3NtQi1aNUxtRUFYVUloUW5ndjNSY25QdmU0R2h1YkV5OXJ1QS1yQUR5TGhEdldtODNfamZ5RnFqMHFzaEtYWFpuUFQyWDRWZ2Q2ZHVjbEFEZVRPRTJFRC1QNDRR?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T13:59:50.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1800,6 +1853,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_2b28e2f827d6ed4c",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "2 girls are fatally shot after a fight near an Ohio school and a woman is arrested, police say - AP News",
+      "snippet": "2 girls are fatally shot after a fight near an Ohio school and a woman is arrested, police say  AP News",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYU40d0w3a2psWEFTdi1uRUtZd2hETTM1QmQwY09zNXVSTmhJa2dqUGZTSl85RWZ6RkZnX2ZpZkJ4ZWVNcWFxODhUdi1hOXZDVE9RZ21KdGp3V1I5c19Qa3FnVkdaZnRoN1JtQ1UxaU9Qc3VFc1hVWHNiUXFNS2s2RWdlYm1HXy1Saks3c3BTSVM0REhRTGFXQjlFcUpGQQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-09T12:35:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_44c4526b39ed1dc3",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -2630,71 +2696,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_5c5aca85318f2288",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case - Reuters",
-      "snippet": "Apple challenges 'astonishing, unprecedented' $2 billion EU fine in Spotify case  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc28yZ2dyeDRVTjZvTGFPTzVhUVR2RWtkb0duaEFScUwtbWJ3R0loMUEwN2Q0MDlkVzM1M0JTcmFlNnpCLUtOci1JQUM4anFJSktQOUU2aXlQdDFNTWFLVF9xSF8xdVdTX0N5MXlBMUVKMHo1Qm5jUnBiN2NPUGNpcEtHSUwtS1EtYS1HdG4tSmlNNW9hYnhPT3RVaGEySjFhbUlWZXRHemc5RGtUQV9vVERRQ0sxeWhyZ2prXzNveUNjRENL?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:34:18.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7465da22485fc726",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Putin says Russia will take all of Zaporizhzhia, Donetsk regions",
-      "snippet": "Top military commander tells Putin that Russian troops are near Zaporizhzhia city and are preparing to storm it.",
-      "link": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:33:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_15f228caaddf5a9f",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says - Reuters",
-      "snippet": "EXCLUSIVE: Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPeXVqZkRSb01WMUtfSDRlVHlpeHp2WkQybEtXSkZfTXJPRnZUdU13b1VlTGNUV0IxSDlDTVBqNVMteXVNYmRjVzZod0FlUUVMSzRLRU14TDJOWVVEY0pxdjQwOUNUN1FsQ2VpWHRzQWxXNUR0ekV5YjdvRHd1RmNQaUN3R2p4eXBwMzN1eTd0c1hjZmVJT2xrb2p0aFRuY215QjRqd09ZWlVacmUxV1l5ZkZfR1pYdHZrRk1CSmQ0cm5HOU51cDY5c05qVVdRbksz?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:32:57.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_ac1811ca450340d2",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Inside Trump’s DOJ, judges describe threats, orders to lie, pressure to deport",
-      "snippet": "The government insists its immigration judges have complete independence to rule. These judges say interference became the norm after the president returned to office.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/09/inside-trumps-doj-judges-describe-threats-orders-lie-pressure-deport/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:30:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a7ba2e48b0b3fe24",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Australia hits TikTok with first fine over social media ban - Reuters",
-      "snippet": "Australia hits TikTok with first fine over social media ban  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-09T11:28:24.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
