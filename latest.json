@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-10T17:05:07.013Z",
+  "updatedAt": "2026-12-10T17:10:09.492Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.176Z"
+      "lastSuccess": "2026-12-10T17:10:09.643Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.222Z"
+      "lastSuccess": "2026-12-10T17:10:09.669Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.525Z"
+      "lastSuccess": "2026-12-10T17:10:09.593Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.357Z"
+      "lastSuccess": "2026-12-10T17:10:09.684Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.339Z"
+      "lastSuccess": "2026-12-10T17:10:09.707Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.300Z"
+      "lastSuccess": "2026-12-10T17:10:09.620Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.289Z"
+      "lastSuccess": "2026-12-10T17:10:09.782Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.117Z"
+      "lastSuccess": "2026-12-10T17:10:09.710Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.145Z"
+      "lastSuccess": "2026-12-10T17:10:09.754Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.139Z"
+      "lastSuccess": "2026-12-10T17:10:09.703Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.267Z"
+      "lastSuccess": "2026-12-10T17:10:09.721Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.342Z"
+      "lastSuccess": "2026-12-10T17:10:09.695Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.492Z"
+      "lastSuccess": "2026-12-10T17:10:09.845Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.390Z"
+      "lastSuccess": "2026-12-10T17:10:09.750Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.250Z"
+      "lastSuccess": "2026-12-10T17:10:09.801Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.466Z"
+      "lastSuccess": "2026-12-10T17:10:09.766Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.558Z"
+      "lastSuccess": "2026-12-10T17:10:09.798Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.246Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T17:10:09.669Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T17:05:07.526Z"
+      "lastErrorAt": "2026-12-10T17:10:09.776Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.501Z"
+      "lastSuccess": "2026-12-10T17:10:09.762Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.438Z"
+      "lastSuccess": "2026-12-10T17:10:09.897Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:07.668Z"
+      "lastSuccess": "2026-12-10T17:10:10.022Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T17:05:10.080Z"
+      "lastSuccess": "2026-12-10T17:10:09.910Z"
     }
   },
   "items": [
+    {
+      "id": "story_2c0c3ebd49c8cbbf",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "snippet": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/heres-the-latest.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T17:01:20.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_30e1907dd1f9f3e1",
       "source": "Fox News",
@@ -222,6 +236,19 @@
       "link": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt",
       "imageUrl": "https://s.france24.com/media/display/7fdccdfc-f4b9-11f1-83ff-efe0e62d6892/w:1024/p:16x9/EN-20261210-163801-170302-CS.jpg",
       "publishedAt": "2026-12-10T16:55:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b86ca49112a2d45f",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Houston Schools Consider Resignation of Superintendent Mike Miles",
+      "snippet": "Superintendent Mike Miles, who embraced a highly structured approach to education reform, angered some families and teachers.",
+      "link": "https://www.nytimes.com/2026/12/10/us/mike-miles-houston-schools-superintendent.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T16:55:06.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -807,6 +834,19 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbXZiRnIwSFVCZlRGZ2lYdVMtWlBwTTF6Vlhtem1YMDBEaThEZjRGX3hZLV83U1QySTBkOUhDcUp2anFERjl5ZnhiaUJFMzhmN3J1Qm85WWdhS2JSTWRfalQ3YjlZMThhdWEtUWszZEcyYmJra1pFSGV6SHQ3ZlJndzM5NWwzLVRXSUo0QXBvM2FQdW1ZZEZwSVV1U2o0eG5Xbmlv?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-10T16:09:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e4b4cc62201d9564",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces - AP News",
+      "snippet": "Zelenskyy says Russia is preparing more disruption in Europe and boosting its Kaliningrad forces  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbjNmal8yeEgwajNaU2dQNVhWNk1naFRQT1pFMHM0WWt5Q2tiMHJ5dDZibk92Wjh2dTVTUU9QTWJhUk9MRm1MdmxwUWY2Z2pHeXVJYXhZcGpGMEkwQzNGMzhBRXFRMGZtUjluTGtEam9yT0pTMDhHSGpCNXhJbHo1bFFrODBPcXdWWlp6MW9SN2xfV24yS3lyUTF3?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T16:07:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2656,45 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_668937dda844b209",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show - Reuters",
-      "snippet": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T14:28:29.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4e5bc921d6941d4d",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Tory MP accuses Reform of ‘disgraceful’ attack over his Commons vote absence",
-      "snippet": "Richard Holden had been ‘paired’ with Labour MP for vote the day before he attended his mother’s funeral\n\nUK politics live – latest updates\n\nA Conservative MP has accused Reform UK and Nigel Farage of launching a “disgraceful” personal atta",
-      "link": "https://www.theguardian.com/politics/2026/dec/10/tory-mp-richard-holden-reform-disgraceful-attack-commons-vote-absence",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T14:25:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f8df9888b7aa90f3",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court - AP News",
-      "snippet": "Nobel Peace Prize winner Pillay condemns US and Russian attacks on the International Criminal Court  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkJFekpxOW1FeVo5bWVLWjRCN3BUMDRFMmU2R3pPQW1WVjVTOUllQ1FGcV9UMEZacC1VR1hSa0RMRUlWLTR2WGRJR2xDd0d4R3l1RGNHak1QT3pjenNpZDZYNlRpdnp3d3loS1UzSkZ4dGJEYm53Mzd3aEg2R2FlcGZ5azNZTE1rd0w3Sk1oaFhIX2JlT25QRjBsVnFEUG1fTmRpMUlqR1JfaHpN?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T14:25:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
