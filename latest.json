@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-10T09:40:09.411Z",
+  "updatedAt": "2026-12-10T09:45:10.760Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.494Z"
+      "lastSuccess": "2026-12-10T09:45:10.918Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.558Z"
+      "lastSuccess": "2026-12-10T09:45:10.875Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.600Z"
+      "lastSuccess": "2026-12-10T09:45:11.061Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.593Z"
+      "lastSuccess": "2026-12-10T09:45:10.960Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.564Z"
+      "lastSuccess": "2026-12-10T09:45:10.882Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.780Z"
+      "lastSuccess": "2026-12-10T09:45:11.078Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.822Z"
+      "lastSuccess": "2026-12-10T09:45:11.059Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.620Z"
+      "lastSuccess": "2026-12-10T09:45:11.089Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.663Z"
+      "lastSuccess": "2026-12-10T09:45:11.001Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.639Z"
+      "lastSuccess": "2026-12-10T09:45:11.131Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.655Z"
+      "lastSuccess": "2026-12-10T09:45:11.174Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.704Z"
+      "lastSuccess": "2026-12-10T09:45:11.107Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.681Z"
+      "lastSuccess": "2026-12-10T09:45:11.103Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.858Z"
+      "lastSuccess": "2026-12-10T09:45:11.122Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.929Z"
+      "lastSuccess": "2026-12-10T09:45:11.189Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.643Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T09:45:11.108Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.697Z"
+      "lastSuccess": "2026-12-10T09:45:11.110Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T09:40:09.860Z"
+      "lastErrorAt": "2026-12-10T09:45:11.099Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.694Z"
+      "lastSuccess": "2026-12-10T09:45:10.933Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.762Z"
+      "lastSuccess": "2026-12-10T09:45:11.338Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.884Z"
+      "lastSuccess": "2026-12-10T09:45:11.197Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:09.874Z"
+      "lastSuccess": "2026-12-10T09:45:10.981Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T09:40:11.629Z"
+      "lastSuccess": "2026-12-10T09:45:11.451Z"
     }
   },
   "items": [
+    {
+      "id": "story_32e2c8bb1d58d6cc",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "EU reaches key agreement on digital euro",
+      "snippet": "The digital euro is intended to complement cash and be Europe's response to a growing dependency on US payment systems such as Visa and MasterCard.",
+      "link": "https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T09:40:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_bb45aab649f6f593",
       "source": "Al Jazeera",
@@ -2680,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T01:17:24.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a519c08bea280f92",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Federal watchdog says 3 Trump Cabinet members violated the Hatch Act with anti-Mamdani remarks - AP News",
-      "snippet": "Federal watchdog says 3 Trump Cabinet members violated the Hatch Act with anti-Mamdani remarks  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWUlRa1lrVkthaUhQNEtrR2JfTUt6ZmRJRHdCcDNKQ3lLY1VuRVc3QmNOUDJUcGgxTEFXU0tLdFZPak5kRlF6M1pzMGM3ak1XS3I4X1d0aG5KejRfTk5kUmNqbWt3QnhaUERWdWVUMDhSZWlkZ0xoUjlVZnBXZ3N1UUd2eV9PWjVWTGc1cE84Wnc1Wi1XTzZfZnhNSUg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T01:17:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
