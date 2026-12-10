@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-10T07:30:13.067Z",
+  "updatedAt": "2026-12-10T07:35:06.236Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.270Z"
+      "lastSuccess": "2026-12-10T07:35:06.375Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.348Z"
+      "lastSuccess": "2026-12-10T07:35:06.346Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.394Z"
+      "lastSuccess": "2026-12-10T07:35:06.532Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.294Z"
+      "lastSuccess": "2026-12-10T07:35:06.427Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.204Z"
+      "lastSuccess": "2026-12-10T07:35:06.404Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.612Z"
+      "lastSuccess": "2026-12-10T07:35:06.580Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.473Z"
+      "lastSuccess": "2026-12-10T07:35:06.526Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.555Z"
+      "lastSuccess": "2026-12-10T07:35:06.563Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.635Z"
+      "lastSuccess": "2026-12-10T07:35:06.472Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.559Z"
+      "lastSuccess": "2026-12-10T07:35:06.558Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.708Z"
+      "lastSuccess": "2026-12-10T07:35:06.586Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.673Z"
+      "lastSuccess": "2026-12-10T07:35:06.589Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.571Z"
+      "lastSuccess": "2026-12-10T07:35:06.548Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.751Z"
+      "lastSuccess": "2026-12-10T07:35:06.605Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.861Z"
+      "lastSuccess": "2026-12-10T07:35:06.726Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.625Z"
+      "lastSuccess": "2026-12-10T07:35:06.552Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.647Z"
+      "lastSuccess": "2026-12-10T07:35:06.608Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T07:30:13.836Z"
+      "lastErrorAt": "2026-12-10T07:35:06.595Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.497Z"
+      "lastSuccess": "2026-12-10T07:35:06.448Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.824Z"
+      "lastSuccess": "2026-12-10T07:35:06.698Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.765Z"
+      "lastSuccess": "2026-12-10T07:35:06.736Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.387Z"
+      "lastSuccess": "2026-12-10T07:35:06.751Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T07:30:13.911Z"
+      "lastSuccess": "2026-12-10T07:35:06.716Z"
     }
   },
   "items": [
+    {
+      "id": "story_271bb38becad3896",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Storms claim more victims as they batter Gaza’s displaced population",
+      "snippet": "At least 15 people have died as a result of the winds and rain lashing the enclave.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T07:25:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2cd8d59354eec027",
       "source": "NPR",
@@ -730,6 +743,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T04:57:33.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c0c3015ef30ecf0b",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Government shutdown looms over Americans ahead of holiday travels",
+      "snippet": "House Republicans are in a standoff with Senate Republicans as Pres. Trump threatens to withdraw military troops overseas and cut funding to Ukraine.",
+      "link": "https://abcnews.com/video/138799768/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T04:56:33.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1735,6 +1761,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_241ff6e4b8d0bfaa",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "South Korea, US reaffirm North Korea denuclearisation goal at talks - Reuters",
+      "snippet": "South Korea, US reaffirm North Korea denuclearisation goal at talks  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcGZqZGxHNkNxUkZ2S3dBbUFLTkswblRKa00wdHdKLVAwLW0xdlFvUnpCSGJfU3E4TVE0clQ2djUxTlFQbTlIYW16WTNCUHp2WllEeEsxcGRxa3RaZHotX3AyeEpzcGtkSXhIbjVqcTBlTjBVYWIzMl9EZjQxV2dfeGdOY0tZSkdfUnJFN2VGUjF1eW9qc2I1SUV1TW1SVVB0dHNZdURkR3hWRk9YaW8tVlA3ZURSeUFCSHc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T01:50:19.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_5317e69e5c058227",
       "source": "NBC News",
       "sourceColor": "#8A5A3E",
@@ -2653,45 +2692,6 @@
       "link": "https://www.cbsnews.com/video/former-cisa-director-on-new-alarms-about-ai-raised-by-tech-executives/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T00:34:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5a85553c93684cc0",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "White House adviser teases G20 energy deals ",
-      "snippet": "The head of the White House National Energy Dominance Council predicted the upcoming summit would yield concrete accomplishments on ‘energy and other issues.’",
-      "link": "https://www.semafor.com/article/12/09/2026/white-house-adviser-teases-g20-energy-deals",
-      "imageUrl": "https://img.semafor.com/afd88742316a9bed854d6e99c43c98e74951a9d5-935x457.png",
-      "publishedAt": "2026-12-10T00:31:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_52058c7b13a039a0",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Kimmel says he almost retired but stayed because he ‘loves’ poking fun of Trump",
-      "snippet": "Late-night host Jimmy Kimmel revealed his disdain for President Trump has helped keep him in a job he contemplated leaving several years ago. Kimmel, whose contract with ABC is set to expire in May, spoke about his reluctance to retire in a",
-      "link": "https://thehill.com/homenews/media/6270514-kimmel-trump-late-night-career/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6aa2e5b55345a4.92998181-e1796862651773.jpeg?w=900",
-      "publishedAt": "2026-12-10T00:31:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_47e421f99d81924a",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Fight over dipping sauce at Popeye’s drive-thru ends with grandmother working the window shot dead: police",
-      "snippet": "Witnesses say a Popeyes drive-thru dispute over extra sauce turned deadly in DeKalb County, Georgia, after a suspect threw a drink and fired a single shot.",
-      "link": "https://www.foxnews.com/us/fight-over-dipping-sauce-popeyes-drive-thru-ends-grandmother-working-window-shot-dead-po",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T00:30:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
