@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-10T18:30:13.517Z",
+  "updatedAt": "2026-12-10T18:35:06.983Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.629Z"
+      "lastSuccess": "2026-12-10T18:35:07.154Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.708Z"
+      "lastSuccess": "2026-12-10T18:35:07.096Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:14.085Z"
+      "lastSuccess": "2026-12-10T18:35:07.117Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.665Z"
+      "lastSuccess": "2026-12-10T18:35:07.196Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.851Z"
+      "lastSuccess": "2026-12-10T18:35:07.174Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.752Z"
+      "lastSuccess": "2026-12-10T18:35:07.233Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.767Z"
+      "lastSuccess": "2026-12-10T18:35:07.411Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.730Z"
+      "lastSuccess": "2026-12-10T18:35:07.300Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.733Z"
+      "lastSuccess": "2026-12-10T18:35:07.289Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.776Z"
+      "lastSuccess": "2026-12-10T18:35:07.238Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.807Z"
+      "lastSuccess": "2026-12-10T18:35:07.217Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.769Z"
+      "lastSuccess": "2026-12-10T18:35:07.230Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.894Z"
+      "lastSuccess": "2026-12-10T18:35:07.278Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.846Z"
+      "lastSuccess": "2026-12-10T18:35:07.392Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.786Z"
+      "lastSuccess": "2026-12-10T18:35:07.401Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.860Z"
+      "lastSuccess": "2026-12-10T18:35:07.415Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.910Z"
+      "lastSuccess": "2026-12-10T18:35:07.516Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.856Z"
+      "lastSuccess": "2026-12-10T18:35:07.297Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T18:30:13.913Z"
+      "lastErrorAt": "2026-12-10T18:35:07.517Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.869Z"
+      "lastSuccess": "2026-12-10T18:35:07.397Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:13.989Z"
+      "lastSuccess": "2026-12-10T18:35:07.510Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:14.005Z"
+      "lastSuccess": "2026-12-10T18:35:07.538Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:30:15.412Z"
+      "lastSuccess": "2026-12-10T18:35:07.917Z"
     }
   },
   "items": [
+    {
+      "id": "story_aa9f986e07375c34",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Stocks sink after Fed hikes rates and signals more are on the way",
+      "snippet": "Technology shares and the broad S&P 500 stock index tumbled a day after the Federal Reserve raised its benchmark interest rate by a quarter point.",
+      "link": "https://www.nbcnews.com/business/markets/stock-market-fed-rate-hike-nvidia-rcna613922",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T18:29:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_09093bfea5d79a19",
       "source": "Fox News",
@@ -487,6 +500,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_b2665d624f87af07",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Small, fast and cheap: Why Russia's new weapons pose a growing threat to Ukraine",
+      "snippet": "Russia is deploying a new generation of missiles to intensify its bombardment of Ukraine. Highly manoeuvrable and produced in large quantities, they are designed to overwhelm Ukraine’s anti-missile defences.",
+      "link": "https://www.france24.com/en/tv-shows/the-observers/20261210-small-fast-cheap-russia-new-weapons-growing-threat-ukraine",
+      "imageUrl": "https://s.france24.com/media/display/4160a99a-f009-11f1-a733-7347ce762d59/w:1024/p:16x9/russia-missile.jpg",
+      "publishedAt": "2026-12-10T17:45:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_523b22e16df0108d",
       "source": "NYT",
       "sourceColor": "#3E3E3E",
@@ -562,6 +588,19 @@
       "publishedAt": "2026-12-10T17:39:15.000Z",
       "tier": "routine",
       "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c181786caaca1869",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Inflation Eased in November, but Price Increases Remain Widespread",
+      "snippet": "The Consumer Price Index ticked down with sinking oil prices, even as energy costs weighed on other areas and consumers kept spending.",
+      "link": "https://www.nytimes.com/2026/12/10/business/economy/cpi-inflation-report-november.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T17:36:52.000Z",
+      "tier": "routine",
+      "topic": "sports",
       "corroboratedCount": 1
     },
     {
@@ -783,6 +822,19 @@
       "publishedAt": "2026-12-10T17:19:20.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d238e7eb04df3310",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Ginette Kolinka, Prominent French Holocaust Survivor, Dies at 101",
+      "snippet": "For decades, she would not speak about her ordeal in Nazi death camps. Later in life, she decided to share her story.",
+      "link": "https://www.nytimes.com/2026/12/10/world/europe/ginette-kolinka-dead.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T17:19:15.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2640,58 +2692,6 @@
       "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
       "imageUrl": null,
       "publishedAt": "2026-12-10T15:14:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ad6f0f9f6b9e45d",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Putin says Ukraine war will end only once Russia captures eastern Ukrainian region",
-      "snippet": "Russian President Vladimir Putin will hold his annual marathon public press conference in Moscow on Thursday, with  Moscow's war with Ukraine expected to feature.",
-      "link": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:13:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a64ce92a785dc0ab",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
-      "snippet": "Baseball superagent Scott Boras said MLB's \"very damaging\" media rights deal could extend if the lockout forces over 60 games to be missed in 2027.",
-      "link": "https://www.foxnews.com/outkick-sports/baseball-superagent-scott-boras-media-rights-playing-big-role-mlbs-lockout",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:13:40.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9cf49e3898e03f6c",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US consumer inflation eases slightly in November, but stays stubbornly high",
-      "snippet": "Consumer price index report in line with expectations, comes as federal reserve defied Trump to raise interest rates.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:12:50.000Z",
-      "tier": "developing",
-      "topic": "sports",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_3d0071945bbe2a4c",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Jewish voices sound alarm as far-right AfD takes power in Germany",
-      "snippet": "Jews in Germany have reacted to the Alternative for Germany's rise to power in Saxony-Anhalt with mounting concern, dwindling confidence and cynicism.",
-      "link": "https://www.dw.com/en/jewish-voices-sound-alarm-as-far-right-afd-takes-power-in-germany/a-80191629?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:11:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
