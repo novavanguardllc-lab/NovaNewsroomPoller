@@ -1,101 +1,179 @@
 {
-  "updatedAt": "2026-12-10T22:35:06.700Z",
+  "updatedAt": "2026-12-10T22:40:09.434Z",
   "sourceStatus": {
-    "Fox News": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.943Z"
-    },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.975Z"
-    },
-    "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.271Z"
+      "lastSuccess": "2026-12-10T22:40:09.536Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.253Z"
+      "lastSuccess": "2026-12-10T22:40:09.558Z"
     },
-    "PBS": {
+    "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.862Z"
+      "lastSuccess": "2026-12-10T22:40:09.580Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.017Z"
+      "lastSuccess": "2026-12-10T22:40:09.603Z"
     },
-    "NYT": {
+    "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.025Z"
+      "lastSuccess": "2026-12-10T22:40:09.617Z"
     },
-    "CBS News": {
+    "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.803Z"
-    },
-    "Sky News": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.009Z"
-    },
-    "UPI": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.797Z"
-    },
-    "Politico": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.857Z"
-    },
-    "NPR": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.980Z"
-    },
-    "DW": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.003Z"
+      "lastSuccess": "2026-12-10T22:40:09.651Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.921Z"
+      "lastSuccess": "2026-12-10T22:40:09.765Z"
     },
-    "Washington Post": {
+    "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.077Z"
+      "lastSuccess": "2026-12-10T22:40:09.767Z"
     },
-    "Wash Examiner": {
+    "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.033Z"
+      "lastSuccess": "2026-12-10T22:40:09.782Z"
     },
-    "ABC News": {
+    "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.050Z"
-    },
-    "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T22:35:06.877Z"
+      "lastSuccess": "2026-12-10T22:40:09.797Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T22:35:07.033Z"
+      "lastErrorAt": "2026-12-10T22:40:09.803Z"
+    },
+    "Politico": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.811Z"
+    },
+    "ABC News": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.819Z"
+    },
+    "Wash Examiner": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.825Z"
+    },
+    "France24": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.828Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.105Z"
+      "lastSuccess": "2026-12-10T22:40:09.831Z"
+    },
+    "Washington Post": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.834Z"
+    },
+    "NYT": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.839Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.211Z"
+      "lastSuccess": "2026-12-10T22:40:09.925Z"
     },
-    "NBC News": {
+    "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.122Z"
+      "lastSuccess": "2026-12-10T22:40:09.944Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T22:35:07.100Z"
+      "lastSuccess": "2026-12-10T22:40:09.979Z"
+    },
+    "NBC News": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:09.988Z"
+    },
+    "NPR": {
+      "online": true,
+      "lastSuccess": "2026-12-10T22:40:10.229Z"
     }
   },
   "items": [
+    {
+      "id": "story_9271bb9177676d34",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Jensen Huang faces House Intel Committee in classified hearing",
+      "snippet": "The Nvidia executive returned to Capitol Hill as lawmakers remain dissatisfied with answers about his conduct. The House Intelligence Committee's top Democrat warned of a \"counterintelligence catastrophe.\"",
+      "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:37:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_482e68208825ca8b",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Five possible 2028 candidates have more than $10 million on hand already",
+      "snippet": "Five possible contenders for president in 2028 have a financial cushion to launch their race with over $10 million in campaign funds. There are no declared candidates for the 2028 campaign trail, but a slate of Democratic and Republican law",
+      "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4830298/five-possible-2028-president-candidates-cash-on-hand/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:36:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_321269f24f1ea951",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Trump voices optimism about extending trade truce with Beijing",
+      "snippet": "US President Donald Trump voiced optimism Thursday that Washington would extend its trade truce with Beijing, though experts warned that both countries’ recent moves on trade and tech could derail new agreements.",
+      "link": "https://www.semafor.com/article/12/10/2026/trump-voices-optimism-about-extending-trade-truce-with-beijing",
+      "imageUrl": "https://img.semafor.com/4f869ee1c2e7ae8d3ef284572fc34796539695eb-3981x2654.jpg",
+      "publishedAt": "2026-12-10T22:35:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b081cd45a88d1ae9",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "New York City takes aim at how Amazon delivers your packages",
+      "snippet": "The Delivery Protection Act would require Amazon to directly employ its New York City delivery drivers rather than rely on third-party delivery firms.",
+      "link": "https://www.cbsnews.com/news/delivery-protection-act-mamdani-nyc-amazon-drivers-teamsters/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:35:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3253dd5649ed59ef",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "'A sense of pride in Blackness and a sense of common purpose among Black people on the rise'",
+      "snippet": "François Picard is pleased to welcome Howard French, Professor, Graduate School of Journalism, Columbia University, Author of \"The Second Emancipation: Nkrumah, Pan-Africanism and Global Blackness at High Tide\". When Ghana gained independen",
+      "link": "https://www.france24.com/en/tv-shows/spotlight/20261210-a-sense-of-pride-in-blackness-and-a-sense-of-common-purpose-among-black-people-on-the-rise",
+      "imageUrl": "https://s.france24.com/media/display/fd2e0e16-f4db-11f1-9366-f7e012e49acf/w:1024/p:16x9/EN-20261210-183705-184614-CS.jpg",
+      "publishedAt": "2026-12-10T22:35:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5c0d982faaa486dc",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Nvidia case a 'counterintelligence catastrophe': US lawmaker",
+      "snippet": "Jim Himes, the top Democrat on the US House Intelligence Committee, said Thursday that the affair between Nvidia chief Jensen Huang and a woman suspected of links to Chinese intelligence was \"a counterintelligence catastrophe.\" Speaking aft",
+      "link": "https://www.france24.com/en/nvidia-case-a-counterintelligence-catastrophe-us-lawmaker",
+      "imageUrl": "https://s.france24.com/media/display/43a29914-f4e8-11f1-a2df-f7e012e49acf/w:1024/p:16x9/EN-20261210-230934-231502-CS.jpg",
+      "publishedAt": "2026-12-10T22:34:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6c8530dabb633cd2",
       "source": "Semafor",
@@ -118,8 +196,21 @@
       "link": "https://www.semafor.com/article/12/10/2026/us-stocks-tumble-on-november-inflation-data",
       "imageUrl": "https://img.semafor.com/fdcf834af25eaea1113d682e7d9c6cd2df3caf9f-5166x3444.jpg",
       "publishedAt": "2026-12-10T22:32:14.000Z",
-      "tier": "routine",
+      "tier": "developing",
       "topic": "sports",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_50a64ba79652b607",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home",
+      "snippet": "Linda Beall was found dead after vanishing near her Lake Hamilton home after the \"Ice on Ice\" gala, as sonar, drones and a helicopter scoured the waterways for the socialite.",
+      "link": "https://www.foxnews.com/true-crime/missing-arkansas-socialite-linda-beall-found-dead-after-disappearance-near-lakefront-home",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:31:15.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -134,6 +225,32 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_af850187c6838913",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Trump administration seeks to bar children of some immigrants from Head Start programs",
+      "snippet": "The proposed rule would affect children born in the U.S. to some immigrants. It was published alongside a major overhaul of the early-education program.",
+      "link": "https://www.washingtonpost.com/education/2026/12/10/trump-administration-seeks-bar-children-some-immigrants-head-start-programs/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:28:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c24c413170d42320",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
+      "snippet": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government\nGadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’",
+      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:28:35.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_d38adb8eec170851",
@@ -175,6 +292,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_bb491925787413b4",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
+      "snippet": "Democrats, who have grown increasingly critical of Israel in recent years, voiced measured optimism about the ascent of Gadi Eisenkot. But some were more circumspect.",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:26:24.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_09eea68bc4ad92a6",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "More than a dozen House Republicans sink key procedural vote on defense policy bill – US politics live",
+      "snippet": "Lawmakers voted against the rule that would send the National Defense Authorization Act and the Foreign Intelligence Surveillance Act to the House floor for a full vote\n\nSign up for the Breaking News US email\n\nTrump also gave faint and rare",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/10/nvidia-jensen-huang-intelligence-committee-hearing-senate-mega-bill-trump-fbi-latest-news-updates",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:26:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_fac37bb53af0f9e5",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -186,6 +329,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_abf5e39f8cbe56f5",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Stocks tumble as investors fret over inflation and interest rates",
+      "snippet": "Dow dives more than 1,500 points and other stock indexes slide as new economic data shows inflation remains hot.",
+      "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:25:43.000Z",
+      "tier": "developing",
+      "topic": "sports",
+      "corroboratedCount": 3
     },
     {
       "id": "story_33e1d26fc82967dd",
@@ -214,6 +370,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_15ec8545d2a08ba6",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Suspected AI cyberattacks hit state unemployment websites",
+      "snippet": "Maryland officials say a cybersecurity incident that hit the state's unemployment insurance system is widespread, affecting \"multiple states across the country.\"",
+      "link": "https://www.cbsnews.com/news/outages-hit-multiple-state-unemployment-websites/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:22:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6c1db162b3fb1b98",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Don McLean, \"American Pie\" singer, dies at 81",
+      "snippet": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
+      "link": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:22:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 7
+    },
+    {
       "id": "story_929e145eb1117bcd",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -222,6 +404,32 @@
       "link": "https://www.washingtonexaminer.com/news/supreme-court/4830535/trump-administration-supreme-court-court-revival-tps-venezuela/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T22:21:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_51c0c4bc806b16e7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "World leaders welcome Eisenkot’s election as Israeli prime minister after he ousts Netanyahu in Knesset vote – live",
+      "snippet": "Leaders of France, UK, EU and Ukraine welcome swearing in of Eisenkot, who appeared emotional as he read and signed pledge of allegiance\n\nGadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu\n\nExplained: is this the end of Netany",
+      "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:19:58.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
+      "id": "story_f9d25ede87a7c0df",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Notable Deaths in 2026",
+      "snippet": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+      "link": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:19:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -240,17 +448,17 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_f9d25ede87a7c0df",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Notable Deaths in 2026",
-      "snippet": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
-      "link": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+      "id": "story_1eb18a76faf3053c",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
+      "snippet": "The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.",
+      "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T22:19:00.000Z",
-      "tier": "routine",
+      "publishedAt": "2026-12-10T22:18:18.000Z",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 7
     },
     {
       "id": "story_c05c6cb27ef6f4dc",
@@ -266,6 +474,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_ec6d23c5d3ab847d",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort - AP News",
+      "snippet": "House blocks a bill aiming to overhaul college sports, most likely dooming the Trump-backed effort  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTXFMQnM4QUkxMUN1ZGJtRUFrX093cHliQy1NODVaOHVnT2FlYUVCeGotdnpuRG1abkNsUExxM1c2OGs1by1GZVdaNjVOMmpuZFhZNkNzM04zUms2UldiZUQ3N1lVMDU2RVplTThuZmZFZVZFXy1ua1RoV0dxTWxjMDFkaUF1cWNmX1ljT1c1S0R5M2M?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:18:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
       "id": "story_f43a1af77ee68760",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -274,6 +495,19 @@
       "link": "https://www.foxnews.com/deals/wavytalk-hair-tools-deals",
       "imageUrl": null,
       "publishedAt": "2026-12-10T22:16:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_88708d16a8b8fff8",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+      "snippet": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compli",
+      "link": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+      "imageUrl": "https://s.france24.com/media/display/e220958a-f4e5-11f1-9312-79671445f994/w:1024/p:16x9/EN-20261210-223113-224121-CS.jpg",
+      "publishedAt": "2026-12-10T22:15:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -318,6 +552,71 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_694dd96b1d98ea0e",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Pro sports embrace lucrative betting deals as athletes break laws - AP News",
+      "snippet": "Pro sports embrace lucrative betting deals as athletes break laws  AP News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOTdqQi1qcFpXeFRtNHY1YVl4ZEhYdHhDcTJTNHA1WGVxWGlJODB0SURyTFRRZ1pLbnpheVpuQ0JqTGtoaGxOUTU1dTNjbUV2QWJlWlJrU0drMWJaLWFLNV9lUFplcDRjOEVwUUdLY3E4OEVuc1JUakk1VS1ieXZzZTFKd0FTZw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:14:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bf2a8e1f0899391e",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Lawmakers pan Nvidia's Huang after classified meeting",
+      "snippet": "The Nvidia CEO apologized for putting US national security at risk in prepared remarks to the House Intelligence Committee, but lawmakers said he was evasive like past appearances.",
+      "link": "https://www.semafor.com/article/12/10/2026/huang-vows-to-limit-nvidia-chip-sales-pledges-loyalty-to-us-government",
+      "imageUrl": "https://img.semafor.com/603d729143d79bae0c428604347a01a6c3a3f419-5728x3819.jpg",
+      "publishedAt": "2026-12-10T22:13:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c0fb2552b774c260",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Nvidia unveils AI chip supply overhaul to stop China diversion",
+      "snippet": "Nvidia chief Jensen Huang pledged Thursday to overhaul how the US chip giant supplies advanced AI systems to cloud providers, saying it would retain ownership of the equipment to prevent sensitive technology being diverted to China. \"Compli",
+      "link": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
+      "imageUrl": "https://s.france24.com/media/display/e220958a-f4e5-11f1-9312-79671445f994/w:1024/p:16x9/EN-20261210-223113-224121-CS.jpg",
+      "publishedAt": "2026-12-10T22:13:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc924081fd1c93ff",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu - AP News",
+      "snippet": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu  AP News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNFZkRTJYSXYyNEV4SGVxNmZQblZ2SlNRUFNmMlFZQThnWWI1aDhWN0trN3ZnSlA0aDdxTDRVMHNxUXpmM2p5MTZ1bVZ2bGJvaVRUN0ROU25leVptRkpCNzRPQlBPUmVuSWhhSlJiWmdOMG1fWTJwek4xQkNsbjZlUkZ5N0FHdkNJS0hqWTFfdWJsV01wN1R1d2drRmRBZnU5VDR2MDNRMHo3Nlk1X2c?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:13:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 7
+    },
+    {
+      "id": "story_4c580ec87922710d",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Stocks Sink on Inflation Fears and Sign of A.I. Slowdown",
+      "snippet": "The S&P 500 fell nearly 3 percent on Thursday, its worst one-day drop in almost three weeks, as investors braced for more interest rate increases.",
+      "link": "https://www.nytimes.com/2026/12/10/business/us-stocks-drop-inflation.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:11:46.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_50fd95cf51cf2b01",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -329,6 +628,32 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_ff007b9ab8a28e62",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Hertz must explain how it uses AI car scanning tech, lawmaker says",
+      "snippet": "Hertz customers report being hit with big repair bills and other charges for minor damage detected by an AI scanning system. Sen. Richard Blumenthal wants answers.",
+      "link": "https://www.cbsnews.com/news/blumenthal-hertz-ai-damage-scans-surprise-bills/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:10:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e8237aed5bc737ab",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "College Sports Bill Falters in the House, Likely Sealing Its Fate",
+      "snippet": "A group of House Republicans joined Democrats in blocking debate on the legislation, forcing leaders to try to find another way forward and likely dooming its chances of enactment this year.",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/college-sports-bill-congress.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:10:23.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_22ef5e6f31c58d55",
@@ -383,17 +708,69 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_3de11140618f822d",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Fire departments across US warn of lithium-ion battery dangers",
+      "snippet": "Used in just about every electronic device you own, lithium-ion batteries can pose serious risks.",
+      "link": "https://abcnews.com/video/138819538/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:04:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_16f76ca577d68ba2",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Israel’s ‘Evil Government’ Is Gone",
+      "snippet": "It may have turned a corner by voting out Netanyahu, but things could get ugly.",
+      "link": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:04:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d0764ec9fefcb3b7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "US stocks tumble amid fears over AI overspending and higher interest rates",
+      "snippet": "New data shows inflation remained stubbornly high in November as prices increased at an annual rate of 3.7%\nUS stocks took a tumble on Thursday amid renewed fears of AI overspending and higher interest rates, as new data showed inflation re",
+      "link": "https://www.theguardian.com/business/2026/dec/10/us-inflation-remains-stubbornly-high-as-consumer-prices-rise",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:02:47.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_1ee153244117b896",
       "source": "Fox News",
       "sourceColor": "#B4453F",
       "headline": "Michelle Obama suggests frustrated kids commit robberies because they feel 'none of this belongs to me'",
-      "snippet": "Michelle Obama says youth crime stems from alienation, arguing kids in under-invested communities turn to robbery because they feel unseen and unheard.",
+      "snippet": "Michelle Obama says youth crime stems from alienation, arguing kids in underinvested communities turn to robbery because they feel unseen and unheard.",
       "link": "https://www.foxnews.com/politics/michelle-obama-suggests-frustrated-kids-commit-robberies-because-feel-none-this-belongs-me",
       "imageUrl": null,
       "publishedAt": "2026-12-10T22:02:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_9553e6cd193af944",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Gadi Eisenkot becomes Israel's new prime minister, ousting Netanyahu",
+      "snippet": "Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister of Israel after lawmakers voted in favor of his minority coalition government.",
+      "link": "https://www.dw.com/en/gadi-eisenkot-becomes-israel-s-new-prime-minister-ousting-netanyahu/a-80193422?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T22:02:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 10
     },
     {
       "id": "story_0b69d2e485f89afb",
@@ -439,7 +816,7 @@
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
       "headline": "Newsom responds to Trump comments on LA riots: ‘Grandpa is rewriting history again’",
-      "snippet": "California Gov. Gavin Newsom (D) on Thursday quickly responded to President Trump’s comments about riots in Los Angeles last year amid his immigration crackdown and National Guard deployment. “Grandpa is rewriting history again,” Newsom’s p",
+      "snippet": "California Gov. Gavin Newsom (D) quickly responded Thursday to President Trump’s comments about riots in Los Angeles last year amid his immigration crackdown and National Guard deployment. “Grandpa is rewriting history again,” Newsom’s pres",
       "link": "https://thehill.com/homenews/state-watch/6272984-newsom-trump-la-riots/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Gavin-Newsom-Donald-Trump-100626.png?w=900",
       "publishedAt": "2026-12-10T21:54:57.000Z",
@@ -448,17 +825,30 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_c1fa286376be39d9",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "A tale of two airports",
-      "snippet": "“Woke 1 was crazy,” Rep. Alexandria Ocasio-Cortez (D-NY) said this past summer, in an apparent concession about the 2020-era excesses of her tribe’s weaponized cancel mobs. “Don’t believe it,” we warned around the same time. Those responsib",
-      "link": "https://www.washingtonexaminer.com/magazine-columnists/4826906/a-tale-of-two-airports-los-angeles-orange-county-projects-lag-under-dems/",
+      "id": "story_9746f261915724fc",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
+      "snippet": "Before he was voted in as prime minister on Thursday, Mr. Eisenkot praised President Trump and promised a sharp break from Benjamin Netanyahu’s policies.",
+      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:54:27.000Z",
-      "tier": "routine",
+      "publishedAt": "2026-12-10T21:54:55.000Z",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 6
+    },
+    {
+      "id": "story_41dbe870ff3a92ee",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
+      "snippet": "The Israeli Knesset voted to approve Eisenkot's new government.",
+      "link": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:54:33.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 7
     },
     {
       "id": "story_7c1bd0ea37ec4ed7",
@@ -487,6 +877,19 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_45aa65e1e68d30f8",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Jensen Huang Pledges to Remake Nvidia’s Chip Business to Prevent Smuggling",
+      "snippet": "The embattled Nvidia chief executive outlined new security measures in a statement released before he faced a House panel. He is expected to discuss classified matters behind closed doors.",
+      "link": "https://www.nytimes.com/2026/12/10/technology/nvidia-ceo-jensen-huang-hearing.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:53:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_1966734d38ea534c",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -508,9 +911,35 @@
       "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:51:00.000Z",
-      "tier": "developing",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 5
+    },
+    {
+      "id": "story_ae33c214ea0ff674",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Luigi Mangione's state murder trial will proceed, judge rules",
+      "snippet": "A New York judge ruled Luigi Mangione's state murder case will continue and double jeopardy from his federal case does not apply.",
+      "link": "https://www.cbsnews.com/news/luigi-mangione-state-trial-double-jeopardy/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:50:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_222487a0d8b39c73",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Pentagon weighs cuts to tuition program used by 300,000 troops",
+      "snippet": "The Pentagon is weighing cuts to Tuition Assistance, a key military education benefit used by some 300,000 troops annually.",
+      "link": "https://abcnews.com/Politics/pentagon-weighs-cuts-tuition-program-300000-troops/story?id=138819352",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:50:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_6433cdf682190bab",
@@ -552,6 +981,32 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_24a548cf37ce2b28",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill - Reuters",
+      "snippet": "As government shutdown clock ticks, Senate lawmakers shift focus to narrow spending bill  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:48:10.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_6bcc1f04594c3942",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "TKO, Formula 1 have held takeover talks",
+      "snippet": "WWE parent’s interest in the racing giant was renewed by John Malone’s share swap last month, people familiar with the matter said.",
+      "link": "https://www.semafor.com/article/12/10/2026/tko-formula-1-have-held-takeover-talks",
+      "imageUrl": "https://img.semafor.com/e81f620493aa9ce56653c4db9cdf68ec5ced9fa0-4120x2606.jpg",
+      "publishedAt": "2026-12-10T21:47:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_2d7d4423d72fa8fe",
       "source": "France24",
       "sourceColor": "#3E5C8A",
@@ -561,6 +1016,19 @@
       "imageUrl": "https://s.france24.com/media/display/d78c8740-f4e1-11f1-8a7c-f7e012e49acf/w:1024/p:16x9/capture-8e93b508.jpg",
       "publishedAt": "2026-12-10T21:46:58.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d4a9aa405a10e6de",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "snippet": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:46:52.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -588,19 +1056,19 @@
       "publishedAt": "2026-12-10T21:44:43.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 8
+      "corroboratedCount": 6
     },
     {
       "id": "story_72849bc2dce6b85d",
       "source": "Washington Post",
       "sourceColor": "#5A3E3E",
-      "headline": "Stock indexes tumble 3% amid concerns about inflation and AI",
+      "headline": "Stock indexes tumble as Trump blames the Fed ",
       "snippet": "The Dow Jones Industrial Average, the S&P 500 and the Nasdaq composite index all lost about 3 percent Thursday.",
       "link": "https://www.washingtonpost.com/business/2026/12/10/stock-indexes-tumble-3-amid-concerns-about-inflation-ai/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:44:18.000Z",
       "tier": "routine",
-      "topic": "sports",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -630,14 +1098,14 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_222487a0d8b39c73",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Pentagon weighs cuts to tuition program used by 300,000 troops",
-      "snippet": "The Pentagon is weighing cuts to Tuition Assistance, a key military education benefit used by some 300,000 troops annually.",
-      "link": "https://abcnews.com/Politics/pentagon-weighs-cuts-tuition-program-300000-troops/story?id=138819352",
+      "id": "story_66807a8cd0d1d19d",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Rep. Raskin accuses Patel of cover-up after FBI data hacked",
+      "snippet": "The likely incoming Democratic chair of the House Judiciary Committee accused FBI Director Kash Patel this week of trying to \"cover up\" the details of a recent cyberattack.",
+      "link": "https://www.cbsnews.com/news/rep-raskin-accuses-fbi-kash-patel-cover-up-cyberattack/",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:41:51.000Z",
+      "publishedAt": "2026-12-10T21:42:06.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -660,26 +1128,13 @@
       "source": "Guardian",
       "sourceColor": "#3E8A65",
       "headline": "Jim Chalmers announces cuts to infrastructure, NDIS and home battery programs as part of $13bn in Myefo savings",
-      "snippet": "Slowing economy and rising unemployment leave the deficit a combined $13.4bn worse off over four years despite cuts, midyear economic and fiscal outlook says\n\nMyefo 2026 live updates\n\nJim Chalmers will delay infrastructure and defence spend",
+      "snippet": "Treasurer says ‘tough but necessary decisions’ have been made to take pressure off inflation as he releases midyear economic and fiscal outlook\n\nMyefo 2026 live updates\n\nGet our daily political email, free app or daily news podcast\n\nJim Cha",
       "link": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:39:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_6c1db162b3fb1b98",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Don McLean, \"American Pie\" singer, dies at age 81",
-      "snippet": "Don McLean's eulogy for the American dream, set on \"the day the music died\" in the song \"American Pie,\" became a nostalgic anthem for generations.",
-      "link": "https://www.cbsnews.com/news/don-mclean-american-pie-singer-dies-age-81/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:39:15.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
     },
     {
       "id": "story_f235620069c8175c",
@@ -692,7 +1147,7 @@
       "publishedAt": "2026-12-10T21:39:00.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 6
+      "corroboratedCount": 7
     },
     {
       "id": "story_53252c608cc6c738",
@@ -706,6 +1161,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_2c20badf1967b3e6",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " 'American Pie' singer-songwriter Don McLean dies at 81",
+      "snippet": "A press release announced Thursday that the legendary singer died of cardiac arrest brought on by complications of heart disease.",
+      "link": "https://abcnews.com/Entertainment/american-pie-singer-songwriter-don-mclean-dies-81/story?id=138829273",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:36:54.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 7
     },
     {
       "id": "story_11e08b9f96b29a87",
@@ -747,11 +1215,24 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_980e43fbc8d236b8",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’",
+      "snippet": "The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:33:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b9b7883beb50817e",
       "source": "France24",
       "sourceColor": "#3E5C8A",
-      "headline": "'Putin is under increasing fiscal, political, social, economic pressure back home'",
-      "snippet": "François Picard is pleased to welcome Fabrice Pothier, CEO at the Rasmussen Global think tank, former NATO director of policy planning. “There is some discontent simmering at the surface.” Speaking to France 24 from Brussels following Vladi",
+      "headline": "'Putin under increasing fiscal, political, social, and economic pressure back home'",
+      "snippet": "François Picard is pleased to welcome Fabrice Pothier, CEO at the Rasmussen Global think tank, former NATO director of policy planning. “There is some discontent simmering at the surface.” Pothier points to the contrast between the Russian ",
       "link": "https://www.france24.com/en/putin-is-under-increasing-fiscal-political-social-economic-pressure-back-home",
       "imageUrl": "https://s.france24.com/media/display/e58e5324-f4e0-11f1-932b-af8654021c81/w:1024/p:16x9/EN-20261210-180838-181725-CS.jpg",
       "publishedAt": "2026-12-10T21:33:10.000Z",
@@ -770,33 +1251,33 @@
       "publishedAt": "2026-12-10T21:33:07.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 5
+      "corroboratedCount": 7
+    },
+    {
+      "id": "story_dd0064190b926782",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states - AP News",
+      "snippet": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states  AP News",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbU1uRFgtclhVam5GTUZqbXZFMWtNaWFBWVdLYm5FZ0RHcDdsczM3WERoeE5zcmVrbi14ckYzeGVYak9neWh6U29NLXItamExU2g3ZlM0RVRYN09XeUxkZGM1STktUEpWMk5tU0k1cDdpMG5jVENxTUpZRDhBS3FSck15NlVoRF94elBnNDFoUXdoMTlFUkprVFNBOWhZOUxWNmZSdV9HelVKZ3ZmR2I1Ug?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:33:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_0e900b2dec6101b2",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
       "headline": "Shapiro ‘most formidable’ Democrat: Gingrich",
-      "snippet": "Former House Speaker Newt Gingrich (R-Ga.) on Wednesday called Pennsylvania Gov. Josh Shapiro (D) the “most formidable” Democrat out of the party’s potential 2028 presidential contenders. “I think you should always do your planning against ",
+      "snippet": "Former House Speaker Newt Gingrich (R-Ga.) on Wednesday called Pennsylvania Gov. Josh Shapiro the “most formidable” Democrat out of the party’s potential 2028 presidential contenders. “I think you should always do your planning against thei",
       "link": "https://thehill.com/homenews/campaign/6272782-newt-gingrich-josh-shapiro-formidable-2028/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/AP26230768885599-e1787672633723.jpg?w=900",
       "publishedAt": "2026-12-10T21:32:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_2c20badf1967b3e6",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " 'American Pie' singer-songwriter Don McLean dies at 81",
-      "snippet": "A press release announced Thursday that the legendary singer died of cardiac arrest brought on by complications of heart disease.",
-      "link": "https://abcnews.com/Entertainment/american-pie-singer-songwriter-don-mclean-dies-81/story?id=138829273",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:31:26.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3
     },
     {
       "id": "story_6932736abdd06c05",
@@ -825,6 +1306,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_cc65275099b42918",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings - Reuters",
+      "snippet": "Infant dies of hypothermia in Gaza as storms flood tents, wreck buildings  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEtNam5GV3NtWDN2ZmJQd0RwS0U0enlfYWlVdW1WNUJ3TWt2QzkyVGlncWptWEZ2Wlowb1Z3VWFEZ2dEYjRMRUhnOE9meEl6cmU0UG1yN1Q3cVZET0w3RkxiRzQ5d2ctdGdDMGM1VDJaZ29CYXFmRWZnVDE0MnRSQnhSU1N4QnVkOGduRnF2d041YVh4bjUxS250SlpjWWtja01sZDZ4c2tXMTdxRWU4MzY5VVdGdFZBREw2TWMwUElFUVhyU0g5RVI2SzM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:29:43.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_043d8ac14af18e79",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "New York law firm Cahill to merge with Hogan Lovells Cadwalader - Reuters",
+      "snippet": "New York law firm Cahill to merge with Hogan Lovells Cadwalader  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZ0I1ak9sT2IydXg5ejRPeFNlSTNQVjFxN2RqQ2VhVEJlNlh1SEhmbllOR0hUanc5QVBzaEdMdjZHbDFyVEgxNTVKTWdRS2tZZjdCd2ZVMGR3enNKcXVnYUhvckVNanJobFZodzRPTXc4Q2RMWUJLN3RYOTFQOHhHUVFTOTJtVkt0WVhFS01RNEVlLW9oOFlhZy1ZRWk4ZlJmcGNiTQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:28:54.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_befe25e8b3f0fbd0",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -833,9 +1340,9 @@
       "link": "https://www.cbsnews.com/news/ufc-fighters-fight-rigging-scheme-charges/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:28:00.000Z",
-      "tier": "routine",
+      "tier": "developing",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 2
     },
     {
       "id": "story_9388004af873e4df",
@@ -851,17 +1358,17 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_1eb18a76faf3053c",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Don McLean, Singer-Songwriter Famed for ‘American Pie,’ Has Died",
-      "snippet": "The 1971 hit, which eulogized “the day the music died,” struck a chord with generations of listeners. He was 81.",
-      "link": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+      "id": "story_c4b89636fb0a54f6",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - AP News",
+      "snippet": "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:25:50.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
+      "publishedAt": "2026-12-10T21:25:00.000Z",
+      "tier": "major",
+      "topic": "sports",
+      "corroboratedCount": 1
     },
     {
       "id": "story_395364696ff7e358",
@@ -875,6 +1382,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_277b407662f8316d",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Live updates: House blocks NDAA rule, backs farm bill; Senate eyes ‘skinny’ stopgap to avert shutdown",
+      "snippet": "Congress is cruising toward a government shutdown as divisions between the House and Senate threaten to derail efforts to extend federal funding before Friday’s deadline. The House overwhelmingly approved a bipartisan stopgap bill Wednesday",
+      "link": "https://thehill.com/homenews/administration/6270681-live-updates-trump-congress-government-shutdown-nvidia-huang/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_120926gn05_w.jpg?w=900",
+      "publishedAt": "2026-12-10T21:24:20.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_1ca49d9a9b24a14a",
@@ -903,17 +1423,30 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_605f38989f1086be",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Senate will take up House bill to fund government before shutdown deadline",
+      "snippet": "If the measure garners enough support in the Senate, it could be sent to President Donald Trump’s desk before the Friday night deadline.",
+      "link": "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:23:08.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
       "id": "story_1c101909db6a827a",
       "source": "Fox News",
       "sourceColor": "#B4453F",
       "headline": "Don McLean, ‘American Pie’ singer-songwriter, dead at 81",
-      "snippet": "Singer-songwriter Don McLean, whose hit \"American Pie\" chronicled shifting American society in the 1950s and '60s, has died at 81. Read the statement.",
+      "snippet": "Singer-songwriter Don McLean, whose hit \"American Pie\" chronicled shifting American society in the 1950s and '60s, has died at the age of 81.",
       "link": "https://www.foxnews.com/entertainment/don-mclean-american-pie-singer-songwriter-dead-81",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:23:01.000Z",
-      "tier": "routine",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 7
     },
     {
       "id": "story_3c3eed2a47fda99e",
@@ -927,6 +1460,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_c304be00b6da697e",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister - AP News",
+      "snippet": "The Latest: Gadi Eisenkot unseats Netanyahu to become Israel’s prime minister  AP News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1FMVXdUeVpteFBZYlFSc3hnbUlfU2JVdXVoc3VQZEM0cFA2eE55Sjl1dWozXzJQd0RuaGZyengyR0R6b3kybzUtQTIteEQ3LXd2UTEwX1FWSVJJMjhZb3NYTXp6VmVBM255c2k5RWx0ZTNOckxWMXE1VzNFVUNkeGh5VHlBWlZlOElXSkFiUFRqTlBVSkF4cER2TWFyaXpOYkVETW1Qcm10aGhRdFE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:19:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 6
     },
     {
       "id": "story_fb4732865331ea2b",
@@ -959,11 +1505,50 @@
       "source": "Fox News",
       "sourceColor": "#B4453F",
       "headline": "T-Mobile manager says company is forcing her to work Sundays after honoring her faith for 13 years",
-      "snippet": "A T-Mobile store manager said the company revoked her Sabbath accommodation after 13 years of never working Sundays, with an EEOC charge filed.",
+      "snippet": "A T-Mobile store manager said the company revoked her Sabbath accommodation after 13 years of never working Sundays, and an EEOC charge has been filed.",
       "link": "https://www.foxnews.com/media/t-mobile-manager-says-company-forcing-work-sundays-honoring-faith-13-years",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:17:08.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_10b4aed7bfe19892",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Special Agent Trump: At F.B.I., a President Eager for Titles Gains Another",
+      "snippet": "In remarks to F.B.I. agents, President Trump received an honorary badge, said violent criminals are born that way and brushed off the results of the midterm elections.",
+      "link": "https://www.nytimes.com/2026/12/10/us/politics/trump-fbi-special-agent.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:17:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bc44faa9d7e87664",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death - AP News",
+      "snippet": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death  AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOal9IWEkyR3FhY3ZWcUswRkMxNWEycGlHTFFyWTVPOW1QeEVRcG8yLXRZMTBoOFVTa0ZKUEFvVE1IVkFEU0N0dnlrcFM0MGtOMzByRUplVTNkUUQ5d1JHS3dUZDRzS3ZJamszdWFBUnRaZ21WSHpSY3lvQVFsX3IwVGYtVXVVbS1oamZadFZvMzlIQlVHTEhXdEx4bjA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:17:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5b0b22f408fb0a1a",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown - Reuters",
+      "snippet": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:16:46.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -984,8 +1569,8 @@
       "id": "story_0fed5e73016d1c12",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
-      "headline": "Democrats salvage bipartisan farm bill after hardliners derail Johnson’s plans",
-      "snippet": "A rough day for Speaker Mike Johnson (R-LA) was salvaged by House Democrats after they delivered bring a bipartisan farm agreement to the floor. The House voted 404-17 to bring the Farm, Food, and National Security Act of 2026 to the floor,",
+      "headline": "Democrats salvage bipartisan farm bill after hard-liners derail Mike Johnson’s plans",
+      "snippet": "A rough day for Speaker Mike Johnson (R-LA) was salvaged by House Democrats after they delivered a bipartisan farm bill agreement to the floor. The House voted 404-17 to bring the Farm, Food, and National Security Act of 2026 to the floor, ",
       "link": "https://www.washingtonexaminer.com/news/4830137/democratic-leadership-salvages-bipartisan-farm-bill/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:11:43.000Z",
@@ -1007,6 +1592,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_8d8ecb3377e838d7",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Israeli Knesset approves coalition government; Eisenkot new premier",
+      "snippet": "Israeli lawmakers on Thursday voted to approve a new government with Gadi Eisenkot as its leader, dislodging Prime Minister Benjamin Netanyahu.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/10/knesset-vote-for-new-coaltion-government/2701796894290/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/2701796894290/2026/upi_com/1686500454301dad3734e3983ddc75af/v1.5/Israeli-Knesset-approves-coalition-government-Eisenkot-new-premier.jpg",
+      "publishedAt": "2026-12-10T21:10:39.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_cb4180f9a172b2bb",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -1020,19 +1618,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_bb491925787413b4",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Netanyahu’s Ouster as Israel’s Prime Minister Gives Democrats Hope, and Some Caution",
-      "snippet": "Democrats, who have grown increasingly critical of Israel in recent years, voiced measured optimism about the ascent of Gadi Eisenkot. But some were more circumspect.",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/israel-eisenkot-netanyahu-democrats.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:08:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
       "id": "story_e009c9f56e8d37ba",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
@@ -1043,7 +1628,7 @@
       "publishedAt": "2026-12-10T21:08:34.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 10
+      "corroboratedCount": 8
     },
     {
       "id": "story_c854b065a7696069",
@@ -1057,6 +1642,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_d5fca1b6673158c5",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news - AP News",
+      "snippet": "Eisenkot wins vote to become Israel’s new prime minister, and other Mideast news  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:06:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_e6903bae33a16333",
@@ -1080,9 +1678,9 @@
       "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:05:53.000Z",
-      "tier": "developing",
+      "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 1
     },
     {
       "id": "story_b0ffe916abf983bf",
@@ -1101,8 +1699,8 @@
       "id": "story_5ef6b1ce3bf4f758",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
-      "headline": "Paul releases over 1,000 messages between Fauci, special assistant",
-      "snippet": "Sen. Rand Paul (R-Ky.) on Wednesday released more than 1,000 messages between Anthony Fauci, the country’s top infectious disease doctor during the Covid pandemic, and his special assistant Patricia Conrad, which Paul alleges is proof that ",
+      "headline": "Paul releases more than 1,000 messages between Fauci, special assistant",
+      "snippet": "Sen. Rand Paul (R-Ky.) on Wednesday released more than 1,000 messages between Anthony Fauci, the country’s top infectious disease doctor during the COVID-19 pandemic, and his special assistant Patricia Conrad, which Paul alleges is proof th",
       "link": "https://thehill.com/homenews/senate/6273015-paul-releases-fauci-messages/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26210527245745-e1796936255525.jpg?w=900",
       "publishedAt": "2026-12-10T21:05:48.000Z",
@@ -1111,24 +1709,24 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_829d490fce269666",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "How the Silo food storage system keeps my produce fresh for weeks and saves me money",
-      "snippet": "I used the Silo vacuum storage system to see if it would actually keep berries fresh longer than traditional containers. Here’s how it held up in a weeks-long test.",
-      "link": "https://www.nbcnews.com/select/shopping/silo-food-storage-review-rcna613954",
+      "id": "story_4ab1affec3a13f1b",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Explainer: The challenges awaiting Gadi Eisenkot, Israel's new leader - Reuters",
+      "snippet": "Explainer: The challenges awaiting Gadi Eisenkot, Israel's new leader  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPekw5dXFjQ0dRZWotLVlUbXlfRVhfSEtuMS14cnpvTmVSa1hsZjdlYzhadU42cjlzQ2ZCbFc1NUZhMXRKWFIzRmN3cnhCZG1BZnI1cm9wdnNKZ0xJelhmV3hRRU1MWXBGZGZoelljMnBqSUxlOEQzZERuSzJFZmNDaXBMeXRENFdQMDVQcmhOWTFMdVc5bVM0VVpZaXZVdWx3R0JLSHJYYm5hbUg0MzhMcU13?oc=5",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:05:08.000Z",
-      "tier": "routine",
+      "publishedAt": "2026-12-10T21:05:28.000Z",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 2
     },
     {
       "id": "story_e716bdf7c720f922",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
-      "headline": "Democrats lend rare help to GOP on farm bill hurdle in House",
-      "snippet": "House Democrats lent a rare hand to House GOP leadership to advance a bipartisan compromise on the farm bill on Thursday, saving the measure from being sunk by Republican defectors on what is traditionally a party-line procedural vote. The ",
+      "headline": "House advances farm bill with rare help from Democrats",
+      "snippet": "House Democrats lent a rare hand to House GOP leadership to advance a bipartisan compromise on the farm bill Thursday, saving the measure from being sunk by Republican defectors on what is traditionally a party-line procedural vote. The rul",
       "link": "https://thehill.com/homenews/house/6272318-house-democrats-gop-farm-bill-assistance/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26322675085996-e1796924991367.jpg?w=900",
       "publishedAt": "2026-12-10T21:04:09.000Z",
@@ -1137,17 +1735,30 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_8cab8497ea9f517c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Moreno-Warren Social Security tax hike would raise $1.9 trillion in a decade: CBO",
-      "snippet": "A proposal for a tax increase on higher earners to shore up Social Security touted by Sens. Elizabeth Warren (D-MA) and Bernie Moreno (R-OH) would raise $1.9 trillion over a decade, according to Congress’s nonpartisan scorekeeper. The Congr",
-      "link": "https://www.washingtonexaminer.com/policy/finance-and-economy/4830423/moreno-warren-social-security-tax-hike-would-raise-1-9-trillion-in-a-decade-cbo/",
+      "id": "story_c3f67f87c128f6a3",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Trump orders White House lawyers to review pardon industry",
+      "snippet": "The White House Counsel's Office has begun drafting a form to require clemency seekers to disclose if they paid anyone to get their cases before Mr. Trump, sources said.",
+      "link": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:00:40.000Z",
+      "publishedAt": "2026-12-10T21:04:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_c10230f84d28cf42",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Gadi Eisenkot: A former IDF general and Israel's new prime minister",
+      "snippet": "Gadi Eisenkot has been sworn in as Israel's new prime minister. A former military chief who lost a son in the Gaza conflict, he may not be a radical departure from Benjamin Netanyahu. But some key points stand out.",
+      "link": "https://www.dw.com/en/gadi-eisenkot-a-former-idf-general-and-israel-s-new-prime-minister/a-80119153?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:01:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 6
     },
     {
       "id": "story_0b9ecaa703bb1986",
@@ -1163,15 +1774,28 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_b4a88069278beb42",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Black America can’t dodge the Jacky Liang conversation",
-      "snippet": "The racists exploiting Jacky Liang’s death are wrong about black people. They are not wrong that black America has a violence problem it refuses to discuss. As long as we stay quiet about it, they will keep doing the talking. Liang was a 42",
-      "link": "https://www.washingtonexaminer.com/in_focus/4828166/black-america-cant-dodge-the-jacky-liang-conversation/",
+      "id": "story_fc3d0cfb0a4662cf",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Israeli lawmakers oust Prime Minister Netanyahu",
+      "snippet": "Longtime Israeli leader and Trump ally Benjamin Netanyahu's government is being replaced by a new coalition helmed by centrist Gadi Eisenkot.",
+      "link": "https://www.cbsnews.com/news/israel-benjamin-netanyahu-gadi-eisenkot-united-torah-judaism-government/",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T21:00:00.000Z",
-      "tier": "routine",
+      "publishedAt": "2026-12-10T21:00:08.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 7
+    },
+    {
+      "id": "story_0af6a8c39e2ec546",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Higher rate expectations boost US dollar - Reuters",
+      "snippet": "Higher rate expectations boost US dollar  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:58:51.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1184,6 +1808,19 @@
       "link": "https://www.cbsnews.com/news/entry-level-job-losses-ai-economy-implan/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:58:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5af5fc276eedeb02",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "LIVE:  ABC News Live",
+      "snippet": "24/7 coverage of breaking news and live events",
+      "link": "https://abcnews.com/video/41463246/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:57:21.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1212,26 +1849,13 @@
       "publishedAt": "2026-12-10T20:54:44.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 11
-    },
-    {
-      "id": "story_c51a5325800f2879",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "First Circuit appears poised to hand Trump administration four losses in bid to get state voter rolls",
-      "snippet": "A federal appeals court appeared likely on Thursday to hand the Justice Department additional losses in its bid to collect state voter roll information in a quartet of New England states, after the Trump administration has already faced a l",
-      "link": "https://www.washingtonexaminer.com/news/justice/4829755/first-circuit-trump-administration-state-voter-rolls/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:53:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 9
     },
     {
       "id": "story_d562fdb08cff9a61",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
-      "headline": "House fails to advance rules on NDAA, FISA Section 702 renewal",
+      "headline": "House fails to advance rule on NDAA, FISA Section 702 renewal",
       "snippet": "A band of conservative rebels blocked the National Defense Authorization Act (NDAA) and legislation reauthorizing the nation’s warrantless spying powers from advancing Thursday, dealing a huge blow to GOP leaders as they race to advance the",
       "link": "https://thehill.com/homenews/house/6272960-house-gop-rebels-block-ndaa-fisa/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343468636598-e1796935987584.jpg?w=900",
@@ -1267,19 +1891,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_c3f67f87c128f6a3",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Trump orders White House lawyers to review pardon industry",
-      "snippet": "The White House Counsel's Office has begun drafting a form to require clemency seekers to disclose if they paid anyone to get their cases before Mr. Trump, sources said.",
-      "link": "https://www.cbsnews.com/news/trump-pardon-industry-review/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:49:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
       "id": "story_367d7856dccc830a",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -1289,19 +1900,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:49:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_102ca7b48b6e0c40",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide",
-      "snippet": "President Trump blamed the Federal Reserve for stocks sliding on Thursday, a day after the central bank raised interest rates. “The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars,” Trump wrote on",
-      "link": "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344524692759-e1796915731745.jpg?w=900",
-      "publishedAt": "2026-12-10T20:48:24.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1317,6 +1915,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_102ca7b48b6e0c40",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Trump blames Fed’s ‘INSANE’ rates policy for stock market slide",
+      "snippet": "President Trump blamed the Federal Reserve for stocks sliding Thursday, a day after the central bank raised interest rates. “The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars,” Trump wrote on Tr",
+      "link": "https://thehill.com/homenews/administration/6272853-trump-blames-fed-stock-drop/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344524692759-e1796915731745.jpg?w=900",
+      "publishedAt": "2026-12-10T20:48:24.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_3eb3f21909928c07",
@@ -1368,33 +1979,20 @@
       "publishedAt": "2026-12-10T20:43:58.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 11
-    },
-    {
-      "id": "story_b9fd66c2cd772959",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Netanyahu, Israel's polarising political survivor, ousted by newcomer",
-      "snippet": "One of the world's most polarising leaders, Benjamin Netanyahu has survived at the top of Israeli politics on and off for three decades. On Thursday, his latest run of luck ended, with newcomer Gadi Eisenkot outmanoeuvring him and taking ov",
-      "link": "https://www.france24.com/en/live-news/20261210-netanyahu-israel-s-polarising-political-survivor-ousted-by-newcomer",
-      "imageUrl": "https://s.france24.com/media/display/f44317c4-ced9-11f1-8dca-5b4a75578ebb/w:1024/p:16x9/b0a0f33718c60b34c4df95bac6e7e1c8ed2b9ac9.jpg",
-      "publishedAt": "2026-12-10T20:43:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 8
     },
     {
       "id": "story_a944462e6cadb3a1",
       "source": "France24",
       "sourceColor": "#3E5C8A",
-      "headline": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer",
-      "snippet": "Benjamin Netanyahu survived three decades at the top of Israeli politics, making him the country's longest serving PM. The eternal political survivor finally lost his bid on Thursday, outmanoeuvered by a newcomer, former head of the IDF Gad",
+      "headline": "Benjamin Netanyahu, Israel's longest serving prime minister, ousted by newcomer Eisenkot",
+      "snippet": "Benjamin Netanyahu survived for three decades on and off at the top of Israeli politics, making him the country's longest serving prime minister. The eternal political survivor finally lost his bid to continue on Thursday, outmanoeuvred by ",
       "link": "https://www.france24.com/en/middle-east/20261210-benjamin-netanyahu-israel-s-longest-serving-prime-minister-ousted-by-newcomer",
       "imageUrl": "https://s.france24.com/media/display/f44317c4-ced9-11f1-8dca-5b4a75578ebb/w:1024/p:16x9/b0a0f33718c60b34c4df95bac6e7e1c8ed2b9ac9.jpg",
       "publishedAt": "2026-12-10T20:43:27.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 4
+      "corroboratedCount": 7
     },
     {
       "id": "story_b37546627547c1b5",
@@ -1410,6 +2008,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_a66c94330d0b87e5",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Drinking Doesn’t Help the Heart, and Cannabis May Hurt It, New Guidelines Say",
+      "snippet": "Leading cardiology groups also offered specific recommendations for women and men, as well as children and older adults.",
+      "link": "https://www.nytimes.com/2026/12/10/well/heart-health-alcohol-cannabis-prevention.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:41:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_310ac86e4af15918",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -1420,13 +2031,26 @@
       "publishedAt": "2026-12-10T20:41:29.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 7
+      "corroboratedCount": 9
+    },
+    {
+      "id": "story_f0000b9aafa23535",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Nurse killed by inmate at correctional facility, officials say",
+      "snippet": "A nurse was killed at a correctional facility in Tennessee on Wednesday, according to officials.",
+      "link": "https://abcnews.com/US/nurse-killed-tennessee-correctional-facility/story?id=138823660",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:40:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_daf078534ae1501c",
       "source": "France24",
       "sourceColor": "#3E5C8A",
-      "headline": "Iran war: Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
+      "headline": "Elon Musk’s Starlink found in Iranian military hands, FRANCE 24 reveals",
       "snippet": "Days after Elon Musk’s SpaceX denied reports that Iran had used Starlink to attack US forces, FRANCE 24 uncovered a photograph of the satellite internet equipment within the ranks of Iran’s Revolutionary Guards. The image, published on a Te",
       "link": "https://www.france24.com/en/tv-shows/truth-or-fake/20261210-iran-war-elon-musk-s-starlink-found-in-iranian-military-hands-france-24-reveals",
       "imageUrl": "https://s.france24.com/media/display/0c6a648e-f4d6-11f1-96a3-efe0e62d6892/w:1024/p:16x9/capture-da8b0cc3.jpg",
@@ -1488,17 +2112,17 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_9746f261915724fc",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Read Gadi Eisenkot’s Speech to Israel’s Parliament",
-      "snippet": "Mr. Eisenkot promised a sharp break from Benjamin Netanyahu’s policies and praised President Trump before he was voted in as prime minister on Thursday.",
-      "link": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+      "id": "story_efbbeb60ae0fb0c7",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government - Reuters",
+      "snippet": "Israel's Eisenkot ousts Netanyahu, takes power with fragile new government  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU9jSkxVakxGTjZZSmllRTRHSEpYcFNtZU1VTlc4d3VJSEVObURDenA1OV9lRUdwVm1EakYzRDFTZTRERUEtamdsNXV5LUY4dU9NWGVkLVhHOHpfZmtXRGJ3OUtzbUFCVlVGZ3p3dFB0dlZGem1jb0k4VlF4czJ3OENkQXhqLXdVLWhmTzFQc2FlcFVnY2k5d2ZqRFdjQlpCSkRzQ2VweWNRWFVyRTBmYUh0R0R4Y2JV?oc=5",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T20:37:13.000Z",
+      "publishedAt": "2026-12-10T20:32:58.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 4
+      "corroboratedCount": 2
     },
     {
       "id": "story_1e3b70428bfd1301",
@@ -1514,43 +2138,43 @@
       "corroboratedCount": 2
     },
     {
-      "id": "story_1f574df346b71501",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Eisenkot ousts Netanyahu as Israeli prime minister after winning confidence vote to form new government",
-      "snippet": "Israeli Prime Minister-elect Gadi Eisenkot ousted former Israeli Prime Minister Benjamin Netanyahu after winning a confidence vote to form a new government. The final vote was 58 votes in favor and 50 against, with 12 absentions and absence",
-      "link": "https://www.washingtonexaminer.com/news/world/4830361/eisenkot-ousts-netanyahu-israel-prime-minister/",
+      "id": "story_a5f719ff91886243",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US inflation remains high, but lower gasoline prices offer some relief - Reuters",
+      "snippet": "US inflation remains high, but lower gasoline prices offer some relief  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1NuTVZLaTlIcTVKTHl1NFB2TFBiU0k0M3psUmxhbi05OWIyR1Bmb0hVclZIMVB6NUFVdkdSa2FaTVItUFh4eUtFdWhjSlhwZjhBNl9HRFNjNGIwZ0thTThuZk1kSm5vazMyZDNiaFlNSmdrYmwzWEdUQ0J5cURKXzlOMWU4VTlYUS16eG5VZGRFU0pJSTlQU2ZVNmhPa0tuR0F6OS1ReFl1VzhyellfTldLSG1jejg?oc=5",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T20:30:47.000Z",
+      "publishedAt": "2026-12-10T20:30:45.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_f824515cdc899c3b",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Why more people are moving away from smart machines and reaching for ‘dumb’ appliances",
-      "snippet": "Today many appliances have smart features, but there are many without them — “dumb” appliances — that work great. Here’s what makes a smart appliance “smart.”",
-      "link": "https://www.nbcnews.com/select/shopping/what-is-a-dumb-appliance-rcna613941",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:30:04.000Z",
-      "tier": "routine",
-      "topic": "news",
+      "topic": "sports",
       "corroboratedCount": 1
     },
     {
-      "id": "story_c24c413170d42320",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Gadi Eisenkot sworn in as Israeli PM, ousting Benjamin Netanyahu",
-      "snippet": "New leader tells Knesset he will heal ‘national rupture and division’ after years of far-right government\nGadi Eisenkot has been sworn in as Israel’s prime minister, promising to heal “national rupture and division” and restore his country’",
-      "link": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu",
+      "id": "story_fc0f13eec6f6564b",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Gazans express faint hope for Israel's post-Netanyahu era",
+      "snippet": "Gazans told CBS News they have a glimmer of hope for the future of the enclave with Gadi Eisenkot replacing Benjamin Netanyahu as Israel's prime minister.",
+      "link": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T20:28:53.000Z",
+      "publishedAt": "2026-12-10T20:30:24.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_2db240edc9b4d8af",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say - Reuters",
+      "snippet": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:29:47.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 3
+      "corroboratedCount": 1
     },
     {
       "id": "story_775cfe77fe55defd",
@@ -1566,19 +2190,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_41dbe870ff3a92ee",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Gadi Eisenkot ousts Netanyahu as Israeli prime minister",
-      "snippet": "The Israeli Knesset voted to approve Eisenkot's new government.",
-      "link": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:26:37.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
       "id": "story_778d66b711091777",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -1587,22 +2198,9 @@
       "link": "https://www.cbsnews.com/news/protect-college-sports-act-house-trump-ncaa-nil/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:26:15.000Z",
-      "tier": "routine",
+      "tier": "developing",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_16f76ca577d68ba2",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Israel’s ‘Evil Government’ Is Gone",
-      "snippet": "It may have turned a corner by voting out Netanyahu, but things could get ugly.",
-      "link": "https://www.nytimes.com/2026/12/10/opinion/israel-election-eisenkot-netanyahu.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:25:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 3
     },
     {
       "id": "story_2f11f88c6102eaf3",
@@ -1628,7 +2226,7 @@
       "publishedAt": "2026-12-10T20:24:42.000Z",
       "tier": "developing",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 3
     },
     {
       "id": "story_e2b9ce6aedd80429",
@@ -1657,19 +2255,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_a1ee55fbf52c57c9",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Labor Department investigating unemployment insurance outages across 17 states",
-      "snippet": "The Department of Labor said Wednesday that it is investigating a spate of cybersecurity incidents affecting state workforce agencies after problems were reported with over a dozen state unemployment insurance websites. At least 17 states w",
-      "link": "https://www.washingtonexaminer.com/policy/technology/4830285/labor-department-unemployment-insurance-outages-17-states/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:23:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
       "id": "story_343baa30e7394be0",
       "source": "NBC News",
       "sourceColor": "#8A5A3E",
@@ -1693,33 +2278,46 @@
       "publishedAt": "2026-12-10T20:22:42.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_5af5fc276eedeb02",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "LIVE:  Eisenkot ousts Netanyahu as Israel's prime minister: ABC News Live",
-      "snippet": "24/7 coverage of breaking news and live events",
-      "link": "https://abcnews.com/video/41463246/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:21:49.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 9
     },
     {
       "id": "story_489ae4dec8129572",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
-      "headline": "Israel’s Gadi Eisenkot wins confidence vote, ousting Netanyahu as PM",
-      "snippet": "This is a breaking news story.",
+      "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+      "snippet": "Israeli Knesset votes 58-50 to install the ex-military chief's new government, in rebuke of Netanyahu's rule.",
       "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:21:38.000Z",
-      "tier": "developing",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 9
+    },
+    {
+      "id": "story_52d91806a3108669",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Gunmen kill teacher and abduct students in Nigeria school raid",
+      "snippet": "Three students have been rescued since Tuesday's attack, police say, while at least 23 remain in captivity.",
+      "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:21:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b0ddece25f54491c",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Oil settles higher as tanker attacks outweigh oversupply concerns - Reuters",
+      "snippet": "Oil settles higher as tanker attacks outweigh oversupply concerns  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:20:01.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_41d212d64ee02adc",
@@ -1730,22 +2328,9 @@
       "link": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:19:00.000Z",
-      "tier": "routine",
+      "tier": "developing",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bc80448b4427bcf6",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Michigan hires Jake Dickert, leaving Wake Forest to decide whether to let him coach the CFP",
-      "snippet": "Jake Dickert leaves Wake Forest for Michigan just before the Rose Bowl, as the No. 4 Demon Deacons begin their College Football Playoff run without him.",
-      "link": "https://www.foxnews.com/outkick-sports/michigan-hires-jake-dickert-leaving-wake-forest-decide-whether-let-him-coach-cfp",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:17:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 2
     },
     {
       "id": "story_20f0fe7b75b3fbee",
@@ -1756,9 +2341,9 @@
       "link": "https://www.foxnews.com/outkick-sports/jake-dickert-accepts-michigan-job-still-coach-wake-forest-cfp-after-players-weigh",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:17:59.000Z",
-      "tier": "developing",
+      "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 1
     },
     {
       "id": "story_4e51dd6e5349b207",
@@ -1774,17 +2359,30 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_d71e9ba21df489b8",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump says ‘almost as though’ Federal Reserve wants to see ‘our country do badly’ after interest rate hike",
-      "snippet": "President Donald Trump is holding the Federal Reserve Board responsible for a plummet in the stock market, contending it was prompted by its interest rate policy. The Dow Jones Industrial Average traded 1,447 points lower, or 2.9%, on Thurs",
-      "link": "https://www.washingtonexaminer.com/news/white-house/4830276/trump-says-almost-as-though-federal-reserve-wants-to-see-country-do-badly-after-interest-rate-hike/",
+      "id": "story_107d0a1940113144",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "China says it will aim for more balanced trade, as another Trump-Xi meet looms - Reuters",
+      "snippet": "China says it will aim for more balanced trade, as another Trump-Xi meet looms  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOd3NLclB3cEFuc1RUbnN6UFNibVdQNzl0Z3dHODJUQkVYS2RubnFUanV3ZW1yenRSbDNicEg5bE9laDFkSlMxdWg0SzhVQkRSZzFHWjdlQ1kxaERxZXhjVlIyN3l4OGlMc05qQk51cjBlZ3k1YV9PWnpYVG1IVlZ2Y0gxR2s1WTJJVlhEdDJTblJVZDY1WTBYOHpqcHBDc09LSVV0d3dRT0gtaS1hU043V1NmWERfQ3B3N1E?oc=5",
       "imageUrl": null,
-      "publishedAt": "2026-12-10T20:16:49.000Z",
-      "tier": "routine",
+      "publishedAt": "2026-12-10T20:16:22.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_970bbf47f84e8e0d",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "🔴Live: Israeli parliament approves Eisenkot’s new govt, ousting Netanyahu",
+      "snippet": "",
+      "link": "https://www.france24.com/en/middle-east/20261210-live-israel-on-brink-of-new-era-as-parliament-set-to-vote-on-eisenkot-government",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:16:13.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_47b54ccb9d780b8b",
@@ -1803,7 +2401,7 @@
       "id": "story_6a0e6ad4678f2205",
       "source": "Fox News",
       "sourceColor": "#B4453F",
-      "headline": "Protect College Sports Act dies in the House, leaving NCAA and conferences to face more NIL chaos and lawsuits",
+      "headline": "Protect College Sports Act falls apart in the House, leaving NCAA and conferences to face legal more",
       "snippet": "The Protect College Sports Act died on the House floor, leaving the NCAA without antitrust protections as conferences plan their own salary caps.",
       "link": "https://www.foxnews.com/outkick-sports/protect-college-sports-act-dies-house-leaving-ncaa-conferences-face-more-nil-chaos-lawsuits",
       "imageUrl": null,
@@ -1817,39 +2415,26 @@
       "source": "Fox News",
       "sourceColor": "#B4453F",
       "headline": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
-      "snippet": "Gadi Eisenkot's coalition ends Benjamin Netanyahu's tenure as Israel prime minister, with United Torah Judaism concessions testing his fragile alliance.",
+      "snippet": "Gadi Eisenkot's coalition has ended Benjamin Netanyahu's tenure as Israel prime minister, and United Torah Judaism concession tested his fragile alliance.",
       "link": "https://www.foxnews.com/world/netanyahu-era-ends-gadi-eisenkot-becomes-israels-new-prime-minister",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:15:51.000Z",
-      "tier": "developing",
+      "tier": "major",
       "topic": "news",
-      "corroboratedCount": 2
+      "corroboratedCount": 9
     },
     {
       "id": "story_2eb2a438cbca3a57",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
       "headline": "House kills college sports NIL bill, dealing blow to NCAA and Trump",
-      "snippet": "House Republicans on Thursday blocked a procedural rule on the Protect College Sports Act (PCSA), effectively killing a landmark piece of legislation that would have reshaped the financial ecosystem undergirding college athletics for years ",
+      "snippet": "House Republicans blocked a procedural rule Thursday on the Protect College Sports Act (PCSA), effectively killing a landmark piece of legislation that would have reshaped the financial ecosystem undergirding college athletics for years to ",
       "link": "https://thehill.com/policy/sports-gaming/6270216-house-blocks-protect-college-sports-act/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/cantwellmaria_cruzted_091426gn01_w.jpg?w=900",
       "publishedAt": "2026-12-10T20:15:11.000Z",
       "tier": "developing",
       "topic": "sports",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_b98838d73c7bc421",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Texas police arrested at least 48 people under a blocked immigration law. Many were deported. - AP News",
-      "snippet": "Texas police arrested at least 48 people under a blocked immigration law. Many were deported.  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONS1DSS1jOGw5MWZic3hJbl9qUUhoaTRJVVZ0LXliMTBJdUMtalBUNFZ4WEkwVG9RUl9jUVJma1k1SVNyWTE5VVBUTkFpWWIzTHJHM25hcW9wTzRvZE1JYi1wWWZ5X0xHUlc5SUJXTFJrNnJwUTh2VW9sYm96TUhDR3NUREFTYS1yZTJ0RWR0RG9tMjg3bEszVkp5NmllYUU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:15:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 3
     },
     {
       "id": "story_2b6f4601b4f30996",
@@ -1873,9 +2458,9 @@
       "link": "https://www.theguardian.com/world/2026/dec/10/canada-launches-first-foreign-spy-agency",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:12:34.000Z",
-      "tier": "routine",
+      "tier": "developing",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 2
     },
     {
       "id": "story_45547830d93a5e55",
@@ -1887,6 +2472,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:12:28.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc7c02e7e0f69de6",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison term - AP News",
+      "snippet": "Author Salman Rushdie’s attacker gets 10 more years tacked onto prison term  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdWxGQ0xjeF9WS3FhekF0eFBVaXVCYWVzeC1nQm9NUGZKX3BKc24tLWgwRkU1aG5vT2hIM1Y0bG5qQ09ha25uV3YzVXUxN3JzVUZCMmtycXgyNm9YY1g4M3BESWxZV1I2UkxGazBoYWhadkZhRTFTd196Xy1DUmtZUDRnTV9VR3hqcXZNRldyZGhEMkdfRmhSTVlWOTBNVjBmenc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:11:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1904,10 +2502,23 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_2b2068e6c7a2498c",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch - Reuters",
+      "snippet": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:10:31.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_374495fa7b23026c",
       "source": "Fox News",
       "sourceColor": "#B4453F",
-      "headline": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses Ahead of Kicko",
+      "headline": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses",
       "snippet": "The best sportsbook promos for Vikings-Patriots on Thursday Night Football, with more than $2,000 in bonuses from BetMGM, Fanatics, FanDuel, Betr and ParlayPlay.",
       "link": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-vikings-patriots-thursday-night-football-claim-2000-bonuses-ahead-kicko",
       "imageUrl": null,
@@ -1943,19 +2554,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_431d0c891acb6f4b",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Stephen A Smith tries guilt-tripping Grizzlies fans into attending games by noting Black history in Memphis",
-      "snippet": "Stephen A. Smith questioned the Memphis Grizzlies' reported 17,072 attendance for the NBA Cup semifinals, citing empty seats at FedEx Forum.",
-      "link": "https://www.foxnews.com/outkick-sports/stephen-a-smith-tries-guilt-tripping-grizzlies-fans-attending-games-noting-black-history-memphis",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:08:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
       "id": "story_54005de8a1cc270c",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
@@ -1973,10 +2571,36 @@
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
       "headline": "Durbin blames potential shutdown on GOP: ‘They have majorities in both bodies’",
-      "snippet": "Sen. Dick Durbin (D-Ill.) on Thursday blamed the potential of a government shutdown after Dec. 11 and possibly furloughing federal employees through Christmas on Republicans, who still hold control of both chambers of Congress before Democr",
+      "snippet": "Sen. Dick Durbin (D-Ill.) on Thursday blamed the potential of a government shutdown after Dec. 11 and the possible furloughing of federal employees through Christmas on Republicans, who still hold control of both chambers of Congress before",
       "link": "https://thehill.com/homenews/senate/6272565-durbin-blames-gop-shutdown/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/durbindick_080426nk01_w.jpg?w=900",
       "publishedAt": "2026-12-10T20:07:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_46325da170310929",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Man who stabbed Salman Rushdie will serve extra 10 years in federal prison",
+      "snippet": "Hadi Matar is already serving a 25-year term on state charges for attacking the novelist with a knife in 2022\nThe man convicted of stabbing author Salman Rushdie more than a dozen times at a New York book event, leaving the novelist blind i",
+      "link": "https://www.theguardian.com/us-news/2026/dec/10/salman-rushdie-stabbing-attacker-sentencing",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:06:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3b5cfaf2e3f35942",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Trump lays low as Congress scrambles to avoid shutdown",
+      "snippet": "The president suggested this week that the simpler bill passed by the House might ‘have to be used.’",
+      "link": "https://www.semafor.com/article/12/10/2026/trump-lays-low-as-congress-scrambles-to-avoid-shutdown",
+      "imageUrl": "https://img.semafor.com/42cb588b63cb433539dac07ef3e19285ed6d7049-5424x3616.jpg",
+      "publishedAt": "2026-12-10T20:05:07.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2008,6 +2632,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_59c162a80f309b96",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges - AP News",
+      "snippet": "Thomas Markle to be arraigned in Los Angeles on child sex abuse material charges  AP News",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY0VkbklyZk9UYmpWc2ZWQVlWdWpMbmVZMTlXVzd3QWwyOG91aUNMRTJlWEtFR1hzdjNKX3ZHNjVXaUVaMVFCTGNfQUpLSF9iUlRIYlFic0Ewd3R3U1l0SHFEbmlqbWVXbUNRLXJBSjlRT1EyM2JYZW11b25nQVc1N28yTjA5eG96NERFX1dPWjdBTW12SEZaclRtTDA3NWxkUDlGRmN3?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:03:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_3770cab454c296cc",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -2018,7 +2655,7 @@
       "publishedAt": "2026-12-10T20:02:00.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
+      "corroboratedCount": 2
     },
     {
       "id": "story_2532b008f6f7eda4",
@@ -2029,32 +2666,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:01:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a6ee2723f0917aac",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for the Vikings vs Patriots Thursday Night Footb",
-      "snippet": "ParlayPlay promo code FOXNEWS unlocks a 100% deposit match up to $100 in promo entries plus a free pick for Vikings vs Patriots on Thursday Night Football.",
-      "link": "https://www.foxnews.com/outkick-betting/parlayplay-promo-code-foxnews-100-deposit-match-free-pick-vikings-vs-patriots-thursday-night-footb",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:01:21.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d213c1069af9a72c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Daily on Energy: Scouring abandoned mines for uranium",
-      "snippet": "WHAT’S HAPPENING TODAY: Good afternoon and happy Thursday, readers! The holiday party circuit is in full swing in the District, with President Donald Trump hosting the annual Congressional Ball at the White House this evening. 🎄💃 If you f",
-      "link": "https://www.washingtonexaminer.com/daily-on-energy/4830302/daily-on-energy-scouring-abandoned-mines-uranium/",
-      "imageUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f384.png",
-      "publishedAt": "2026-12-10T20:00:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2073,58 +2684,6 @@
       "corroboratedCount": 1
     },
     {
-      "id": "story_6dd55b722776a267",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Harvard Catholic conversion classes more than triple as students search for lasting meaning on campus",
-      "snippet": "Harvard Catholic chaplain Father Nathaniel Sanders and recent convert Tasha Dambacher explain why students are flocking to the Church in search of lasting meaning.",
-      "link": "https://www.foxnews.com/media/harvard-catholic-conversion-classes-triple-students-search-lasting-meaning-campus",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:00:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3b5cfaf2e3f35942",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Trump lays low as Congress scrambles to avoid shutdown",
-      "snippet": "The president suggested this week that the simpler bill passed by the House might ‘have to be used.’",
-      "link": "https://www.semafor.com/article/12/10/2026/trump-lays-low-as-congress-scrambles-to-avoid-shutdown",
-      "imageUrl": "https://img.semafor.com/42cb588b63cb433539dac07ef3e19285ed6d7049-5424x3616.jpg",
-      "publishedAt": "2026-12-10T20:00:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3bf034cdb7851a99",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Keep Congress out of college sports",
-      "snippet": "The House is set to vote this week on the Protect College Sports Act (PCSA), a bill that the Senate passed 77-22. Before lawmakers take over a beloved cultural institution, they should consider more limited measures that would allow college",
-      "link": "https://www.washingtonexaminer.com/restoring-america/4829854/keep-congress-out-of-college-sports/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T20:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_147c90927e3abe11",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "BetMGM Bonus Code FOXNEWS Covers Your First Vikings vs Patriots Bet up to $1500 Ahead of Thursday Night Footba",
-      "snippet": "BetMGM bonus code FOXNEWS covers new users' first Vikings vs Patriots bet up to $1,500 ahead of Thursday Night Football at Gillette Stadium.",
-      "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-covers-your-first-vikings-vs-patriots-bet-up-1500-ahead-thursday-night-footba",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:55:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
       "id": "story_e7f54b3fc272c9c6",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -2133,565 +2692,6 @@
       "link": "https://www.cbsnews.com/video/jensen-huang-testifies-behind-closed-doors-again-on-capitol-hill/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T19:55:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_42b68fca8fd46296",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced - AP News",
-      "snippet": "At Putin’s Q&A, questions ranged from issues of war and peace to the last time he danced  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnVBQ1A3RTlhVERWRHdFbjhQZ0dDYUV5NjlDU293NGx3VldyUm5FZVFFWElOdVJONXpDaXZQNUo2a0tacW1rX1JpYTRic3FmendjSi1IcEFfMXd6LUgyeGVBcXlDZzdYWTBtM0JuZWE2azYySlRTdDVjNFhOcjl6aXprdElWeXJacnpSNXQ4WjYtcHBTRFhwOE1R?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:54:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_68123d505a82bc49",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard - AP News",
-      "snippet": "Investigators confirm sightseeing helicopter struck geese before crashing and killing all 6 aboard  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXRCbm01dmhWVlpKeWxGVTZTZHRlYlFEVkZDWVBJTUp4aWVRcjVER1Z2WEgwQ1E1YXVSaU9COFVQREIyUkZzakxKUjgxUktLdkt4bk5SWnczMXhWY3VSZHVFdU50cXRlTUJfalNjMHh3WTNEVjdaRWVsMm9kVlJFRnZGVm5fNjZDUXk5ZFgyVjZacmczc3RwTkRJbmd3Vk9NT1VxMGNyMVVFRG8?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:52:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_972c1aad1f69344e",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "New era for Israel? Eisenkot's bid to break with the Netanyahu years",
-      "snippet": "Does it mark the start of a new era for Israel? Former army chief of staff Gadi Eisenkot corralling a larger-than-expected left to right, Arab to Jewish ultra-Orthodox coalition to unseat the country’s longest-serving prime minister. We’ll ",
-      "link": "https://www.france24.com/en/tv-shows/the-debate/20261210-new-era-for-israel-eisenkot-s-bid-to-break-with-the-netanyahu-years",
-      "imageUrl": "https://s.france24.com/media/display/9e4fcf1a-f4cc-11f1-8caf-79671445f994/w:1024/p:16x9/2026-12-10T183620Z-1183868886-RC225PA9S6SQ-RTRMADP-3-ISRAEL-POLITICS.jpg",
-      "publishedAt": "2026-12-10T19:50:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7c33db2d536f0a77",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "US ends temporary protected status for eligible Lebanese people",
-      "snippet": "Announcement comes as US state department warns American citizens: ‘Do not travel to Lebanon for any reason’\nThe US is terminating temporary protected status (TPS) for Lebanon, ending protections for eligible Lebanese nationals living in th",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/tps-lebanon-ended",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:50:03.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_546f7c1072e21884",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Simeon Barclay wins Turner prize with exploration of masculinity, memory and M62",
-      "snippet": "West Yorkshire-based artist’s video installation capturing landscape of post-industrial north picks up £25,000 award\nAn artwork exploring masculinity, memory and the lesser-known joys of the M62 has earned Simeon Barclay the 2026 Turner pri",
-      "link": "https://www.theguardian.com/artanddesign/2026/dec/10/simeon-barclay-wins-turner-prize",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:50:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_980e43fbc8d236b8",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Rubio and Vance Diverge on Nvidia, Iran and the Future of ‘America First’",
-      "snippet": "The Nvidia scandal has exposed the differences between two men widely seen as the leading Republican presidential contenders for 2028.",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/rubio-vance-nvidia.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:49:19.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2eb8244456fec5f9",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Dual U.S.-Ecuadorian citizen charged with training Chinese military pilots",
-      "snippet": "The Justice Department charged Augusto Borys Reyes Cuenca with training Chinese military pilots and laundering the $23,000 monthly payments.",
-      "link": "https://www.foxnews.com/us/dual-us-ecuadorian-citizen-charged-training-chinese-military-pilots",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:48:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e33dee3601487e50",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Players reject MLB’s proposal to shorten season in first meeting since lockout - AP News",
-      "snippet": "Players reject MLB’s proposal to shorten season in first meeting since lockout  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:48:00.000Z",
-      "tier": "major",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8e8d9b100c9f8810",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Hollywood heavyweights lobby Congress for federal film tax credit as bill stalls",
-      "snippet": "Hollywood heavyweights Sean Astin, Ron Howard, and Jeremy Renner made their case for the federal film tax credit before the House Committee on Ways and Means Thursday, but it’s unlikely their pleas will lead to tangible results by the end o",
-      "link": "https://www.washingtonexaminer.com/news/entertainment/4829682/hollywood-lobby-congress-federal-film-tax-credit/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:47:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_491f1c6732e12029",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Residents of Saddam Hussein’s birthplace return home after long Iraq exile",
-      "snippet": "The government has promised to solve the country’s internally displaced problem by next year.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/residents-of-saddam-husseins-birthplace-return-home-after-long-iraq-exile?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:42:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9dd8c766b3001474",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Senators Vent Frustration With the Iran War and Those Running It",
-      "snippet": "The criticism from Republicans and Democrats at a routine confirmation hearing revealed a growing desire to demand accountability from the Pentagon.",
-      "link": "https://www.nytimes.com/2026/12/10/us/politics/senate-hearing-iran-war.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:40:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a639d40544bc104e",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Trump comments on deadly NYC subway attack, signs executive order to crack down on violent crime",
-      "snippet": "President Trump on Thursday spoke about the deadly New York City subway attack and signed an executive order aiming to crack down on violent crime. CBS News' Olivia Rinaldi has more.",
-      "link": "https://www.cbsnews.com/video/trump-comments-on-deadly-nyc-subway-attack-signs-executive-order-to-crack-down-on-violent-crime/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:34:56.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_fc0f13eec6f6564b",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Gazans express faint hope for Israel's post-Netanyahu era",
-      "snippet": "Gazans told CBS News they have a glimmer of hope for the future of the enclave with Gadi Eisenkot poised to replace Benjamin Netanyahu as Israel's prime minister.",
-      "link": "https://www.cbsnews.com/news/gazans-faint-hope-future-eisenkot-netanyahu-israel-leader/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:32:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d6293f8907cde938",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "California Democrats preach ‘affordability’ while scheming up a new tax for drivers",
-      "snippet": "Democrats want to pretend they care about affordability after it cost them in 2024 and won them the midterm elections, but California Democrats are showing once again that this is all an act. California is creeping toward imposing a mileage",
-      "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4830226/california-democrats-scheming-new-tax-drivers/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:30:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ba4be09411bc4fe7",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "snippet": "Artists fear the changes could weaken copyright laws , tunring the county into \"a kind of pariah\".",
-      "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:28:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c0b2485b838427c4",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Jensen Huang will tell House committee of steps taken to prevent chip smuggling",
-      "snippet": "Huang is testifying in a classified, closed-door hearing about security concerns",
-      "link": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-returning-house-classified-hearing/story?id=138757435",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:26:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0c7fb9fbe7cb59d6",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EU Commission President von der Leyen says she will not seek third term - Reuters",
-      "snippet": "EU Commission President von der Leyen says she will not seek third term  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjE5dXY3a0ZIRE1wazYwMktwVUx2STFVcmRuSzR1TVJDY1VHVHcyNjRnT2thLXFXaUdyX3NONWRfYS1kOENYMXlNNjVxOFMxNzJXWEVVUkVmX01uSnNlT2JtV1ZtRERQZzFLSExla0dhOUg5Ry15WVN2QVhQUElhd0JaSXpCd0ZsNjJZU25Oa1RxaHdGUldhWXVzMWVIQXB3bkVzU25SX1dyejBGUk9oUk5idw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:25:59.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_686bd1a6ad21b21c",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Mosquitoes more attracted to ‘less responsible’ people at festivals, study says",
-      "snippet": "The insects seem to have ‘soft spot’ for those who drink more beer or share a bed at such events, scientists claim\nIt might not make for the most hedonistic experience, but festivalgoers may wish to forgo beer and bed-hopping to avoid mosqu",
-      "link": "https://www.theguardian.com/environment/2026/dec/10/mosquitoes-more-attracted-less-responsible-festivals-beer-bed",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:24:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_42903f3d83bb7257",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Teen charged in fatal Florida crash after attempted ICE stop",
-      "snippet": "The 18-year-old driver is an undocumented immigrant from Honduras who had been ordered deported in 2024, officials say.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/10/teen-charged-fatal-florida-crash-after-attempted-ice-stop/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:23:41.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1c1e50ae857a07d5",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
-      "snippet": "Nine people were still missing following the attack on Wednesday, local authorities said.",
-      "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:23:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_42767f38dbbe8413",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "White House calls for buzzer-beater push in House to pass college sports bill",
-      "snippet": "The White House urged the House of Representatives on Thursday to pass the Protect College Sports Act quickly in a last-minute push to get the bill to President Donald Trump’s desk before the lame-duck Congress runs out of time. In a Statem",
-      "link": "https://www.washingtonexaminer.com/sports/4829867/white-house-buzzer-beater-push-pass-college-sports-bill/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:22:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5d499aacde058979",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Lola Blankets and Rare Beauty are teaming up for a limited-edition collection",
-      "snippet": "Rare Beauty and Lola Blankets are launching a limited-edition collection of faux fur blankets and makeup pouches in blush shades starting Dec. 11.",
-      "link": "https://www.nbcnews.com/select/shopping/lola-blankets-rare-beauty-collection-2026-rcna613932",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:21:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ea7da0d66e9ad0a6",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Judge won’t disqualify himself in Kohberger’s bid to withdraw guilty plea to college murders - AP News",
-      "snippet": "Judge won’t disqualify himself in Kohberger’s bid to withdraw guilty plea to college murders  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVW9LTnZRNXFESFM0RXN0SVBHZ1k5SXlWd3FobklLRHluYm94bEhSdjAyWkVDOWtoUmdoQ2J3cXZSSVhlbWRJS3JEQmgyVU1wbktEYTFXZkkzZzloMnpwOTBVTWlyOS1yQ3ZuemVGbm0yc0xETzhGdl9VZENLeWIwempMQTl5Q1RkTktvN1FyVlpmWGcza0hkQk80MmlVclFyX1hFRU5PRzl6QQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:18:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_917d87091403e878",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "DHS attorney says TSA never disciplined transgender female employee who sued over pat-down policy",
-      "snippet": "The Department of Homeland Security’s top attorney said a federal judge who sided with a transgender Transportation Security Administration officer got it wrong by treating a restriction on the employee as discrimination that prevented the ",
-      "link": "https://www.washingtonexaminer.com/news/justice/4829813/dhs-tsa-transgender-woman-pat-down-policy/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:16:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bc384cf1b8f4c347",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Eisenkot issues message to US in speech vote to cement coalition: ‘Judge us by our actions’",
-      "snippet": "Israeli opposition leader Gadi Eisenkot issued a message to the United States while making his case to Israel’s parliament on Thursday, asking that his new government be judged by its actions. Eisenkot, a centrist former military leader, is",
-      "link": "https://www.washingtonexaminer.com/news/world/4830111/eisenkot-message-speech-vote-israel/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:16:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3c571c6086d7a16e",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Foreign prison officers in England and Wales to keep jobs as government steps in",
-      "snippet": "Source confirms immigration paperwork will be issued to hundreds of prison staff by 31 December deadline\n\nUK politics live – latest updates\n\nHundreds of overseas prison officers who believed they would have to leave their jobs at the end of",
-      "link": "https://www.theguardian.com/society/2026/dec/10/overseas-prison-officers-england-wales-keep-jobs",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:16:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dd9de98a95ea09c0",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "AI robot brain can handle more than 40 household tasks",
-      "snippet": "Embo's Cortex AI robot brain lets humanoids load dishwashers and dust shelves, recovering from mistakes mid-task, but some chores still fail often.",
-      "link": "https://www.foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:15:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bb37e3fc4c043c88",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "How an expired surveillance law became a defining fight in US Congress",
-      "snippet": "US spy chief Jay Clayton is urging Congress to renew Section 702 by year’s end as lawmakers press for reform.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/how-an-expired-surveillance-law-became-a-defining-fight-in-us-congress?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:13:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_63b910395cf3f880",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "Nobel Peace Prize winner Pillay criticizes U.S. sanctions on the ICC",
-      "snippet": "Nobel Peace Prize winner Navi Pillay spoke out against U.S. sanctions placed on the International Criminal Court Thursday as she accepted the award.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/10/norway-nobel-peace-prize-winner-pillay-sanctions-icc/8531796928323/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/8531796928323/2026/upi/2a08f18fe88d7372bf1802a6846e8626/v1.5/Nobel-Peace-Prize-winner-Pillay-criticizes-US-sanctions-on-the-ICC.jpg",
-      "publishedAt": "2026-12-10T19:12:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7f5610993e90712b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump floats renaming ICE to ‘NICE’",
-      "snippet": "President Trump again floated renaming Immigration and Customs Enforcement (ICE) to “National Immigration and Customs Enforcement,” or “NICE.” “If you look at what our ICE goes through, these guys, what they have to put up with. I don’t kno",
-      "link": "https://thehill.com/homenews/administration/6272508-trump-proposes-nice-ice-name/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26128034421344-e1796929921720.jpg?w=900",
-      "publishedAt": "2026-12-10T19:12:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_47c87b2f40efbd20",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship - AP News",
-      "snippet": "Trump pick for civil rights agency advances despite concerns about pregnancy rights, bipartisanship  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMC0yQkVwamVZUDB2RUZMWnVydWRJbnBkUDh6QkladmhjTElWZmtlVmR0dThYZlVjRHg4VU9zbWxReWxyZWhsX0gwYXUtZmlCM3RMSkdiWFNjWTdrczZ4Tlg0WURSbFhxZXhDTDF4dnlLVUdxeXlwaUR1VTR5YnJpWXItYW9UcFhwX1dHY09QcGhKRjRQeDR5bmMtcmEzbzZqYlJyQTFHUUEyMThPVGFrVnIyQWhiaGJj?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:11:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5ab0d82479ef7384",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Agitators crash Senate cafeteria with anti-Israel protest",
-      "snippet": "Anti-Israel protesters shouting pro-Gaza slogans squirted a red substance in a Capitol Hill cafeteria before Capitol Police escorted them out.",
-      "link": "https://www.foxnews.com/politics/agitators-crash-senate-cafeteria-anti-israel-protest",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:10:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_66c554649395b21c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "OpenAI, Notre Dame, and a viral statement against AI personhood",
-      "snippet": "Last week, a group of which I’m a part (the Faith, Family, and Technology Network led by Ben Olsen) began circulating a statement articulating an authentic vision of the person. There has been a lot of talk recently about the supposed perso",
-      "link": "https://www.washingtonexaminer.com/in_focus/4830179/openai-notre-dame-viral-statement-against-ai-personhood/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:08:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ec161253c3450359",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Senate Republicans turn on House GOP for handing Schumer leverage before power shift",
-      "snippet": "Senate Republicans say Speaker Mike Johnson's clean continuing resolution handed Chuck Schumer and Democrats leverage, derailing the farm bill and NDAA.",
-      "link": "https://www.foxnews.com/politics/senate-republicans-turn-house-gop-handing-schumer-leverage-before-power-shift",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:08:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b86e0e71f02daf44",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Canada to build its own foreign intelligence agency like CIA or MI6, Carney says",
-      "snippet": "Canada launched its first foreign intelligence agency on Thursday as Prime Minister Mark Carney looks to close a long-existing security gap. Until today, Canada was the only major advanced economy without a foreign spy service, similar to t",
-      "link": "https://www.washingtonexaminer.com/policy/foreign-policy/4830056/canada-foreign-intelligence-agency-like-cia-mi6-mark-carney/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:08:09.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_d662466e387d6cec",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Huang to tell Intel committee he had ‘poor judgement’ about security ",
-      "snippet": "Nvidia CEO Jensen Huang will tell members of the House Intelligence Committee on Thursday that he takes responsibility for exercising “poor judgement” about security during his affair with former tech executive Alice Huang. “My affair with ",
-      "link": "https://thehill.com/policy/technology/6272465-jensen-huang-house-intelligence-committee-meeting-national-security/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huangjensen_120326gn68_w.jpg?w=900",
-      "publishedAt": "2026-12-10T19:06:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3f8b28442045f736",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
-      "snippet": "Kamala Harris says she is ready to help Alexandria Ocasio-Cortez \"any way\" she can, urging donors to support her campaign for Senate in New York.",
-      "link": "https://www.foxnews.com/politics/kamala-harris-backs-aoc-senate-bid-vows-help-any-way-she-can",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:05:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d957f5a176cfea78",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Trump administration ends Temporary Protected Status for Lebanon",
-      "snippet": "The decision announced Thursday by the Department of Homeland Security comes as the White House moves to make more immigrants in the U.S. eligible for deportation.",
-      "link": "https://www.pbs.org/newshour/world/trump-administration-ends-temporary-status-for-lebanon",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:04:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_47df4b71ee9ab909",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "What’s the impact of renewed violence in Somalia?",
-      "snippet": "Fighting is centred around Baidoa, where many displaced people have fled.",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/10/whats-the-impact-of-renewed-violence-in-somalia?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:03:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_eb3407b0e0ca3ac8",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Trump signs violent crime order, calls for federal task force in 25 cities",
-      "snippet": "Trump's National Compact to Defeat Violent Crime imposes a 30-year mandatory minimum for armed robbery, carjacking and assault, with life for third felony.",
-      "link": "https://www.foxnews.com/politics/trump-signs-violent-crime-order-calls-federal-task-force-25-cities",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:03:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_daa743a8e307a8d6",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Trump seeks harsher sentences for minors after New York subway killing",
-      "snippet": "US president signs order outlining legislation around minors who commit crimes amid plans to launch federal taskforce\nDonald Trump is putting pressure on states to impose harsher punishments for minors who commit violent crimes and require ",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/trump-federal-crime-taskforce-us-cities",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:03:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_94535d839e31f0aa",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-      "snippet": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh out loud.",
-      "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:01:50.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_21cd9450f2e1cc98",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Tired of using an app for everything? These editor-approved products give your phone a break",
-      "snippet": "Looking to cut down on screen time? These editor-approved app-free products let you listen to music, write, wake up and more without relying on your phone.",
-      "link": "https://www.nbcnews.com/select/shopping/best-app-free-products-rcna613796",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T19:00:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
