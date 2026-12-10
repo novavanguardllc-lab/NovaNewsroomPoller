@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-10T21:15:09.212Z",
+  "updatedAt": "2026-12-10T21:20:09.673Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.345Z"
+      "lastSuccess": "2026-12-10T21:20:09.744Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.418Z"
+      "lastSuccess": "2026-12-10T21:20:09.785Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.466Z"
+      "lastSuccess": "2026-12-10T21:20:09.816Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.482Z"
+      "lastSuccess": "2026-12-10T21:20:09.804Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.541Z"
+      "lastSuccess": "2026-12-10T21:20:09.795Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.305Z"
+      "lastSuccess": "2026-12-10T21:20:09.874Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.634Z"
+      "lastSuccess": "2026-12-10T21:20:09.865Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.436Z"
+      "lastSuccess": "2026-12-10T21:20:09.870Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.423Z"
+      "lastSuccess": "2026-12-10T21:20:09.836Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.546Z"
+      "lastSuccess": "2026-12-10T21:20:09.829Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.516Z"
+      "lastSuccess": "2026-12-10T21:20:09.891Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.421Z"
+      "lastSuccess": "2026-12-10T21:20:09.858Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.507Z"
+      "lastSuccess": "2026-12-10T21:20:09.905Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.537Z"
+      "lastSuccess": "2026-12-10T21:20:09.853Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.608Z"
+      "lastSuccess": "2026-12-10T21:20:09.970Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.604Z"
+      "lastSuccess": "2026-12-10T21:20:09.974Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.629Z"
+      "lastSuccess": "2026-12-10T21:20:10.000Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.428Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T21:20:09.866Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T21:15:09.564Z"
+      "lastErrorAt": "2026-12-10T21:20:09.980Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.623Z"
+      "lastSuccess": "2026-12-10T21:20:09.980Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.983Z"
+      "lastSuccess": "2026-12-10T21:20:09.966Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.648Z"
+      "lastSuccess": "2026-12-10T21:20:10.105Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:15:09.698Z"
+      "lastSuccess": "2026-12-10T21:20:10.067Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.washingtonexaminer.com/news/4830137/democratic-leadership-salvages-bipartisan-farm-bill/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:11:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3bd3ea0ca14dc177",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "One ranch dressing beats out Hidden Valley to win top spot in Consumer Reports ranking",
+      "snippet": "Primal Kitchen's avocado oil ranch dressing topped Consumer Reports' ranking with a score of 73, while Hidden Valley's Simply Ranch trailed at 63 overall.",
+      "link": "https://www.foxnews.com/food-drink/ranch-dressing-beats-out-hidden-valley-win-top-spot-consumer-reports-ranking",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:11:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -144,6 +158,19 @@
       "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4830316/gavin-newsom-2028-scrutiny-former-aide-prison-sentence/",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:05:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b0ffe916abf983bf",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "U.S. Will Close 14 Organ Donation Groups for Poor Performance",
+      "snippet": "The government has warned for years that it would oust poor performers, including groups that had obtained fewer organs and arranged fewer transplants than expected.",
+      "link": "https://www.nytimes.com/2026/12/10/health/organ-donation-nonprofits-closing.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:05:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2667,32 +2694,6 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/5581796922798/2026/upi_com/a08fd832ed95392fb7628c2d771b6206/v1.5/Britain-bans-all-visas-for-Eritreans-because-country-refuses-deportees.jpg",
       "publishedAt": "2026-12-10T17:34:33.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7307444dc64a8a56",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Louisiana governor’s office thwarts use of John Lewis buses to get seniors to polls",
-      "snippet": "ACLU threatens legal action after voting rights group denied use of buses with civil rights giant’s photo\nOfficials in the Louisiana governor’s office prevented voting rights groups from transporting senior citizens to the polls over concer",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/john-lewis-voting-buses-louisiana",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T17:33:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7cd8982bbcc4092d",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’",
-      "snippet": "The magazine says the Anthropic founder has played a ‘historic’ role in artificial intelligence development\nTime magazine has named Anthropic CEO and founder Dario Amodei its “Person of the Year”, citing his “historic” role in artificial in",
-      "link": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T17:32:13.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
