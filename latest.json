@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-10T15:25:07.306Z",
+  "updatedAt": "2026-12-10T15:30:14.591Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.428Z"
+      "lastSuccess": "2026-12-10T15:30:14.669Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.379Z"
+      "lastSuccess": "2026-12-10T15:30:14.755Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.798Z"
+      "lastSuccess": "2026-12-10T15:30:15.103Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.560Z"
+      "lastSuccess": "2026-12-10T15:30:15.092Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.448Z"
+      "lastSuccess": "2026-12-10T15:30:14.798Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.476Z"
+      "lastSuccess": "2026-12-10T15:30:14.770Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.668Z"
+      "lastSuccess": "2026-12-10T15:30:14.946Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.617Z"
+      "lastSuccess": "2026-12-10T15:30:14.889Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.613Z"
+      "lastSuccess": "2026-12-10T15:30:14.908Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.494Z"
+      "lastSuccess": "2026-12-10T15:30:14.917Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.589Z"
+      "lastSuccess": "2026-12-10T15:30:14.897Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.510Z"
+      "lastSuccess": "2026-12-10T15:30:14.834Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.704Z"
+      "lastSuccess": "2026-12-10T15:30:14.968Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.648Z"
+      "lastSuccess": "2026-12-10T15:30:14.941Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.661Z"
+      "lastSuccess": "2026-12-10T15:30:14.949Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.656Z"
+      "lastSuccess": "2026-12-10T15:30:14.954Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.689Z"
+      "lastSuccess": "2026-12-10T15:30:14.986Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.659Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T15:30:14.954Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T15:25:07.669Z"
+      "lastErrorAt": "2026-12-10T15:30:14.986Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.653Z"
+      "lastSuccess": "2026-12-10T15:30:14.975Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.775Z"
+      "lastSuccess": "2026-12-10T15:30:15.039Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:07.790Z"
+      "lastSuccess": "2026-12-10T15:30:15.208Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:25:09.638Z"
+      "lastSuccess": "2026-12-10T15:30:15.120Z"
     }
   },
   "items": [
+    {
+      "id": "story_bf7c99b280124b0e",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "A shadowy figure is seen dragging a suitcase in a parking lot after a woman's disappearance",
+      "snippet": "An Army specialist disappeared while she was on vacation with her fiancé in Hollywood, California. Days later, surveillance video captured a shadowy figure dragging a suitcase in a parking lot. Natalie Morales reports this weekend for \"48 H",
+      "link": "https://www.cbsnews.com/video/a-shadowy-figure-is-seen-dragging-a-suitcase-in-a-parking-lot-after-a-womans-disappearance/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:20:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_d66c31e1d565d848",
       "source": "France24",
@@ -121,6 +135,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_08714f0249c9a572",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Luigi Mangione to face state murder trial after N.Y. judge rejects double jeopardy argument",
+      "snippet": "A New York judge ruled that Luigi Mangione can be prosecuted on state murder and weapons charges in the killing of United Healthcare CEO Brian Thompson. NBC News’ Stephanie Gosk, Misty Marris, and Danny Cevallos detail the ruling and what w",
+      "link": "https://www.nbcnews.com/video/luigi-mangione-to-face-state-murder-trial-after-n-y-judge-rejects-double-jeopardy-argument-275028037972",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:18:14.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 8
     },
     {
       "id": "story_c92e31135c174b70",
@@ -2667,32 +2694,6 @@
       "imageUrl": "https://s.france24.com/media/display/fb50a7f0-f497-11f1-8043-af8654021c81/w:1024/p:16x9/Netanyahu-thumbnail.jpg",
       "publishedAt": "2026-12-10T12:54:27.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1555b19f139aff45",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump hints at nominating Lawler as UN ambassador",
-      "snippet": "President Trump on Wednesday floated the idea of tapping Rep. Mike Lawler (R-N.Y.) to succeed outgoing U.N. Ambassador Mike Waltz. “How would Lawler be at the United Nations?” Trump asked the crowd in the East Room on Wednesday night. “He’d",
-      "link": "https://thehill.com/homenews/administration/6270894-donald-trump-mike-lawler-un-ambassador-post/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6a9651e2444163.86937529-e1796906671330.jpeg?w=900",
-      "publishedAt": "2026-12-10T12:53:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6ca75fb1b5fd50f0",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say - Reuters",
-      "snippet": "EXCLUSIVE: DeepSeek weighs $250 billion IPO valuation, filing by early February, people say  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFVlbW5IVWRTbGdLWjQ5ejFJdGp0Tkx1Rnh2SUpSVnlpRW9pQkNCTHNRZkpuUnpid3ZINUNmWVJ3X1JuXzN0bF9BZnRTOTlKN2w4QUdoQ0Y3R25oTWtuLWlZcGlnWl9GclJWMmRoLTkzdkc2ME1Fd2FaS0hsaHc3aDFoSXZOcU5DMXVSbmdqSjZCMnFRajJfX3M3NXQ5c05NQ2ZSYkx2LXRZc2I5MEtTRTRLY1diVWZsTGlBaHlZVHVKVUU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T12:53:14.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
