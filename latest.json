@@ -1,102 +1,129 @@
 {
-  "updatedAt": "2026-12-10T16:00:16.849Z",
+  "updatedAt": "2026-12-10T16:05:08.029Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.905Z"
+      "lastSuccess": "2026-12-10T16:05:08.200Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.886Z"
+      "lastSuccess": "2026-12-10T16:05:08.107Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.321Z"
+      "lastSuccess": "2026-12-10T16:05:08.228Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.244Z"
+      "lastSuccess": "2026-12-10T16:05:08.248Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.951Z"
+      "lastSuccess": "2026-12-10T16:05:08.139Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.979Z"
+      "lastSuccess": "2026-12-10T16:05:08.264Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.932Z"
+      "lastSuccess": "2026-12-10T16:05:08.349Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.919Z"
+      "lastSuccess": "2026-12-10T16:05:08.280Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.938Z"
+      "lastSuccess": "2026-12-10T16:05:08.282Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.957Z"
+      "lastSuccess": "2026-12-10T16:05:08.159Z"
     },
     "Politico": {
-      "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.948Z"
+      "online": false,
+      "lastError": "Status code 406",
+      "lastErrorAt": "2026-12-10T16:05:08.251Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.961Z"
+      "lastSuccess": "2026-12-10T16:05:08.371Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.055Z"
+      "lastSuccess": "2026-12-10T16:05:08.364Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.007Z"
+      "lastSuccess": "2026-12-10T16:05:08.342Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.021Z"
+      "lastSuccess": "2026-12-10T16:05:08.352Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.965Z"
+      "lastSuccess": "2026-12-10T16:05:08.370Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.971Z"
+      "lastSuccess": "2026-12-10T16:05:08.393Z"
     },
     "France24": {
       "online": false,
       "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-10T16:00:16.933Z"
+      "lastErrorAt": "2026-12-10T16:05:08.343Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T16:00:16.971Z"
+      "lastErrorAt": "2026-12-10T16:05:08.387Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:16.975Z"
+      "lastSuccess": "2026-12-10T16:05:08.375Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.112Z"
+      "lastSuccess": "2026-12-10T16:05:08.519Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.134Z"
+      "lastSuccess": "2026-12-10T16:05:08.536Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T16:00:17.124Z"
+      "lastSuccess": "2026-12-10T16:05:10.393Z"
     }
   },
   "items": [
+    {
+      "id": "story_e116b37989d001ef",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Trump should keep his hands off baseball",
+      "snippet": "This fall, the Milwaukee Brewers won the World Series for the first time in the history of the franchise. Countless Wisconites are celebrating the victory of the small-town Brewers. What fans are less enthused about is the MLB lockout. When",
+      "link": "https://www.washingtonexaminer.com/op-eds/4826989/trump-stay-out-mlb-lockout/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c2896d7f25148272",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Federal funding for wildlife crossings is about to hit a dead end",
+      "snippet": "On Dec. 2, one of the world's largest wildlife crossings opened over Highway 101 outside Los Angeles. Congress should help bring that approach to communities nationwide by protecting and expanding the federal Wildlife Crossings Program.",
+      "link": "https://thehill.com/opinion/energy-environment/6268937-congress-wildlife-crossing-program/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26315800514876.jpg?w=900",
+      "publishedAt": "2026-12-10T16:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_f32c7a1b38fc36d7",
       "source": "The Hill",
@@ -109,6 +136,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 7
+    },
+    {
+      "id": "story_36a472d538aefecc",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "UK blocks visitor visas for Eritreans over refusal to ‘take back’ deportees",
+      "snippet": "'Let this stand as a warning to other countries,' British Home Secretary Shabana Mahmood says about the ban.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/uk-blocks-visitor-visas-for-eritreans-over-refusal-to-take-back-deportees?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:55:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_03b3ac04310c10ac",
@@ -158,6 +198,19 @@
       "link": "https://www.foxnews.com/media/nicky-hilton-rothschild-apologizes-insensitive-podcast-story-nanny-lobster-salad-order",
       "imageUrl": null,
       "publishedAt": "2026-12-10T15:51:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8c59c8de2370bc66",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "JP Morgan to build giant glass pyramid by Thames for London HQ",
+      "snippet": "Planned 265-metre-high skyscraper with triangular facade will dwarf other high-rises in Canary Wharf finance district\n\nBusiness live – latest updates\n\nJP Morgan is poised to build a giant glass pyramid by the River Thames to serve as its ne",
+      "link": "https://www.theguardian.com/business/2026/dec/10/jp-morgan-giant-glass-pyramid-thames-london-hq",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:50:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2643,58 +2696,6 @@
       "publishedAt": "2026-12-10T13:39:19.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1bf9a09b4ebecfe9",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Inflation dipped slightly to 3.7 percent in November, in line with expectations",
-      "snippet": "Inflation dipped in November but remained elevated amid persistent price pressures, new data from the Bureau of Labor Statistics (BLS) showed Thursday — a day after the Federal Reserve hiked interest rates for the second time in three meeti",
-      "link": "https://thehill.com/business/6269913-november-cpi-inflation-data-fed-rate-hike/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343728494972-e1796850289647.jpg?w=900",
-      "publishedAt": "2026-12-10T13:38:06.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f17d3e6817a28ad9",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Cyberattacks impact at least 17 states, force shutdowns of unemployment sites",
-      "snippet": "Cyberattacks have impacted at least 17 states across the U.S. so far, forcing shutdowns of unemployment sites. Officials are still unclear who's behind the attacks. Jo Ling Kent reports.",
-      "link": "https://www.cbsnews.com/video/cyberattacks-impact-at-least-17-states-force-shutdowns-of-unemployment-sites/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:36:23.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_bbe843c0bf8b273d",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In.",
-      "snippet": "Esther Perel, Nadja Spiegelman and Tressie McMillan Cottom discuss going “no contact” in time for the holidays.",
-      "link": "https://www.nytimes.com/2026/12/10/opinion/family-estrangement-holidays-esther-perel.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:35:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c54810b549d8460e",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "WWE star Tiffany Stratton's boyfriend shows off risqué tattoo",
-      "snippet": "Tiffany Stratton's boyfriend Shido Ash revealed a tattoo of her silhouette in her Instagram photo dump after her Money in the Bank cash-in at Crown Jewel.",
-      "link": "https://www.foxnews.com/outkick-sports/wwe-star-tiffany-stratton-boyfriend-shows-off-risque-tattoo",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:35:26.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
