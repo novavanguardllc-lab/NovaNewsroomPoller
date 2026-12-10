@@ -1,101 +1,194 @@
 {
-  "updatedAt": "2026-12-10T15:40:11.372Z",
+  "updatedAt": "2026-12-10T15:45:09.360Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.417Z"
+      "lastSuccess": "2026-12-10T15:45:09.455Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.431Z"
+      "lastSuccess": "2026-12-10T15:45:09.530Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.452Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-10T15:45:09.717Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.817Z"
+      "lastSuccess": "2026-12-10T15:45:09.834Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.440Z"
+      "lastSuccess": "2026-12-10T15:45:09.572Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.436Z"
+      "lastSuccess": "2026-12-10T15:45:09.584Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.511Z"
+      "lastSuccess": "2026-12-10T15:45:09.702Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.465Z"
+      "lastSuccess": "2026-12-10T15:45:09.413Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.468Z"
+      "lastSuccess": "2026-12-10T15:45:09.697Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.517Z"
+      "lastSuccess": "2026-12-10T15:45:09.568Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.529Z"
+      "lastSuccess": "2026-12-10T15:45:09.633Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.472Z"
+      "lastSuccess": "2026-12-10T15:45:09.535Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.603Z"
+      "lastSuccess": "2026-12-10T15:45:09.613Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.506Z"
+      "lastSuccess": "2026-12-10T15:45:09.692Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.513Z"
+      "lastSuccess": "2026-12-10T15:45:09.733Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.532Z"
+      "lastSuccess": "2026-12-10T15:45:09.731Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.592Z"
+      "lastSuccess": "2026-12-10T15:45:09.724Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.475Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T15:45:09.586Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T15:40:11.540Z"
+      "lastErrorAt": "2026-12-10T15:45:09.725Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.583Z"
+      "lastSuccess": "2026-12-10T15:45:09.908Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.579Z"
+      "lastSuccess": "2026-12-10T15:45:09.899Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:11.708Z"
+      "lastSuccess": "2026-12-10T15:45:09.757Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T15:40:13.503Z"
+      "lastSuccess": "2026-12-10T15:45:11.304Z"
     }
   },
   "items": [
+    {
+      "id": "story_97fe3e4a59fe59b7",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Trump floats Mike Lawler as UN ambassador replacement for Mike Waltz",
+      "snippet": "President Donald Trump on Wednesday said he is considering replacing outgoing U.S. Ambassador to the United Nations Mike Waltz with Rep. Mike Lawler (R-NY). Trump’s comments at the White House Hanukkah reception confirm previous reporting f",
+      "link": "https://www.washingtonexaminer.com/news/world/4829620/trump-mike-lawler-united-nations-ambassador-mike-waltz/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:44:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_87fde52a91795509",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Senate panel advances controversial nominee for civil rights enforcement agency",
+      "snippet": "Republican senators on the Health, Education, Labor and Pensions Committee on Thursday advanced Matthew Zandi, President Trump’s nominee for the Equal Employment Opportunity Commission, a federal agency that enforces anti-discrimination law",
+      "link": "https://thehill.com/homenews/senate/6271637-senate-committee-advances-eeoc-nominee/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a7fbca7dc84b6.47186581.jpeg?w=838",
+      "publishedAt": "2026-12-10T15:42:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ba351f738a7595e5",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Record El Niño unleashes floods, drought and heat",
+      "snippet": "From floods in California to shrinking rivers in the Amazon, damage from El Niño is spreading around the world, and it is expected to last well into 2027.",
+      "link": "https://www.dw.com/en/record-el-niño-unleashes-floods-drought-and-heat/a-80191976?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:42:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ef8cfa17a82138ba",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Deadly Russian air strike hits northern Ukraine shopping centre",
+      "snippet": "A Russian air attack on a shopping centre in the northern Ukrainian city of Chernihiv has killed at least one person.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/deadly-russian-air-strike-hits-northern-ukraine-shopping-centre?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:41:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2085ac320fb53c9f",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Utilities face a new reality",
+      "snippet": "New pressures are coming for one of the safest bets in the US economy.",
+      "link": "https://www.semafor.com/article/12/10/2026/utilities-face-a-new-reality",
+      "imageUrl": "https://img.semafor.com/a8ca9e67ed790132d8b13008928af8c67d42bf43-4628x3086.jpg",
+      "publishedAt": "2026-12-10T15:40:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7204d13ff31c133d",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "6 fun holiday gifts that might finally get kids to put down their screens",
+      "snippet": "These fun holiday gifts let your children make stickers, build robots, learn how to use power tools safely and spend family game night actually engaged with you and others.",
+      "link": "https://www.foxnews.com/lifestyle/fun-holiday-gifts-get-kids-put-down-screens",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:39:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_93ea5188dcddcba5",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "El Salvador leads global tourism growth with 28% surge",
+      "snippet": "El Salvador recorded a 28% increase in international tourist arrivals through September, according to the latest United Nations Tourism report.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/10/latam-el-salvador-tourism-growth/5901796914553/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/5901796914553/2026/i/17969170383488/v1.5/El-Salvador-leads-global-tourism-growth-with-28-surge.jpg",
+      "publishedAt": "2026-12-10T15:39:18.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_c41a4f406458aa47",
       "source": "Wash Examiner",
@@ -108,6 +201,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_2881615b015bab1c",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Qatar forecasts $5.4bn budget deficit as Iran war hits revenue",
+      "snippet": "Qatar expects a $5.4bn budget deficit in 2027 due to conflicts in the Middle East and the Strait of Hormuz blockade.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/qatar-forecasts-5-4bn-budget-deficit-as-iran-war-hits-revenue?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T15:36:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_0f37e7451eecb772",
@@ -2591,110 +2697,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_b2a0ac0162455637",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade - AP News",
-      "snippet": "Fried bologna sandwich named grand marshal of Tennessee town’s holiday parade  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFlOMHlDdXVLZFNES2hYMFJXUHh5aV9jcXpSeGgwMmw1WE8xUGdUWmpkdmJWc0dibHVvcTV6OXRXUzVNZXBheDI4bjduSG9DQkZrUW5JQUtna193eFlaMGd3RU93U3VWSzBsQ2g5UnFMUVR6NFFMUnM0TnBnOTZEREZQV3pjS0xwMmFNNmIyRW9OMzd3UmFPWk93NHZ1V2g2WHlYMGx3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:20:03.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c4b89636fb0a54f6",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "US markets subdued after Fed signals more aggressive stance on rates - AP News",
-      "snippet": "US markets subdued after Fed signals more aggressive stance on rates  AP News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYktIUm56NkhtckVsbk5fRUZqSHo1d1dXMjZ0dUxSdDMzNkJZNGdqU2xYRjV0dlRWMW5OVS1CcjVwT2E1Z0hyWkdyOHRTNVJQWUJkdGw4WTI5ZFhZbzQ1dDVqU19lazgwSjl6VmljbEFrN0tJUW0zeUtKdDB6aG5lelFoSFNvb0tZWUtQS2szOHZYZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:20:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1e55806f70107730",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Supreme Court again may greenlight a Trump immigration policy, with conditions attached - Reuters",
-      "snippet": "Supreme Court again may greenlight a Trump immigration policy, with conditions attached  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1hhVW9RNkhiRko4RjZ4bDRWV0pnVkR4ZVY5REVtUXJDV2MzVExoQXY4SzlTVUg4WGNUYWVxSThVQ2wyY1c0UnBxakxsYVBkemZ3NXJpSzMyR2VST0hHUmo0X0VSay1EVEd1SzFSNVRLX3dlT2JCOU1BOU5fazNfY0x2a25sU2Ztb1VDV0Jhd3o4c2dmWGcxTm40Y3JhX0FpbUVQaGNJUlhsQWt3LUN2c0xCV3NGdmQ1QlpldUV0NVBNQ2ROTFY4?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:19:40.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_525ec269e9eaf663",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US lawmakers to grill Nvidia CEO in classified intelligence briefing",
-      "snippet": "Nvidia CEO Jensen Huang will face another grilling from lawmakers on Thursday, this time in a classified setting, deepening scrutiny of his affair with a Chinese businesswoman whose former firm is being investigated for smuggling Nvidia chi",
-      "link": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing",
-      "imageUrl": "https://s.france24.com/media/display/89670c2a-f49b-11f1-8bc9-79671445f994/w:1024/p:16x9/EN-20261210-120917-121117-CS.jpg",
-      "publishedAt": "2026-12-10T13:19:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d5fca1b6673158c5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news - AP News",
-      "snippet": "Israeli parliament set to vote on Eisenkot coalition government, and other Mideast news  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcDR3am5CWldSMzF3ZnQ0Y1ZLNHNlNHZrYllFa29aRVlVeFU5ZXF4VldyWVA5UGJZMFBXSGN4Q1NEMXZsSElVNnRLeWtMY0VKU2lRSENNVzA2REViNkFLUUlIVVBaWHNzQUc5dExfRThZRVptRnc1SXZLOVRMdXEyc3lXa0hSN2Zzb1FIdGg5dlFrRnZxMV9ONEtkTFFOVnVxVWZv?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:19:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_a6301a5e2601cc3c",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Here's how much interest a $50,000 CD account can earn in 2027",
-      "snippet": "Want to grow and protect your $50,000 in the new year? Here's how much interest you'd earn by moving it into a CD.",
-      "link": "https://www.cbsnews.com/news/how-much-interest-50000-cd-account-earn-in-2027/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:19:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4f4de3e2a89c6382",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Putin boasts about Russia's position in Ukraine, nuclear arsenal in year-end news conference",
-      "snippet": "Putin boasted that Russia has far more battlefield nuclear weapons than NATO and claimed his forces are making gains in Ukraine, even as the conflict takes an increasing toll on the Russian economy.",
-      "link": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:18:59.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_1619893c03e0dc7b",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Pet insurance vs. a pet emergency fund: Which makes more sense?",
-      "snippet": "If something happens to your pet and you are handed a bill for thousands of dollars, what's your plan to pay for it?",
-      "link": "https://www.cbsnews.com/news/pet-insurance-vs-pet-emergency-fund/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T13:18:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
