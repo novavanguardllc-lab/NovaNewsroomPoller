@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-10T21:40:10.056Z",
+  "updatedAt": "2026-12-10T21:45:08.804Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.173Z"
+      "lastSuccess": "2026-12-10T21:45:08.945Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.367Z"
+      "lastSuccess": "2026-12-10T21:45:09.056Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.390Z"
+      "lastSuccess": "2026-12-10T21:45:08.974Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.227Z"
+      "lastSuccess": "2026-12-10T21:45:09.275Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.284Z"
+      "lastSuccess": "2026-12-10T21:45:09.062Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.371Z"
+      "lastSuccess": "2026-12-10T21:45:09.242Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.499Z"
+      "lastSuccess": "2026-12-10T21:45:09.206Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.337Z"
+      "lastSuccess": "2026-12-10T21:45:09.116Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.428Z"
+      "lastSuccess": "2026-12-10T21:45:09.107Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.405Z"
+      "lastSuccess": "2026-12-10T21:45:09.069Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.275Z"
+      "lastSuccess": "2026-12-10T21:45:09.011Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.248Z"
+      "lastSuccess": "2026-12-10T21:45:09.071Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.939Z"
+      "lastSuccess": "2026-12-10T21:45:09.238Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.333Z"
+      "lastSuccess": "2026-12-10T21:45:09.160Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.484Z"
+      "lastSuccess": "2026-12-10T21:45:09.210Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.471Z"
+      "lastSuccess": "2026-12-10T21:45:09.186Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.476Z"
+      "lastSuccess": "2026-12-10T21:45:09.267Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.244Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-10T21:45:09.126Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T21:40:10.451Z"
+      "lastErrorAt": "2026-12-10T21:45:09.128Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.489Z"
+      "lastSuccess": "2026-12-10T21:45:09.305Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.727Z"
+      "lastSuccess": "2026-12-10T21:45:09.410Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.568Z"
+      "lastSuccess": "2026-12-10T21:45:09.433Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T21:40:10.530Z"
+      "lastSuccess": "2026-12-10T21:45:09.449Z"
     }
   },
   "items": [
+    {
+      "id": "story_a94d85a6012d26c9",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Warren Buffett was a political investor",
+      "snippet": "“Be fearful when others are greedy, and be greedy when others are fearful.” That maxim from the late Warren Buffett was part of how he profited from the 2008 financial crisis. It didn’t hurt that Buffett was a major political fundraiser who",
+      "link": "https://www.washingtonexaminer.com/opinion/columnists/4830199/warren-buffett-political-investor/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:43:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_222487a0d8b39c73",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Pentagon weighs cuts to tuition program used by 300,000 troops",
+      "snippet": "The Pentagon is weighing cuts to Tuition Assistance, a key military education benefit used by some 300,000 troops annually.",
+      "link": "https://abcnews.com/Politics/pentagon-weighs-cuts-tuition-program-300000-troops/story?id=138819352",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:41:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6c1db162b3fb1b98",
       "source": "CBS News",
@@ -119,6 +146,32 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/4201796935821/2026/upi_com/b8e2423504b1037679f504fb5c47c00b/v1.5/Scotland-police-uncover-drugged-sexual-assaults-on-industrial-scale.jpg",
       "publishedAt": "2026-12-10T21:35:42.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3287770bd4db2d63",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Northwestern did not act on warnings about student athlete with history of sexual misconduct, lawsuit alleges",
+      "snippet": "A Northwestern University student filed a federal lawsuit against the school Wednesday, alleging it failed to prevent the “extreme trauma and distress” she endured at the hands of a fellow student with a history of alleged sexual misconduct",
+      "link": "https://www.nbcnews.com/news/us-news/northwestern-lawsuit-student-athlete-history-sexual-misconduct-rcna613909",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:34:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_28ba9e28b287d007",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Giants' drama comes at crucial point of season when team is fighting to keep top spot in division",
+      "snippet": "A Taylor Swift lyric sums up the New York Giants' latest drama as Malik Nabers' sideline outburst and Kayvon Thibodeaux criticism hit at 7-4-1.",
+      "link": "https://www.foxnews.com/outkick-sports/giants-drama-comes-crucial-point-season-team-fighting-keep-top-spot-division",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:34:27.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -160,6 +213,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_6932736abdd06c05",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Putin’s cyber warfare has top UK military leaders weighing a startlingly low-tech backup",
+      "snippet": "On Thursday, Lt. General Matthew Jones said the MOD has a \"pigeon gap\" as Russia's cyberattacks hit European routers and Starlink facilities.",
+      "link": "https://www.foxnews.com/world/putins-cyber-warfare-has-top-uk-military-leaders-weighing-startlingly-low-tech-backup",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:31:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_f005ae4aba1ec242",
@@ -222,6 +288,19 @@
       "link": "https://www.foxnews.com/entertainment/ella-langley-trades-her-wild-girl-party-era-reading-bible-hitting-gym",
       "imageUrl": null,
       "publishedAt": "2026-12-10T21:24:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1ca49d9a9b24a14a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
+      "snippet": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T21:23:28.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -574,6 +653,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T20:49:01.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_367d7856dccc830a",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait - AP News",
+      "snippet": "Lawmakers grill Army general over review into deadly Iranian drone strike in Kuwait  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMjNGMkpQYzlEckpnd3ZTT01zTUpsbEF0X29DZl9JVUE0YUxyMW8xNGkxVGNjcXVPNmxNLUExQWxCcEpLeFhUZXRRaWhUcHFuLTM2MDcyMWNMczNRb3NKUGhkTUFPcGRLNENSaWVhYnVyMVJfLXJrZ3BkZXY1Mm5WSXBkV2VSZ0oyY1RGeXg4MEEwRHFiU1NoMDBCQUx2SUhIc3c?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T20:49:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1575,6 +1667,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T19:26:43.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0c7fb9fbe7cb59d6",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EU Commission President von der Leyen says she will not seek third term - Reuters",
+      "snippet": "EU Commission President von der Leyen says she will not seek third term  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTjE5dXY3a0ZIRE1wazYwMktwVUx2STFVcmRuSzR1TVJDY1VHVHcyNjRnT2thLXFXaUdyX3NONWRfYS1kOENYMXlNNjVxOFMxNzJXWEVVUkVmX01uSnNlT2JtV1ZtRERQZzFLSExla0dhOUg5Ry15WVN2QVhQUElhd0JaSXpCd0ZsNjJZU25Oa1RxaHdGUldhWXVzMWVIQXB3bkVzU25SX1dyejBGUk9oUk5idw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T19:25:59.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2591,110 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 9
-    },
-    {
-      "id": "story_e758a2dabd14c5b8",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump gives Ocasio-Cortez ‘a lot of credit’ amid Senate run",
-      "snippet": "President Trump on Thursday offered rare praise for Rep. Alexandria Ocasio-Cortez (D-N.Y.), giving her “a lot of credit” as she recently announced a Senate bid for 2028. “She came from a pretty different kind of a place in life. She was a b",
-      "link": "https://thehill.com/homenews/campaign/6272341-trump-credits-ocasio-cortez-senate-bid/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2023/04/AOC-Trump.png?w=900",
-      "publishedAt": "2026-12-10T18:06:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2db240edc9b4d8af",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say - Reuters",
-      "snippet": "UN to delay poll on next leader as Britain holds firm against UAE candidate, sources say  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaVB6TmR3bkFPWU1QMDFFdWU3MVU4QnJOd2hBbHRwV1JYUEUyb1NIWnZ5QmF0UWloTkdfR0tCSXh3NTlhRHhpR1dMNzJsTW1ZUTYxUFdmb1hVVnhSaXVua2J2RzVYX1RTRW40Q1ZoSEwxbjBuRjZTYVBDemlNNklDT1dDLXJ5VHVSWUpLS2NoWl9zakdyWVQtcGRJQWp4NlhUSXBrUkdoNEdDdHFMX2JfOXVWSWw0Z2ZwYnJSa0ZZOUVRNy1R?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T18:02:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6af31c5daa9e6528",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Top Democrat says he will call Rubio to testify before House committee",
-      "snippet": "Rubio earlier said he would be willing to appear before the House Foreign Affairs Committee and testify about the Nvidia scandal.",
-      "link": "https://www.washingtonpost.com/national-security/2026/12/10/top-democrat-says-he-will-call-rubio-testify-before-house-committee/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T18:01:50.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2ea9a5cd311700aa",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
-      "snippet": "Canada is the only G7 nation without its own dedicate foreign spy service, and has relied on intelligence collected from allies like the UK and the US.",
-      "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T18:01:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6aee519d24aee4fa",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-      "snippet": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey questions.",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T18:00:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e1e1e757e0a4c89b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "A presidential pardon doesn’t guarantee a clean slate",
-      "snippet": "Reginald Darby argues that Congress should pass the Clean Slate Act to allow individuals with nonviolent federal convictions to seal their records through an automated process, providing them with permanent pathways to employment.",
-      "link": "https://thehill.com/opinion/criminal-justice/6270603-a-presidential-pardon-doesnt-guarantee-a-clean-slate-heres-why/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2024/08/66c52e687b3199.99039463-e1790608933429.jpeg?w=900",
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4035760be47c1bd9",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
-      "snippet": "President Donald Trump said Thursday that one of the suspects in the fatal New York City subway beating of Jie Cai \"Jacky\" Liang is a \"sick kid.\"",
-      "link": "https://www.foxnews.com/politics/trump-says-juvenile-suspect-fatal-nyc-subway-beating-wonderful-jacky-liang-sick-kid",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T17:59:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_18c301109b8a56bc",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Carney says Canada to create foreign spy agency for the first time",
-      "snippet": "Canadian Prime Minister Mark Carney on Thursday announced that Canada will create its first foreign spy agency similar to the CIA or the United Kingdom’s MI6. “In a more dangerous and divided world, the ability to anticipate emerging threat",
-      "link": "https://thehill.com/policy/international/6272139-carney-canada-foreign-spy-agency/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/10/carney_mark_09172026_AP26260403343343-2.jpg?w=900",
-      "publishedAt": "2026-12-10T17:58:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
