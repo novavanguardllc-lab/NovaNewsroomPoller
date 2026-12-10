@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-10T18:35:06.983Z",
+  "updatedAt": "2026-12-10T18:40:09.576Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.154Z"
+      "lastSuccess": "2026-12-10T18:40:09.728Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.096Z"
+      "lastSuccess": "2026-12-10T18:40:09.712Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.117Z"
+      "lastSuccess": "2026-12-10T18:40:10.181Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.196Z"
+      "lastSuccess": "2026-12-10T18:40:09.739Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.174Z"
+      "lastSuccess": "2026-12-10T18:40:09.760Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.233Z"
+      "lastSuccess": "2026-12-10T18:40:09.771Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.411Z"
+      "lastSuccess": "2026-12-10T18:40:09.934Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.300Z"
+      "lastSuccess": "2026-12-10T18:40:09.876Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.289Z"
+      "lastSuccess": "2026-12-10T18:40:09.874Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.238Z"
+      "lastSuccess": "2026-12-10T18:40:09.779Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.217Z"
+      "lastSuccess": "2026-12-10T18:40:09.800Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.230Z"
+      "lastSuccess": "2026-12-10T18:40:09.790Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.278Z"
+      "lastSuccess": "2026-12-10T18:40:10.077Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.392Z"
+      "lastSuccess": "2026-12-10T18:40:09.870Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.401Z"
+      "lastSuccess": "2026-12-10T18:40:09.961Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.415Z"
+      "lastSuccess": "2026-12-10T18:40:09.955Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.516Z"
+      "lastSuccess": "2026-12-10T18:40:09.920Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.297Z"
+      "lastSuccess": "2026-12-10T18:40:09.832Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T18:35:07.517Z"
+      "lastErrorAt": "2026-12-10T18:40:09.940Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.397Z"
+      "lastSuccess": "2026-12-10T18:40:09.972Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.510Z"
+      "lastSuccess": "2026-12-10T18:40:10.050Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.538Z"
+      "lastSuccess": "2026-12-10T18:40:10.097Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T18:35:07.917Z"
+      "lastSuccess": "2026-12-10T18:40:10.131Z"
     }
   },
   "items": [
+    {
+      "id": "story_bc6796ee3b6ce12a",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Senate Majority Leader John Thune signals government shutdown is all but averted",
+      "snippet": "Thune told reporters he'll try to send the House-passed bill to Trump's desk.",
+      "link": "https://abcnews.com/Politics/senate-majority-leader-john-thune-signals-government-shutdown/story?id=138817147",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T18:33:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_aa9f986e07375c34",
       "source": "NBC News",
@@ -118,6 +131,19 @@
       "link": "https://www.foxnews.com/health/carly-simon-shares-early-parkinsons-symptom-she-first-noticed",
       "imageUrl": null,
       "publishedAt": "2026-12-10T18:27:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fd4e8a1a23b90ec2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Gulf economies signal ‘business as usual’ despite regional storm clouds",
+      "snippet": "Amid US-Israel-Iran war and regional tensions, GCC countries are not retreating, but recalibrating in 2027 budgets.",
+      "link": "https://www.aljazeera.com/news/2026/12/10/gulf-economies-signal-business-as-usual-despite-regional-storm-clouds?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T18:26:24.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -535,6 +561,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T17:44:45.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_20d1829876e94b2e",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Trump seeks adult prosecution of minors for violent crimes in new executive order - Reuters",
+      "snippet": "Trump seeks adult prosecution of minors for violent crimes in new executive order  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVDhXS0ZGbzZFNjh5b1E1VzFWVER1RGNhUTZiUXMzRnd3ZGMyNUZvd2xkMlNkMWJsem1MTENtY2tCS3U3eDI3YjcyaWg0N3hUZ1lDUldzRG44UFlBWm45ZjlCWUxZMkk1c3YwVnNjZWhJRXNrSTJKbjhER2RyUEI2X2dJZmZFMnJxTXhEeGt1dTQ3Tk94VUJzVjRKdjZwU1QxSHpMUU5KNEVBQVBORlBrSGVuWWZ5UXhoVEg4NzJ4NS1xdw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T17:43:27.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -1289,6 +1328,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-10T16:45:22.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d9cfebdfdfa3b6fa",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EXCLUSIVE: Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say - Reuters",
+      "snippet": "EXCLUSIVE: Mediawan in talks with 'Hunger Games' maker Lionsgate over possible merger, sources say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPd2hrTlc5N1ppVFJ2MDhmUDVyZTJsanpYeDc2a1Z1ZmRtVlhLV21jU2tCYm9BWG1HaDkzQktwUnAzang1QUd5RnpIbnZUV1Rra2NocFd2bVNDaDlIRkQ5S0hWcTZwOWlLdUhZV25mUkNDZFBIWFJEdGQ4WE11X1BaUW9laXgzdktiZV9VeGZjOFozMVV2eHlmbzY5Y1Q1bDlMcVJ1ZmZHVVBSWDRVcFV5NGdEbzdSSzhwQ3B6aUV5OVExLXhuNjBPYU80OEZ0QQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T16:44:20.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2643,58 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 8
-    },
-    {
-      "id": "story_c92e31135c174b70",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump says House bill may be necessary to avoid shutdown",
-      "snippet": "President Trump told reporters on Thursday that the House-passed short term funding bill may be needed to avoid a government shutdown as the Friday deadline approaches.  “The House version is very simple,” Trump told reporters on the White ",
-      "link": "https://thehill.com/homenews/administration/6271434-trump-house-funding-bill/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344524692759-e1796915731745.jpg?w=900",
-      "publishedAt": "2026-12-10T15:16:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_669844eb99be8ca6",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Britain publishes draft AI safety standards before G20 talks - Reuters",
-      "snippet": "Britain publishes draft AI safety standards before G20 talks  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVTdaYjg0TWxDaklySDNNOE1HZXV1amNfd0t3NXJyMzdTUGk2WDFuRGd3RHNuZkl0dEkxTDlpZHVfWkNuMUlXME1HeC1TVkhDNVdLY1I2Z0dTODVsX010V21ZUnQwZVlWVEozYlgweUJSSURIZmRTYm9TT0pQaUxTWk5NYmVDeENoWEVMV3lDV2ZPQWVZS3NwWDRzVnRqTGxKMjIwUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:16:36.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dcbc5ee67b17d70e",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Judge rejects Mangione’s attempt to dismiss state murder charges over double jeopardy claims",
-      "snippet": "A New York judge on Thursday rejected Luigi Mangione’s argument that he cannot face state charges involving the killing of UnitedHealthcare CEO Brian Thompson on the basis that they are blocked by double jeopardy protections. Manhattan Supr",
-      "link": "https://www.washingtonexaminer.com/news/crime/4829671/judge-reject-mangione-attempt-dismiss-state-murder-charge/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:15:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 7
-    },
-    {
-      "id": "story_45bc32881a88434a",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "UK firm Nscale halts work on Anthropic datacentre amid financing pressures",
-      "snippet": "Nvidia-backed company’s ‘temporary pause’ at West Virginia site in US adds to fears about AI buildout funds\nA London-based AI datacentre company has stopped construction work at a key US site, raising fears that an important plank of the gl",
-      "link": "https://www.theguardian.com/business/2026/dec/10/uk-nscale-halts-work-anthropic-datacentre-financing",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T15:14:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
