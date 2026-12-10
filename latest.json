@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-10T04:45:09.485Z",
+  "updatedAt": "2026-12-10T04:50:09.374Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.575Z"
+      "lastSuccess": "2026-12-10T04:50:09.476Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.557Z"
+      "lastSuccess": "2026-12-10T04:50:09.540Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.635Z"
+      "lastSuccess": "2026-12-10T04:50:09.643Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.587Z"
+      "lastSuccess": "2026-12-10T04:50:09.560Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.576Z"
+      "lastSuccess": "2026-12-10T04:50:09.422Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.644Z"
+      "lastSuccess": "2026-12-10T04:50:09.757Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.619Z"
+      "lastSuccess": "2026-12-10T04:50:09.720Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.658Z"
+      "lastSuccess": "2026-12-10T04:50:09.615Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.595Z"
+      "lastSuccess": "2026-12-10T04:50:09.596Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.584Z"
+      "lastSuccess": "2026-12-10T04:50:09.617Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.677Z"
+      "lastSuccess": "2026-12-10T04:50:09.820Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.693Z"
+      "lastSuccess": "2026-12-10T04:50:09.813Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.679Z"
+      "lastSuccess": "2026-12-10T04:50:09.796Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.697Z"
+      "lastSuccess": "2026-12-10T04:50:09.817Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.729Z"
+      "lastSuccess": "2026-12-10T04:50:10.016Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.579Z"
+      "lastSuccess": "2026-12-10T04:50:09.620Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.684Z"
+      "lastSuccess": "2026-12-10T04:50:09.824Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-10T04:45:09.690Z"
+      "lastErrorAt": "2026-12-10T04:50:09.827Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.582Z"
+      "lastSuccess": "2026-12-10T04:50:09.576Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.782Z"
+      "lastSuccess": "2026-12-10T04:50:09.955Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.945Z"
+      "lastSuccess": "2026-12-10T04:50:09.979Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.960Z"
+      "lastSuccess": "2026-12-10T04:50:09.995Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-10T04:45:09.904Z"
+      "lastSuccess": "2026-12-10T04:50:09.965Z"
     }
   },
   "items": [
+    {
+      "id": "story_262b4c8a3bce8692",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Mamdani and City Council Reach Deal on Bill to Regulate Amazon",
+      "snippet": "The bill to improve conditions for Amazon delivery workers is a compromise between Mayor Zohran Mamdani and Julie Menin, the Council speaker, who had concerns about job losses.",
+      "link": "https://www.nytimes.com/2026/12/09/nyregion/mamdani-amazon-delivery-bill-drivers.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T04:35:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_a8a4601eb6ad4b10",
       "source": "Fox News",
@@ -2679,19 +2692,6 @@
       "link": "https://www.pbs.org/newshour/show/supreme-court-weighs-trumps-third-country-deportations",
       "imageUrl": null,
       "publishedAt": "2026-12-09T23:35:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b1cea3461e3f672b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Thune: Ending the filibuster would ‘blow this place up’",
-      "snippet": "Senate Majority Leader John Thune (R-S.D.) said that ending the Senate filibuster would “blow this place up” amid renewed calls from Democrats to reform or abolish it. Thune told Wall Street Journal columnist Kimberly Strassel on her podcas",
-      "link": "https://thehill.com/homenews/senate/6270269-john-thune-filibuster-warning/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_120826gn05_w.jpg?w=900",
-      "publishedAt": "2026-12-09T23:34:06.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
