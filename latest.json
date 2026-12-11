@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-11T14:45:09.459Z",
+  "updatedAt": "2026-12-11T14:50:09.678Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.579Z"
+      "lastSuccess": "2026-12-11T14:50:09.861Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.657Z"
+      "lastSuccess": "2026-12-11T14:50:09.918Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.617Z"
+      "lastSuccess": "2026-12-11T14:50:10.262Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.925Z"
+      "lastSuccess": "2026-12-11T14:50:09.878Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.922Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-11T14:50:09.863Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.721Z"
+      "lastSuccess": "2026-12-11T14:50:09.784Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.805Z"
+      "lastSuccess": "2026-12-11T14:50:09.940Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.841Z"
+      "lastSuccess": "2026-12-11T14:50:10.308Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.918Z"
+      "lastSuccess": "2026-12-11T14:50:10.002Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.780Z"
+      "lastSuccess": "2026-12-11T14:50:09.823Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.808Z"
+      "lastSuccess": "2026-12-11T14:50:09.863Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:10.159Z"
+      "lastSuccess": "2026-12-11T14:50:10.481Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.939Z"
+      "lastSuccess": "2026-12-11T14:50:10.040Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.704Z"
+      "lastSuccess": "2026-12-11T14:50:10.025Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:10.058Z"
+      "lastSuccess": "2026-12-11T14:50:10.060Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T14:45:09.958Z"
+      "lastErrorAt": "2026-12-11T14:50:10.061Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.965Z"
+      "lastSuccess": "2026-12-11T14:50:10.064Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.958Z"
+      "lastSuccess": "2026-12-11T14:50:10.048Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:10.021Z"
+      "lastSuccess": "2026-12-11T14:50:10.007Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:09.967Z"
+      "lastSuccess": "2026-12-11T14:50:10.019Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:10.040Z"
+      "lastSuccess": "2026-12-11T14:50:10.085Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:10.138Z"
+      "lastSuccess": "2026-12-11T14:50:10.238Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T14:45:11.587Z"
+      "lastSuccess": "2026-12-11T14:50:11.646Z"
     }
   },
   "items": [
+    {
+      "id": "story_942e7be013a4f171",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Senate tees up Friday test vote on funding bill to avoid shutdown",
+      "snippet": "It will take up the House-passed measure before it can go to Trump.",
+      "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T14:45:39.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
+    },
     {
       "id": "story_3af7964fa20cffde",
       "source": "Semafor",
@@ -105,6 +119,19 @@
       "link": "https://www.semafor.com/article/12/11/2026/a-dinosaur-skull-found-near-lesotho-shines-new-light-on-sauropod-evolution",
       "imageUrl": "https://img.semafor.com/4efa632213f04c587cfa6b5e3df4052abea0bf4e-2048x1623.jpg",
       "publishedAt": "2026-12-11T14:43:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bdcc3fa2c277f173",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "A new era for Israel after Netanyahu ousted as prime minister",
+      "snippet": "Gadi Eisenkot pledged to heal Israel after becoming the country's new prime minister, ousting longtime leader Benjamin Netanyahu. Trevor Phillips reports.",
+      "link": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T14:41:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2666,32 +2693,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-11T11:05:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e67662b480771941",
-      "source": "ProPublica",
-      "sourceColor": "#7A6A4A",
-      "headline": "They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave?",
-      "snippet": "The post They Were Freed From ICE Detention. Then They Faced a Choice: Fight to Stay, or Leave? appeared first on ProPublica.",
-      "link": "https://www.propublica.org/article/they-were-freed-from-ice-detention-then-they-faced-a-choice-fight-to-stay-or-leave",
-      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/Norma-01_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
-      "publishedAt": "2026-12-11T11:05:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1a15e487600c0677",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Mamdani’s sinister ‘Tax the Rich’ scheme",
-      "snippet": "New York City Mayor Zohran Mamdani held a “Tax the Rich” rally this week, at which Marxists, who were well-groomed in the way only free people in a market economy can be, shrieked at the crowd to join them in a campaign of envy and dominati",
-      "link": "https://www.washingtonexaminer.com/premium/4830428/mamdani-sinister-tax-the-rich-scheme/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T11:05:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
