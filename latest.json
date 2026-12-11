@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-11T17:55:06.699Z",
+  "updatedAt": "2026-12-11T18:00:16.752Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.749Z"
+      "lastSuccess": "2026-12-11T18:00:17.155Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.782Z"
+      "lastSuccess": "2026-12-11T18:00:17.203Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-11T17:55:07.053Z"
+      "online": true,
+      "lastSuccess": "2026-12-11T18:00:17.012Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.823Z"
+      "lastSuccess": "2026-12-11T18:00:17.245Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.791Z"
+      "lastSuccess": "2026-12-11T18:00:17.060Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.820Z"
+      "lastSuccess": "2026-12-11T18:00:17.257Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.847Z"
+      "lastSuccess": "2026-12-11T18:00:17.263Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.903Z"
+      "lastSuccess": "2026-12-11T18:00:17.473Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.869Z"
+      "lastSuccess": "2026-12-11T18:00:17.659Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.826Z"
+      "lastSuccess": "2026-12-11T18:00:17.100Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.818Z"
+      "lastSuccess": "2026-12-11T18:00:17.021Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:07.539Z"
+      "lastSuccess": "2026-12-11T18:00:16.963Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.816Z"
+      "lastSuccess": "2026-12-11T18:00:17.045Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.834Z"
+      "lastSuccess": "2026-12-11T18:00:17.338Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.911Z"
+      "lastSuccess": "2026-12-11T18:00:17.298Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T17:55:06.888Z"
+      "lastErrorAt": "2026-12-11T18:00:17.491Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.930Z"
+      "lastSuccess": "2026-12-11T18:00:17.498Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.881Z"
+      "lastSuccess": "2026-12-11T18:00:17.282Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.876Z"
+      "lastSuccess": "2026-12-11T18:00:17.077Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.924Z"
+      "lastSuccess": "2026-12-11T18:00:17.216Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:06.972Z"
+      "lastSuccess": "2026-12-11T18:00:17.726Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:07.261Z"
+      "lastSuccess": "2026-12-11T18:00:17.614Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:55:08.403Z"
+      "lastSuccess": "2026-12-11T18:00:17.683Z"
     }
   },
   "items": [
+    {
+      "id": "story_1ea173bd46190a41",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Putin says Trump informed him of the decision to free Russian journalist arrested in the U.S. earlier this month",
+      "snippet": "President Donald Trump said Russian President Vladimir Putin agreed to a pair of holiday ceasefires in Ukraine and completed arrangements for a prisoner exchange during a Friday phone call between the leaders.",
+      "link": "https://www.pbs.org/newshour/world/putin-says-trump-informed-him-of-the-decision-to-free-russian-journalist-arrested-in-the-u-s-earlier-this-month",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:52:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_12ccc3e3e666824f",
       "source": "CBS News",
@@ -109,6 +121,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_838e44086004c584",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Ukraine under top alert after surprising car explosion in Kyiv",
+      "snippet": "A deadly car explosion rocked Ukrainians on Friday. Dan Johnson with BBC News, a CBS News partner, joins with more details.",
+      "link": "https://www.cbsnews.com/video/ukraine-under-top-alert-after-surprising-car-explosion-in-kyiv/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:51:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_b86f2bbe5e75db51",
@@ -150,6 +175,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_93f9fce2b889b1b9",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "WATCH LIVE: House passes farm bill, delaying SNAP cost-sharing mandate for states",
+      "snippet": "The bill passed by an overwhelming vote of 376-43 in a unique display of bipartisanship on a major policy issue.",
+      "link": "https://www.pbs.org/newshour/politics/watch-live-house-passes-farm-bill-delaying-snap-cost-sharing-mandate-for-states",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:49:30.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
       "id": "story_145ed269e4a5f607",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -158,6 +196,19 @@
       "link": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
       "imageUrl": null,
       "publishedAt": "2026-12-11T17:48:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_abb44f803784a4be",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Latest news on Jacky Liang case as teens prep for court hearing and NYC grapples with crime",
+      "snippet": "Two of the teens charged in connection with Jacky Liang's murder are expected in court on Friday. This comes as New Yorkers grapple with the threat of violence on the subway. CBS News' Anna Schecter reports.",
+      "link": "https://www.cbsnews.com/video/latest-news-on-jacky-liang-case-as-teens-prep-for-court-hearing-and-nyc-grapples-with-crime/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:47:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -826,6 +877,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_89daa94cb90a19eb",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Senators are on the clock as they try to avert a possible government shutdown - AP News",
+      "snippet": "Senators are on the clock as they try to avert a possible government shutdown  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYkZKTUlJOXFIdDNneG9RaXkwbVRYWUlnV0h3NkpJaWZ1VTF5WFlMcVM2R1JOY29BMFZUMUI3SnZScVJVaGJLY2Q2dmxUM3Z0Sk1TWTdyVDhqWU5KQzUxREVVdDhKclFGUkVpM3kyRlZoTy1lLXNFQkVuU1FkQTBSYUowM0JlQW5Ebklwb1dfTS1jS0hyUHhmbkxjVV9Pa1hxVFZEVlJsQW02bVk?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:02:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_99abd0daa5e29e38",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -1450,6 +1514,19 @@
       "corroboratedCount": 4
     },
     {
+      "id": "story_b9c6ba1339227a18",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US court blocks punishment of Senator Mark Kelly over troop remarks - Reuters",
+      "snippet": "US court blocks punishment of Senator Mark Kelly over troop remarks  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQREhGdnFxQXBnWngyaGFrR0Q4Rkp5ZU00TFZYTHpUSDlHbVZ5MGtPV0x6NjgzSzJFV0VSRU9ZU3duV2JtcENKU0VzRHFxRE4tZHFrVjdQTTNVUHhkSG82NzcxeEVFZFZ6dHpqT0tOb3cxTHhqQmdteGJEX0VDSDVNRjNmOEhTU01SZVlBNG9uczNwb0ppYTNmUjFEbjUydjl2bnJUeTRZVlJQUQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T16:17:20.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_290da2326202dd2d",
       "source": "Semafor",
       "sourceColor": "#4A6A8A",
@@ -1578,6 +1655,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_3c546f2ec3afc30a",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word - Reuters",
+      "snippet": "In home ransacked by Israeli settlers, a Palestinian hopes Eisenkot will be as good as his word  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOY3RvNTdjQm9iM3BHOFEyTGZ4bDFqVW1Gam1PQlQzYW5GQ2d4cV93enBNS1VUUEkxVXhaNjVWLWNsdkdJVzFGNUhxNlFSVndxTENpQmotQk0wMVRiQTNZMmJhRlFuQnlUdDhxZTZQZDFwMVJzX2pBdHB5ekFSSUtyT2Q4SDFWQmdndUJjR3BBT1ZrbDliVllpQzVha1ZlS1M4LTlBX1pDc2d1U2VuLUZlZXYzc1Uxemlua1BpbQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T16:03:31.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_ab97899f1b6eab3e",
@@ -2602,97 +2692,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-11T14:55:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_04134c3953f532e7",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Punch the monkey dies in Japan, zoo says",
-      "snippet": "Punch, the baby orphan monkey who became a viral sensation after he was seen bonding with a plush orangutan toy, has died, a zoo in Japan said. Ramy Inocencio has more.",
-      "link": "https://www.cbsnews.com/video/punch-the-monkey-dies-in-japan-zoo-says/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:55:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_99060cc0d9150c6f",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
-      "snippet": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
-      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:55:06.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_908ed7f7eb5fb961",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Sindarov wins World Chess Championship",
-      "snippet": "A hard-fought draw in the 13th game was all it took to clinch the title for the Uzbek player. Now, Sindarov has his sights set on climbing the world chess rankings.",
-      "link": "https://www.dw.com/en/sindarov-wins-world-chess-championship/a-80200124?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:55:00.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e6e5ea8c994fee90",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "Chilean museum buys Diana’s ‘revenge dress’ for $7.2 million",
-      "snippet": "Santiago's Museum of Fashion bought Princess Diana's revenge dress for $7.2 million, setting a record for the most expensive garment sold at auction.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/11/latam-chile-diana-dress-auction/1131797000044/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/1131797000044/2026/upi_com/afd44e8d2c226d9fce2bea2b2d86d63a/v1.5/Chilean-museum-buys-Dianas-revenge-dress-for-72-million.jpg",
-      "publishedAt": "2026-12-11T14:53:47.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_76503cd677dfbbe7",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Remembering \"American Pie\" singer Don McLean after his death at 81",
-      "snippet": "Don McLean, the singer-songwriter behind the iconic hit \"American Pie,\" died at 81. Anthony Mason looks back at McLean's life.",
-      "link": "https://www.cbsnews.com/video/remembering-american-pie-singer-don-mclean-after-his-death-at-81/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:52:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6fc6687fc2b3457b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Most want Trump to compromise with Democrats in new Congress: Survey",
-      "snippet": "A majority of Americans want President Trump to work with Democrats when the party takes control of Congress next month, according to a new poll. The Washington Post/Ipsos survey found Trump’s approval rating unchanged from October but tied",
-      "link": "https://thehill.com/homenews/administration/6274099-donald-trump-democrats-house-senate-majority-compromise-120-congress-survey/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/05/JeffriesTrump_Lills-Kochi_AP_JScottApplewhite-MattRourke.jpg?w=900",
-      "publishedAt": "2026-12-11T14:49:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_919b69cd151cf934",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Businesses brace for impact as new hemp law goes into effect",
-      "snippet": "Businesses are bracing for potential economic impact as a new federal law banning certain hemp products takes effect Friday. Jason Allen reports.",
-      "link": "https://www.cbsnews.com/video/businesses-brace-for-impact-as-new-hemp-law-goes-into-effect/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:49:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
