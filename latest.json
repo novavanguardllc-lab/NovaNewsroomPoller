@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-11T18:55:06.479Z",
+  "updatedAt": "2026-12-11T19:00:17.422Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.630Z"
+      "lastSuccess": "2026-12-11T19:00:17.530Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.567Z"
+      "lastSuccess": "2026-12-11T19:00:17.603Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.925Z"
+      "lastSuccess": "2026-12-11T19:00:17.720Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.703Z"
+      "lastSuccess": "2026-12-11T19:00:17.823Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.721Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-11T19:00:17.721Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.611Z"
+      "lastSuccess": "2026-12-11T19:00:17.625Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.542Z"
+      "lastSuccess": "2026-12-11T19:00:17.746Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.643Z"
+      "lastSuccess": "2026-12-11T19:00:17.915Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.672Z"
+      "lastSuccess": "2026-12-11T19:00:17.804Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.616Z"
+      "lastSuccess": "2026-12-11T19:00:17.702Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.536Z"
+      "lastSuccess": "2026-12-11T19:00:17.749Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.598Z"
+      "lastSuccess": "2026-12-11T19:00:17.741Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.701Z"
+      "lastSuccess": "2026-12-11T19:00:17.818Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.608Z"
+      "lastSuccess": "2026-12-11T19:00:17.678Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.763Z"
+      "lastSuccess": "2026-12-11T19:00:17.835Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T18:55:06.750Z"
+      "lastErrorAt": "2026-12-11T19:00:17.829Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.757Z"
+      "lastSuccess": "2026-12-11T19:00:17.833Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.749Z"
+      "lastSuccess": "2026-12-11T19:00:17.859Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.742Z"
+      "lastSuccess": "2026-12-11T19:00:17.975Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.765Z"
+      "lastSuccess": "2026-12-11T19:00:17.855Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.781Z"
+      "lastSuccess": "2026-12-11T19:00:17.938Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:06.854Z"
+      "lastSuccess": "2026-12-11T19:00:18.139Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T18:55:08.884Z"
+      "lastSuccess": "2026-12-11T19:00:17.887Z"
     }
   },
   "items": [
@@ -106,6 +107,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-12T00:00:00.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3ea210e8962137f1",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Lebanon walks a tightrope as Hezbollah flexes muscles",
+      "snippet": "Iran-backed Hezbollah is flexing its muscles to demonstrate that it still wields enough power to force Lebanon to backtrack on legal decisions.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/11/lebanon-hezbollah-disruptions-unclear-future/4451797014439/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/4451797014439/2026/i/17970153887064/v1.5/Lebanon-walks-a-tightrope-as-Hezbollah-flexes-muscles.jpg",
+      "publishedAt": "2026-12-11T18:57:06.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -134,6 +148,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
+    },
+    {
+      "id": "story_9d1d40c9f37da3a6",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Luigi Mangione moved into special housing unit after being caught with flash drive, source says",
+      "snippet": "Luigi Mangione was moved to the special housing unit at the Brooklyn Metropolitan Detention Center after he attempted to smuggle a flash drive into the prison, according to a source with knowledge of the situation. CBS News' Anna Schecter h",
+      "link": "https://www.cbsnews.com/video/luigi-mangione-moved-into-special-housing-unit/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T18:49:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_8b4e9ada2bdb974e",
@@ -2666,32 +2693,6 @@
       "link": "https://www.cbsnews.com/video/colin-farrell-emma-fogarty-on-new-documentary-the-slightest-touch/",
       "imageUrl": null,
       "publishedAt": "2026-12-11T15:52:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_03a2940580ff1bda",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Passport data of Harry and Meghan, Sam Altman, and more are leaked in immigration system hack",
-      "snippet": "The passport data of Prince Harry, Meghan Markle, and OpenAI CEO Sam Altman was among among millions of travel records reportedly exposed through cybersecurity flaws in the immigration systems of six countries. Cybersecurity researcher Eato",
-      "link": "https://www.washingtonexaminer.com/policy/technology/4831099/passport-data-harry-meghan-sam-altman-leaked-immigration-hack/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T15:51:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_01137d469ce78da7",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US senators to probe Trump's use of $300 million TikTok settlement for 'vanity projects'",
-      "snippet": "Four senior US senators on Friday said they ​are opening an investigation into US President Donald Trump's decision to use at ​least $300 ‌million from a legal settlement ⁠with TikTok to pay for the construction ‌of \"vanity projects\", inclu",
-      "link": "https://www.france24.com/en/americas/20261211-us-senators-to-probe-trump-s-use-of-300-million-tiktok-settlement-for-vanity-projects",
-      "imageUrl": "https://s.france24.com/media/display/3ba33086-d99d-11f1-8b82-695cb59fade5/w:1024/p:16x9/20b103876c41e92f277acb0a56147bacf9180fdc.jpg",
-      "publishedAt": "2026-12-11T15:49:36.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
