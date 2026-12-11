@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-11T16:55:08.205Z",
+  "updatedAt": "2026-12-11T17:00:18.261Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.357Z"
+      "lastSuccess": "2026-12-11T17:00:18.375Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.346Z"
+      "lastSuccess": "2026-12-11T17:00:18.415Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.317Z"
+      "lastSuccess": "2026-12-11T17:00:18.468Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.327Z"
+      "lastSuccess": "2026-12-11T17:00:18.515Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.370Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-11T17:00:18.604Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.360Z"
+      "lastSuccess": "2026-12-11T17:00:18.501Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.531Z"
+      "lastSuccess": "2026-12-11T17:00:18.598Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.464Z"
+      "lastSuccess": "2026-12-11T17:00:18.651Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.407Z"
+      "lastSuccess": "2026-12-11T17:00:18.583Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.365Z"
+      "lastSuccess": "2026-12-11T17:00:18.449Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.367Z"
+      "lastSuccess": "2026-12-11T17:00:18.473Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:09.058Z"
+      "lastSuccess": "2026-12-11T17:00:18.490Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.469Z"
+      "lastSuccess": "2026-12-11T17:00:18.508Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.383Z"
+      "lastSuccess": "2026-12-11T17:00:18.615Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.507Z"
+      "lastSuccess": "2026-12-11T17:00:18.619Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T16:55:08.488Z"
+      "lastErrorAt": "2026-12-11T17:00:18.625Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.475Z"
+      "lastSuccess": "2026-12-11T17:00:18.659Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.487Z"
+      "lastSuccess": "2026-12-11T17:00:18.608Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.325Z"
+      "lastSuccess": "2026-12-11T17:00:18.592Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.453Z"
+      "lastSuccess": "2026-12-11T17:00:18.602Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.606Z"
+      "lastSuccess": "2026-12-11T17:00:18.797Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:08.449Z"
+      "lastSuccess": "2026-12-11T17:00:18.739Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T16:55:10.049Z"
+      "lastSuccess": "2026-12-11T17:00:18.754Z"
     }
   },
   "items": [
+    {
+      "id": "story_062832f92f7044b8",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "EU delays budget showdown: What does it mean for Europe and Ukraine?",
+      "snippet": "EU leaders had hoped to agree on the bloc's next budget before the end of the year. Now negotiations have been pushed back again, raising questions over Europe's spending priorities and future support for Ukraine.",
+      "link": "https://www.dw.com/en/eu-delays-budget-showdown-what-does-it-mean-for-europe-and-ukraine/a-80202489?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T16:56:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_236a7f20c76ddcf2",
       "source": "DW",
@@ -534,6 +548,19 @@
       "link": "https://thehill.com/homenews/campaign/fight-for-2028/6274881-rubio-dismisses-presidential-run/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343652744550-e1796839914150.jpg?w=900",
       "publishedAt": "2026-12-11T16:06:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_19816fae50aed180",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Democrats Eye Ways to Repeal Trump’s Tariffs and Restrict Trade War",
+      "snippet": "The move comes as the Trump administration tries to encourage Congress to cement in place some duties to protect vital industries",
+      "link": "https://www.nytimes.com/2026/12/11/business/trump-tariffs-democrats.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T16:05:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1054,6 +1081,19 @@
       "link": "https://www.foxnews.com/media/biden-aide-agents-panic-after-reporter-does-surprise-amtrak-interview-him",
       "imageUrl": null,
       "publishedAt": "2026-12-11T15:27:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5dcafa6779a7892a",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "New Permitting Law Will Lead to More Power Lines and Pipelines",
+      "snippet": "A law signed by President Trump streamlines federal approvals for infrastructure projects that energy companies had long sought.",
+      "link": "https://www.nytimes.com/2026/12/11/business/energy-environment/energy-demand-permits-data-centers.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T15:27:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-11T13:25:24.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_42f81f969b7814ec",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
-      "snippet": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
-      "link": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T13:24:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_34889529469145b4",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Jake Dickert betrayed Wake Forest for Michigan. He can watch the Rose Bowl from his couch",
-      "snippet": "Jake Dickert signed with Michigan after reportedly turning down more than $10 million to stay, and Wake Forest's Rose Bowl plans are now in serious doubt.",
-      "link": "https://www.foxnews.com/outkick-sports/jake-dickert-betrayed-wake-forest-michigan-watch-rose-bowl-couch",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T13:24:17.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1267e1c0f4fca348",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Ebola outbreak in Congo tops 13,000 confirmed cases",
-      "snippet": "The Ebola outbreak in eastern Congo has surpassed 13,000 confirmed cases, according to government data",
-      "link": "https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T13:22:25.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
