@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-11T04:20:09.720Z",
+  "updatedAt": "2026-12-11T04:25:06.734Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.777Z"
+      "lastSuccess": "2026-12-11T04:25:06.889Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.800Z"
+      "lastSuccess": "2026-12-11T04:25:06.784Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.791Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-11T04:25:07.189Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.766Z"
+      "lastSuccess": "2026-12-11T04:25:06.794Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.866Z"
+      "lastSuccess": "2026-12-11T04:25:06.913Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.759Z"
+      "lastSuccess": "2026-12-11T04:25:06.861Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.913Z"
+      "lastSuccess": "2026-12-11T04:25:06.970Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.881Z"
+      "lastSuccess": "2026-12-11T04:25:06.933Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.936Z"
+      "lastSuccess": "2026-12-11T04:25:06.931Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.835Z"
+      "lastSuccess": "2026-12-11T04:25:07.039Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T04:20:09.977Z"
+      "lastErrorAt": "2026-12-11T04:25:07.039Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.858Z"
+      "lastSuccess": "2026-12-11T04:25:06.822Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.965Z"
+      "lastSuccess": "2026-12-11T04:25:07.103Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.955Z"
+      "lastSuccess": "2026-12-11T04:25:07.028Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.933Z"
+      "lastSuccess": "2026-12-11T04:25:07.008Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.921Z"
+      "lastSuccess": "2026-12-11T04:25:06.948Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.939Z"
+      "lastSuccess": "2026-12-11T04:25:06.927Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.926Z"
+      "lastSuccess": "2026-12-11T04:25:06.943Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:10.042Z"
+      "lastSuccess": "2026-12-11T04:25:07.098Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.950Z"
+      "lastSuccess": "2026-12-11T04:25:07.051Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:10.263Z"
+      "lastSuccess": "2026-12-11T04:25:07.184Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:10.082Z"
+      "lastSuccess": "2026-12-11T04:25:07.139Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T04:20:09.838Z"
+      "lastSuccess": "2026-12-11T04:25:06.864Z"
     }
   },
   "items": [
+    {
+      "id": "story_d67b999eaddd9771",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Haley Stevens says el Sayed book deal ‘slap in the face to my people’",
+      "snippet": "Outgoing Rep. Haley Stevens (D-MI) is taking aim at her former political primary opponent, Sen.-elect Abdul el Sayed (D-MI), after he agreed to a book deal, calling the agreement a “slap in the face.” Stevens, who endorsed Republican Mike R",
+      "link": "https://www.washingtonexaminer.com/news/house/4830843/haley-stevens-el-sayed-book-deal/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T04:23:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_7e8d1acfb0ff1494",
       "source": "Al Jazeera",
@@ -105,6 +119,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-11T04:16:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_057e47a4511683e5",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Marco Rubio celebrates America’s love of an underdog in Patriot of the Year speech",
+      "snippet": "Secretary of State Marco Rubio accepted the Patriot of the Year award and traced Norman Rockwell's \"Freedom of Speech\" painting to America's soul.",
+      "link": "https://www.foxnews.com/politics/marco-rubio-celebrates-americas-love-underdog-patriot-year-speech",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T04:13:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1696,6 +1723,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_bc04106962878ca0",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response - Reuters",
+      "snippet": "Congo's Ebola cases exceed 13,000 as insecurity hampers the response  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZ0FMSFBROFBTRUllWkpSRXNKdzNlLXhLQlA1OW0yYmVJMTRFLUtUVjFTelV2TUc4ZWlZT3ktLVowVWVZcWd3ZHItOENQT2wxX0hjTS10WW9ydnZlSWZZZUNERWY5QTFTODhwbTV1cll0dkxZYkFpWHg3akt5dGpPNTBVWGpHMDNuNXlZMGxBSHZfNzFORWUxZlp1NVQwWkk4ODdnNFB1ZVM0NlUzVnBPYjl1QTVpREtFUmRGMndzNlBmWWkzMTV0dTJWRQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:53:35.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_6a0d633f80fffd74",
       "source": "NBC News",
       "sourceColor": "#8A5A3E",
@@ -1811,6 +1851,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 4
+    },
+    {
+      "id": "story_72d6f230a5de4fbd",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Putin says Russia will strengthen economic and military resilience of Kaliningrad exclave - Reuters",
+      "snippet": "Putin says Russia will strengthen economic and military resilience of Kaliningrad exclave  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUE5GdU9FeVRfelRXRzlLM1l6YUtNekIyaTlBV2N2TWhCVGtudElBUUFja0xVYlZQdFhYM1ktV3FMYTZueGpRWkxZSmUxREpRMEhtVXplVjVob2IwTGlWa3NJQmo4LXFfQXhhTWRqcVdHMVVhQnAzRW9sZVRtNGdIYk9PUVRhYW5xMmZlZ25FUHRtTFN3UXJfOVFOOTNEWVAwZlZmZEtGempHUzY0LWtDenRsZF96V0I2RDJ1NkFFaWk?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:43:43.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_6726a6be8d70f586",
@@ -2643,58 +2696,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_b06ba6c5f9c3a419",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Don McLean, ‘American Pie’ singer-songwriter, dies at 81",
-      "snippet": "Mr. McLean’s 1971 song considered the aftermath of “the day the music died” with a stream-of-consciousness structure.",
-      "link": "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T22:41:15.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 8
-    },
-    {
-      "id": "story_b6372464b720f8ec",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Sale of The Blade newspaper in Toledo to MediaNews Group comes weeks before looming shutdown - AP News",
-      "snippet": "Sale of The Blade newspaper in Toledo to MediaNews Group comes weeks before looming shutdown  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOGV5Yy1RS2w5R1VWUDZOVFMwRl84aFBmY1NRTlk3THhMSnh1MmJoc3M4NDFYMUlyQmxNX3FCMjBKNVVXU3JMdEtsNzhWMFFUMWlidk9tZzlhVV9zLVRyNUlGYkNLd1lBWklFUFZFTms0ZnRZTkpDbW1IVDdnMlRTOXU2WFpVV2lGYlZmYkpZaEJsWjFwVXhNX3JyTFRUQW9pNTdnQWZB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T22:41:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_04a30c627fdbab83",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-      "snippet": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
-      "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T22:40:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_20492ec5fae98282",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Nvidia’s Stock Erases Gains Since Jensen Huang’s Return",
-      "snippet": "The company’s share price has faced pressure as Congress stepped up scrutiny of Mr. Huang and the company released a delayed financial filing detailing new and daunting risks.",
-      "link": "https://www.nytimes.com/2026/12/10/business/nvidia-stock-jensen-huang.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T22:39:27.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
