@@ -1,101 +1,140 @@
 {
-  "updatedAt": "2026-12-11T00:25:06.919Z",
+  "updatedAt": "2026-12-11T00:30:12.109Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.203Z"
+      "lastSuccess": "2026-12-11T00:30:12.346Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.425Z"
+      "lastSuccess": "2026-12-11T00:30:12.166Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.142Z"
+      "lastSuccess": "2026-12-11T00:30:12.588Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.265Z"
+      "lastSuccess": "2026-12-11T00:30:12.602Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.007Z"
+      "lastSuccess": "2026-12-11T00:30:12.307Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.044Z"
+      "lastSuccess": "2026-12-11T00:30:12.264Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.191Z"
+      "lastSuccess": "2026-12-11T00:30:12.448Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.124Z"
+      "lastSuccess": "2026-12-11T00:30:12.388Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.119Z"
+      "lastSuccess": "2026-12-11T00:30:12.407Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.110Z"
+      "lastSuccess": "2026-12-11T00:30:12.384Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T00:25:07.289Z"
+      "lastErrorAt": "2026-12-11T00:30:12.509Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.084Z"
+      "lastSuccess": "2026-12-11T00:30:12.303Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.296Z"
+      "lastSuccess": "2026-12-11T00:30:12.489Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.271Z"
+      "lastSuccess": "2026-12-11T00:30:12.478Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.146Z"
+      "lastSuccess": "2026-12-11T00:30:12.402Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.356Z"
+      "lastSuccess": "2026-12-11T00:30:12.570Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.330Z"
+      "lastSuccess": "2026-12-11T00:30:12.472Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.306Z"
+      "lastSuccess": "2026-12-11T00:30:12.455Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.558Z"
+      "lastSuccess": "2026-12-11T00:30:12.565Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.226Z"
+      "lastSuccess": "2026-12-11T00:30:12.466Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.414Z"
+      "lastSuccess": "2026-12-11T00:30:12.645Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.461Z"
+      "lastSuccess": "2026-12-11T00:30:12.717Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T00:25:07.101Z"
+      "lastSuccess": "2026-12-11T00:30:12.268Z"
     }
   },
   "items": [
+    {
+      "id": "story_a5435473e012c43d",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Nurse killed by inmate at Tennessee prison, authorities say",
+      "snippet": "CoreCivic said the nurse died after being assaulted by an inmate at the South Central Correctional Facility in Clifton on Wednesday.",
+      "link": "https://www.cbsnews.com/news/nurse-killed-tennessee-prison-corecivic/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T00:26:06.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_1022a17c95ba9947",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Zelenskyy says Russia is boosting its forces near Poland and Lithuania",
+      "snippet": "Russia is preparing more destabilization operations in Europe and is building up its military presence in the Kaliningrad exclave between Poland and Lithuania, Ukrainian President Volodymyr Zelenskyy said Thursday, citing Ukrainian military",
+      "link": "https://www.pbs.org/newshour/world/zelenskyy-says-russia-is-boosting-its-forces-near-poland-and-lithuania",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T00:23:08.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c5aef6def9f37dc3",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trump eyes bringing back ‘tremendously talented’ Republican from election loss with vacant UN role",
+      "snippet": "Donald Trump floated Mike Lawler as a possible U.N. ambassador pick, but Senate confirmation may prove tricky with Democrats set to hold 56 seats in January.",
+      "link": "https://www.foxnews.com/world/trump-eyes-bringing-back-tremendously-talented-republican-from-election-loss-vacant-un-role",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T00:20:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_025524738122209c",
       "source": "ABC News",
@@ -469,6 +508,19 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOUhCU2hGa1gxM3N1OE9QNG9yYjNZc19MdC16dUI3OUpaN1QtTXFRRWQwZ0lmQkRhTm9uU0xSdXlhVzVONlJ3Z00ya092UEctaXRoSng1Uk0wYnNOcHZmdjBiRWtfWDljb1hPX0h5Mk03a250eWtmRWV1YWVsejZxQk5DWmp3YnppMGFUYVMxZV9qQQ?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-10T23:39:18.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_661ff15f5247eae2",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Truck driver’s attorneys say lawsuit over fight with Mark Sanchez has been ‘successfully resolved’ - AP News",
+      "snippet": "Truck driver’s attorneys say lawsuit over fight with Mark Sanchez has been ‘successfully resolved’  AP News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTEFBUHBqS3htSWZyM0NZOUdleUJ3dm92azdfUjFWU3VxQmNSOXJvUHNEMHRyZlZOWHdDRG1hRk1paWdpaEs2b1R0RXZxTjdERU5kNW1xYzFVUDJXZm5wN0FoOU5Ca0NGYkdlWDQ2QVhsMGNoLVdJTDgwU3o3eEJfeHV3Rlp6c19obkF5RWFPT294WW1aT1NzZ0Viak0zNjNxY2FHR3NZd1czNjVhSFZLMFJn?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-10T23:37:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2643,58 +2695,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_1ca49d9a9b24a14a",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US ends temporary legal status for Lebanon despite ongoing Israeli invasion",
-      "snippet": "Trump administration ends Temporary Protected Status that allowed Lebanese citizens to remain in US amid war.",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-ends-temporary-legal-status-for-lebanon-despite-ongoing-israeli-invasion?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:23:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a013969297ea51bd",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "TNF best bets and player props for Vikings-Patriots: Five plays for a cold night in New England",
-      "snippet": "Vikings vs. Patriots TNF best bets and props: Patriots +4.5, Under 39.5, plus Tommy DeVito and Justin Jefferson player props for Thursday Night Football.",
-      "link": "https://www.foxnews.com/outkick-betting/tnf-best-bets-player-props-vikings-patriots-five-plays-cold-night-new-england",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:23:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_605f38989f1086be",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Senate will take up House bill to fund government before shutdown deadline",
-      "snippet": "If the measure garners enough support in the Senate, it could be sent to President Donald Trump’s desk before the Friday night deadline.",
-      "link": "https://www.washingtonpost.com/business/2026/12/10/senate-moves-avoid-government-shutdown/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:23:08.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_1c101909db6a827a",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Don McLean, ‘American Pie’ singer-songwriter, dead at 81",
-      "snippet": "Singer-songwriter Don McLean, whose hit \"American Pie\" chronicled shifting American society in the 1950s and '60s, has died at the age of 81.",
-      "link": "https://www.foxnews.com/entertainment/don-mclean-american-pie-singer-songwriter-dead-81",
-      "imageUrl": null,
-      "publishedAt": "2026-12-10T21:23:01.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 7
     }
   ]
 }
