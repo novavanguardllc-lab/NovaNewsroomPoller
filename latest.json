@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-11T15:15:09.798Z",
+  "updatedAt": "2026-12-11T15:20:09.749Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.926Z"
+      "lastSuccess": "2026-12-11T15:20:09.800Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.957Z"
+      "lastSuccess": "2026-12-11T15:20:09.838Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.944Z"
+      "lastSuccess": "2026-12-11T15:20:09.847Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.983Z"
+      "lastSuccess": "2026-12-11T15:20:09.884Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.981Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-11T15:20:09.919Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.900Z"
+      "lastSuccess": "2026-12-11T15:20:09.900Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.998Z"
+      "lastSuccess": "2026-12-11T15:20:09.889Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.165Z"
+      "lastSuccess": "2026-12-11T15:20:10.019Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.099Z"
+      "lastSuccess": "2026-12-11T15:20:10.057Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.000Z"
+      "lastSuccess": "2026-12-11T15:20:09.858Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.898Z"
+      "lastSuccess": "2026-12-11T15:20:09.877Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.939Z"
+      "lastSuccess": "2026-12-11T15:20:09.817Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.979Z"
+      "lastSuccess": "2026-12-11T15:20:09.882Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.036Z"
+      "lastSuccess": "2026-12-11T15:20:09.976Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.017Z"
+      "lastSuccess": "2026-12-11T15:20:09.919Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T15:15:10.176Z"
+      "lastErrorAt": "2026-12-11T15:20:10.002Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.218Z"
+      "lastSuccess": "2026-12-11T15:20:09.983Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.103Z"
+      "lastSuccess": "2026-12-11T15:20:09.898Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:09.962Z"
+      "lastSuccess": "2026-12-11T15:20:09.881Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.101Z"
+      "lastSuccess": "2026-12-11T15:20:09.937Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.289Z"
+      "lastSuccess": "2026-12-11T15:20:10.187Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:10.157Z"
+      "lastSuccess": "2026-12-11T15:20:10.102Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T15:15:11.720Z"
+      "lastSuccess": "2026-12-11T15:20:12.017Z"
     }
   },
   "items": [
+    {
+      "id": "story_d6c1167a551f4d31",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Trump predicts Israeli foreign relations to improve under Eisenkot",
+      "snippet": "President Trump says \"it was time\" for Netanyahu to go, and he predicts Israel will have \"much better\" relations with the world under new Prime Minister Gadi Eisenkot.",
+      "link": "https://www.cbsnews.com/news/trump-netanyahu-israel-foreign-relations-eisenkot/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T15:14:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b48b865998aa2aab",
       "source": "Wash Examiner",
@@ -118,6 +132,19 @@
       "link": "https://thehill.com/homenews/administration/6274301-trump-job-approval-rating-emerson/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341731869654-e1796674951975.jpg?w=900",
       "publishedAt": "2026-12-11T15:12:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8605b2483109b4cd",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Children allowed to keep gold jewellery worth €28,000 found in German woods",
+      "snippet": "The children found the jewellery hidden inside a glass jar wrapped in two plastic bags in May.",
+      "link": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T15:11:21.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -147,6 +174,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_eb62db685fbe911f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Squishy toys that are as fun to squeeze as they are to unwrap",
+      "snippet": "Shop squishy toys this holiday season that shaped like butter, bread and apples, plus colorful cubes and mystery dumplings. They make fun gifts for kids who love to fidget.",
+      "link": "https://www.foxnews.com/lifestyle/squishy-toys-fun-squeeze-unwrap",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T15:10:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_665fb0bb3b99992a",
@@ -381,6 +421,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_99060cc0d9150c6f",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "God, drugs and rock 'n' roll - the true meaning of Don McLean's American Pie",
+      "snippet": "The song's lyrics sparked fevered speculation, but McLean did reveal their meaning before his death.",
+      "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T14:55:06.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_908ed7f7eb5fb961",
@@ -2640,58 +2693,6 @@
       "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
       "imageUrl": null,
       "publishedAt": "2026-12-11T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f40ded8ce51bfa33",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Sharp pantsuit, thin file: AOC wants a promotion",
-      "snippet": "Growing up, I pictured Congress as a room full of generals, builders, doctors and lawyers, people who’d done something hard before asking to run the country. You know, the best and brightest that America has to offer. On Dec. 8, Rep. Alexan",
-      "link": "https://www.washingtonexaminer.com/op-eds/4829678/aoc-senate-run-lack-of-legislative-record-ask-what-contender-decisions-have-cost-taxpayers/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_741a34c1d4674c4c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "The Iran crisis: No peace, no war, just winning",
-      "snippet": "The U.S. campaign of economic isolation, naval enforcement, and targeted strikes against Iran is steadily shifting the balance in the Gulf. Treasury Secretary Scott Bessent’s Dec. 8 assessment of Operation Economic Outcast shows a regime lo",
-      "link": "https://www.washingtonexaminer.com/op-eds/4830368/iran-sanctions-economic-pressure-working/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_30804c34b7ae186a",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Why this 2028 Democratic ticket could win the White House",
-      "snippet": "Democratic Sen. Jon Ossoff has emerged as a potential frontrunner for the 2028 presidential election due to his perceived 'it factor' and effective communication skills.",
-      "link": "https://thehill.com/opinion/campaign/6272478-ossoff-mark-kelly-ticket/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26308111518684.jpg?w=900",
-      "publishedAt": "2026-12-11T12:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_70d27c8dc7f31b44",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Remorse? For what?’: podcaster James English sentenced to community work for attacking pregnant woman",
-      "snippet": "Podcast host with links to the far right must complete 220 hours of unpaid work after abusing his former partner\nThe manosphere podcaster James English has been sentenced to unpaid community work after he was convicted of attacking his preg",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T11:59:41.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
