@@ -1,101 +1,180 @@
 {
-  "updatedAt": "2026-12-11T13:50:09.838Z",
+  "updatedAt": "2026-12-11T13:55:07.199Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:09.904Z"
+      "lastSuccess": "2026-12-11T13:55:07.348Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.007Z"
+      "lastSuccess": "2026-12-11T13:55:07.319Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:09.958Z"
+      "lastSuccess": "2026-12-11T13:55:07.768Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.119Z"
+      "lastSuccess": "2026-12-11T13:55:07.560Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.162Z"
+      "lastSuccess": "2026-12-11T13:55:07.599Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.062Z"
+      "lastSuccess": "2026-12-11T13:55:07.461Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.065Z"
+      "lastSuccess": "2026-12-11T13:55:07.586Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.127Z"
+      "lastSuccess": "2026-12-11T13:55:07.582Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.088Z"
+      "lastSuccess": "2026-12-11T13:55:07.546Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:09.940Z"
+      "lastSuccess": "2026-12-11T13:55:07.421Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:09.923Z"
+      "lastSuccess": "2026-12-11T13:55:07.381Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.058Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-11T13:55:07.746Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.102Z"
+      "lastSuccess": "2026-12-11T13:55:07.563Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:09.979Z"
+      "lastSuccess": "2026-12-11T13:55:07.622Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.164Z"
+      "lastSuccess": "2026-12-11T13:55:07.589Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T13:50:10.160Z"
+      "lastErrorAt": "2026-12-11T13:55:07.601Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.167Z"
+      "lastSuccess": "2026-12-11T13:55:07.743Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.144Z"
+      "lastSuccess": "2026-12-11T13:55:07.762Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.133Z"
+      "lastSuccess": "2026-12-11T13:55:07.605Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.187Z"
+      "lastSuccess": "2026-12-11T13:55:07.624Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.197Z"
+      "lastSuccess": "2026-12-11T13:55:07.812Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:10.304Z"
+      "lastSuccess": "2026-12-11T13:55:07.739Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T13:50:12.023Z"
+      "lastSuccess": "2026-12-11T13:55:10.049Z"
     }
   },
   "items": [
+    {
+      "id": "story_76748b210b5b97e6",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+      "snippet": "",
+      "link": "https://www.foxnews.com/tech/hacker-dumps-passport-info-millions-people-after-exploiting-six-nations-immigration-systems",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:52:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d7e0276aebcf36a5",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Passport, travel details of British royals, former global leaders hacked",
+      "snippet": "An urgent probe was underway in Britain into how travel records of members of the royal family, including Harry and Meghan, were able to be accessed",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/11/probe-into-passports-hack/9821796990814/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/9821796990814/2026/upi/bec91af1f43bd1e4e0c599c674317675/v1.5/Passport-travel-details-of-British-royals-former-global-leaders-hacked.jpg",
+      "publishedAt": "2026-12-11T13:52:25.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6011453e1e991bb8",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Reddit users share the most absurd and craziest things they witnessed in Las Vegas casinos",
+      "snippet": "A viral Reddit thread asked Las Vegas casino security workers for the wildest things they've seen, and the answers include counterfeit money and worse.",
+      "link": "https://www.foxnews.com/outkick-culture/reddit-users-share-absurd-craziest-things-witnessed-las-vegas-casinos",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:51:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ce499a7877e6fb20",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Live updates: Senate meets for CR vote to avoid looming shutdown",
+      "snippet": "The Senate will meet Friday to vote on a House-passed funding bill that would halt the possibility of a government shutdown, at least for now. Senators have been negotiating on a bipartisan continuing resolution (CR) to avert a funding laps",
+      "link": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_120926gn06_w.jpg?w=900",
+      "publishedAt": "2026-12-11T13:51:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e8a83709ce885b56",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " 6-year-old boy speaks out after spending night alone lost in Arizona mountains",
+      "snippet": "Genghis Ahmed was found by officials who used multiple MQ-9 unmanned aircraft to provide aerial surveillance and successfully detect and locate him.",
+      "link": "https://abcnews.com/GMA/Culture/missing-boy-speaks-after-night-arizonas-catalina-foothills/story?id=138834254",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:44:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_432b855e9233398d",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Fetterman foe who says senator 'betrayed' Pennsylvanians declines to mount 2028 Senate bid",
+      "snippet": "Pennsylvania state Rep. Malcolm Kenyatta said that he won't run for U.S. Senate but slammed Sen. John Fetterman, accusing him of betraying Pennsylvanians.",
+      "link": "https://www.foxnews.com/politics/fetterman-foe-says-senator-betrayed-pennsylvanians-declines-mount-2028-senate-bid",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:43:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b5c0b8b4e9a8db1b",
       "source": "Wash Examiner",
@@ -201,6 +280,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_42f81f969b7814ec",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israel launches deadly attacks in Gaza, West Bank, as Eisenkot takes power",
+      "snippet": "The continued violence increases concern that change of Israeli leadership unlikely to improve situation on the ground.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:24:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_34889529469145b4",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -209,6 +301,19 @@
       "link": "https://www.foxnews.com/outkick-sports/jake-dickert-betrayed-wake-forest-michigan-watch-rose-bowl-couch",
       "imageUrl": null,
       "publishedAt": "2026-12-11T13:24:17.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1267e1c0f4fca348",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Ebola outbreak in Congo tops 13,000 confirmed cases",
+      "snippet": "The Ebola outbreak in eastern Congo has surpassed 13,000 confirmed cases, according to government data",
+      "link": "https://abcnews.com/Health/wireStory/ebola-outbreak-congo-tops-13000-confirmed-cases-138843888",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:22:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -287,6 +392,19 @@
       "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4830943/rubio-laughs-off-48-cry-fox-nation-patriot-awards/",
       "imageUrl": null,
       "publishedAt": "2026-12-11T13:09:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0e4abcd53a688b67",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Burnham insists all funding options for BBC remain on the table",
+      "snippet": "Exclusive: Prime minister responds to recent backlash and says government on verge of unveiling plans for corporation\nAndy Burnham has insisted that all options for funding the BBC remain on the table, including the merits of subscription m",
+      "link": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T13:08:15.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2576,123 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-11T10:00:00.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_278172b96088f540",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
-      "snippet": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a545d8695d84159c",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Trump administration turns to AI to screen civil rights complaints",
-      "snippet": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2ea8661089e77c7a",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Fill in the blank in the quiz: Princess Diana's ______ sold for $7.2 million?!",
-      "snippet": "Plus: AOC, John Wayne, a black sheep and a press secretary!",
-      "link": "https://www.npr.org/2026/12/11/g-s1-158570/trump-nvidia-aoc-arch-news-quiz",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_25d935acd78eefbc",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "With a potential shutdown looming, Senate will vote on government funding bill",
-      "snippet": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
-      "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_0343c8dc804e8089",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Were animals really put on trial in the Middle Ages? Take our history quiz.",
-      "snippet": "Plus, was people’s life expectancy that short? Find out in our weekly Myth vs. Fact history quiz.",
-      "link": "https://www.washingtonpost.com/nation/interactive/2026/12/11/how-long-did-people-really-live-middle-ages-test-your-knowledge/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dc7a5289c30acfe2",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "See how much more holiday travel could cost you this year",
-      "snippet": "Whether your holiday travel is a road trip or a flight, check out our interactive calculator to see how much your trip will cost.",
-      "link": "https://www.washingtonpost.com/business/interactive/2026/12/11/see-how-much-more-holiday-travel-could-cost-you-this-year/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6406f9d5f850a8ca",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Is it cheating to take a GLP-1 drug?",
-      "snippet": "Ask anyone who has used a GLP-1 drug, and chances are they've heard some version of the same sentiment: It’s the easy way out.",
-      "link": "https://www.washingtonpost.com/health/2026/12/11/is-it-cheating-take-glp-1-drug/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_99b8f48dd9b9a792",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "A legacy of bloodshed plagues Mexico’s ‘war on drugs’ 20 years later - AP News",
-      "snippet": "A legacy of bloodshed plagues Mexico’s ‘war on drugs’ 20 years later  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdndSc2N4eXhrVnA3X3F3YTlxSXowSmVvQXFQa2NQTnMzZTZhUksxZWR6QlNCN2I4S1Z2OWNUNlkzcko1UWEtUkpGOGc5VG94STBrYkx6UnQ2QVd3ZlFBb1dkNTZmZXFVNTUwZ2Y0X1JROFpYVDVfVDZEV0NsRjBaNFBVQlo5STBqc3NKUkIzWTBpU0NnSzA0UG9JTmdFNHdackl1Q21GRFljcGg2TWZUYWthNXo1VnFaeUE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8868c68f2b5d4bac",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Do you know what happened this week? Test your knowledge - AP News",
-      "snippet": "Do you know what happened this week? Test your knowledge  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WenJzNC1sZ21oS251X1Y0TG9pLUJRSmZJSVV4eTVmcWpnR3RCSW5kVDZ0R1M2R1FSQXdvX1hjcHRUQW1oZnJXVVd4a3F2SHdaMUtlNmF3RGZuSlJnT0FzNQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
