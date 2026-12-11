@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-11T11:50:09.745Z",
+  "updatedAt": "2026-12-11T11:55:07.777Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.939Z"
+      "lastSuccess": "2026-12-11T11:55:07.893Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.900Z"
+      "lastSuccess": "2026-12-11T11:55:07.998Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.362Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-11T11:55:08.305Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.942Z"
+      "lastSuccess": "2026-12-11T11:55:07.917Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.955Z"
+      "lastSuccess": "2026-12-11T11:55:07.939Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.854Z"
+      "lastSuccess": "2026-12-11T11:55:07.979Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.043Z"
+      "lastSuccess": "2026-12-11T11:55:08.091Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.985Z"
+      "lastSuccess": "2026-12-11T11:55:08.130Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.051Z"
+      "lastSuccess": "2026-12-11T11:55:08.161Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.064Z"
+      "lastSuccess": "2026-12-11T11:55:08.017Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T11:50:10.054Z"
+      "lastErrorAt": "2026-12-11T11:55:08.199Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.116Z"
+      "lastSuccess": "2026-12-11T11:55:08.103Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.059Z"
+      "lastSuccess": "2026-12-11T11:55:08.206Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.098Z"
+      "lastSuccess": "2026-12-11T11:55:08.195Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.072Z"
+      "lastSuccess": "2026-12-11T11:55:08.139Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.047Z"
+      "lastSuccess": "2026-12-11T11:55:08.179Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.218Z"
+      "lastSuccess": "2026-12-11T11:55:08.182Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.079Z"
+      "lastSuccess": "2026-12-11T11:55:08.211Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.214Z"
+      "lastSuccess": "2026-12-11T11:55:08.399Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.127Z"
+      "lastSuccess": "2026-12-11T11:55:08.117Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:11.969Z"
+      "lastSuccess": "2026-12-11T11:55:10.384Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:10.242Z"
+      "lastSuccess": "2026-12-11T11:55:08.242Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T11:50:09.861Z"
+      "lastSuccess": "2026-12-11T11:55:07.898Z"
     }
   },
   "items": [
+    {
+      "id": "story_5e01dc35112b2124",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Eritrea condemns UK’s visa ban over migrant returns",
+      "snippet": "Home Office has banned all visitors from Eritrea it refused to accept migrant returns\nEritrea has condemned the UK’s move to suspend visas for all nationals of the east African country.\nOn Friday, Eritrea’s information minister, Yemane Mesk",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:48:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc21ba634247ba0d",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "What to Know About the U.S. Blockade of Cuba",
+      "snippet": "The Trump administration has cut off oil imports for nearly a year, worsening a humanitarian crisis.",
+      "link": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:45:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8f591883028debc4",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Netanyahu’s Out",
+      "snippet": "We look at Benjamin Netanyahu’s ouster as Israel’s prime minister.",
+      "link": "https://www.nytimes.com/2026/12/11/briefing/israel-eisenkot-netanyahu.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:45:43.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
+      "id": "story_ade51e74f87d2111",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Colorado judge halts another voter-approved measure that restricts girls’ sports to females",
+      "snippet": "A Colorado judge halted Proposition 134 with a temporary restraining order Thursday, a day after five students and Rocky Mountain Equality sued the state.",
+      "link": "https://www.foxnews.com/outkick-sports/colorado-judge-halts-another-voter-approved-measure-restricts-girls-sports-females",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:44:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6cfa3887af6ee2d7",
       "source": "Washington Post",
@@ -131,6 +184,19 @@
       "link": "https://www.cbsnews.com/news/mayoral-candidate-replaced-murdered-daughter-on-ballot-killed-mexico/",
       "imageUrl": null,
       "publishedAt": "2026-12-11T11:37:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_70d27c8dc7f31b44",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "‘Remorse? For what?’: Podcaster James English convicted of attacking pregnant ex-partner",
+      "snippet": "Podcast host with links to the far right sentenced to community payback order for engaging in sustained abuse\nThe manosphere podcaster James English has been sentenced to unpaid community work after he was convicted of attacking his pregnan",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/11/podcaster-james-english-convicted-attacking-pregnant-ex-partner-domestic-abuse",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:36:31.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -809,6 +875,19 @@
       "publishedAt": "2026-12-11T10:13:45.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e916f2b0154beecc",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Russia's oil output plunges almost 9% in November on Ukrainian strikes, IEA says - Reuters",
+      "snippet": "Russia's oil output plunges almost 9% in November on Ukrainian strikes, IEA says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T10:13:18.000Z",
+      "tier": "major",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2614,84 +2693,6 @@
       "link": "https://www.aljazeera.com/features/2026/12/11/jerusalem-bakers-struggle-to-keep-traditional-bread-heritage-alive?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-11T05:04:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ef0dc3b77fccc84",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "House tees up farm bill vote with rare buy-in from both parties - AP News",
-      "snippet": "House tees up farm bill vote with rare buy-in from both parties  AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTHJsd2NOWktVc2RSZ0VpM3B2UTdFbGRuUlpfaS1aTTd1YUxBMjhQd1ltSGprWUpoY3VONExCYW85ZUJkLUZtdFlOaXNYV01Wak54dGNtWFpYaUVhN3NFV190U3VfTk5hWFc5MFZHcHZucnl1VkxKUUFhUEFMeG1nT045bjFxdk9YS0xLaW90ZzBWQWJzRkE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:03:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2049480384944994",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Democrats ran on affordability. How much can they do to actually bring costs down? - AP News",
-      "snippet": "Democrats ran on affordability. How much can they do to actually bring costs down?  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3pGellRS2U5VDRfelRsUXFmcFRFd3dNQ0pEUW5TdW5WbkNUTm5ITUhKU2wxdGhLeTVOY0FWNlc2WHBmbE5JbXN1Um1naURwc2R5VEtZQ1NvSlpwV2lfNHE3VUoyY1VfeHBNVHVJcV9SUFNNTmdLN2x3R1p6eVkweFNHekYxV0R3bzJMaDZwUWUzaXI5a3JJWFNYSEhtVWtKc3RQdU9FZGNaZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:03:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_286c845e15c12cfa",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Sudanese find refuge in Chad again as war upturns West Darfur",
-      "snippet": "Chad has become a place of refuge for Sudanese in West Darfur fleeing war again.",
-      "link": "https://www.aljazeera.com/features/2026/12/11/sudanese-find-refuge-in-chad-again-as-war-upturns-west-darfur?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:02:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_13dbe9e7e34ee312",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Figs and night-time gardening in vogue as climate heats up, says RHS",
-      "snippet": "Annual report by Royal Horticultural Society predicts trend to continue as temperatures rise\nTraditional English orchards generally contain apples and pears, but now fig trees are all the rage as the climate heats up, making it easier to gr",
-      "link": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:01:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a0c8bef22b59ecd8",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Israel’s Eisenkot Plans a Sharp Course Change. He’ll Need to Work Fast.",
-      "snippet": "The new prime minister’s coalition could prove fragile as pressure builds to change policy toward Palestinians and repair the country’s image.",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-new-prime-minister-gadi-eisenkot.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:01:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2097eebb7e5d2387",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Italy’s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
-      "snippet": "Giorgia Meloni, Italy’s hard-right prime minister, moved toward the center after her 2022 victory. As the right surges elsewhere, she is reversing course.",
-      "link": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T05:01:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
