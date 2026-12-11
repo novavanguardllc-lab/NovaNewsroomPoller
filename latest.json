@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-11T09:45:10.758Z",
+  "updatedAt": "2026-12-11T09:50:08.859Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.993Z"
+      "lastSuccess": "2026-12-11T09:50:08.957Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.015Z"
+      "lastSuccess": "2026-12-11T09:50:09.021Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.270Z"
+      "lastSuccess": "2026-12-11T09:50:09.015Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.861Z"
+      "lastSuccess": "2026-12-11T09:50:08.915Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.934Z"
+      "lastSuccess": "2026-12-11T09:50:09.033Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.930Z"
+      "lastSuccess": "2026-12-11T09:50:09.002Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.056Z"
+      "lastSuccess": "2026-12-11T09:50:09.098Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.874Z"
+      "lastSuccess": "2026-12-11T09:50:09.072Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.953Z"
+      "lastSuccess": "2026-12-11T09:50:09.077Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.062Z"
+      "lastSuccess": "2026-12-11T09:50:09.037Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T09:45:11.238Z"
+      "lastErrorAt": "2026-12-11T09:50:09.136Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.035Z"
+      "lastSuccess": "2026-12-11T09:50:09.042Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.233Z"
+      "lastSuccess": "2026-12-11T09:50:09.144Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.113Z"
+      "lastSuccess": "2026-12-11T09:50:09.135Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.975Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-11T09:50:09.121Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.130Z"
+      "lastSuccess": "2026-12-11T09:50:09.073Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.095Z"
+      "lastSuccess": "2026-12-11T09:50:09.132Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.020Z"
+      "lastSuccess": "2026-12-11T09:50:09.120Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.216Z"
+      "lastSuccess": "2026-12-11T09:50:09.200Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.091Z"
+      "lastSuccess": "2026-12-11T09:50:09.117Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.655Z"
+      "lastSuccess": "2026-12-11T09:50:10.827Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:11.256Z"
+      "lastSuccess": "2026-12-11T09:50:09.252Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T09:45:10.877Z"
+      "lastSuccess": "2026-12-11T09:50:09.054Z"
     }
   },
   "items": [
+    {
+      "id": "story_f2f2bd9eff55d4f9",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Impact 'very real', says security analyst who says he exploited flaws",
+      "snippet": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
+      "link": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T09:45:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ae738806ae44fbc6",
       "source": "DW",
@@ -105,6 +119,19 @@
       "link": "https://www.dw.com/en/significant-surge-in-migration-thorough-canary-islands-frontex/a-80197102?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-11T09:41:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_399b5d002b70cd31",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Morning news brief",
+      "snippet": "Israel has a new government with Gadi Eisenkot as prime minister, Nvidia's CEO answers lawmakers' questions on China chip diversion; Dow and the tech-heavy NASDAQ fell more than 3% on Thursday.",
+      "link": "https://www.npr.org/2026/12/11/nx-s1-6064819/morning-news-brief",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T09:37:17.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2669,32 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 4
-    },
-    {
-      "id": "story_661ef90e80469bda",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Florida governor Ron DeSantis crosses grim milestone of 50 executions in office",
-      "snippet": "Term-limited governor’s last execution was Willie Crain, 80, who was killed for the 1998 murder of a seven-year-old girl\nRon DeSantis, Florida’s pugnacious Republican governor, crossed a grim milestone on Thursday when he presided over his ",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T00:39:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_67a1903e4e5ea2ee",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Tennessee prison nurse dies after assault from an inmate, officials say",
-      "snippet": "A prison nurse in Tennessee has died after being assaulted by an inmate, according to officials. Tom Hanson has more.",
-      "link": "https://www.cbsnews.com/video/tennessee-prison-nurse-dies-assault-inmate-officials-say/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T00:38:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
