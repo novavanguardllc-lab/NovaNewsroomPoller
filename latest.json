@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-11T17:50:10.467Z",
+  "updatedAt": "2026-12-11T17:55:06.699Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.567Z"
+      "lastSuccess": "2026-12-11T17:55:06.749Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.584Z"
+      "lastSuccess": "2026-12-11T17:55:06.782Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.602Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-11T17:55:07.053Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.607Z"
+      "lastSuccess": "2026-12-11T17:55:06.823Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.794Z"
+      "lastSuccess": "2026-12-11T17:55:06.791Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.605Z"
+      "lastSuccess": "2026-12-11T17:55:06.820Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.615Z"
+      "lastSuccess": "2026-12-11T17:55:06.847Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.703Z"
+      "lastSuccess": "2026-12-11T17:55:06.903Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.680Z"
+      "lastSuccess": "2026-12-11T17:55:06.869Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.618Z"
+      "lastSuccess": "2026-12-11T17:55:06.826Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.636Z"
+      "lastSuccess": "2026-12-11T17:55:06.818Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.591Z"
+      "lastSuccess": "2026-12-11T17:55:07.539Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.548Z"
+      "lastSuccess": "2026-12-11T17:55:06.816Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.628Z"
+      "lastSuccess": "2026-12-11T17:55:06.834Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.708Z"
+      "lastSuccess": "2026-12-11T17:55:06.911Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T17:50:10.794Z"
+      "lastErrorAt": "2026-12-11T17:55:06.888Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.788Z"
+      "lastSuccess": "2026-12-11T17:55:06.930Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.712Z"
+      "lastSuccess": "2026-12-11T17:55:06.881Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.634Z"
+      "lastSuccess": "2026-12-11T17:55:06.876Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.715Z"
+      "lastSuccess": "2026-12-11T17:55:06.924Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.888Z"
+      "lastSuccess": "2026-12-11T17:55:06.972Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:10.779Z"
+      "lastSuccess": "2026-12-11T17:55:07.261Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T17:50:13.280Z"
+      "lastSuccess": "2026-12-11T17:55:08.403Z"
     }
   },
   "items": [
+    {
+      "id": "story_12ccc3e3e666824f",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Musk building wall taller than the Great Wall to hush data center",
+      "snippet": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+      "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:52:12.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_b86f2bbe5e75db51",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Putin appears to forget Russian national anthem on live television",
+      "snippet": "Russian President Putin froze on live television as he appeared to forget the lyrics of Russia’s national anthem.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/putin-appears-to-forget-russian-national-anthem-on-live-television?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:51:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1542ebbe4f7023e9",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Rubio announces people can apply for passports online",
+      "snippet": "Secretary of State Marco Rubio announced that people will soon be able to apply for passports entirely online, marking a first-of-its-kind change to the application process. “I made a promise to the American people they’d be able to apply f",
+      "link": "https://www.washingtonexaminer.com/news/world/4831339/marco-rubio-online-passport-applications/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:50:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7dfdb98abdb2a838",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Jeffries says defense bill is dead this year without tough Iran limits",
+      "snippet": "House Minority Leader Hakeem Jeffries (D-N.Y.) warned Friday that any defense authorization bill must include tough new restrictions on the use of force against Iran, or it’s going nowhere in the lame duck session.  “The reason why the Nati",
+      "link": "https://thehill.com/homenews/house/6275285-gop-scrambles-pass-ndaa-spying-bill/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/jeffrieshakeem_110926gn04_w.jpg?w=900",
+      "publishedAt": "2026-12-11T17:49:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_145ed269e4a5f607",
       "source": "CBS News",
@@ -149,6 +202,45 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_c6da1b74ebef3986",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "US Senate advances short-term funding bill to avert government shutdown",
+      "snippet": "Newly elected Democratic majorities in Senate and House will need to negotiate with Trump over long-term funding\nThe US Senate on Friday advanced a short-term funding bill that will prevent a government shutdown from beginning at midnight i",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:42:50.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_5fc65ae72633e289",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "U.S. to face Sweden, Ireland and the Philippines at Women’s World Cup",
+      "snippet": "FIFA held a live broadcast Friday from Brazil for the draw, which determines each nation’s group for the 2027 tournament.",
+      "link": "https://www.nbcnews.com/sports/soccer/us-face-sweden-ireland-philippines-womens-world-cup-rcna613998",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:42:40.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_27308210075ea6a4",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Federal ban on hemp-derived products throws THC edibles and beverage industry into turmoil",
+      "snippet": "Last-minute legal action failed to block closing of loophole in 2018 Farm Act that permitted sale of THC products\nA federal ban took effect on Friday that outlaws the sale of hemp-derived products such as gummies and beverages infused with ",
+      "link": "https://www.theguardian.com/society/2026/dec/11/federal-ban-hemp-derived-products",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:42:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_594b8df927c4e924",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -186,6 +278,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
+    },
+    {
+      "id": "story_734988bf119c03a1",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Elon Musk building 64ft wall around data center campus after noise complaints – reports",
+      "snippet": "Proposed wall planned to be taller than highest sections of Great Wall of China at US complex that reportedly covers more than 600 acres\nElon Musk is reportedly building a 64ft wall around his sprawling datacenter campus in Mississipi and T",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-wall-data-center-noise-complaints",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:36:25.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_c918ef1d14e4a4e3",
@@ -274,6 +379,19 @@
       "link": "https://www.foxnews.com/politics/senate-clears-key-hurdle-avert-shutdown-midnight-deadline-looms",
       "imageUrl": null,
       "publishedAt": "2026-12-11T17:31:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8debab12629848d7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "A-level and GCSE exams could feature more multiple-choice questions",
+      "snippet": "England’s exams watchdog says assessments could benefit, but many parents view format as less demanding\nA-level and GCSE exams could make greater use of multiple-choice and true-or-false questions in future after being given the thumbs up b",
+      "link": "https://www.theguardian.com/education/2026/dec/11/a-level-gcse-exams-multiple-choice-questions",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:30:11.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -651,6 +769,19 @@
       "link": "https://thehill.com/homenews/education/6275022-jahana-hayes-120th-congress-house-education-committee-chair/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344668352654-e1797008111174.jpg?w=900",
       "publishedAt": "2026-12-11T17:06:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ceb90d07d317d874",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Arkansas man charged with murder after missing wife found dead",
+      "snippet": "A 70-year-old missing Arkansas woman was found dead on Thursday, a week after she was last seen, according to officials.",
+      "link": "https://abcnews.com/US/arkansas-woman-found-dead-week-after-missing/story?id=138830541",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T17:05:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2562,136 +2693,6 @@
       "link": "https://www.cbsnews.com/video/businesses-brace-for-impact-as-new-hemp-law-goes-into-effect/",
       "imageUrl": null,
       "publishedAt": "2026-12-11T14:49:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f6ca27399c89b085",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Zacharia: ‘I left with my integrity and without being nasty’",
-      "snippet": "Former White House press secretary Katie Zacharia is defending her brief stint in the Trump administration, saying she left the job with her integrity intact while accusing unnamed critics of acting in bad faith. “I left with my integrity a",
-      "link": "https://thehill.com/homenews/administration/6274114-katie-zacharia-reflection-post-white-house/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26286519686780-e1792204004649.jpg?w=900",
-      "publishedAt": "2026-12-11T14:47:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b69b155842f40c9d",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Muslim student referred to counter-terrorism unit after Palestine protests",
-      "snippet": "University student Niamh Grant told Al Jazeera she was referred to the UK’s Prevent programme by King’s College London.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/muslim-student-referred-to-counter-terrorism-unit-after-palestine-protests?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:46:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_942e7be013a4f171",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Senate tees up Friday test vote on funding bill to avoid shutdown",
-      "snippet": "It will take up the House-passed measure before it can go to Trump.",
-      "link": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:45:39.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_17cd3f1b6fbb83c9",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Deadly car explosion in Ukraine",
-      "snippet": "At least four people died after a car explosion in Kyiv, Ukraine. CBS News' Aidan Stretch reports from the scene.",
-      "link": "https://www.cbsnews.com/video/deadly-car-explosion-in-ukraine/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:44:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_467b772f40eb955b",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "What's next for Luigi Mangione after judge rejects double jeopardy argument",
-      "snippet": "A judge ruled Luigi Mangione will face a state trial for the murder of UnitedHealthcare CEO Brian Thompson after rejecting the defense's double jeopardy argument. CBS News legal analyst Caroline Polisi explains what's next.",
-      "link": "https://www.cbsnews.com/video/whats-next-for-luigi-mangione-after-judge-rejects-double-jeopardy-argument/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:44:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2215da91e4367e6b",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Who gets an obituary and what goes into it? How journalists decide",
-      "snippet": "This week, FRANCE 24's international media show Scoop discusses the art of the obituary. Great writers say every life has a story worth telling. The problem is that no media has the resources to cover them all, so how are decisions made abo",
-      "link": "https://www.france24.com/en/tv-shows/scoop/20261211-who-gets-an-obituary-and-what-goes-into-it-how-journalists-decide",
-      "imageUrl": "https://s.france24.com/media/display/e320b936-edad-11f1-a5d8-7f8fe5b7a3f8/w:1024/p:16x9/AP18295759923697.jpg",
-      "publishedAt": "2026-12-11T14:43:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3af7964fa20cffde",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "South Africa dinosaur find sheds new light on their evolution",
-      "snippet": "The discovered skull belinged to an ancestor of the largest creatures to have walked on Earth.",
-      "link": "https://www.semafor.com/article/12/11/2026/a-dinosaur-skull-found-near-lesotho-shines-new-light-on-sauropod-evolution",
-      "imageUrl": "https://img.semafor.com/4efa632213f04c587cfa6b5e3df4052abea0bf4e-2048x1623.jpg",
-      "publishedAt": "2026-12-11T14:43:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bdcc3fa2c277f173",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "A new era for Israel after Netanyahu ousted as prime minister",
-      "snippet": "Gadi Eisenkot pledged to heal Israel after becoming the country's new prime minister, ousting longtime leader Benjamin Netanyahu. Trevor Phillips reports.",
-      "link": "https://www.cbsnews.com/video/a-new-era-for-israel-after-netanyahu-ousted-as-prime-minister/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:41:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ae9af868267a985b",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Eisenkot Chairs First Cabinet Meeting After Ousting Netanyahu",
-      "snippet": "The defense minister said he would bring back the military’s ability to carry out administrative detentions against extremist settlers in the West Bank.",
-      "link": "https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T14:40:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4c9d8b9689fc87bb",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "What could Eisenkot’s new government mean for Palestinian territories?",
-      "snippet": "Gadi Eisenkot’s appointment as Israeli prime minister has raised cautious hope among some Palestinians hoping for a change of tone and policy after the Netanyahu years. In an interview with FRANCE 24, Middle East expert Jean-Paul Chagnollau",
-      "link": "https://www.france24.com/en/middle-east/20261211-what-could-eisenkot-new-government-mean-for-palestinian-territories",
-      "imageUrl": "https://s.france24.com/media/display/d6abff76-f4bf-11f1-9980-efe0e62d6892/w:1024/p:16x9/AP26329633403257.jpg",
-      "publishedAt": "2026-12-11T14:39:54.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
