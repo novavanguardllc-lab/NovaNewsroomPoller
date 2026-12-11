@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-11T12:40:09.239Z",
+  "updatedAt": "2026-12-11T12:45:09.578Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.359Z"
+      "lastSuccess": "2026-12-11T12:45:09.767Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.755Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-11T12:45:10.022Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.860Z"
+      "lastSuccess": "2026-12-11T12:45:10.192Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.403Z"
+      "lastSuccess": "2026-12-11T12:45:09.676Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.569Z"
+      "lastSuccess": "2026-12-11T12:45:09.822Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.398Z"
+      "lastSuccess": "2026-12-11T12:45:09.703Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.565Z"
+      "lastSuccess": "2026-12-11T12:45:09.940Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.571Z"
+      "lastSuccess": "2026-12-11T12:45:09.962Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.316Z"
+      "lastSuccess": "2026-12-11T12:45:09.660Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.443Z"
+      "lastSuccess": "2026-12-11T12:45:09.815Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-11T12:40:09.630Z"
+      "lastErrorAt": "2026-12-11T12:45:09.972Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.425Z"
+      "lastSuccess": "2026-12-11T12:45:09.950Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.629Z"
+      "lastSuccess": "2026-12-11T12:45:09.967Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.624Z"
+      "lastSuccess": "2026-12-11T12:45:09.979Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.438Z"
+      "lastSuccess": "2026-12-11T12:45:09.780Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.608Z"
+      "lastSuccess": "2026-12-11T12:45:09.960Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.581Z"
+      "lastSuccess": "2026-12-11T12:45:10.021Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.578Z"
+      "lastSuccess": "2026-12-11T12:45:09.918Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.746Z"
+      "lastSuccess": "2026-12-11T12:45:10.112Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.603Z"
+      "lastSuccess": "2026-12-11T12:45:09.886Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:11.432Z"
+      "lastSuccess": "2026-12-11T12:45:11.416Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.648Z"
+      "lastSuccess": "2026-12-11T12:45:09.990Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-11T12:40:09.455Z"
+      "lastSuccess": "2026-12-11T12:45:09.707Z"
     }
   },
   "items": [
+    {
+      "id": "story_3e7088225ad7eb73",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Markets fall as fears of an AI cooldown spread",
+      "snippet": "Investors have become increasingly worried over the pace and scale of the AI infrastructure buildout.",
+      "link": "https://www.semafor.com/article/12/11/2026/markets-tank-as-ai-fears-spread-with-us-stock-futures-set-for-further-declines",
+      "imageUrl": "https://img.semafor.com/bfaf5be9dd17e46e84fdf93fab1740ec15f1dbae-5916x4072.jpg",
+      "publishedAt": "2026-12-11T12:44:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a8eb67748ce0c45f",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Gulf sovereigns are gaining leverage over Wall Street despite the Iran war",
+      "snippet": "One of the most surprising trends of 2026 has been the resilience of the Gulf as a destination for, not just a source of, investment dollars.",
+      "link": "https://www.semafor.com/article/12/11/2026/gulf-sovereigns-are-gaining-leverage-over-wall-street-despite-the-iran-war",
+      "imageUrl": "https://img.semafor.com/95f056b4d79220467d321d3670e7d6e96b3ada29-5500x3398.jpg",
+      "publishedAt": "2026-12-11T12:43:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0a7c53491af66e8e",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Eisenkot holds his first cabinet meeting, vows to work for all Israelis",
+      "snippet": "Israel's new prime minister, Gadi Eisenkot, chaired his first cabinet meeting and pledged to bring unity after lawmakers backed his minority coalition.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/11/Prime-minister-Eisenkot-holds-first-cabinet-meeting/1671796981138/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/1671796981138/2026/upi_com/34bafe114a3989cbc44f803f96348aba/v1.5/Eisenkot-holds-his-first-cabinet-meeting-vows-to-work-for-all-Israelis.jpg",
+      "publishedAt": "2026-12-11T12:40:39.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_75c2df004c9f1885",
       "source": "The Hill",
@@ -834,6 +874,19 @@
       "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/Senior-Year-Feature_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
       "publishedAt": "2026-12-11T11:00:00.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_754ba04f473951b3",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "AP Breakthrough Entertainer: Sarah Pidgeon, from Broadway rocker to '90s It Girl in 'Love Story' - AP News",
+      "snippet": "AP Breakthrough Entertainer: Sarah Pidgeon, from Broadway rocker to '90s It Girl in 'Love Story'  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMEY2WUU4X21NMy1VZHR3bkNxX09zRlQ3aFROZ3JtdVUya3VzYUhma251UTRQbXJabE5vUjhDdXMtZkJXYWRrMnVONE1XN29kWXZlck5CbXg3V1JJQklaN0ZHN0M4c1lLM3JybndsWVliYkxYdWtVa01IMURfZ3hnb29Ua05VQTNCckZZS1hkNjBMTlIyT005QmQxSzhpNEpfZHlsWXljc3ZCUQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-11T11:00:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2641,58 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-11T06:56:11.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8538a7364e153d06",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "The NSW Liberals are cash-strapped and depleted but can ‘Kell-yeah’ stick?",
-      "snippet": "Kellie Sloane says momentum is building for the party with 100 days to the state election – but it faces an exodus of MPs and a serious lack of cash\n\nGet our daily political email, free app or daily news podcast\n\nLast week the New South Wal",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/nsw-liberals-kellie-sloane-coalition-state-election-polls",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T06:45:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_67d9d4f0fa2aaebf",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Friday briefing: ​Will Israel’s new coalition deliver real change?",
-      "snippet": "In today’s newsletter: ​The fall of Benjamin Netanyahu marks a shift in the country’s governance, but it remains to be seen what new PM Gadi Eisenkot can achieve\nGood morning. The Netanyahu era is over – for now, at least.\nLast night, after",
-      "link": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T06:44:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2d998ba5dbdd6afe",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported - AP News",
-      "snippet": "Cyclone Kaani makes rare landfall in Maldives but no significant damage reported  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTWdKZFlieG5jYVlVMkY1dml3UFM1M01kUVpQN3VySmlKWS13R3hrRkkxVG1RcmY2cGQzNUFubHRGTUdfcWVzQUNoS1VoYmU4V2R6Q1NpdFNJQWlOOGJRWnQxM0E1Um1UNEJEbXJqbGlXMEJkM0hjSV9VNjVTdkFBVlA4QVBlM0ltWGtrTW1KRGYxeVJ1V2F3ZHdaOXpIZC1hWGc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T06:40:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_be172c9b00ed575d",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Jimmy Kimmel Congratulates Trump on ‘Another Pretend Award’",
-      "snippet": "Jimmy Kimmel said that Trump was not the first president with the F.B.I.’s “honorary special agent” title, “but he is the first 34-time convicted felon to get one.”",
-      "link": "https://www.nytimes.com/2026/12/11/arts/television/late-night-jimmy-kimmel-trump-fbi.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T06:39:12.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
