@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-12T20:05:06.842Z",
+  "updatedAt": "2026-12-12T20:10:09.647Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:06.956Z"
+      "lastSuccess": "2026-12-12T20:10:09.836Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:06.999Z"
+      "lastSuccess": "2026-12-12T20:10:09.856Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:06.992Z"
+      "lastSuccess": "2026-12-12T20:10:09.811Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.079Z"
+      "lastSuccess": "2026-12-12T20:10:09.738Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.041Z"
+      "lastSuccess": "2026-12-12T20:10:09.965Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.121Z"
+      "lastSuccess": "2026-12-12T20:10:09.946Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.132Z"
+      "lastSuccess": "2026-12-12T20:10:09.956Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.257Z"
+      "lastSuccess": "2026-12-12T20:10:09.919Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.203Z"
+      "lastSuccess": "2026-12-12T20:10:09.996Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.127Z"
+      "online": false,
+      "lastError": "Attribute without value\nLine: 9\nColumn: 93\nChar: >",
+      "lastErrorAt": "2026-12-12T20:10:10.133Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:06.919Z"
+      "lastSuccess": "2026-12-12T20:10:09.897Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.036Z"
+      "lastSuccess": "2026-12-12T20:10:09.963Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.244Z"
+      "lastSuccess": "2026-12-12T20:10:10.001Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T20:05:07.260Z"
+      "lastErrorAt": "2026-12-12T20:10:10.032Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.015Z"
+      "lastSuccess": "2026-12-12T20:10:09.902Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.559Z"
+      "lastSuccess": "2026-12-12T20:10:10.081Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.274Z"
+      "lastSuccess": "2026-12-12T20:10:10.040Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.232Z"
+      "lastSuccess": "2026-12-12T20:10:09.967Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.101Z"
+      "lastSuccess": "2026-12-12T20:10:10.014Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.237Z"
+      "lastSuccess": "2026-12-12T20:10:10.018Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.390Z"
+      "lastSuccess": "2026-12-12T20:10:11.705Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.304Z"
+      "lastSuccess": "2026-12-12T20:10:10.391Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T20:05:07.024Z"
+      "lastSuccess": "2026-12-12T20:10:10.489Z"
     }
   },
   "items": [
+    {
+      "id": "story_698cac1c73db6f8e",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "NYC is on pace for its fewest murders since 1944. Liang Jiecai's killing has muted the celebration",
+      "snippet": "Liang's death after nine days at the hospital has drawn widespread outrage, and vigils and marches were planned in cities across the U.S. on Saturday in his memory.",
+      "link": "https://www.pbs.org/newshour/nation/nyc-is-on-pace-for-its-fewest-murders-since-1944-liang-jiecais-killing-has-muted-the-celebration",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T20:00:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b0e7c2a66ff9917c",
       "source": "The Hill",
@@ -2679,19 +2693,6 @@
       "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-12T14:06:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_18094b0625a8a4b8",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-      "snippet": "Puigdemont, 63, had been a fugitive from Spanish justice until recently. He fled to Waterloo, Belgium in 2017 after Catalonia's independence referendum was declared unconstitutional.",
-      "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T14:05:15.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
