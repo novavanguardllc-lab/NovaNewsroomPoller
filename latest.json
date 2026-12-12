@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-12T03:35:06.498Z",
+  "updatedAt": "2026-12-12T03:40:09.761Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.746Z"
+      "lastSuccess": "2026-12-12T03:40:09.952Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.575Z"
+      "lastSuccess": "2026-12-12T03:40:10.096Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.609Z"
+      "lastSuccess": "2026-12-12T03:40:09.862Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.594Z"
+      "lastSuccess": "2026-12-12T03:40:09.846Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.668Z"
+      "lastSuccess": "2026-12-12T03:40:09.870Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.830Z"
+      "lastSuccess": "2026-12-12T03:40:10.053Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.835Z"
+      "lastSuccess": "2026-12-12T03:40:10.048Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.828Z"
+      "online": false,
+      "lastError": "Attribute without value\nLine: 9\nColumn: 93\nChar: >",
+      "lastErrorAt": "2026-12-12T03:40:10.265Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.765Z"
+      "lastSuccess": "2026-12-12T03:40:10.067Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.910Z"
+      "lastSuccess": "2026-12-12T03:40:10.175Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.844Z"
+      "lastSuccess": "2026-12-12T03:40:10.115Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.853Z"
+      "lastSuccess": "2026-12-12T03:40:10.017Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.881Z"
+      "lastSuccess": "2026-12-12T03:40:10.194Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.819Z"
+      "lastSuccess": "2026-12-12T03:40:10.011Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.866Z"
+      "lastSuccess": "2026-12-12T03:40:10.110Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.874Z"
+      "lastSuccess": "2026-12-12T03:40:10.179Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.896Z"
+      "lastSuccess": "2026-12-12T03:40:10.145Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T03:35:06.885Z"
+      "lastErrorAt": "2026-12-12T03:40:10.146Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:07.018Z"
+      "lastSuccess": "2026-12-12T03:40:10.504Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.708Z"
+      "lastSuccess": "2026-12-12T03:40:10.243Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:06.916Z"
+      "lastSuccess": "2026-12-12T03:40:10.226Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:07.212Z"
+      "lastSuccess": "2026-12-12T03:40:09.892Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-12T03:35:07.052Z"
+      "lastSuccess": "2026-12-12T03:40:11.966Z"
     }
   },
   "items": [
+    {
+      "id": "story_3e8860749ebe634b",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Supreme Court halts order reinstating deportation protections for some",
+      "snippet": "The Supreme Court on Friday temporarily halted an order that could restore deportation protections for hundreds of thousands of Venezuelan migrants.",
+      "link": "https://www.cbsnews.com/news/supreme-court-halts-venezuelan-tps-deportation-protections/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T03:35:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e932d16379b493f8",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "‘Unusual’ cyber activity causes states to take health insurance marketplaces offline",
+      "snippet": "A cybersecurity issue on Friday led to the health care insurance marketplace websites across multiple states being taken offline.",
+      "link": "https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T03:33:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b140913b5ba08a94",
       "source": "DW",
@@ -316,6 +343,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_0234563d2baf5059",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US Senate passes stopgap bill to avert weekend government shutdown - Reuters",
+      "snippet": "US Senate passes stopgap bill to avert weekend government shutdown  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T02:06:18.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_c3fc2e213464568d",
@@ -2653,45 +2693,6 @@
       "link": "https://www.nbcnews.com/select/shopping/best-peptides-in-skin-care-rcna614104",
       "imageUrl": null,
       "publishedAt": "2026-12-11T21:14:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d66ed6a334c6dc0b",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Man who was inside Milwaukee Islamic Da’wa Center describes hearing gunshots",
-      "snippet": "A man who was inside the Islamic Da’wa Center to pray describes the moment he heard gunshots and what he was after the shooting.",
-      "link": "https://www.nbcnews.com/video/man-who-was-inside-milwaukee-islamic-da-wa-center-describes-hearing-gunshots-275134533986",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T21:12:53.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_e47334efd2a4c827",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Trump isn’t encouraging Republicans’ spending bill slowdown",
-      "snippet": "Trump told Senate Republicans the delay isn’t due to him.",
-      "link": "https://www.semafor.com/article/12/11/2026/trump-isnt-encouraging-republicans-spending-bill-slowdown",
-      "imageUrl": "https://img.semafor.com/d9897be632ef96c0dff45ae756f7403ad45e8b65-6000x4000.jpg",
-      "publishedAt": "2026-12-11T21:12:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b4e7ffbbaa7835a4",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Mamdani welcomes Netanyahu’s exit, calls for end to Gaza genocide",
-      "snippet": "New York Mayor Zohran Mamdani welcomed Benjamin Netanyahu’s departure as Israeli prime minister.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/11-12-clip-mamdani-netanyahu-israel-gaza?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-11T21:11:36.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
