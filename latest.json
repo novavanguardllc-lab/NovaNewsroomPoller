@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-12T11:30:13.100Z",
+  "updatedAt": "2026-12-12T11:35:06.574Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.417Z"
+      "lastSuccess": "2026-12-12T11:35:06.724Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.444Z"
+      "lastSuccess": "2026-12-12T11:35:06.689Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.276Z"
+      "lastSuccess": "2026-12-12T11:35:06.740Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.725Z"
+      "lastSuccess": "2026-12-12T11:35:06.761Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.290Z"
+      "lastSuccess": "2026-12-12T11:35:06.759Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.366Z"
+      "lastSuccess": "2026-12-12T11:35:06.824Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.522Z"
+      "lastSuccess": "2026-12-12T11:35:06.844Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-12T11:30:13.367Z"
+      "online": true,
+      "lastSuccess": "2026-12-12T11:35:06.830Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.361Z"
+      "lastSuccess": "2026-12-12T11:35:06.786Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.722Z"
+      "lastSuccess": "2026-12-12T11:35:06.905Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.622Z"
+      "lastSuccess": "2026-12-12T11:35:06.898Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.542Z"
+      "lastSuccess": "2026-12-12T11:35:06.768Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.644Z"
+      "lastSuccess": "2026-12-12T11:35:06.869Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.593Z"
+      "lastSuccess": "2026-12-12T11:35:06.893Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.498Z"
+      "lastSuccess": "2026-12-12T11:35:06.858Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.741Z"
+      "lastSuccess": "2026-12-12T11:35:06.835Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.773Z"
+      "lastSuccess": "2026-12-12T11:35:06.920Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T11:30:13.774Z"
+      "lastErrorAt": "2026-12-12T11:35:06.909Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:14.008Z"
+      "lastSuccess": "2026-12-12T11:35:06.992Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.760Z"
+      "lastSuccess": "2026-12-12T11:35:07.048Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.803Z"
+      "lastSuccess": "2026-12-12T11:35:06.927Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.817Z"
+      "lastSuccess": "2026-12-12T11:35:07.417Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:30:13.900Z"
+      "lastSuccess": "2026-12-12T11:35:07.024Z"
     }
   },
   "items": [
+    {
+      "id": "story_eb073b87fddb5220",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Street protests in Albania point to wider political frustrations in Eastern Europe",
+      "snippet": "The first thing you notice when walking around the Albanian capital of Tirana is that there aren’t many traffic lights. Despite years of explosive growth, the capital still has a makeshift, rough-and-ready feel. It is also conspicuously lac",
+      "link": "https://www.washingtonexaminer.com/premium/4826075/street-protests-albania-political-frustration/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T11:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_c09ac696c142bfd2",
       "source": "Al Jazeera",
@@ -106,6 +118,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-12T11:21:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b88116e217a5dbe1",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Party Favor",
+      "snippet": "It’s holiday party season, an opportunity for revelry, for fruitcake, for awkward encounters by the baked Brie.",
+      "link": "https://www.nytimes.com/2026/12/12/briefing/party-favor.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T11:19:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -485,6 +510,19 @@
       "publishedAt": "2026-12-12T10:26:43.000Z",
       "tier": "major",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_09b33264de6462ae",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American - AP News",
+      "snippet": "Ethel Caterham, the world’s oldest person, dies at 117; the title passes to an American  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUGc2eFM1YVQ2ejVKVXRrWjNsSVVEMVEwQS1YelJtMG53cTFOT3JtdDd2amRlR0RYX09YN1dXR3M2dmNpSlJ2eVdGSmFrZnBjNGNpbTBsczRlTENneVRTOHZ2WHBqdlUzbzdxcXpKb3M0R1JqZVBITEp2R3lwY2tHUkNsRnp4eXl1WFM5am9yd09qd3A4RWJudg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T10:23:00.000Z",
+      "tier": "major",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2657,45 +2695,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_e3885dc8460bacf8",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Ukrainian general among 4 killed in Kyiv car bombing",
-      "snippet": "A Ukrainian general was among four people killed in a car bomb attack in Kyiv on Friday. Aidan Stretch has more.",
-      "link": "https://www.cbsnews.com/video/ukrainian-general-among-4-killed-in-kyiv-car-bombing/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T01:10:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6b206d83c2190fc5",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "How to protect your family amid an uptick in measles and flu cases",
-      "snippet": "Doctors are advising people to get vaccinated amid recent upticks in flu and measles cases. Mark Strassmann has the story.",
-      "link": "https://www.cbsnews.com/video/how-to-protect-your-family-amid-an-uptick-in-measles-and-flu-cases/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T01:08:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7bb1a77a8eaaecbb",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "What We Know About Liang Jiecai’s Fatal Subway Attack",
-      "snippet": "The fatal beating of a 42-year-old Chinese American man riding the subway home from work has sent shock waves far beyond New York City.",
-      "link": "https://www.nytimes.com/2026/12/11/nyregion/liang-jiecai-subway-attack-beating.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T01:07:13.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
