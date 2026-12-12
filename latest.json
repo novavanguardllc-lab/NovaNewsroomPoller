@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-12T23:15:09.302Z",
+  "updatedAt": "2026-12-12T23:20:09.491Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.624Z"
+      "lastSuccess": "2026-12-12T23:20:09.615Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.634Z"
+      "lastSuccess": "2026-12-12T23:20:09.675Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.553Z"
+      "lastSuccess": "2026-12-12T23:20:09.738Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.577Z"
+      "lastSuccess": "2026-12-12T23:20:09.699Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.649Z"
+      "lastSuccess": "2026-12-12T23:20:09.823Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.873Z"
+      "lastSuccess": "2026-12-12T23:20:09.810Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.731Z"
+      "lastSuccess": "2026-12-12T23:20:09.817Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.829Z"
+      "lastSuccess": "2026-12-12T23:20:09.771Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.823Z"
+      "lastSuccess": "2026-12-12T23:20:09.862Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.712Z"
+      "lastSuccess": "2026-12-12T23:20:09.747Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.695Z"
+      "lastSuccess": "2026-12-12T23:20:09.751Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.690Z"
+      "lastSuccess": "2026-12-12T23:20:09.632Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:10.005Z"
+      "lastSuccess": "2026-12-12T23:20:09.833Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T23:15:10.111Z"
+      "lastErrorAt": "2026-12-12T23:20:09.880Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.707Z"
+      "lastSuccess": "2026-12-12T23:20:09.754Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:10.094Z"
+      "lastSuccess": "2026-12-12T23:20:09.976Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:10.024Z"
+      "lastSuccess": "2026-12-12T23:20:09.874Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.876Z"
+      "lastSuccess": "2026-12-12T23:20:09.826Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.972Z"
+      "lastSuccess": "2026-12-12T23:20:09.988Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:10.010Z"
+      "lastSuccess": "2026-12-12T23:20:09.821Z"
     },
     "The Hill": {
-      "online": true,
-      "lastSuccess": "2026-12-12T23:15:11.804Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-12T23:20:19.504Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:10.132Z"
+      "lastSuccess": "2026-12-12T23:20:09.995Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T23:15:09.472Z"
+      "lastSuccess": "2026-12-12T23:20:09.669Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://thehill.com/video-clips/sunday-shows/6276940-sunday-shows-congress-agenda-trump-g20/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26345825350997-e1797116809694.jpg?w=900",
       "publishedAt": "2026-12-12T23:07:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dd26502f3bc881bc",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+      "snippet": "Israel’s ex-National Security Minister Ben-Gvir was sprayed by a water cannon at protests against Eisenkot’s government.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T23:06:57.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2682,19 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_393edad4d3e27bfb",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-      "snippet": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T16:10:54.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
