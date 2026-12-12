@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-12T19:15:08.728Z",
+  "updatedAt": "2026-12-12T19:20:09.118Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.792Z"
+      "lastSuccess": "2026-12-12T19:20:09.165Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.870Z"
+      "lastSuccess": "2026-12-12T19:20:09.167Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.819Z"
+      "lastSuccess": "2026-12-12T19:20:09.209Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.861Z"
+      "lastSuccess": "2026-12-12T19:20:09.541Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.873Z"
+      "lastSuccess": "2026-12-12T19:20:09.224Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.881Z"
+      "lastSuccess": "2026-12-12T19:20:09.252Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:09.076Z"
+      "lastSuccess": "2026-12-12T19:20:09.297Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.900Z"
+      "lastSuccess": "2026-12-12T19:20:09.283Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.936Z"
+      "lastSuccess": "2026-12-12T19:20:09.627Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.954Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-12T19:20:09.276Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.909Z"
+      "lastSuccess": "2026-12-12T19:20:09.269Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.867Z"
+      "lastSuccess": "2026-12-12T19:20:09.214Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.966Z"
+      "lastSuccess": "2026-12-12T19:20:09.293Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T19:15:08.937Z"
+      "lastErrorAt": "2026-12-12T19:20:09.284Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.897Z"
+      "lastSuccess": "2026-12-12T19:20:09.263Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:09.024Z"
+      "lastSuccess": "2026-12-12T19:20:09.367Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.946Z"
+      "lastSuccess": "2026-12-12T19:20:09.288Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.957Z"
+      "lastSuccess": "2026-12-12T19:20:09.275Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:09.038Z"
+      "lastSuccess": "2026-12-12T19:20:09.379Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.950Z"
+      "lastSuccess": "2026-12-12T19:20:09.299Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:09.058Z"
+      "lastSuccess": "2026-12-12T19:20:09.311Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:09.103Z"
+      "lastSuccess": "2026-12-12T19:20:09.409Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T19:15:08.852Z"
+      "lastSuccess": "2026-12-12T19:20:09.184Z"
     }
   },
   "items": [
@@ -417,6 +418,19 @@
       "link": "https://thehill.com/opinion/healthcare/6275090-protecting-taxpayer-dollars-medicaid/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vance_jd_oz_mehmet_blanche_todd_12072026_AP26341664426571-2.jpg?w=900",
       "publishedAt": "2026-12-12T18:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7a6737e281d97d00",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "‘Who Will Be Next?’ Race for President Is the Most Wide Open in Generations",
+      "snippet": "Washington is entering a two-year transition marked by uncertainty and generational change as both parties begin to redefine themselves for the post-Trump era.",
+      "link": "https://www.nytimes.com/2026/12/12/us/politics/who-will-be-next-race-for-president-is-the-most-wide-open-in-generations.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T17:59:33.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2679,19 +2693,6 @@
       "link": "https://www.nytimes.com/2026/12/12/opinion/santacon-christmas-capitalism.html",
       "imageUrl": null,
       "publishedAt": "2026-12-12T13:41:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b8ae3e998f55c70f",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Kevin Owens' WWE world title drought lingers on after tough loss to Sami Zayn at Wrestlepalooza",
-      "snippet": "Kevin Owens' near-10-year championship drought continued at Wrestlepalooza in Perth, Australia, as Johnny Gargano's ringside presence proved costly.",
-      "link": "https://www.foxnews.com/outkick-sports/kevin-owens-wwe-world-title-drought-lingers-tough-loss-sami-zayn-wrestlepalooza",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T13:40:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
