@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-12T11:25:06.787Z",
+  "updatedAt": "2026-12-12T11:30:13.100Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.899Z"
+      "lastSuccess": "2026-12-12T11:30:13.417Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.883Z"
+      "lastSuccess": "2026-12-12T11:30:13.444Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.859Z"
+      "lastSuccess": "2026-12-12T11:30:13.276Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.916Z"
+      "lastSuccess": "2026-12-12T11:30:13.725Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.924Z"
+      "lastSuccess": "2026-12-12T11:30:13.290Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.053Z"
+      "lastSuccess": "2026-12-12T11:30:13.366Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.911Z"
+      "lastSuccess": "2026-12-12T11:30:13.522Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.921Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-12T11:30:13.367Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.034Z"
+      "lastSuccess": "2026-12-12T11:30:13.361Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.997Z"
+      "lastSuccess": "2026-12-12T11:30:13.722Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.960Z"
+      "lastSuccess": "2026-12-12T11:30:13.622Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.929Z"
+      "lastSuccess": "2026-12-12T11:30:13.542Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.040Z"
+      "lastSuccess": "2026-12-12T11:30:13.644Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.956Z"
+      "lastSuccess": "2026-12-12T11:30:13.593Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.026Z"
+      "lastSuccess": "2026-12-12T11:30:13.498Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.993Z"
+      "lastSuccess": "2026-12-12T11:30:13.741Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.049Z"
+      "lastSuccess": "2026-12-12T11:30:13.773Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-12T11:25:07.054Z"
+      "lastErrorAt": "2026-12-12T11:30:13.774Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.103Z"
+      "lastSuccess": "2026-12-12T11:30:14.008Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:06.906Z"
+      "lastSuccess": "2026-12-12T11:30:13.760Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.112Z"
+      "lastSuccess": "2026-12-12T11:30:13.803Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.605Z"
+      "lastSuccess": "2026-12-12T11:30:13.817Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-12T11:25:07.132Z"
+      "lastSuccess": "2026-12-12T11:30:13.900Z"
     }
   },
   "items": [
+    {
+      "id": "story_c09ac696c142bfd2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "‘They’re not fascists’: Some welcome AfD win in Germany, amid disdain",
+      "snippet": "The far-right Alternative for Germany party has won control of the state of Saxony-Anhalt.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T11:21:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9dfb73ab366def77",
       "source": "Wash Examiner",
@@ -144,6 +158,19 @@
       "link": "https://www.washingtonexaminer.com/premium/4828700/california-democrats-boast-stealing-land-native-americans/",
       "imageUrl": null,
       "publishedAt": "2026-12-12T11:05:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_274af26fc8b7aab3",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Mourners pay tribute to Punch the lonely monkey in Japan",
+      "snippet": "The 16-month-old macaque became an internet sensation for clinging to an IKEA orangutan toy.",
+      "link": "https://www.aljazeera.com/news/2026/12/12/mourners-pay-tribute-to-punch-the-lonely-monkey-in-japan?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T11:03:56.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2669,32 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_839f146d073fb4ba",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Georgia voters on their priorities for the incoming Democratic-majority in Congress",
-      "snippet": "Georgia voters shared their top priorities for the incoming Congress with Tony Dokoupil after Democrats registered sweeping victories in the midterms.",
-      "link": "https://www.cbsnews.com/video/georgia-voters-on-their-priorities-for-the-incoming-democratic-majority-in-congress/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T01:06:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b0661166ba1e52a7",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "The loneliness of power in Xi's China - Reuters",
-      "snippet": "The loneliness of power in Xi's China  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXZ0OHJBZ2g1RHZOdW1GUXhnNTkxcHdZcGVOOUxGU21TSElwYmcyS3dKanlIZmxaeV9rNnNRTTZ3VEVJbTRkUkV0N2tWLWVNTUFhT1JlVzF5VkQzS0RMLVVCcjM4TW9neFVoWC1xTTM0V1Fud25wZlFaYTcxVnotaVFDM2JwZGNY?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T01:05:43.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
