@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-13T01:00:18.550Z",
+  "updatedAt": "2026-12-13T01:05:07.768Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.987Z"
+      "lastSuccess": "2026-12-13T01:05:07.872Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.713Z"
+      "lastSuccess": "2026-12-13T01:05:07.972Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.922Z"
+      "lastSuccess": "2026-12-13T01:05:07.969Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.842Z"
+      "lastSuccess": "2026-12-13T01:05:07.910Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.993Z"
+      "lastSuccess": "2026-12-13T01:05:07.924Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.109Z"
+      "lastSuccess": "2026-12-13T01:05:07.991Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.003Z"
+      "lastSuccess": "2026-12-13T01:05:07.946Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.776Z"
+      "lastSuccess": "2026-12-13T01:05:08.045Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.088Z"
+      "lastSuccess": "2026-12-13T01:05:08.073Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.770Z"
+      "online": false,
+      "lastError": "Attribute without value\nLine: 9\nColumn: 93\nChar: >",
+      "lastErrorAt": "2026-12-13T01:05:08.162Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.742Z"
+      "lastSuccess": "2026-12-13T01:05:08.025Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.785Z"
+      "lastSuccess": "2026-12-13T01:05:07.933Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.165Z"
+      "lastSuccess": "2026-12-13T01:05:08.029Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-13T01:00:19.323Z"
+      "lastErrorAt": "2026-12-13T01:05:08.032Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.731Z"
+      "lastSuccess": "2026-12-13T01:05:08.013Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.252Z"
+      "lastSuccess": "2026-12-13T01:05:08.247Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.322Z"
+      "lastSuccess": "2026-12-13T01:05:08.093Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.929Z"
+      "lastSuccess": "2026-12-13T01:05:08.054Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.287Z"
+      "lastSuccess": "2026-12-13T01:05:08.088Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.186Z"
+      "lastSuccess": "2026-12-13T01:05:08.037Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.525Z"
+      "lastSuccess": "2026-12-13T01:05:08.343Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:19.369Z"
+      "lastSuccess": "2026-12-13T01:05:08.147Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-13T01:00:18.814Z"
+      "lastSuccess": "2026-12-13T01:05:08.366Z"
     }
   },
   "items": [
+    {
+      "id": "story_a2e8265e09a25d48",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Belgian prime minister resigns after failed budget negotiations",
+      "snippet": "Belgian Prime Minister Bart De Wever resigned after months of negotiations failed to produce an agreement to reduce the country's mounting deficit.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/12/belgium-prime-minister-de-wever-resignation/6861797123258/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/6861797123258/2026/upi_com/1e148414e16126b8d6e84f53327af6bf/v1.5/Belgian-prime-minister-resigns-after-failed-budget-negotiations.jpg",
+      "publishedAt": "2026-12-13T01:02:02.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_4c29d453a45dbeb0",
       "source": "Al Jazeera",
@@ -459,6 +473,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_dc8565c1d291b07f",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Cade Hellums and Army beat Navy 27-24 in a high-scoring offensive showcase game - AP News",
+      "snippet": "Cade Hellums and Army beat Navy 27-24 in a high-scoring offensive showcase game  AP News",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYUtUUXV0a1pTVDFVZksybEpYSmRRMTdEeFhWYnprX3ZpeWRXUXhRQmt1cHdtQmY0Sl82UzIzTVk5eEkzSEFCWTZQQkN4ckV0elRGWG1zek9fUENxZmpfOTlJVHJNWGE2a1JVNWY0WnEzNXhKY29kQ0NWTVZOWDJNcXE4S0lPS0FYWmtYcA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-12T23:27:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_4b41685e45de90ac",
@@ -2667,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-12T17:46:08.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_50c58e9f27546ef5",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Several states refuse to enforce new federal hemp regulations",
-      "snippet": "Several state governments are opting out of the new federal hemp ban, with officials from Texas to Kentucky saying they will abide by their own state’s definition of hemp and not enforce the national law. On Friday, the nationwide ban on he",
-      "link": "https://www.washingtonexaminer.com/news/campaigns/state/4832500/several-state-refuse-enforce-new-federal-hemp-regulation/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T17:45:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dc527dc7520a80aa",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Dominican Republic baseball club owner who advised President Luis Abinader pleads guilty in drug case",
-      "snippet": "Águilas Cibaeñas owner Fabio Jorge-Puras pleaded guilty to smuggling more than 5 tons of cocaine from the Dominican Republic into South Florida.",
-      "link": "https://www.foxnews.com/outkick-sports/dominican-republic-baseball-club-owner-advised-president-luis-abinader-pleads-guilty-drug-case",
-      "imageUrl": null,
-      "publishedAt": "2026-12-12T17:42:39.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
