@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-13T15:10:09.133Z",
+  "updatedAt": "2026-12-13T15:15:09.630Z",
   "sourceStatus": {
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.753Z"
+      "lastSuccess": "2026-12-13T15:15:09.693Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.209Z"
+      "lastSuccess": "2026-12-13T15:15:09.684Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.172Z"
+      "lastSuccess": "2026-12-13T15:15:09.753Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.252Z"
+      "lastSuccess": "2026-12-13T15:15:09.824Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.228Z"
+      "lastSuccess": "2026-12-13T15:15:09.736Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.287Z"
+      "lastSuccess": "2026-12-13T15:15:09.819Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.265Z"
+      "lastSuccess": "2026-12-13T15:15:09.876Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.304Z"
+      "lastSuccess": "2026-12-13T15:15:09.773Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.263Z"
+      "lastSuccess": "2026-12-13T15:15:09.792Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.255Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-13T15:15:09.794Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.301Z"
+      "lastSuccess": "2026-12-13T15:15:09.789Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.336Z"
+      "lastSuccess": "2026-12-13T15:15:09.854Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.296Z"
+      "lastSuccess": "2026-12-13T15:15:09.784Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.308Z"
+      "lastSuccess": "2026-12-13T15:15:09.769Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.591Z"
+      "lastSuccess": "2026-12-13T15:15:09.732Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.315Z"
+      "lastSuccess": "2026-12-13T15:15:09.936Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.339Z"
+      "lastSuccess": "2026-12-13T15:15:09.873Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-13T15:10:09.320Z"
+      "lastErrorAt": "2026-12-13T15:15:09.930Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.371Z"
+      "lastSuccess": "2026-12-13T15:15:09.875Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.324Z"
+      "lastSuccess": "2026-12-13T15:15:09.885Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:11.246Z"
+      "lastSuccess": "2026-12-13T15:15:11.860Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.345Z"
+      "lastSuccess": "2026-12-13T15:15:09.940Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:10:09.484Z"
+      "lastSuccess": "2026-12-13T15:15:09.928Z"
     }
   },
   "items": [
+    {
+      "id": "story_875ed5d1997135b3",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "2026 holiday gift ideas from Techno Claus",
+      "snippet": "For the gadget lovers on your holiday list, David Pogue has returned with his annual tech tips!",
+      "link": "https://www.cbsnews.com/video/2026-holiday-gift-ideas-from-techno-claus/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T15:10:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cb2b567971123f34",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Jessica Lange on being \"haunted\" by the complicated women she plays",
+      "snippet": "The two-time Oscar-winner, who stars in a new film of Eugene O'Neill's masterpiece, \"Long Day's Journey Into Night,\" has thrived playing complicated women throughout her career.",
+      "link": "https://www.cbsnews.com/news/jessica-lange-on-being-haunted-by-the-complicated-women-she-plays/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T15:09:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_639e350a03252931",
       "source": "CBS News",
@@ -144,6 +171,32 @@
       "link": "https://www.aljazeera.com/sports/2026/12/13/man-citys-appeal-over-breaches-of-financial-rules-to-begin-on-monday?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-13T15:05:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_326c64b518a896b6",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Thousands march for chef who died after Brooklyn subway beating",
+      "snippet": "Thousands march for chef who died after Brooklyn subway beating",
+      "link": "https://www.nbcnews.com/nightly-news/video/thousands-march-for-chef-who-died-after-brooklyn-subway-beating-275192901612",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T15:02:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_15a2af76cf7d378d",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "‘Tough and adversarial’: Rubio’s deputy brings courtroom grit to global free speech fight",
+      "snippet": "Sarah Rogers says her years litigating First Amendment cases for Charlie Kirk and the National Rifle Association trained her to be tough in diplomacy.",
+      "link": "https://www.foxnews.com/politics/tough-adversarial-rubios-deputy-brings-courtroom-grit-global-free-speech-fight",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T15:00:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2641,58 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-13T10:20:20.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dc5b80fba0fc41fe",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Olympic champion Meillard leads Pinheiro Braathen in first run of World Cup slalom at Val d'Isere - AP News",
-      "snippet": "Olympic champion Meillard leads Pinheiro Braathen in first run of World Cup slalom at Val d'Isere  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVDEzZktYSi1nTWQ0bmxXQ3c1U01wT2VJSnNzVm5oTHF5TlZFcy16S3VlX2xyNGZ2MTBIaXUzOEt1NWJwQnNHMDBGeEtzdXRZQ01TbGlpOGhzbHhDeElDOVVJUk11X1FnNmN0c3V1RmlJRnFmcV9kUlJ0LUhuZFpXNTExQmc0eGFyN2hIcFVlQ2JnSFByOEpWcTRPcWl3bWxFZkI3RllWQVllZlk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T10:19:00.000Z",
-      "tier": "major",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_74b8cea18d8e4c65",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13 - AP News",
-      "snippet": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJ1SVYtampGd2pZXzFUNWpRejcxUUV3RUswNG5nN25QdUtHdU9qQWZBX3diLWhaaEQ4LVRFX2RyQlhfYk04MFRpZEFUbm9uRmhLbUlvQ29MUWJoV2FtSThMNS1pQk96RlhJOEJwTnVwNkhSMU9NTE1ETERJeURKa2ZLdU5CakNINTUzdGZRdU1pcm0xdnN6RldGOXM2QmtNS1dvQjBNUXFLaGc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T10:17:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e5b5c5ab19610f56",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "South Korea’s female gamers challenge male-dominated esports",
-      "snippet": "As esports continue to grow into a global phenomenon, competitive gaming remains largely male-dominated. But in South Korea, a new generation of women is looking to change that. Our correspondents visited a training camp in Seoul, where fem",
-      "link": "https://www.france24.com/en/south-korea-s-female-gamers-challenge-male-dominated-esports",
-      "imageUrl": "https://s.france24.com/media/display/39438f50-f6dc-11f1-99cf-af8654021c81/w:1024/p:16x9/EN-20261213-101151-101347-CS.jpg",
-      "publishedAt": "2026-12-13T10:16:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_114f64d3ae14d251",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Escaped tiger captured after eight-day hunt in India",
-      "snippet": "Escaped tiger captured after eight-day hunt in India",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/escaped-tiger-captured-after-eight-day-hunt-in-india?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T10:15:02.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
