@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-13T15:30:14.049Z",
+  "updatedAt": "2026-12-13T15:35:06.952Z",
   "sourceStatus": {
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.834Z"
+      "lastSuccess": "2026-12-13T15:35:07.115Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.272Z"
+      "lastSuccess": "2026-12-13T15:35:07.072Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.231Z"
+      "lastSuccess": "2026-12-13T15:35:07.152Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.192Z"
+      "lastSuccess": "2026-12-13T15:35:07.091Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.131Z"
+      "lastSuccess": "2026-12-13T15:35:07.331Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.341Z"
+      "lastSuccess": "2026-12-13T15:35:07.270Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.136Z"
+      "lastSuccess": "2026-12-13T15:35:07.177Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.348Z"
+      "lastSuccess": "2026-12-13T15:35:07.277Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.315Z"
+      "lastSuccess": "2026-12-13T15:35:07.292Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-13T15:30:14.350Z"
+      "online": true,
+      "lastSuccess": "2026-12-13T15:35:07.328Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.187Z"
+      "lastSuccess": "2026-12-13T15:35:07.281Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.308Z"
+      "lastSuccess": "2026-12-13T15:35:07.349Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.248Z"
+      "lastSuccess": "2026-12-13T15:35:07.215Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.375Z"
+      "lastSuccess": "2026-12-13T15:35:07.275Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.166Z"
+      "lastSuccess": "2026-12-13T15:35:07.173Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.379Z"
+      "lastSuccess": "2026-12-13T15:35:07.354Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.354Z"
+      "lastSuccess": "2026-12-13T15:35:07.308Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-13T15:30:14.365Z"
+      "lastErrorAt": "2026-12-13T15:35:07.373Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.410Z"
+      "lastSuccess": "2026-12-13T15:35:07.312Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.371Z"
+      "lastSuccess": "2026-12-13T15:35:07.380Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.396Z"
+      "lastSuccess": "2026-12-13T15:35:09.139Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.404Z"
+      "lastSuccess": "2026-12-13T15:35:07.430Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-13T15:30:14.821Z"
+      "lastSuccess": "2026-12-13T15:35:07.411Z"
     }
   },
   "items": [
+    {
+      "id": "story_5ca3b6179c47c543",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Nature: Spearfish Canyon in South Dakota",
+      "snippet": "We leave you this Sunday with mountain goats hitting the heights at Spearfish Canyon in the Black Hills of South Dakota. Videographer: Kevin Kjergaard.",
+      "link": "https://www.cbsnews.com/video/nature-spearfish-canyon-in-south-dakota/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T15:30:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_3e912af1237e1fa3",
       "source": "CBS News",
@@ -2681,19 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-13T10:52:12.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4277a8f4452437bc",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
-      "snippet": "A judge has blocked the Trump administration from shutting down and overhauling D.C.’s historic East Potomac Park and its public golf courses while a lawsuit proceeds.",
-      "link": "https://www.foxnews.com/politics/judge-blocks-trump-admin-closing-historic-dc-public-golf-park-amid-legal-fight-renovation-projects",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T10:49:33.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
