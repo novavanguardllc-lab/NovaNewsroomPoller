@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-13T16:50:09.914Z",
+  "updatedAt": "2026-12-13T16:55:06.210Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.172Z"
+      "lastSuccess": "2026-12-13T16:55:06.392Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.114Z"
+      "lastSuccess": "2026-12-13T16:55:06.719Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:09.991Z"
+      "lastSuccess": "2026-12-13T16:55:06.665Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.098Z"
+      "lastSuccess": "2026-12-13T16:55:06.296Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.064Z"
+      "lastSuccess": "2026-12-13T16:55:06.422Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.231Z"
+      "lastSuccess": "2026-12-13T16:55:06.506Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.226Z"
+      "lastSuccess": "2026-12-13T16:55:06.479Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.147Z"
+      "lastSuccess": "2026-12-13T16:55:06.405Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:09.970Z"
+      "lastSuccess": "2026-12-13T16:55:06.496Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.012Z"
+      "lastSuccess": "2026-12-13T16:55:06.336Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.250Z"
+      "lastSuccess": "2026-12-13T16:55:06.488Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.005Z"
+      "lastSuccess": "2026-12-13T16:55:06.400Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-13T16:50:10.271Z"
+      "lastErrorAt": "2026-12-13T16:55:06.554Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.152Z"
+      "lastSuccess": "2026-12-13T16:55:06.517Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.264Z"
+      "lastSuccess": "2026-12-13T16:55:06.553Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.194Z"
+      "lastSuccess": "2026-12-13T16:55:06.539Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.267Z"
+      "lastSuccess": "2026-12-13T16:55:06.529Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.347Z"
+      "lastSuccess": "2026-12-13T16:55:06.586Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.271Z"
+      "lastSuccess": "2026-12-13T16:55:06.525Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.269Z"
+      "lastSuccess": "2026-12-13T16:55:06.501Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.248Z"
+      "lastSuccess": "2026-12-13T16:55:06.492Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.280Z"
+      "lastSuccess": "2026-12-13T16:55:06.604Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-13T16:50:10.434Z"
+      "lastSuccess": "2026-12-13T16:55:06.799Z"
     }
   },
   "items": [
+    {
+      "id": "story_9306355df378bf68",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Milwaukee Islamic center comes together after targeted shooting",
+      "snippet": "The older brother of the victim, David Alston, 21, called his sibling \"a beautiful soul.\"",
+      "link": "https://www.cbsnews.com/news/milwaukee-islamic-center-mourns-comes-together-fatal-targeted-shooting/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T16:50:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_90af7edaf21a57cb",
       "source": "Reuters",
@@ -108,6 +121,45 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 6
+    },
+    {
+      "id": "story_d74d1207ca725c65",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Hidden malware found on more than 220,000 Android devices",
+      "snippet": "Kaspersky researchers say Keenadu can lurk dormant for months on new Android devices, and a factory reset cannot remove malware embedded in the firmware.",
+      "link": "https://www.foxnews.com/tech/hidden-malware-found-220000-android-devices",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T16:45:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bfe10ec91354d135",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Buckingham Palace issued warning after Andrew’s ‘money man’ visited North Korea",
+      "snippet": "Revelation about dealings between David Rowland and Kim Jong-un in 2011 comes as former prince also faces scrutiny over links to Colonel Gaddafi\nBuckingham Palace passed on a warning to Luxembourg’s prime minister after it emerged that a ba",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/13/buckingham-palace-issued-warning-former-prince-andrew-money-man-north-korea",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T16:45:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1070f4e570662db5",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Revenge is on the minds of the Rams and desperation give them a chance to steal this game",
+      "snippet": "Matthew Stafford's 11 interceptions and a thin receiving corps have the Los Angeles Rams struggling, but Blake Corum's surge gives them upset hope.",
+      "link": "https://www.foxnews.com/outkick-betting/revenge-minds-rams-desperation-gives-them-chance-steal-game",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T16:43:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_b07290c3abfcf5e3",
@@ -2619,6 +2671,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_2d4a4fc3846d5a40",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "CTC Centro de Tecnologia Canavieira SA (CTCA3.SA) | Stock Price & Latest News - Reuters",
+      "snippet": "CTC Centro de Tecnologia Canavieira SA (CTCA3.SA) | Stock Price & Latest News  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nRDJTdTNCLUdXX2I4N1pwdTd5OXBjMjlYV3lrZU9WZzZsNGdLUFhLZ2xmaGJDSW9uV2xNSHNJWFE4Z1YwbXc1Q1NXZThBX1ZJbnRLZWxiRjA4M0RLWnlKeFhuSnRFN1FHd1NhcTZSclI?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T12:46:44.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_5aded19a4e6ac0ac",
       "source": "NPR",
       "sourceColor": "#8D68B8",
@@ -2627,71 +2692,6 @@
       "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
       "imageUrl": null,
       "publishedAt": "2026-12-13T12:45:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_46b21c1e4d50fde2",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Serbia begins three days of mourning after deadly blast at explosives factory",
-      "snippet": "Rescue operation continues as death toll rises to 13 and public is urged not to speculate about causes of explosion\n\nDeath toll from factory blast rises to 13 – latest updates\n\nSerbia has begun three days of national mourning after a blast ",
-      "link": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T12:44:41.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e9f946550410b059",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp - AP News",
-      "snippet": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T12:43:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_7c095b327dda0ca5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "SavvyLong 2X MSFT ETF (MSFU.TO) | Stock Price & Latest News - Reuters",
-      "snippet": "SavvyLong 2X MSFT ETF (MSFU.TO) | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNQUhWWXk2OV9fWFVFdkhUVEFvaV9SSlMtN1NYb3kxVlRYWnN3NTVwVVhTWjdGejQ5Z3d3Z0xLZnljOUd0N2ZwVHRmOUExQVdaZS12Q25YM1pldw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T12:39:27.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_091d808fe48a5b79",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "How war is reshaping business, trade and the economy in Sudan",
-      "snippet": "Companies in Sudan are struggling to do business in a country divided by war.",
-      "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T12:37:55.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f94b68470a16ab6d",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "2024 pagers explosives victims turn to theatre",
-      "snippet": "Survivors of Israel’s 2024 pager attacks targeting Hezbollah are sharing their stories on a theatre stage in Beirut. The play, titled Regardless, blends drama with dark comedy and features ten non-professional actors, seven of whom are Hezb",
-      "link": "https://www.france24.com/en/2024-pagers-explosives-victims-turn-to-theatre",
-      "imageUrl": "https://s.france24.com/media/display/0c1c399a-f6f1-11f1-b74f-250d84a13695/w:1024/p:16x9/EN-20261213-110645-110839-CS-01.jpg",
-      "publishedAt": "2026-12-13T12:32:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
