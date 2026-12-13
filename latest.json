@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-13T21:10:09.863Z",
+  "updatedAt": "2026-12-13T21:15:08.802Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.905Z"
+      "lastSuccess": "2026-12-13T21:15:08.851Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.923Z"
+      "lastSuccess": "2026-12-13T21:15:09.510Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.953Z"
+      "lastSuccess": "2026-12-13T21:15:08.907Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.997Z"
+      "lastSuccess": "2026-12-13T21:15:08.868Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.985Z"
+      "lastSuccess": "2026-12-13T21:15:08.884Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.972Z"
+      "lastSuccess": "2026-12-13T21:15:08.972Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.080Z"
+      "lastSuccess": "2026-12-13T21:15:08.967Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.978Z"
+      "lastSuccess": "2026-12-13T21:15:08.897Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.967Z"
+      "lastSuccess": "2026-12-13T21:15:08.991Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.915Z"
+      "lastSuccess": "2026-12-13T21:15:08.978Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.958Z"
+      "lastSuccess": "2026-12-13T21:15:08.920Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.935Z"
+      "lastSuccess": "2026-12-13T21:15:09.412Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-13T21:10:10.081Z"
+      "lastErrorAt": "2026-12-13T21:15:09.004Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.007Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-13T21:15:08.973Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.085Z"
+      "lastSuccess": "2026-12-13T21:15:09.008Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.098Z"
+      "lastSuccess": "2026-12-13T21:15:09.026Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.043Z"
+      "lastSuccess": "2026-12-13T21:15:09.014Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.161Z"
+      "lastSuccess": "2026-12-13T21:15:10.568Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.047Z"
+      "lastSuccess": "2026-12-13T21:15:09.029Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.975Z"
+      "lastSuccess": "2026-12-13T21:15:08.997Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:09.963Z"
+      "lastSuccess": "2026-12-13T21:15:08.989Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.196Z"
+      "lastSuccess": "2026-12-13T21:15:09.139Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-13T21:10:10.134Z"
+      "lastSuccess": "2026-12-13T21:15:09.226Z"
     }
   },
   "items": [
@@ -108,6 +109,32 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_e96d8e44fae9b654",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "College football might be trying to stop the biggest programs from stealing the best players",
+      "snippet": "Power Four leaders are weighing a luxury tax modeled on Major League Baseball's system to penalize schools over the $21.6 million revenue-sharing cap.",
+      "link": "https://www.foxnews.com/outkick-sports/college-football-trying-stop-biggest-programs-stealing-best-players",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T21:05:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a46c2a2988147727",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "AP sources: Trump will host new Israeli PM Eisenkot for upcoming talks in Florida",
+      "snippet": "Trump will take a break from his Christmas holiday to host Eisenkot during the week of Dec. 21 at his Mar-a-Lago resort in Palm Beach, Florida.",
+      "link": "https://www.pbs.org/newshour/world/ap-sources-trump-will-host-new-israeli-pm-eisenkot-for-upcoming-talks-in-florida",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T21:04:29.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_e30d201db749eb51",
@@ -1015,6 +1042,19 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZHZRajF3eml6QUxuZ2szcXRYUGFud0lLcVRyXzdUZXZ3NVVqOWFaelhRRkVVV29qTXJ2b1ZPd2tESDdCZXlnTWlwUEZlRUdtVy1OWHRQRXF0V2NsWFZCS3I4MFIxV1YyVDFPYjR1QmJxWVdGUzA4QlFwMXFqdzNrZS10Q1V1UHBGeW03NGZxYjM0YUV6S3hEQ3BtY0gtMk1uTG83SkNveWdHTTlYUkkzWDljb0M?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-13T18:36:10.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_268b3c66ecb73cea",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Fighting among armed groups reaches Doctors Without Borders health post, group says - AP News",
+      "snippet": "Fighting among armed groups reaches Doctors Without Borders health post, group says  AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUEVqcndlbTBfWnJUX2pna3EyZXcyM21vRnlJRWVyZU1aNnZfUEk4T0VaQlpGUlhQN01WWVJsLUdrOHJscDJiWXBQbXBna2ttdEIyTkhqZ09JNURuSkhvVnhMTER4bmNmcW03d1ZQVklTcEhTNGZsVlhITzN0bXB0SmNfNXJJVmhjRXhrdGx5a1RRbjZDQnpjX2U2N2NiVVU3al9oM3RzSQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-13T18:36:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2653,45 +2693,6 @@
       "link": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates",
       "imageUrl": null,
       "publishedAt": "2026-12-13T15:59:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5e1de67623ddbbe6",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Ex-NFL star puts Bills' Josh Allen on notice after struggling vs Patriots: 'He needs to calm it down'",
-      "snippet": "Donte Whitner says Josh Allen has regressed on playing on schedule, urging the Buffalo Bills star to stack singles before facing the Green Bay Packers.",
-      "link": "https://www.foxnews.com/outkick-sports/ex-nfl-star-puts-bills-josh-allen-notice-struggling-vs-patriots-needs-calm-down",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T15:58:03.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_11f7a703a4575b9d",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Israeli PM Eisenkot to launch independent probe into October 7 attacks",
-      "snippet": "New Israeli Prime Minister Gadi Eisenkot has promised to set up an independent state inquiry into the Hamas attack. His predecessor, Benjamin Netanyahu, long opposed such demands.",
-      "link": "https://www.dw.com/en/israeli-pm-eisenkot-to-launch-independent-probe-into-october-7-attacks/a-80213057?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T15:57:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ea9f299f762f69de",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "BetMGM Bonus Code FOXNEWS: Cover Your First Bengals vs Chiefs Bet up to $1500",
-      "snippet": "BetMGM bonus code FOXNEWS covers new users' first Bengals vs Chiefs bet up to $1,500 ahead of Sunday's 1 p.m. ET kickoff at Paycor Stadium on FOX.",
-      "link": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-bengals-vs-chiefs-bet-up-1500",
-      "imageUrl": null,
-      "publishedAt": "2026-12-13T15:56:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
