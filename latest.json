@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-14T07:00:16.992Z",
+  "updatedAt": "2026-12-14T07:05:06.911Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.103Z"
+      "lastSuccess": "2026-12-14T07:05:06.990Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.194Z"
+      "lastSuccess": "2026-12-14T07:05:07.126Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.319Z"
+      "lastSuccess": "2026-12-14T07:05:07.520Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.131Z"
+      "lastSuccess": "2026-12-14T07:05:07.446Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.253Z"
+      "lastSuccess": "2026-12-14T07:05:07.215Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.154Z"
+      "lastSuccess": "2026-12-14T07:05:07.025Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.232Z"
+      "lastSuccess": "2026-12-14T07:05:07.166Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.230Z"
+      "lastSuccess": "2026-12-14T07:05:07.230Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.147Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-14T07:05:07.219Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.334Z"
+      "lastSuccess": "2026-12-14T07:05:07.168Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.110Z"
+      "lastSuccess": "2026-12-14T07:05:07.226Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.072Z"
+      "lastSuccess": "2026-12-14T07:05:07.072Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.310Z"
+      "lastSuccess": "2026-12-14T07:05:07.200Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.224Z"
+      "lastSuccess": "2026-12-14T07:05:07.152Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.332Z"
+      "lastSuccess": "2026-12-14T07:05:07.236Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.344Z"
+      "lastSuccess": "2026-12-14T07:05:07.219Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.369Z"
+      "lastSuccess": "2026-12-14T07:05:07.240Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.362Z"
+      "lastSuccess": "2026-12-14T07:05:07.250Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T07:00:17.347Z"
+      "lastErrorAt": "2026-12-14T07:05:07.243Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.374Z"
+      "lastSuccess": "2026-12-14T07:05:07.289Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.494Z"
+      "lastSuccess": "2026-12-14T07:05:07.366Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.355Z"
+      "lastSuccess": "2026-12-14T07:05:07.203Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T07:00:17.385Z"
+      "lastSuccess": "2026-12-14T07:05:07.282Z"
     }
   },
   "items": [
@@ -316,6 +317,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_690136186ed5dfb6",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Saudi Arabia - AP News",
+      "snippet": "Saudi Arabia  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12VXhMYm1uTGxmeUo1WHZNRUJHb1MzQW1CZ1ktVEV3V29saXhhaHVMZnMwcE1OWHhCSVQ0b1ktQTZ6WUhpYUFQNnptWQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T06:00:31.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_9a4f97b986fa3d65",
@@ -2681,19 +2695,6 @@
       "publishedAt": "2026-12-14T00:37:18.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4b5fc142520842fe",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Democratic socialist Nithya Raman becomes Los Angeles mayor ahead of 2028 Olympics",
-      "snippet": "Nithya Raman was sworn in on Sunday as the 44th mayor of Los Angeles, becoming the first democratic socialist to lead the city. The India-born former city council member, who defeated fellow Democrat and incumbent Mayor Karen Bass, faces mo",
-      "link": "https://www.france24.com/en/americas/20261214-democratic-socialist-nithya-raman-los-angeles-mayor",
-      "imageUrl": "https://s.france24.com/media/display/b4b67636-f748-11f1-9d51-79671445f994/w:1024/p:16x9/AP26347821234217.jpg",
-      "publishedAt": "2026-12-14T00:34:13.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
