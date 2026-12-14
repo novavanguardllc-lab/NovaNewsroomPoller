@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-14T03:10:09.461Z",
+  "updatedAt": "2026-12-14T03:15:09.429Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.497Z"
+      "lastSuccess": "2026-12-14T03:15:09.584Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:10.179Z"
+      "lastSuccess": "2026-12-14T03:15:10.322Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.995Z"
+      "lastSuccess": "2026-12-14T03:15:09.528Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.689Z"
+      "lastSuccess": "2026-12-14T03:15:09.597Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.542Z"
+      "lastSuccess": "2026-12-14T03:15:09.611Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.579Z"
+      "lastSuccess": "2026-12-14T03:15:09.557Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.572Z"
+      "lastSuccess": "2026-12-14T03:15:09.656Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.575Z"
+      "lastSuccess": "2026-12-14T03:15:09.567Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.525Z"
+      "lastSuccess": "2026-12-14T03:15:09.516Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.508Z"
+      "lastSuccess": "2026-12-14T03:15:09.561Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.530Z"
+      "lastSuccess": "2026-12-14T03:15:09.539Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.510Z"
+      "lastSuccess": "2026-12-14T03:15:09.564Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T03:10:09.690Z"
+      "lastErrorAt": "2026-12-14T03:15:09.673Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.544Z"
+      "lastSuccess": "2026-12-14T03:15:09.570Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.699Z"
+      "lastSuccess": "2026-12-14T03:15:09.680Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.640Z"
+      "lastSuccess": "2026-12-14T03:15:09.621Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.630Z"
+      "lastSuccess": "2026-12-14T03:15:09.625Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.848Z"
+      "lastSuccess": "2026-12-14T03:15:09.874Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.680Z"
+      "lastSuccess": "2026-12-14T03:15:09.600Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.644Z"
+      "lastSuccess": "2026-12-14T03:15:09.536Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.523Z"
+      "lastSuccess": "2026-12-14T03:15:09.534Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.719Z"
+      "lastSuccess": "2026-12-14T03:15:09.825Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T03:10:09.674Z"
+      "lastSuccess": "2026-12-14T03:15:09.747Z"
     }
   },
   "items": [
+    {
+      "id": "story_027ca3e6fa64ae62",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+      "snippet": "President Donald Trump says he hopes Saudi Arabia will soon join the Abraham Accords, warned the Houthis over their attacks and called Iran a failing nation.",
+      "link": "https://www.foxnews.com/politics/trump-meets-saudi-defense-chief-florida-amid-iran-blockade-houthi-strikes",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T03:09:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2c8f0164a7da33a8",
       "source": "France24",
@@ -2682,19 +2695,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_9e1f8a2464242cb5",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Israel's Eisenkot expected to meet Trump in Florida later this month",
-      "snippet": "Israel's new Prime Minister Gadi Eisenkot is expected to meet US President Donald Trump later this month for talks about the Iran war and the situation in Gaza, officials said. The meeting would be the first between Trump ‌and Eisenkot sinc",
-      "link": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month",
-      "imageUrl": "https://s.france24.com/media/display/af032f90-f586-11f1-bab9-efe0e62d6892/w:1024/p:16x9/AP26344572725178.jpg",
-      "publishedAt": "2026-12-13T21:07:59.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
