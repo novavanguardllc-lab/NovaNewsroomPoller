@@ -1,101 +1,140 @@
 {
-  "updatedAt": "2026-12-14T21:20:09.654Z",
+  "updatedAt": "2026-12-14T21:25:07.381Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.732Z"
+      "lastSuccess": "2026-12-14T21:25:07.525Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:10.155Z"
+      "lastSuccess": "2026-12-14T21:25:07.494Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.702Z"
+      "lastSuccess": "2026-12-14T21:25:07.507Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.785Z"
+      "lastSuccess": "2026-12-14T21:25:07.553Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.707Z"
+      "lastSuccess": "2026-12-14T21:25:07.485Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.792Z"
+      "lastSuccess": "2026-12-14T21:25:07.535Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.790Z"
+      "lastSuccess": "2026-12-14T21:25:07.642Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.922Z"
+      "lastSuccess": "2026-12-14T21:25:07.540Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.740Z"
+      "lastSuccess": "2026-12-14T21:25:07.479Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.821Z"
+      "lastSuccess": "2026-12-14T21:25:07.616Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.777Z"
+      "lastSuccess": "2026-12-14T21:25:07.583Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.798Z"
+      "lastSuccess": "2026-12-14T21:25:07.638Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.808Z"
+      "lastSuccess": "2026-12-14T21:25:07.630Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.908Z"
+      "lastSuccess": "2026-12-14T21:25:07.652Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.878Z"
+      "lastSuccess": "2026-12-14T21:25:07.671Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T21:20:09.903Z"
+      "lastErrorAt": "2026-12-14T21:25:07.657Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.971Z"
+      "lastSuccess": "2026-12-14T21:25:07.796Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.910Z"
+      "lastSuccess": "2026-12-14T21:25:07.663Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.826Z"
+      "lastSuccess": "2026-12-14T21:25:07.645Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.862Z"
+      "lastSuccess": "2026-12-14T21:25:07.760Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:09.991Z"
+      "lastSuccess": "2026-12-14T21:25:07.729Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:10.089Z"
+      "lastSuccess": "2026-12-14T21:25:07.532Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T21:20:10.045Z"
+      "lastSuccess": "2026-12-14T21:25:09.267Z"
     }
   },
   "items": [
+    {
+      "id": "story_efcac361d50f582e",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "G20 leaders take aim at Russia",
+      "snippet": "World leaders in attendance directed their opening remarks at Russia and Vladimir Putin.",
+      "link": "https://www.semafor.com/article/12/14/2026/g20-leaders-take-aim-at-russia",
+      "imageUrl": "https://img.semafor.com/dbf9cb77b29033e438007f65d3743ee90f9f2008-2960x1968.jpg",
+      "publishedAt": "2026-12-14T21:22:32.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_d679736bf1d6adad",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Trump administration and federal worker unions reach settlement over DOGE cuts",
+      "snippet": "The parties in a landmark lawsuit over federal workers who were forced out of their jobs by the Trump administration have reached a settlement agreement.",
+      "link": "https://www.nbcnews.com/politics/doge/trump-administration-federal-unions-reach-deal-doge-cuts-rcna614566",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:20:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8e6aa28f220dc2b6",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "EU sanctions top Rwandan mining CEO over DRC mineral trafficking",
+      "snippet": "In tonight's edition, the head of Rwanda's mines board is hit  by EU sanctions ​over the trade in minerals trafficked from rebel-occupied areas of DRC. Also, UNESCO and Google have put out what they call the first toolkit to help creators u",
+      "link": "https://www.france24.com/en/eu-sanctions-top-rwandan-mining-ceo-over-drc-mineral-trafficking",
+      "imageUrl": "https://s.france24.com/media/display/2d09760a-f803-11f1-b31f-63c20a147f40/w:1024/p:16x9/DL00006232-VOD-00023687-01.jpg",
+      "publishedAt": "2026-12-14T21:19:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_791ca930863a54dd",
       "source": "UPI",
@@ -107,6 +146,19 @@
       "publishedAt": "2026-12-14T21:19:08.000Z",
       "tier": "major",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_438e8c1ff6b5c123",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Andy Reid, as he approaches 70, is becoming a problem for the Kansas City Chiefs | BOBBY BURACK",
+      "snippet": "Andy Reid's late-game play-calling cost the Kansas City Chiefs again against Cincinnati, as Patrick Mahomes' interception capped a short-yardage failure.",
+      "link": "https://www.foxnews.com/outkick-sports/andy-reid-approaches-70-becoming-problem-kansas-city-chiefs",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:15:42.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -149,6 +201,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_0dab78bbcf762a9f",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Judge dismisses classified leak case against former FBI director James Comey",
+      "snippet": "U.S. District Judge Trevor McFadden, an appointee of President Donald Trump, said in a ruling Monday that the Justice Department had missed the 10-year statute of limitations for bringing an indictment.",
+      "link": "https://www.pbs.org/newshour/politics/judge-dismisses-classified-leak-case-against-former-fbi-director-james-comey",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:12:34.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
       "id": "story_3b1e716dc9b7f336",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -175,6 +240,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_9108d3e9c69ad69c",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Finnish president warns of ‘AI catastrophe’ at G20",
+      "snippet": "Finnish President Alexander Stubb warns of an ‘AI catastrophe’ within the next six months as he speaks during the G20.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/finnish-president-warns-of-ai-catastrophe-at-g20?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:09:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_f25178fd2f1dc995",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -196,6 +274,19 @@
       "link": "https://www.cbsnews.com/news/warren-buffett-will-wife-children-employees-bequests/",
       "imageUrl": null,
       "publishedAt": "2026-12-14T21:08:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_09766f7137aacea6",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Russia-Ukraine war dominates discussions at G20 summit",
+      "snippet": "Russia’s war on Ukraine dominated heated discussions at the G20 summit in Miami.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:05:35.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2604,97 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_836c96cd8d871b92",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Trump says he is working on oil deal with China - Reuters",
-      "snippet": "Trump says he is working on oil deal with China  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:23:45.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_60a85b182feab2aa",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Serbian residents return to devastated homes after deadly factory blasts",
-      "snippet": "Police escort evacuees back to collect belongings as investigation continues into explosions that killed at least 14 people\nResidents have attempted to retrieve belongings from devastated homes as Serbian police sealed off a state-owned exp",
-      "link": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:23:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0c2e8307bce411de",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump Uses Misleading Arguments to Push His D.C. Construction Projects",
-      "snippet": "President Trump’s building spree across the capital has drawn increasing scrutiny, as lawsuits to halt construction accelerate and details emerge about the projects’ funding.",
-      "link": "https://www.nytimes.com/2026/12/14/us/trump-ballroom-arch-construction-fact-check.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:23:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_26ac558b8d534233",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "What to expect from November's PPI report",
-      "snippet": "The November Producer Price Index numbers are set to be released Tuesday. CBS News contributor Ann Berry breaks down what to expect.",
-      "link": "https://www.cbsnews.com/video/what-to-expect-from-novembers-ppi-report/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:22:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cf2cac95216006eb",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "H. R. McMaster on G20 as world leaders navigate Trump's growing friendship with Russia's Putin",
-      "snippet": "President Trump is hosting the G20 summit in Florida as world leaders deal with the economic repercussions of his policies and the mounting conflicts in the Middle East and Europe. Retired Lt. Gen. H.R. McMaster joins with more insight.",
-      "link": "https://www.cbsnews.com/video/h-r-mcmaster-on-g20-as-world-leaders-navigate-trumps-growing-friendship-with-russias-putin/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:22:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d091c56fdae259a3",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "China's Xi Jinping arrives at G20 summit, another chance for Trump meeting",
-      "snippet": "Chinese President Xi Jinping arrived Monday morning at President Trump's golf resort in Doral, Florida, for the G20 summit. Olivia Gazis has more.",
-      "link": "https://www.cbsnews.com/video/chinas-xi-jinping-arrives-at-g20-summit-in-florida/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:21:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_96a18fafdebbc25c",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "White House holds hearing on Lisa Cook as bid to oust Fed governor continues",
-      "snippet": "White House continues investigation of Fed governor despite supreme court ruling Trump’s firing of her illegal\nDonald Trump’s battle to oust US Federal Reserve governor Lisa Cook from her seat is continuing Monday, with White House official",
-      "link": "https://www.theguardian.com/business/2026/dec/14/white-house-hearing-lisa-cook-firing",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T17:21:14.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
