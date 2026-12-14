@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-14T17:40:09.784Z",
+  "updatedAt": "2026-12-14T17:45:10.945Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.047Z"
+      "lastSuccess": "2026-12-14T17:45:11.007Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-14T17:40:09.907Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-14T17:45:11.190Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.135Z"
+      "lastSuccess": "2026-12-14T17:45:11.116Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.169Z"
+      "lastSuccess": "2026-12-14T17:45:11.130Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.150Z"
+      "lastSuccess": "2026-12-14T17:45:11.069Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.188Z"
+      "lastSuccess": "2026-12-14T17:45:11.327Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.234Z"
+      "lastSuccess": "2026-12-14T17:45:11.051Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.224Z"
+      "lastSuccess": "2026-12-14T17:45:11.056Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:09.931Z"
+      "lastSuccess": "2026-12-14T17:45:11.067Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.193Z"
+      "lastSuccess": "2026-12-14T17:45:11.159Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.102Z"
+      "lastSuccess": "2026-12-14T17:45:11.104Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.205Z"
+      "lastSuccess": "2026-12-14T17:45:11.061Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.249Z"
+      "lastSuccess": "2026-12-14T17:45:11.151Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.228Z"
+      "lastSuccess": "2026-12-14T17:45:11.178Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.258Z"
+      "lastSuccess": "2026-12-14T17:45:11.165Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T17:40:10.259Z"
+      "lastErrorAt": "2026-12-14T17:45:11.160Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.547Z"
+      "lastSuccess": "2026-12-14T17:45:11.414Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.347Z"
+      "lastSuccess": "2026-12-14T17:45:11.182Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.275Z"
+      "lastSuccess": "2026-12-14T17:45:11.477Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.319Z"
+      "lastSuccess": "2026-12-14T17:45:11.145Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.471Z"
+      "lastSuccess": "2026-12-14T17:45:11.422Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:09.871Z"
+      "lastSuccess": "2026-12-14T17:45:11.474Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T17:40:10.302Z"
+      "lastSuccess": "2026-12-14T17:45:11.544Z"
     }
   },
   "items": [
@@ -123,6 +124,58 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_503c62080c1b821d",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
+      "snippet": "President Donald Trump hosts Elon Musk, Sam Altman and Tim Cook at his Mar-a-Lago dinner in Palm Beach, Florida, with crab cocktail and filet of beef.",
+      "link": "https://www.foxnews.com/politics/trumps-mar-a-lago-power-dinner-draws-techs-biggest-names-one-titan-notably-absent",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:34:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ecaa6ba4bce35aca",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Deen Castronovo, drummer for Journey, dies at 62",
+      "snippet": "Deen Castronovo, the longtime drummer and sometime singer for Journey, died in an Arizona hospital just days after he announced he was leaving the classic rock group to “focus on myself and my family,” the band has confirmed.",
+      "link": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:33:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6d18ab5aef00d1a1",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "NFL review of league-wide communication outage looks to one company while coaches jokingly blame Iran or China",
+      "snippet": "The NFL is reviewing a league-wide headset outage that hit nine 1 p.m. games Sunday, a source told Fox News Digital, as blame shifts to Nokia.",
+      "link": "https://www.foxnews.com/outkick-sports/nfl-review-league-wide-communication-outage-looks-one-company-coaches-jokingly-blame-iran-china",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:31:32.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bb05950cbae28255",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
+      "snippet": "Melania Trump and the IAEA launch \"Atoms for the Next Generation,\" aiming to inspire one million young people in nuclear science and technology by 2030.",
+      "link": "https://www.foxnews.com/politics/melania-trump-unveils-global-nuclear-education-initiative-goal-reaching-1m-students",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:30:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_409bf6d79fc8fb01",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -131,6 +184,19 @@
       "link": "https://thehill.com/opinion/campaign/6277614-democratic-party-needs-royal-rumble/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342480232066_909f91.jpg?w=900",
       "publishedAt": "2026-12-14T17:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_39c09ff78d766564",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Teen defendant in deadly New York subway beating to be tried as an adult",
+      "snippet": "A Brooklyn judge has decided that the oldest suspect in Jackie Liang's fatal beating will be tried as an adult. The 17-year-old entered a not guilty plea. NBC News' Steven Romo reports on the courtroom scene.",
+      "link": "https://www.nbcnews.com/now/video/teen-defendant-in-deadly-new-york-subway-beating-to-be-tried-as-an-adult-275238981613",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:24:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -248,6 +314,19 @@
       "link": "https://www.bbc.co.uk/news/articles/cw7823kyn30xo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-14T17:17:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_15e855ac93e7ebbc",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Trump at G20 touts record of ‘settling wars’, wants to ‘get Iran done’",
+      "snippet": "US President Donald Trump told leaders at the G20 summit that he's settled eight wars.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T17:15:12.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -628,6 +707,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_11d2c033795e557a",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "French regulator fines CNews record 650,000 euros over broadcasts",
+      "snippet": "France's media regulator on Monday imposed two record fines totalling 650,000 euros ($765,000) on television channel CNews over breaches of broadcasting rules including programmes featuring a pro-Kremlin commentator expelled from France.",
+      "link": "https://www.france24.com/en/live-news/20261214-french-regulator-fines-cnews-record-650-000-euros-over-broadcasts",
+      "imageUrl": "https://s.france24.com/media/display/ecf00a96-f7dc-11f1-b2c2-79671445f994/w:1024/p:16x9/c0c8ee4322a8c2521734298c8560f225443368f6.jpg",
+      "publishedAt": "2026-12-14T16:39:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_b6c7264c2a0270b7",
@@ -2601,97 +2693,6 @@
       "link": "https://www.foxnews.com/tech/when-grid-goes-down-how-solar-generators-help-households-produce-own-power",
       "imageUrl": null,
       "publishedAt": "2026-12-14T14:37:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0838d187ad8b36b1",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Forget the lead weights: Fishing tournament cheaters are getting a little more creative",
-      "snippet": "After the New England Patriots' Deflategate, kayak fishing faces its own cheating scandals, with officials citing golf pond fish and Photoshop tricks.",
-      "link": "https://www.foxnews.com/outkick-sports/forget-lead-weights-fishing-tournament-cheaters-getting-creative",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T14:36:50.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d12381aa6131603b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Rosie O’Donnell returns to US after GOP midterm losses: ‘I’m back and I’m staying’",
-      "snippet": "Rosie O’Donnell says she’s back in New York “and staying” for good, after the longtime critic of President Trump had moved to Ireland amid what she described as the “heartbreaking” political situation in the United States.  “Well everybody,",
-      "link": "https://thehill.com/blogs/in-the-know/6278390-rosie-odonnell-returns-to-us-ireland-trump-midterms/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/AP26158717850080-e1785842501961.jpg?w=900",
-      "publishedAt": "2026-12-14T14:36:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_de206763d0020e80",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Wall St opens muted as AI sector seesaws after losses - Reuters",
-      "snippet": "Wall St opens muted as AI sector seesaws after losses  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T14:36:38.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_efc4c50291b964b9",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Visa-free travel increases across Africa, new index says",
-      "snippet": "Cross-border hurdles are seen as an impediment to business and tourism, and can result in missed trade opportunities.",
-      "link": "https://www.semafor.com/article/12/14/2026/visa-free-opportunities-increase-across-africa-according-to-the-visa-openness-index",
-      "imageUrl": "https://img.semafor.com/12811f73d5600c6db17c3a744b87734c4e931797-5456x3668.jpg",
-      "publishedAt": "2026-12-14T14:36:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_abec11411cffe3ea",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
-      "snippet": "Attack took place in Padilla amid wave of violence challenging Colombian president’s rightwing government\n\nGunmen killed at least 13 people in a guerrilla-controlled region of south-west Colombia, Abelardo de la Espriella, Colombia’s presid",
-      "link": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T14:34:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e27b126037b4060a",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Spurs' Victor Wembanyama starts easy layup from inside 3-point line in latest 'Alien' maneuver",
-      "snippet": "Victor Wembanyama dropped 46 points and 15 rebounds as the San Antonio Spurs beat the Los Angeles Clippers 111-106 in OT, passing 5,000 career points.",
-      "link": "https://www.foxnews.com/outkick-sports/spurs-victor-wembanyama-starts-easy-layup-inside-3-point-line-latest-alien-maneuver",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T14:34:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_eb106a2ca5c8a886",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "David Lisnard: The 2027 French presidential hopeful rising in the polls",
-      "snippet": "With France's 2027 presidential election now just months away, a new contender on the right is gaining ground in the polls. David Lisnard, the mayor of Cannes, is campaigning on a platform of significant public spending cuts, labour market ",
-      "link": "https://www.france24.com/en/tv-shows/a-week-in-france/20261214-david-lisnard-the-2027-french-presidential-hopeful-rising-in-the-polls",
-      "imageUrl": "https://s.france24.com/media/display/68d89c5c-f7c6-11f1-a46a-79671445f994/w:1024/p:16x9/capture-6c95fdb5.jpg",
-      "publishedAt": "2026-12-14T14:34:18.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
