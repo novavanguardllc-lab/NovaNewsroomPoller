@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-14T13:30:14.741Z",
+  "updatedAt": "2026-12-14T13:35:07.458Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.875Z"
+      "lastSuccess": "2026-12-14T13:35:07.574Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.951Z"
+      "lastSuccess": "2026-12-14T13:35:07.785Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.856Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-14T13:35:07.896Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:15.451Z"
+      "lastSuccess": "2026-12-14T13:35:07.779Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.940Z"
+      "lastSuccess": "2026-12-14T13:35:07.816Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.849Z"
+      "lastSuccess": "2026-12-14T13:35:07.691Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.877Z"
+      "lastSuccess": "2026-12-14T13:35:07.637Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.928Z"
+      "lastSuccess": "2026-12-14T13:35:07.655Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.880Z"
+      "lastSuccess": "2026-12-14T13:35:07.789Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.944Z"
+      "lastSuccess": "2026-12-14T13:35:07.711Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.882Z"
+      "lastSuccess": "2026-12-14T13:35:07.674Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.822Z"
+      "lastSuccess": "2026-12-14T13:35:07.633Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.921Z"
+      "lastSuccess": "2026-12-14T13:35:07.767Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.958Z"
+      "lastSuccess": "2026-12-14T13:35:07.800Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.886Z"
+      "lastSuccess": "2026-12-14T13:35:07.855Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.930Z"
+      "lastSuccess": "2026-12-14T13:35:07.832Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.962Z"
+      "lastSuccess": "2026-12-14T13:35:07.851Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.976Z"
+      "lastSuccess": "2026-12-14T13:35:07.900Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T13:30:14.964Z"
+      "lastErrorAt": "2026-12-14T13:35:07.856Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.988Z"
+      "lastSuccess": "2026-12-14T13:35:07.940Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:15.066Z"
+      "lastSuccess": "2026-12-14T13:35:08.072Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:14.942Z"
+      "lastSuccess": "2026-12-14T13:35:07.876Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T13:30:16.164Z"
+      "lastSuccess": "2026-12-14T13:35:07.895Z"
     }
   },
   "items": [
+    {
+      "id": "story_5e3592d94ea12a0e",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "$25,000 in a CD vs. a money market account: Which could earn more in 2027?",
+      "snippet": "Both deposit accounts offer hefty returns on your savings, but the difference in earnings could be significant.",
+      "link": "https://www.cbsnews.com/news/25000-1-year-cd-vs-money-market-account-2027/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T13:31:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c5d1bc432d0baba8",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Alexandria Ocasio-Cortez read the polls right",
+      "snippet": "She made the right choice — polling points to a stronger opportunity in New York and a much less certain path to the White House.",
+      "link": "https://thehill.com/opinion/campaign/6275802-ocasio-cortez-schumer-senate-run/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/ocasio-cortez_alexandria_12092026_AP26343714998681-2.jpg?w=900",
+      "publishedAt": "2026-12-14T13:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6d7769a571929a84",
       "source": "CBS News",
@@ -108,6 +135,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_b9809a3b9634a4bd",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+      "snippet": "President Donald Trump hosts world leaders including Chinese President Xi Jinping at the G20 summit in Florida this week. Give us your thoughts about the G20's impact on trade, tariffs and global tensions.",
+      "link": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T13:28:07.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_7eaca58a9632721d",
@@ -186,6 +226,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_6195d409f15454b7",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Trump Hosts G20 Summit in Florida: Who’s Invited and Who’s Not",
+      "snippet": "President Donald Trump is hosting this year’s gathering of leaders from the world’s largest economies at his own properties in South Florida. Included in the G20 summit is Xi Jinping amid questions over China’s role in the Nvidia scandal, a",
+      "link": "https://www.today.com/video/trump-hosts-g20-summit-in-florida-who-s-invited-and-who-s-not-275222597605",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T13:14:18.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_98a704a5f95158ac",
@@ -470,6 +523,19 @@
       "imageUrl": "https://img.semafor.com/7cb02309f3a74d32ad395152996466053b770ab2-3108x2331.png",
       "publishedAt": "2026-12-14T12:40:02.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_54e40b891355f805",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion - Reuters",
+      "snippet": "China's H3C plans $1 billion Nvidia product purchase-credit guarantee, down from $2 billion  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNeHU1WEJibHdqcGNTSWFzamQ4SW1Nb3pTSnc4QTczWFdkVEl3Xy1FTGVrUE1GbVprSUpFWk9mMHJteVVJa19RUHlVam5UY2Q2TnU4Qy03U3BtczN3V0w4bTdHWTZVWG9NWDYxeUh0SDlGV2o2ZkNwSlpRb0hXSkRDaTB3NzJCdDVJemN2bl81a29Zc1JiWUMyZU5PcVdUUGJVVW02RkRKb0w5WGRWbTdtLXRtZms5M2FVYnEwTGY3dHpEUkxXN2NLbHl2U3pRR3lK?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T12:38:11.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2627,71 +2693,6 @@
       "link": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms",
       "imageUrl": "https://s.france24.com/media/display/ba157f28-f78e-11f1-acb0-250d84a13695/w:1024/p:16x9/5c4356906950662f07daab9b3db1940c28688e8c.jpg",
       "publishedAt": "2026-12-14T09:12:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a6f25709faaeff61",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Britain won’t be ready for war by 2030, parliamentarians warn – UK politics live",
-      "snippet": "Report outlines UK’s lack of preparedness as government accuses Russia of cyber-attack on energy sector in June\nGood morning. Andy Burnham is in Miami for the G20 summit where Donald Trump, ignoring the concerns of his European allies, has ",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/14/defense-report-nato-russia-cyber-attack-g20-burnham-labour-conservatives-latest-news-updates",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T09:10:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e220227e684a9e06",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trending News - AP News",
-      "snippet": "Trending News  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42LVRfRE1VN3p6TWQtbjFtRG1EeEFPNHlxaVg5M0lSTmYtQkRqUi1iNEhBbXRtd09QYW1BUGt2R3lFQjVicmJRYUIwNko?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T09:09:04.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_a03ac84dd5e32ca5",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel",
-      "snippet": "Several Aston Martin staff members reportedly quit in protest after being asked to promote Ondas.",
-      "link": "https://www.aljazeera.com/sports/2026/12/14/aston-martin-ends-f1-deal-with-ondas-us-drone-maker-with-links-to-israel?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T09:07:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e6252c97856ddbfe",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV3hPQ1JKYjVZQnRud2gwd1RvUnptakpvM2h3Q2tzR1E2WXUzVzg0YndPTHB1SFY5VlNoSjctT0syeFExTnNJTTFpMEwzWllOQWEtQ1hLaFowU3ptcUYzOWxCS3F6MFprYmNMcExuTnNyVFZXTGpjUlNuM05YYzVhOUd5NU1NRHk0Qk43QUJuMC1vRzUyVGV2czE1eV90LXJEQno0djk4RQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T09:07:31.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d3cbfa3e3b6cc67a",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "China’s Leader Tells Europe the Answer to Trade Tensions Is More Trade",
-      "snippet": "Xi Jinping played down Europe’s trade complaints as temporary difficulties, even as the region’s trade deficit tops $1 billion a day.",
-      "link": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T09:06:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
