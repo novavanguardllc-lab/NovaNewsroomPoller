@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-14T23:25:06.804Z",
+  "updatedAt": "2026-12-14T23:30:15.126Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.170Z"
+      "lastSuccess": "2026-12-14T23:30:15.410Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.277Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-14T23:30:15.679Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.036Z"
+      "lastSuccess": "2026-12-14T23:30:15.326Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.088Z"
+      "lastSuccess": "2026-12-14T23:30:15.439Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.049Z"
+      "lastSuccess": "2026-12-14T23:30:15.230Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.978Z"
+      "lastSuccess": "2026-12-14T23:30:15.370Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.969Z"
+      "lastSuccess": "2026-12-14T23:30:15.330Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.997Z"
+      "lastSuccess": "2026-12-14T23:30:15.380Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.058Z"
+      "lastSuccess": "2026-12-14T23:30:15.374Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.935Z"
+      "lastSuccess": "2026-12-14T23:30:15.332Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.154Z"
+      "lastSuccess": "2026-12-14T23:30:15.491Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.930Z"
+      "lastSuccess": "2026-12-14T23:30:15.366Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.054Z"
+      "lastSuccess": "2026-12-14T23:30:15.350Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.158Z"
+      "lastSuccess": "2026-12-14T23:30:15.431Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.186Z"
+      "lastSuccess": "2026-12-14T23:30:15.509Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T23:25:07.181Z"
+      "lastErrorAt": "2026-12-14T23:30:15.511Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.218Z"
+      "lastSuccess": "2026-12-14T23:30:15.675Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.250Z"
+      "lastSuccess": "2026-12-14T23:30:15.441Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.229Z"
+      "lastSuccess": "2026-12-14T23:30:15.495Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.021Z"
+      "lastSuccess": "2026-12-14T23:30:15.457Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:07.307Z"
+      "lastSuccess": "2026-12-14T23:30:15.597Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:06.909Z"
+      "lastSuccess": "2026-12-14T23:30:15.221Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:25:08.883Z"
+      "lastSuccess": "2026-12-14T23:30:15.607Z"
     }
   },
   "items": [
@@ -118,6 +119,19 @@
       "link": "https://thehill.com/policy/technology/6280248-hackers-target-government-microsoft-flaw/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/GettyImages-2160830106-e1797289848346.jpg?w=900",
       "publishedAt": "2026-12-14T23:22:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2bdf0f2db29a5a0f",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "StubHub changes its terms to make it harder for customers to dispute policies",
+      "snippet": "StubHub has changed its terms of service to make it harder to dispute its policies amid mounting legal costs in the wake of a World Cup ticket scam debacle.",
+      "link": "https://www.nbcnews.com/business/consumer/stubhub-alters-terms-arbitration-policies-rcna614599",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T23:20:58.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1380,6 +1394,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-14T21:20:51.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7b3a301332c49043",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Chipotle to remove nonstick cooking surface after online backlash - Reuters",
+      "snippet": "Chipotle to remove nonstick cooking surface after online backlash  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdExPRjFDOXY1ZXktYmZab0ZlbWlDcUFVZm05V21OWHlhSTRUTUZkdE1CZGVtUWZnUkFQR2FzOUZzYUZzVTREWnljZGxJdVY0TW9CcndwM042SnphRm42cU15bzlLVWpNWk9xb3RUVzN4NEZZY0xBOURvRVgzWHg3OUZaRjQ0bUZTTlRrbFo4emFwUkY2Mm9GUGlPLXU3Q2FKcC04LWFraGlMWjFTVUZQazVCdUpTdk5JWE1VYUlB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T21:19:37.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2669,32 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_c286d345a521643c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
-      "snippet": "An unvaccinated Ohio teen's measles death is the state's first in decades, pushing the 2026 national toll to 18 amid 495 cases and 50 hospitalizations.",
-      "link": "https://www.foxnews.com/health/unvaccinated-teen-dies-rare-measles-complications-marking-states-first-death-decades",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T19:20:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ea1009771c467ba4",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Russia confirms 3 holiday ceasefires in Ukraine",
-      "snippet": "Russia has declared a ceasefire in its war with Ukraine for the Christmas and New Year holidays. CBS News' Aidan Stretch has more.",
-      "link": "https://www.cbsnews.com/video/russia-confirms-3-holiday-ceasefires-in-ukraine/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T19:19:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
