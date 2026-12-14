@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-14T12:40:10.437Z",
+  "updatedAt": "2026-12-14T12:45:10.496Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.484Z"
+      "lastSuccess": "2026-12-14T12:45:10.644Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.589Z"
+      "lastSuccess": "2026-12-14T12:45:10.678Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:11.018Z"
+      "lastSuccess": "2026-12-14T12:45:11.576Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.894Z"
+      "lastSuccess": "2026-12-14T12:45:11.080Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.643Z"
+      "lastSuccess": "2026-12-14T12:45:10.743Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.488Z"
+      "lastSuccess": "2026-12-14T12:45:10.564Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.492Z"
+      "lastSuccess": "2026-12-14T12:45:10.729Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.520Z"
+      "lastSuccess": "2026-12-14T12:45:10.658Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.541Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-14T12:45:10.723Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.579Z"
+      "lastSuccess": "2026-12-14T12:45:10.786Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.564Z"
+      "lastSuccess": "2026-12-14T12:45:10.684Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.515Z"
+      "lastSuccess": "2026-12-14T12:45:10.604Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.628Z"
+      "lastSuccess": "2026-12-14T12:45:10.773Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.597Z"
+      "lastSuccess": "2026-12-14T12:45:10.722Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.583Z"
+      "lastSuccess": "2026-12-14T12:45:10.794Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.599Z"
+      "lastSuccess": "2026-12-14T12:45:10.791Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.633Z"
+      "lastSuccess": "2026-12-14T12:45:10.805Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.666Z"
+      "lastSuccess": "2026-12-14T12:45:10.816Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T12:40:10.652Z"
+      "lastErrorAt": "2026-12-14T12:45:10.789Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.710Z"
+      "lastSuccess": "2026-12-14T12:45:10.842Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.704Z"
+      "lastSuccess": "2026-12-14T12:45:10.915Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.648Z"
+      "lastSuccess": "2026-12-14T12:45:10.827Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T12:40:10.725Z"
+      "lastSuccess": "2026-12-14T12:45:11.544Z"
     }
   },
   "items": [
+    {
+      "id": "story_d713f9eaac166f8f",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan",
+      "snippet": "The attack was the second since the vaccination campaign kicked off. Misinformation around polio is common in rural Pakistan, where Islamist militants falsely claim the vaccine aims to sterilize Muslims.",
+      "link": "https://www.dw.com/en/gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan/a-80219409?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T12:43:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_003e0a119e5d4ccb",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "OpenAI plans new Texas data centers on land owned by billionaire fracking family",
+      "snippet": "The Wilks family has been a force in conservative politics for years.",
+      "link": "https://www.semafor.com/article/12/13/2026/openai-plans-new-texas-data-centers-on-land-owned-by-billionaire-fracking-family",
+      "imageUrl": "https://img.semafor.com/f780ee15bcc55bb7ca90473c3f8e04422cbbf06d-2200x1407.jpg",
+      "publishedAt": "2026-12-14T12:40:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_74664438ac589adc",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Can credit markets handle AI’s $10 trillion appetite? ",
+      "snippet": "Oaktree deputy CIO Milwood Hobbs said the market is in the early innings of a downturn, avoiding squishier collateral and being “judicious” as it sorts through juicier yield plays.",
+      "link": "https://www.semafor.com/article/12/14/2026/can-credit-markets-handle-ais-10-trillion-appetite",
+      "imageUrl": "https://img.semafor.com/7cb02309f3a74d32ad395152996466053b770ab2-3108x2331.png",
+      "publishedAt": "2026-12-14T12:40:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_31bc5d2bef37c5af",
       "source": "Fox News",
@@ -690,6 +730,32 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVVCMmxSRG9NX0NCTnV5YUhNN2N0YVFZY29YcjQ3Mm5MX2dUb1JvOGliQnhDSzFCWHhCQVprQjFtN2thNGIxQ2VIWGtPQVNGWDU2RUZmekpScjc3MVMwVC1DUlhfM0w2bmxUNUd0NFhQay1lLUQ4c1NYX0xYd2ZGYzJkUFVwZEhHZFBwMXdWSE1MYmNSMmhPVWxsSGRzWkFKQ3F1N1E0YUR4UQ?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-14T11:32:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f23b517854fbb588",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EU adopts sanctions against Iran over French supermarket cyber attack - Reuters",
+      "snippet": "EU adopts sanctions against Iran over French supermarket cyber attack  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:31:19.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dd22d95082f8ad79",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "With capital rules years in the making, US banks now face swift implementation - Reuters",
+      "snippet": "With capital rules years in the making, US banks now face swift implementation  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQejlXQnljZWlZcFJIdE14QUtKdVlrallnUHhyTE0wUWhfeWZMRnpMQ195dmtlZ3RpSzhiOFhTWGpILUg2d013MWtNRnVoSm5NNHJ5dl9XUHZyRFRpYWlXczJRbXNET0Y2SjZJbEwwU3ZQd2Z0ZzdYZU1NUjB2QndTMHd6U3BwYWI4WW9lRnhhSFBHSEtJY2lzTk9FWjNZU2h2emY3dHRmamtGcGNlWE5XVWVENXRRZFhONmhQa3lGZ1ItZllV?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:28:10.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2528,6 +2594,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_9f7c32a485fdb501",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped - AP News",
+      "snippet": "India coal mine explosion kills 2 people and leaves at least 53 workers trapped  AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVnJCUUczZXJKZHgxSmpqaTNZMjVheUtHSEp0MGhKMnRXY0xIeDQzZC1VMFVyQzRsWnNCakdyYms1QS03T2E3RTlXWHdBcWx3VDBQaU1PR3laZTJZUWtFUVlhR1hsUHRla0NrQUFRcHRmMlduTF81MElyS1pnbVZxSWlzekkwOHpISGItNFZRaHZBSUMxQjJJM0Fxeldod0pGd3k3TU9kVQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T08:24:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_6adf1cb19258cc57",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2617,84 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_3678e6b52ef3e5ae",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
-      "snippet": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:58:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d5b2dbd94b95240c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
-      "snippet": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:56:55.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_80c0f704b5b574e6",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "India's biggest airline cancels more than 200 flights after Microsoft outage",
-      "snippet": "IndiGo said its systems had been restored and operations were returning to normal.",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyd4k9gk25o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:54:07.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f8958b39262ee8dd",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say - Reuters",
-      "snippet": "Berkshire-backed Itochu, Mitsubishi among trading houses interested in TEPCO deal, sources say  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONi1nWXFoZnJLdkNzUEs0VDBXdkZJWV9HTEhYZEhNUS1nbHotQXl6cU9VcW9kdUVoTW1OUW9CUjdyM0dYRXExX0NaMXQxcXMwOFE4RjYxaTFXc0hqbnZIeGh6QktfNmN2dTE3Sm5pZTU5M2hxQU5DNjRJLXE3Nm1KNUF3dW00dnBMTmZnVFNJZktSOEpVczJmS1ZTZ0pGM2dEM0ZpQVBXYjBacVNEeTNDOXNxQXNqVU5oRFQ2TGFKNDV1TU9zTWI1bDBFS2RCdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:50:30.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_98c22f977fb02b49",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Group of MPs urge Mahmood to review Prince Harry security arrangements",
-      "snippet": "Home secretary is asked to intervene after Duke of Sussex is told he and family do not qualify for police protection\nA cross-party group of MPs including Nigel Farage have called on the home secretary to “personally and urgently” review the",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/14/prince-harry-security-mps-shabana-mahmood",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:50:21.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5b0fbba10aa2db42",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "India's trade push: major deals sealed under Modi - Reuters",
-      "snippet": "India's trade push: major deals sealed under Modi  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZVA1clNuQzNFdFZVc3FDU1AzTUdEZ2RFbTM0bTN6ck1KQ2MzaUNaclBvYV9RS1puMDBSQkNITWxpaE9vdXJYQnlsQVg2ckR0emV4Y3F1U0FHWUcxejRVX3VsYUxnUWdhSGhsek9MRVhhNEJKVDUzWmdrc281bGlsMnNJRHcyV3hBUW05MHpRWG5BX1locXRfQWZ4TQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T07:50:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
