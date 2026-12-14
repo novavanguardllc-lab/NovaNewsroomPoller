@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-14T11:55:06.838Z",
+  "updatedAt": "2026-12-14T12:00:17.307Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.113Z"
+      "lastSuccess": "2026-12-14T12:00:17.388Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.072Z"
+      "lastSuccess": "2026-12-14T12:00:17.421Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.526Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-14T12:00:17.667Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.433Z"
+      "lastSuccess": "2026-12-14T12:00:17.811Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.015Z"
+      "lastSuccess": "2026-12-14T12:00:17.451Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:06.971Z"
+      "lastSuccess": "2026-12-14T12:00:17.411Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.077Z"
+      "lastSuccess": "2026-12-14T12:00:17.933Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.058Z"
+      "lastSuccess": "2026-12-14T12:00:17.494Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:06.919Z"
+      "lastSuccess": "2026-12-14T12:00:17.393Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.182Z"
+      "lastSuccess": "2026-12-14T12:00:17.408Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:06.937Z"
+      "lastSuccess": "2026-12-14T12:00:17.415Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.050Z"
+      "lastSuccess": "2026-12-14T12:00:17.362Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.172Z"
+      "lastSuccess": "2026-12-14T12:00:17.523Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.134Z"
+      "lastSuccess": "2026-12-14T12:00:17.532Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.224Z"
+      "lastSuccess": "2026-12-14T12:00:17.552Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.185Z"
+      "lastSuccess": "2026-12-14T12:00:17.540Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.214Z"
+      "lastSuccess": "2026-12-14T12:00:17.564Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.206Z"
+      "lastSuccess": "2026-12-14T12:00:17.557Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T11:55:07.194Z"
+      "lastErrorAt": "2026-12-14T12:00:17.557Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.219Z"
+      "lastSuccess": "2026-12-14T12:00:17.583Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.419Z"
+      "lastSuccess": "2026-12-14T12:00:17.724Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.193Z"
+      "lastSuccess": "2026-12-14T12:00:17.566Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:55:07.275Z"
+      "lastSuccess": "2026-12-14T12:00:17.600Z"
     }
   },
   "items": [
+    {
+      "id": "story_097698530d6fed8e",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Israel's new prime minister readies charm offensive",
+      "snippet": "Gadi Eisenkot is set to host the EU’s foreign policy chief tomorrow and is due to visit Washington next week.",
+      "link": "https://www.semafor.com/article/12/14/2026/israels-new-prime-minister-readies-charm-offensive",
+      "imageUrl": "https://img.semafor.com/5b175bef58372ab092bc5b36bd0863ef07e34050-3225x2151.jpg",
+      "publishedAt": "2026-12-14T11:58:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6695729c475bc97a",
       "source": "CBS News",
@@ -118,6 +132,19 @@
       "link": "https://www.foxnews.com/outkick-sports/lincoln-riley-usc-missing-cfb-playoff-took-personally-will-not-be-forgotten",
       "imageUrl": null,
       "publishedAt": "2026-12-14T11:50:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2f8f3c78c450bc51",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Hospital struck in Taiz as fighting intensifies across Yemen",
+      "snippet": "Local officials blame Houthi attacks for civilian casualties, attack on amputee centre at al-Thawra General Hospital.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/hospital-struck-in-taiz-as-fighting-intensifies-across-yemen?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:48:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -170,6 +197,19 @@
       "link": "https://www.theguardian.com/australia-news/2026/dec/14/from-dawn-to-dusk-survivors-and-families-find-light-after-darkness-of-bondi-terror-attack-ntwnfb",
       "imageUrl": null,
       "publishedAt": "2026-12-14T11:44:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d52fc95d9c698744",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israeli activist takes a stand against occupation by refusing army service",
+      "snippet": "Israeli activist Bar Zvirin said he refused to join the Israeli military due to the ongoing occupation in Palestine.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israeli-activist-takes-a-stand-against-occupation-by-refusing-army-service?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:43:37.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2656,45 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_b13ff9cdd5399310",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Global watchdog calls for more oversight of hedge funds - Reuters",
-      "snippet": "Global watchdog calls for more oversight of hedge funds  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVnh5RDd1LWhPY0JrcjlvOFZqQ2Nza0dGbDJheUxKb0JBQ2pWVXBzUDNnQ2NMSldLdUZQNHVyMUJ3RTlnQ18xMURSZHJQVlVhYUNpX3U4NjhTVXNWbTdEbzFjWDI0eFdGSmcyOC1vUkFjVVZzeEoyeHItS3ZGNFdlUDFvVnNfNWFaOW5ZOFVYTjZCdVFFRHU4dXBNUkUwM2VGUFo0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T06:31:43.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b47fdd2a4cfb6f32",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Packers’ LaFleur says he shouldn’t have called for long field goal try in 40-37 loss to Bills - AP News",
-      "snippet": "Packers’ LaFleur says he shouldn’t have called for long field goal try in 40-37 loss to Bills  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ0U1ZEFySHpKUkJvb0NGcFVsOE54UW1vYUR6eXVxaVAtTEpGeWUwM2Nqb1FFNmhoNTVkS0RFX2ZRdHl0Y0RkSUxnR2tFai1FdXlTWnNheFhNQlAxTWJfX3ZjaWthMFc1Z0JjQkpQTE5RT3FycmJvUFlIYWJZRnhoRXoxQ2Rqc0xC?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T06:28:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_29fbbd8e5cd080a5",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "The Bills’ game, and season, was in trouble. Then came Josh Allen’s comeback.",
-      "snippet": "Josh Allen’s five-touchdown performance kept the Buffalo Bills in play for the AFC’s top playoff seed, and ended concerns that the former MVP had fallen into a rut.",
-      "link": "https://www.nbcnews.com/sports/nfl/buffalo-bills-josh-allen-green-bay-packers-nfl-result-rcna614444",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T06:27:26.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
