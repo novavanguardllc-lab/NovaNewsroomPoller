@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-14T11:00:18.054Z",
+  "updatedAt": "2026-12-14T11:05:06.889Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.177Z"
+      "lastSuccess": "2026-12-14T11:05:06.926Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.250Z"
+      "lastSuccess": "2026-12-14T11:05:07.023Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.121Z"
+      "lastSuccess": "2026-12-14T11:05:06.964Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.110Z"
+      "lastSuccess": "2026-12-14T11:05:06.958Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.307Z"
+      "lastSuccess": "2026-12-14T11:05:07.097Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.101Z"
+      "lastSuccess": "2026-12-14T11:05:06.931Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.147Z"
+      "lastSuccess": "2026-12-14T11:05:06.976Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.150Z"
+      "lastSuccess": "2026-12-14T11:05:06.972Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.314Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-14T11:05:07.057Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.238Z"
+      "lastSuccess": "2026-12-14T11:05:07.010Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.252Z"
+      "lastSuccess": "2026-12-14T11:05:07.006Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.097Z"
+      "lastSuccess": "2026-12-14T11:05:06.950Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.227Z"
+      "lastSuccess": "2026-12-14T11:05:07.082Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.144Z"
+      "lastSuccess": "2026-12-14T11:05:07.056Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.263Z"
+      "lastSuccess": "2026-12-14T11:05:07.016Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.240Z"
+      "lastSuccess": "2026-12-14T11:05:07.048Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.318Z"
+      "lastSuccess": "2026-12-14T11:05:07.105Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.260Z"
+      "lastSuccess": "2026-12-14T11:05:07.151Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T11:00:18.253Z"
+      "lastErrorAt": "2026-12-14T11:05:07.144Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.282Z"
+      "lastSuccess": "2026-12-14T11:05:07.194Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.371Z"
+      "lastSuccess": "2026-12-14T11:05:07.137Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.247Z"
+      "lastSuccess": "2026-12-14T11:05:07.107Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:00:18.297Z"
+      "lastSuccess": "2026-12-14T11:05:07.211Z"
     }
   },
   "items": [
+    {
+      "id": "story_dbb55f4844665068",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Teen suspects in Brooklyn chef subway killing due back in court",
+      "snippet": "The three teenage suspects arrested in connection with the death of Jie Cai \"Jacky\" Liang are back in court Monday as calls for justice grow.",
+      "link": "https://abcnews.com/US/teen-suspects-brooklyn-chef-subway-killing-due-back/story?id=138873399",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:03:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_80312b8301da39a6",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "California law gives 80-year-old convicted teen killer chance at parole in just 7 years",
+      "snippet": "Mark Stanley Personette, 80, convicted of the 1978 murder of Marissa Harvey, is eligible for California parole in seven years under California's old law.",
+      "link": "https://www.foxnews.com/us/california-law-gives-80-year-old-convicted-teen-killer-chance-parole-7-years",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_758317ffad32f03c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Traveler urges ban on smelly plane food after he's 'infuriated' by boiled eggs incident",
+      "snippet": "A flight passenger said his seatmates' boiled egg snack ruined his nap on a London-to-Alicante flight, sparking his call for smelly foods to be banned on airplanes.",
+      "link": "https://www.foxnews.com/food-drink/traveler-urges-ban-smelly-plane-food-hes-infuriated-boiled-eggs-incident",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_d73ee469181828fd",
       "source": "Fox News",
@@ -105,6 +145,97 @@
       "link": "https://www.foxnews.com/politics/trump-brings-world-leaders-onto-his-home-turf-trade-fights-old-feuds-far-from-settled",
       "imageUrl": null,
       "publishedAt": "2026-12-14T11:00:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_373a0209b0ca2081",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Trump drops Jamie Dimon from JPMorgan suit, accuses bank of defamation",
+      "snippet": "President Donald Trump’s lawyers filed a revised lawsuit against JPMorgan that no longer names CEO Jamie Dimon. The lawsuit says the bank improperly closed Trump’s accounts after the Jan. 6 attack.",
+      "link": "https://www.washingtonpost.com/business/2026/12/14/trump-drops-jamie-dimon-jpmorgan-lawsuit-over-post-jan-6-debanking/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e50f81fb2509ac92",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Could Estonia beat Russia in a war?",
+      "snippet": "Overestimating Russia is nothing new. Barack Obama, who, while running for a second term as president in a 2012 debate, ridiculed his Republican challenger, former Massachusetts Gov. Mitt Romney, for calling Russia “our No. 1 geopolitical f",
+      "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4830152/could-estonia-beat-russia-in-war/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9d6ce314020c81e1",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Iran’s dollar-store drone propaganda hides a real Russian and Chinese threat",
+      "snippet": "On Dec. 10, Iran’s Islamic Revolutionary Guard Corps announced that its naval forces had captured a third American unmanned underwater vehicle, a REMUS 600, in the Persian Gulf. Within hours, Iranian state television broadcast grainy, close",
+      "link": "https://www.washingtonexaminer.com/op-eds/4831465/iran-captured-us-drone-russia-china-pipeline/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f7e98228605b06fe",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Outside groups lobby Democrats to change strategy for first 100 days in majority",
+      "snippet": "Good-government groups and liberal organizations are pressing Democrats to embrace a new legislative strategy in the first 100 days of the new Congress, favoring a piecemeal approach over the party’s past emphasis on sweeping messaging bill",
+      "link": "https://www.washingtonexaminer.com/news/house/4831670/outside-groups-lobby-democrats-change-first-100-days-strategy/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bd4f72473b85c329",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "College students are home for the holidays. Many will never go back.",
+      "snippet": "Freshmen in particular are at risk of dropping out before their second semester — a problem that's getting new attention.",
+      "link": "https://www.washingtonpost.com/education/2026/12/14/college-students-are-home-holidays-many-wont-ever-go-back/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_eb66032825d471da",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Lessons on digital detox from a 14-year-old who gave up social media",
+      "snippet": "The average teen spends five hours a day on social media. Not Addisyn Mace. She gave up Instagram for good.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/14/how-14-year-old-is-finding-ways-connect-without-social-media/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_50c5b2bef748376c",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "New Israeli foreign minister says government will change",
+      "snippet": "Israeli Foreign Minister Yair Lapid said \"human tragedy\" in Gaza contributes nothing to Israel's security.",
+      "link": "https://www.cbsnews.com/news/israel-yair-lapid-palestinians-gaza-new-government/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:57:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -214,6 +345,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_ac55cf1a187002cd",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "How Eisenkot Could Break With Netanyahu on Israel’s Approach to Iran",
+      "snippet": "The new Israeli prime minister still promises to prevent a nuclear-armed Iran. But he has signaled openness to diplomacy, not just force, analysts say.",
+      "link": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:24:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_697d19bf551dc757",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Fries, Coffins, Cars: A Second ‘China Shock’ Alarms Europe",
+      "snippet": "As China bites into European industry, Brussels is racing to keep the continent in business.",
+      "link": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:19:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_dd323a917018dcc6",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -279,6 +436,45 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_e82af9bb397298ef",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "What to Know About the G20 Meeting of World Leaders",
+      "snippet": "The world’s major leaders will arrive on Monday for the annual Group of 20 meeting as President Trump enters his lame-duck era.",
+      "link": "https://www.nytimes.com/2026/12/14/us/politics/group-of-20-g20-what-to-know.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:03:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_31782c7c68f29021",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Economic Tension Between U.S. and Its Allies and Adversaries Hangs Over G20",
+      "snippet": "The two-day summit of global leaders in Miami is expected to be dominated by concerns that President Trump will impose more tariffs on China, Canada and the European Union.",
+      "link": "https://www.nytimes.com/2026/12/14/business/g20-economy-tariffs-us-china.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:03:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1cf13beffff79480",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Why Did We Evolve to Dream? Scientists Want to Know.",
+      "snippet": "You might wonder what your nocturnal reveries mean. Scientists also want to know why we evolved to have them.",
+      "link": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:03:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_d4554b3a4dc2afe4",
       "source": "NYT",
       "sourceColor": "#3E3E3E",
@@ -287,6 +483,45 @@
       "link": "https://www.nytimes.com/2026/12/14/opinion/aoc-presidential-campaign-candidates.html",
       "imageUrl": null,
       "publishedAt": "2026-12-14T10:03:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a21e9258e15627cd",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Horror Films Love a Possessed Woman. Yes, It’s an Allegory.",
+      "snippet": "These demon-bearers are telling us something about our politics.",
+      "link": "https://www.nytimes.com/2026/12/14/magazine/horror-possession-young-women.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:02:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ba35f18be09b6f64",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "South Texas Mosque Fires Come in a Year of Anti-Muslim Rhetoric",
+      "snippet": "In the Rio Grande Valley, Muslim worshipers plan to pray in one another’s homes and on a local college campus as their congregations prepare to rebuild.",
+      "link": "https://www.nytimes.com/2026/12/14/us/south-texas-mosque-fires-anti-muslim-rhetoric.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:02:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_70bc8ed52f7816e3",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "The Vast Shadow Stock Market That Most People Can’t Partake In",
+      "snippet": "Privately held start-ups have matured into a major investment arena with trillion-dollar companies like OpenAI. But only the wealthy can access them.",
+      "link": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:01:39.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2460,240 +2695,6 @@
       "publishedAt": "2026-12-14T05:10:16.000Z",
       "tier": "major",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_30e0c28c816b8c48",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Gambling with our survival’: Greens call for urgent AI controls as Albanese meets with OpenAI and Anthropic",
-      "snippet": "Exclusive: David Shoebridge rejects Labor’s mooted plans for copyright reforms, potentially dooming government’s AI plans\n\nGet our breaking news email, free app or daily news podcast\n\nThe Labor government must urgently implement strict cont",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:10:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c97b761205b6ff28",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Hyundai Motor India hikes vehicle prices by up to 30,000 rupees - Reuters",
-      "snippet": "Hyundai Motor India hikes vehicle prices by up to 30,000 rupees  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbjE3Y0ZWbE9iVUN3YS1vYXhmMkM2b2Q2SGRBRklvUGFydmJQT1pEWXlROTFfQzlaQVh3a0JIcVNobExLYTZuSDBPYWU2cElQYlFlOVpTbXBnZTdxRFphOWROZGkzRm4zcTVROWR5NG5lcURyVmR2VHRPS2ItcFNJOUJIbDBNLWNqb09zSlZHZnZYWVVjZlJyMEN5NXQ2MWhCZ0J2WThVdDRESlk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:09:43.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_997b30a0139d11fc",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
-      "snippet": "Josh Allen's late touchdown capped a 17-point comeback as the Bills kept control of the AFC's top seed despite two missed Tyler Bass extra points.",
-      "link": "https://www.foxnews.com/outkick-sports/josh-allen-leads-bills-past-packers-fourth-quarter-thriller-erasing-17-point-hole-lambeau",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:06:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_94acd558eeccc3f8",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting - AP News",
-      "snippet": "Despite Trump’s move, law schools predict American Bar Association will keep accrediting  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYXloc0x0UUhSNHJIekxpWnh4eVpDZ2FnMWdFZkZtRGpaVlJKQWZ1SFVWNkdCOXdrV0JQZzkxUUdDbzJybjMzMzlrcFJKMDkydEhBM1V4Q1JBSGhKdVlmUzFRa0hJQVVfMkEyNlFHUFZYSG16RjIxMUJtSEtCcWtYUWFvY3hsUkIzdmFxdmw3MFNqcE5oQXp5NTE4S21yU0tFVGl3bEJ3YXNwQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:01:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9c5d6a45e325e037",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders - AP News",
-      "snippet": "Trump’s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:01:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f5a3a383961926e5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo - AP News",
-      "snippet": "Pop culture in 2026: A year of big comebacks, big weddings, a lonely monkey and a beloved hippo  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNN2ROMTBfYlFpZjNFTFdQRUlqWFZvUGxBaVlZdEowWlk5ZjFMOU1MMHFsdGt1TkwzeFBzakRXOE9HMVpHQ24xa241cUdqZkYwZWRtUzJGWHhHc1BkWUFXT0IxcDZ6dGlsREZ6NzMwVGRvTHhVYkx0RnZRN0VQLXpkTWhB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:01:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_66f61aa7157870ee",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "What to Stream: ‘Coyote vs. Acme,’ Jingle Ball, ‘Frisco King’ - AP News",
-      "snippet": "What to Stream: ‘Coyote vs. Acme,’ Jingle Ball, ‘Frisco King’  AP News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTEyVnlNZ2VnOHN6WDg0cnRqc3EtYW44SEJXenBlR0FHcnczSG92aHljcVdDZHkzbUVlakNUZGFCSmNyQnZnNW1GRFNVenpKcmlnUnI5OGtZU0Z3b1lrdXkzQjA1bHJwU2pFX18tTko3bU8tMm52eWZkckQteDlMUXM4T0FueW5tb1NtbUhncm05VS1WVVhaWlJfYmRnaVV2?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:01:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ffd668c17d1f2354",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death - AP News",
-      "snippet": "A 17-year-old faces arraignment on murder charges in Chinese immigrant’s NYC subway beating death  AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:01:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_63a335b33e0737cc",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Human rights must not be afterthought in dealings with Gulf states, EU told",
-      "snippet": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels\nThe EU has been urged to press for human rights reforms in the Gulf as European ministers meet counterparts from that region ",
-      "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aace06ef95fcb1ba",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "UK house prices could fall by 1% in 2027, Rightmove says",
-      "snippet": "New seller asking prices fell by 2.9% this month to £353,791 compared with November – largest monthly drop since 2012 \nUK house prices could drop by 1% in 2027, Rightmove has predicted, after a sharp fall in December as a slowdown in the pr",
-      "link": "https://www.theguardian.com/business/2026/dec/14/uk-house-prices-could-fall-2027-rightmove-says",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_39640beb6981e4e0",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "UK-made munition apparently used in deadly Saudi airstrike on Yemen",
-      "snippet": "Houthis release video of recovery of remnant experts say is from Paveway IV guidance system made by Raytheon UK\nA munition produced in the UK by a British subsidiary of a US defence company appears to have been used in a Saudi airstrike on ",
-      "link": "https://www.theguardian.com/world/2026/dec/14/uk-made-munition-apparently-used-in-deadly-saudi-airstrike-on-yemen",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:25.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8f0a5082bd1cc18b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows - Reuters",
-      "snippet": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:09.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_571d8c15d7349cab",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy - AP News",
-      "snippet": "The Saudi crown prince is missing the G20 in Florida as Houthi attacks hurt the kingdom's economy  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX3hFaUNtaGV6OExnZVh2bWZVMzItMDYtSU5OWHdrRW4tSFd4V3BsMFh4UDd5SVRkcVFBRnJwWGs0MThSaXVoWDZIWEZKYzR1Rlg5RzN2ODMtNnZjYzlZVVd1c2pLRFNVMEpjclhIS3NNa0hWU0I0TE1uQll0c3lMUnV6VURZN0JTcHlSSTB1cklBSHNzbHZJMG9jUm5FOWtHZ0E?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_daa3af5a7fd27908",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "David who? Little-known French conservative Lisnard gains momentum in presidential race - AP News",
-      "snippet": "David who? Little-known French conservative Lisnard gains momentum in presidential race  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ1YtUkljcE9JTERZYTJBeEtZcGluUGZmWWdPc0pUU2lma2lwNzdHNGpJMUdlR0tNcFh6Y1ZmLTZwOUlTZDF0dldoSFNPb1MzdTBUdjl0NVFYaXV5QmFFVTlFNXFBdUJfUnNoZVhzUEh2TnMxbWt1UGdjWjhndkU2WWNNSmgyRnlvekFZdnphVXVVeWhmY3kwVnBBTUNoWUZBLWNqTk1ZTzU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:00:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7c908faa74318b00",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "China earthquake kills at least 39 as rescuers race to find survivors in sub-zero temperatures",
-      "snippet": "The magnitude 5.4 tremor in Gansu province injured at least 90 people and left 41 reportedly trapped under collapsed buildings\nAt least 39 people were killed and 90 injured when an earthquake struck north-western China early on Monday, stat",
-      "link": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T04:56:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7d79e04b7e98df35",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Lagos carnival attempts world record for largest pet gathering in Africa - Reuters",
-      "snippet": "Lagos carnival attempts world record for largest pet gathering in Africa  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1WU9UQnVOLWxhQllPaF9uQXh3bW9XSkZabmFCWGR1YXN4bVlzOC1PS3N0MXlJb0ZHakpTU1pBRjNfd3VJbFpZeFR0T1dGMzdrYXJsSmhkM2lMWXJxdDBBYkZiakotQVU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T04:52:17.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_055ebf3a7920af37",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Man United's relegation fears deepen after defeat at bottom club Palace - Reuters",
-      "snippet": "Man United's relegation fears deepen after defeat at bottom club Palace  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSGhIYjRldG5nRTZxQnNnb2pWbDZuUU9EekNodXlQTVRVUjBoZzV2cEh3TnRkeVZsbWNXV1paVjdjSV9uYXh0bGU1TmZUS1o3Z3RGYUpWWmxoMjhaN29VVDFqcWlLNmlmUWpqUEUxMkgyc09XMFBMOU5kSmdGT3h0WlpvUWlBSkxRdWUxYmpTY3h5WlhtZndRcU5ua0JLZWdoNVU3bmhTQ3g0SlhScWIxVlZ0QXNwd1pW?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T04:52:13.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_16304d8522abe94a",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Iran war - AP News",
-      "snippet": "Iran war  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBDN3lZVFNqZFYweXk0alB5QjFaRmRNM19UM1JnTjFMMWFlTmxWdENnb25wQ005aDZ2bGtNYTRsaTI?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T04:47:32.000Z",
-      "tier": "major",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
