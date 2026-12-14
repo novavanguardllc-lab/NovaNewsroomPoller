@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-14T11:30:13.851Z",
+  "updatedAt": "2026-12-14T11:35:07.126Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.086Z"
+      "lastSuccess": "2026-12-14T11:35:07.281Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.190Z"
+      "lastSuccess": "2026-12-14T11:35:07.323Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.059Z"
+      "lastSuccess": "2026-12-14T11:35:07.957Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.102Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-14T11:35:07.479Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.041Z"
+      "lastSuccess": "2026-12-14T11:35:07.356Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:13.934Z"
+      "lastSuccess": "2026-12-14T11:35:07.179Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.003Z"
+      "lastSuccess": "2026-12-14T11:35:07.406Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.112Z"
+      "lastSuccess": "2026-12-14T11:35:07.405Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.109Z"
+      "lastSuccess": "2026-12-14T11:35:07.337Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.090Z"
+      "lastSuccess": "2026-12-14T11:35:07.419Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.006Z"
+      "lastSuccess": "2026-12-14T11:35:07.284Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:13.985Z"
+      "lastSuccess": "2026-12-14T11:35:07.248Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.185Z"
+      "lastSuccess": "2026-12-14T11:35:07.401Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.125Z"
+      "lastSuccess": "2026-12-14T11:35:07.314Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.022Z"
+      "lastSuccess": "2026-12-14T11:35:07.478Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.199Z"
+      "lastSuccess": "2026-12-14T11:35:07.415Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.204Z"
+      "lastSuccess": "2026-12-14T11:35:07.434Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.215Z"
+      "lastSuccess": "2026-12-14T11:35:07.460Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T11:30:14.207Z"
+      "lastErrorAt": "2026-12-14T11:35:07.421Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.233Z"
+      "lastSuccess": "2026-12-14T11:35:07.556Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.361Z"
+      "lastSuccess": "2026-12-14T11:35:07.539Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.115Z"
+      "lastSuccess": "2026-12-14T11:35:07.425Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T11:30:14.304Z"
+      "lastSuccess": "2026-12-14T11:35:07.449Z"
     }
   },
   "items": [
+    {
+      "id": "story_cbd1da4fc268e3d8",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Teen students build prosthetic limbs for athletes",
+      "snippet": "A group of high school students from across the U.S. worked together to give an amazing gift to athletes at the Amputee Football World Cup.",
+      "link": "https://abcnews.com/video/138900407/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:32:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ee084cde9122e2cd",
       "source": "Fox News",
@@ -108,6 +122,19 @@
       "tier": "routine",
       "topic": "sports",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_cf7b06b599207b98",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Trump urges respect for Putin as Russian leader’s virtual return to G20 fuels tensions",
+      "snippet": "The mood in Miami is likely to take a frosty turn when Russian President Vladimir Putin dials in to the G20 summit on Monday, making a virtual return to the meeting even as he presses ahead with his war in Ukraine.",
+      "link": "https://www.nbcnews.com/world/russia/putin-g20-summit-video-trump-respect-russian-leader-ukraine-burnham-rcna614467",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T11:23:53.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_bc63250dfdbad56b",
@@ -860,6 +887,19 @@
       "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/glennharvey_2026_10_23_propublica_f1-1_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
       "publishedAt": "2026-12-14T10:00:00.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4c2eb737a92335fa",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Mexico and the US push for an interim trade deal ahead of the G20 summit - AP News",
+      "snippet": "Mexico and the US push for an interim trade deal ahead of the G20 summit  AP News",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVlh5XzNsRlJYTGktWDJLOEFDemlSZnNQZFhpaFBVMDl1bnZxbGUwbTVrMG0xZFlvMWZWSkF4akpTbnJWQzlxMFJKTVIxWXphclE1UWt6ZnVEVXVXOHBER1A1VmlQY0l2dTB6WDI5YXdhZWxOWEdLMjZPU3QxSFQyYlhPVEFQbldfR3U0dEZR?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2653,45 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLU5tbzlLc1ZaMVhQcVpETlY5QkcyUUttZ0doTFkwUm0wQXVSRUVlRElGYU9tMVRJME12RzVJai1SbW9pVUJjU0U2US1qaUVWcXlHM3U0VWpyWl8tOUc2dFRmZmR3ZzVxSC1Oc2RGX1Z5VlVRMV84MkxrX05fZmR1U0NwRTF3cnlvbWluRW9RQzlmZ3hCc0tZTDRwaW9IeWppcWVXLWpDcmVBWnQ2Mk9vekRmMmF0d2RfWEo1STRmMkZFZmRzbUZWLTBpbi1OZmhhMF9uTU5n?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-14T05:56:56.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4500c11b2b2060e9",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Top 25 roundup: No. 14 LSU hands No. 1 Houston first loss of season - Reuters",
-      "snippet": "Top 25 roundup: No. 14 LSU hands No. 1 Houston first loss of season  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDhTNFlZdmN2ZXRXQkNHXzNBbjd4VktRT0JxYWpoVDJYMUc3YmdfeDFyQVZvLWxna0FQUktFN3J3RzdnQUtlNURiT0JNb0ZDUkp5eGNBdFQ4S2hOeTNsY0piUXpCN3R2ODVUQWtrMTNSSU5SMzBzeDRHU2V5ajhRLVdRWk5xTmpRR25vUXpzLXhzZlc4NW5ySTA0THZqRHdiaXMyb2JQa0FuT1pScFE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:55:44.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e3efbc249fb8a44f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37 - AP News",
-      "snippet": "Josh Allen, Bills overcome 17-point deficit to beat Packers 40-37  AP News",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPb3V5OW1JVXJtOXVRRVA2dEljOVVIclJxRVlOX3J5MmR1WXR2eXBTUkNDeHkzei1jZzd3bllOcHpoRUU4Y214MlR3c0NwSGd1SDVmYWdYQW54YkJNWndyNkI2eW9ta2ViR1lWUjhsc0k4MW5taTd5RGdRQnNoRlB1LVVNX2FWUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:53:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d41bb1c3a0647c41",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Haleon explores replacing CEO Brian McNamara, FT reports - Reuters",
-      "snippet": "Haleon explores replacing CEO Brian McNamara, FT reports  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdWhKaEIxYUVxaGxzbjU1YXJ3UjF5OThkazRBSWpOTHhPOE9EMUNIMnVjamh6VVVtYVYxUnJ4VWFESDZ6STM4VmhxNWlWTWRoaTN0emVFYThYT21wZXdtdHZMMEM5M1NOVTJMS19VanpxVEc4N0dqRE9jRTJXWTZnZ2kyY3pfdlpHLW0xT3VrOWx0Yk52dXI2NG1YRF83eXBGdTF2bzlrekU4U1hBR09zNWlDTWRVLXV2S0hsN1VGVzZCWjAxX2c?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T05:52:54.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
