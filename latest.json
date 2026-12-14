@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-14T23:35:07.930Z",
+  "updatedAt": "2026-12-14T23:40:10.111Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:07.994Z"
+      "lastSuccess": "2026-12-14T23:40:10.159Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.568Z"
+      "lastSuccess": "2026-12-14T23:40:10.537Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.035Z"
+      "lastSuccess": "2026-12-14T23:40:10.184Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.053Z"
+      "lastSuccess": "2026-12-14T23:40:10.208Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:07.970Z"
+      "lastSuccess": "2026-12-14T23:40:10.168Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.056Z"
+      "lastSuccess": "2026-12-14T23:40:10.170Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.174Z"
+      "lastSuccess": "2026-12-14T23:40:10.252Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.060Z"
+      "lastSuccess": "2026-12-14T23:40:10.271Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.069Z"
+      "lastSuccess": "2026-12-14T23:40:10.197Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.128Z"
+      "lastSuccess": "2026-12-14T23:40:10.214Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.106Z"
+      "lastSuccess": "2026-12-14T23:40:10.243Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.180Z"
+      "lastSuccess": "2026-12-14T23:40:10.248Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.133Z"
+      "lastSuccess": "2026-12-14T23:40:10.264Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.186Z"
+      "lastSuccess": "2026-12-14T23:40:10.312Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.199Z"
+      "lastSuccess": "2026-12-14T23:40:10.387Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-14T23:35:08.190Z"
+      "lastErrorAt": "2026-12-14T23:40:10.387Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.300Z"
+      "lastSuccess": "2026-12-14T23:40:10.375Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.252Z"
+      "lastSuccess": "2026-12-14T23:40:10.266Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.177Z"
+      "lastSuccess": "2026-12-14T23:40:10.306Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.166Z"
+      "lastSuccess": "2026-12-14T23:40:10.302Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.231Z"
+      "lastSuccess": "2026-12-14T23:40:10.413Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-14T23:35:08.302Z"
+      "online": true,
+      "lastSuccess": "2026-12-14T23:40:10.193Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-14T23:35:08.269Z"
+      "lastSuccess": "2026-12-14T23:40:12.322Z"
     }
   },
   "items": [
+    {
+      "id": "story_054bcb5bc7f8ee32",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Judge tosses Trump’s classified leak case against ex-FBI head James Comey",
+      "snippet": "Comey has denounced the case as an abuse of power, while Trump has pledged to refile the charges.",
+      "link": "https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T23:33:57.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_21fd2cc433ec9265",
       "source": "Wash Examiner",
@@ -106,6 +118,19 @@
       "link": "https://www.washingtonexaminer.com/news/justice/4834223/unions-trump-administration-settlement-doge-mass-firings/",
       "imageUrl": null,
       "publishedAt": "2026-12-14T23:30:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_991f97c93a96d71d",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Theaters prepare for \"Dunesday\" as \"Dune: Part 3\" and \"Avengers: Doomsday\" open",
+      "snippet": "With \"Avengers: Doomsday\" and \"Dune: Part 3\" both coming out this week, movie theaters are preparing for an onslaught of fans so big that managers are calling the simultaneous release \"Dunesday.\" Entertainment journalist Brian Balthazar joi",
+      "link": "https://www.cbsnews.com/video/theaters-prepare-for-dunesday-as-dune-part-3-and-avengers-doomsday-open/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T23:29:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -603,6 +628,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_55ae5daa88c9ff68",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds - Reuters",
+      "snippet": "Trump approval holds near career low, Americans see a divided nation, Reuters/Ipsos poll finds  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV09kb0dvR2lBQ24ySUYyS09abXE0cjhSOUlMV3BhamxsbG81X3NsSmxCYmV2VElYa21UOWxwdHhOaFBBWlFUbjhtaWQ0Um5KU05PcVVtcHEwejVXczZmeFJTc0JkLVZaUWV0OVVTTklUdVAyWEFuSFAtLVh3ME0zUV9yanQyYmRicVJFMVpJTVV2TFRVNmxNR1R4a2RUaTdXZjd3QnlrOC13a2ZVT28tdnF2bHEtLXRGVVlFaUVqVEE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-14T22:26:34.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_ed985db87605f0af",
@@ -2655,45 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-14T19:31:20.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4f053c829fb14836",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Fever will start over with a clean slate after announcing the firing of coach Stephanie White - AP News",
-      "snippet": "Fever will start over with a clean slate after announcing the firing of coach Stephanie White  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbkFUUlFaV1RJVzJrcWtxS1dWWnVJalZxc0hDSHdCVThkQkhUcUxfQnlPVjFtX1liRXUxd19hS1BuQnVvN1lqMl92YU9FcVhaeS1kRUVvcHRHeFdGS0l0ZFFfYjF6bUFwQ3JQQmZjWlplNWFuY011NDFQcW0zc2NQM0RGYkEzM0pSOXVEaFR2LU5yNVNPbUgwdEl2RQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T19:31:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7311dc17c32cf0c4",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "What the new hemp ban means for THC-infused products",
-      "snippet": "New federal rules taking effect on December 11 lower the amount of hemp-derived THC allowed in edibles, beverages and other products.",
-      "link": "https://www.cbsnews.com/news/hemp-ban-thc-products-farm-bill-loophole/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T19:30:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1dcd0d45008fcd79",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties - AP News",
-      "snippet": "Iran’s foreign minister meets with his Sahel counterparts as Tehran seeks to strengthen ties  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSGt6TTNOM29oSHcxOGxYaXdGSHVpZ3hiQURWcVNpekRPVmxtc0RIbDY4dF9SRU9NT3BCcGJCaFVwWTFGU0dQOVUxU1FON181NE1FcnpPWWw3NHVzV1I1YTFOaEZVOVNxUHptM0JDZUJKUllQQ2h3OThRcGc2eWpnYWJfNFo4bFhIVTBKMDdiNlY4aU83RkNxUkJ3bw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T19:29:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
