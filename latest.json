@@ -1,101 +1,116 @@
 {
-  "updatedAt": "2026-12-15T10:40:09.567Z",
+  "updatedAt": "2026-12-15T10:45:09.964Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.611Z"
+      "lastSuccess": "2026-12-15T10:45:10.003Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.672Z"
+      "lastSuccess": "2026-12-15T10:45:10.051Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.633Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T10:45:10.486Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:10.066Z"
+      "lastSuccess": "2026-12-15T10:45:10.377Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.800Z"
+      "lastSuccess": "2026-12-15T10:45:10.042Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.621Z"
+      "lastSuccess": "2026-12-15T10:45:10.018Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.763Z"
+      "lastSuccess": "2026-12-15T10:45:10.021Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.843Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-15T10:45:10.048Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.745Z"
+      "lastSuccess": "2026-12-15T10:45:10.150Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.694Z"
+      "lastSuccess": "2026-12-15T10:45:10.054Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.711Z"
+      "lastSuccess": "2026-12-15T10:45:10.031Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.625Z"
+      "lastSuccess": "2026-12-15T10:45:10.007Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.707Z"
+      "lastSuccess": "2026-12-15T10:45:10.040Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.682Z"
+      "lastSuccess": "2026-12-15T10:45:10.046Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.780Z"
+      "lastSuccess": "2026-12-15T10:45:10.168Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.668Z"
+      "lastSuccess": "2026-12-15T10:45:10.131Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.906Z"
+      "lastSuccess": "2026-12-15T10:45:10.257Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.802Z"
+      "lastSuccess": "2026-12-15T10:45:10.159Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.798Z"
+      "lastSuccess": "2026-12-15T10:45:10.157Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T10:40:09.784Z"
+      "lastErrorAt": "2026-12-15T10:45:10.172Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.760Z"
+      "lastSuccess": "2026-12-15T10:45:10.164Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.824Z"
+      "lastSuccess": "2026-12-15T10:45:10.262Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T10:40:09.858Z"
+      "lastSuccess": "2026-12-15T10:45:10.210Z"
     }
   },
   "items": [
+    {
+      "id": "story_6ecd06d185013619",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Can the US stop Nvidia's AI chips reaching China?",
+      "snippet": "How do Nvidia's advanced AI chips reach China despite US export controls? DW examines supply chain weaknesses, chip smuggling and Washington's efforts to restrict remote access.",
+      "link": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T10:43:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ad560a15571b9719",
       "source": "Semafor",
@@ -623,6 +638,19 @@
       "headline": "Saxony-Anhalt: AfD government sets out governing agenda",
       "snippet": "Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.",
       "link": "https://www.dw.com/en/saxony-anhalt-afd-government-sets-out-governing-agenda/live-80226710?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T09:11:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_199ff5e77121e010",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Saxony-Anhalt: AfD premier wants 'remigration office'",
+      "snippet": "Ulrich Siegmund, the first state premier from the far-right AfD, has presented his government's agenda in Saxony-Anhalt. DW is following events in Magdeburg as they unfold.",
+      "link": "https://www.dw.com/en/saxony-anhalt-afd-premier-wants-remigration-office/live-80226710?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-15T09:11:00.000Z",
       "tier": "routine",
@@ -2666,32 +2694,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZnhPRU1fOC1nRE1XZVU3cUdEMEprQW5NUkhUa21KeFJHaTRMRnFpRkhIR3NTZU5JWDhSTWFGcDB0YWp5ajNBam41RVRyT18xckJoQWw4clNtNTZMMFRZa0NNY3M0U1JYangyUndrdEo1am45WGpCTmZxUVg2NDljRm5hbGc3NE9zNFhIUVkyVkY1a3NTaUxOZnZn?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-15T01:26:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_82e903423ae7424f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people - AP News",
-      "snippet": "Venezuela’s Delcy Rodríguez announces pardons for more than 1,000 people  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObTl1MVdiYXFXdWxSeFdjSnAzb3pncTFzaVVSM1dKRHduT3hjMU9LYjAyQWE0MllYaHM5elY3QXZnal93TXdhdS00dzZVQllqR005eUgxcFhzTzBuWUhKZS1FbFEzSjY1eTc0emxRNlpGbDhnMVNyNUJ4Rll0YW1sM1NuMnkzaDJhNjA1NDB2cmVEa3ZRbjJ5LTZQOV9hOVpKOWpmOA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T01:25:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2790a56e5384f1a5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Dollar at one-year high; pressure ahead from central bank rate moves - Reuters",
-      "snippet": "Dollar at one-year high; pressure ahead from central bank rate moves  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdEVqRnFqNDk3VHdQdGV4a2xwbTRLUmR2YzZxdzBTV2JyMkV5ZVpady1BdjRoZTVlZ3JDMjlWd2F1bkZ0RGRHblZKRHFod1MyY01zMnIwWVh5MWc0U0Z6alJWUGpxeHc4QjRuXzYxNUVSOTRMN0NPS2ZDai1Wdkl6LXZOM3NKWWI3cFRuRGNzOW5aZTEwblVUbkVzMUs5UmNneEVqOWFhQXV4SDdG?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T01:24:41.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
