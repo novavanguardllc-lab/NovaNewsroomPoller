@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-15T04:15:10.735Z",
+  "updatedAt": "2026-12-15T04:20:09.345Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.783Z"
+      "lastSuccess": "2026-12-15T04:20:09.382Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.837Z"
+      "lastSuccess": "2026-12-15T04:20:09.417Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.823Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T04:20:09.710Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.269Z"
+      "lastSuccess": "2026-12-15T04:20:09.446Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.888Z"
+      "lastSuccess": "2026-12-15T04:20:09.439Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.805Z"
+      "lastSuccess": "2026-12-15T04:20:09.393Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.858Z"
+      "lastSuccess": "2026-12-15T04:20:09.395Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.918Z"
+      "lastSuccess": "2026-12-15T04:20:09.462Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.935Z"
+      "lastSuccess": "2026-12-15T04:20:09.518Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.865Z"
+      "lastSuccess": "2026-12-15T04:20:09.454Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.884Z"
+      "lastSuccess": "2026-12-15T04:20:09.456Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.788Z"
+      "lastSuccess": "2026-12-15T04:20:09.398Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.911Z"
+      "lastSuccess": "2026-12-15T04:20:09.434Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.881Z"
+      "lastSuccess": "2026-12-15T04:20:09.423Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.925Z"
+      "lastSuccess": "2026-12-15T04:20:09.477Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.003Z"
+      "lastSuccess": "2026-12-15T04:20:09.508Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.970Z"
+      "lastSuccess": "2026-12-15T04:20:09.580Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:10.904Z"
+      "lastSuccess": "2026-12-15T04:20:09.460Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.022Z"
+      "lastSuccess": "2026-12-15T04:20:09.470Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T04:15:11.009Z"
+      "lastErrorAt": "2026-12-15T04:20:09.471Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.005Z"
+      "lastSuccess": "2026-12-15T04:20:09.473Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.038Z"
+      "lastSuccess": "2026-12-15T04:20:09.527Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T04:15:11.071Z"
+      "lastSuccess": "2026-12-15T04:20:11.312Z"
     }
   },
   "items": [
+    {
+      "id": "story_f0346694a5a2d331",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Venezuela grants amnesty to more than 1,000 detainees",
+      "snippet": "Venezuela's interim President Delcy Rodriguez pardoned more than 1,000 people prosecuted for or convicted of acts of political unrest.",
+      "link": "https://www.dw.com/en/venezuela-grants-amnesty-to-more-than-1-000-detainees/a-80225744?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:16:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d3c861c9495981e5",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
+      "snippet": "WrestleMania 43's opening night goes head-to-head with AEW Revolution, a major clash announced by WWE during the John Cena Classic at 5 p.m. ET.",
+      "link": "https://www.foxnews.com/outkick-sports/wwe-wrestlemania-43-dates-announced-one-night-overlap-biggest-rival",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T04:09:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_01b7789110272e1b",
       "source": "Guardian",
@@ -2666,32 +2693,6 @@
       "link": "https://thehill.com/homenews/house/6280130-trump-threatens-veto-iran/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/crowjason_120926gn01_w.jpg?w=900",
       "publishedAt": "2026-12-14T22:37:21.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a3682688d29f7cb3",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer - AP News",
-      "snippet": "San Francisco police are investigating a fatal shooting by an off-duty border patrol officer  AP News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaGFIUjMzNXVQNURxaFc0QVpMcnQxUzlIQ1hJZEFNTnhsVlhVZy02a29IaVAzc1hyQU5GcTBNa0xtbTBnLTByVlJ3cFBaMktIeDVSNVR6dHh4UzFVQkRMdG4wQ1RCX1pXYlduLXUxcmtOZ2k2TDNMSXZ3bV9SbWJ4UTgwRWcyYUxzYWswVkZCZkdjeFdZdzFtR21iVko3cUh4UEwwQ192VWFSbE9ON3NqOA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T22:36:19.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3f9690741fe66b7f",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "WATCH: Ukraine turns drone warfare on its head with lifesaving battlefield innovation",
-      "snippet": "Ukraine's 43rd Separate Mechanized Brigade released footage of a heavy-lift drone carrying a wounded soldier, its third successful aerial evacuation.",
-      "link": "https://www.foxnews.com/world/ukraine-turns-drone-warfare-head-lifesaving-battlefield-innovation",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T22:35:45.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
