@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-15T06:45:08.899Z",
+  "updatedAt": "2026-12-15T06:50:10.036Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.935Z"
+      "lastSuccess": "2026-12-15T06:50:10.077Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.984Z"
+      "lastSuccess": "2026-12-15T06:50:10.143Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.329Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T06:50:10.478Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.315Z"
+      "lastSuccess": "2026-12-15T06:50:10.134Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.049Z"
+      "lastSuccess": "2026-12-15T06:50:10.176Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.958Z"
+      "lastSuccess": "2026-12-15T06:50:10.112Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.975Z"
+      "lastSuccess": "2026-12-15T06:50:10.139Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.973Z"
+      "lastSuccess": "2026-12-15T06:50:10.204Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.250Z"
+      "lastSuccess": "2026-12-15T06:50:10.259Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.053Z"
+      "lastSuccess": "2026-12-15T06:50:10.193Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.988Z"
+      "lastSuccess": "2026-12-15T06:50:10.199Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.968Z"
+      "lastSuccess": "2026-12-15T06:50:10.137Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.966Z"
+      "lastSuccess": "2026-12-15T06:50:10.189Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:08.980Z"
+      "lastSuccess": "2026-12-15T06:50:10.312Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.086Z"
+      "lastSuccess": "2026-12-15T06:50:10.212Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.025Z"
+      "lastSuccess": "2026-12-15T06:50:10.240Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.122Z"
+      "lastSuccess": "2026-12-15T06:50:10.357Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.260Z"
+      "lastSuccess": "2026-12-15T06:50:10.196Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.128Z"
+      "lastSuccess": "2026-12-15T06:50:10.317Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T06:45:09.091Z"
+      "lastErrorAt": "2026-12-15T06:50:10.269Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.073Z"
+      "lastSuccess": "2026-12-15T06:50:10.207Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:09.132Z"
+      "lastSuccess": "2026-12-15T06:50:10.371Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T06:45:11.233Z"
+      "lastSuccess": "2026-12-15T06:50:12.040Z"
     }
   },
   "items": [
+    {
+      "id": "story_52bd13f5c31311e3",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "India and US sign interim trade deal, eye $500 billion target by 2030",
+      "snippet": "India and the US have signed an interim trade pact that President Trump said is worth at least $500 billion. DW has the latest.",
+      "link": "https://www.dw.com/en/india-and-us-sign-interim-trade-deal-eye-500-billion-target-by-2030/live-80225792?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T06:46:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_e925fbe508afc02b",
       "source": "Guardian",
@@ -547,6 +561,19 @@
       "link": "https://www.foxnews.com/outkick-sports/wwe-wrestlemania-43-dates-announced-one-night-overlap-biggest-rival",
       "imageUrl": null,
       "publishedAt": "2026-12-15T04:09:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b6a4e6a56aec4718",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+      "snippet": "US President Donald Trump will try to sell world leaders on light AI regulation on Tuesday as the G20 summit near Miami wraps up, despite calls from several of his counterparts for stronger safeguards. The US president will then dine with C",
+      "link": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+      "imageUrl": "https://s.france24.com/media/display/529a3ec4-f83d-11f1-9c6b-69cf48cc74da/w:1024/p:16x9/cfaf9683c3a2c646239282f6d4f400d8dd2ff47f.jpg",
+      "publishedAt": "2026-12-15T04:09:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2666,32 +2693,6 @@
       "link": "https://www.pbs.org/newshour/show/tamara-keith-and-amy-walter-on-what-the-republican-led-congress-accomplished",
       "imageUrl": null,
       "publishedAt": "2026-12-14T23:25:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_92e46d123b64e294",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Oracle's contracted backlog falls despite $42 billion in new deals - Reuters",
-      "snippet": "Oracle's contracted backlog falls despite $42 billion in new deals  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMzJCNlR6ZHQyckxfOVZLMWEzUjBBR0pVaVpjSERMTGg1WjJVU2I2b3J6ZGtIS3hrV0NRcmd2NklLREQwWXJKUWozZUx4YmUta3o1MV9ZREZGME1KalB5aU1CMDIzckVaeDJyOUdVdEtRcmRMb1c0clgzT3ZfTTU1Z29XUHhlNWphRzREVlJvUi1mWWx2RmJVODdoeUpwVE1FRVZ6TE0zN180cDFqa1hsQ2J4cG1kZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T23:25:28.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f65752e087a2a7b4",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
-      "snippet": "Agioi Fanendes, stalled for weeks off New York with Russian diesel, is rerouting to Brazil's Port of Paranaguá as U.S. firms balk at legal risks.",
-      "link": "https://www.foxnews.com/world/brazil-grabs-russian-diesel-tankers-abandon-us-coast-trump-putin-deal-crumbles",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T23:25:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
