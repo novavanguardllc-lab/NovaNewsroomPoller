@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-15T12:40:09.432Z",
+  "updatedAt": "2026-12-15T12:45:09.641Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.478Z"
+      "lastSuccess": "2026-12-15T12:45:09.696Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.558Z"
+      "lastSuccess": "2026-12-15T12:45:09.734Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.891Z"
+      "lastSuccess": "2026-12-15T12:45:10.086Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.905Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T12:45:09.930Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.631Z"
+      "lastSuccess": "2026-12-15T12:45:09.811Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.554Z"
+      "lastSuccess": "2026-12-15T12:45:09.722Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.537Z"
+      "lastSuccess": "2026-12-15T12:45:09.735Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.673Z"
+      "lastSuccess": "2026-12-15T12:45:09.857Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.620Z"
+      "lastSuccess": "2026-12-15T12:45:09.868Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.662Z"
+      "lastSuccess": "2026-12-15T12:45:09.822Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.676Z"
+      "lastSuccess": "2026-12-15T12:45:09.853Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.535Z"
+      "lastSuccess": "2026-12-15T12:45:09.739Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.567Z"
+      "lastSuccess": "2026-12-15T12:45:09.730Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.684Z"
+      "lastSuccess": "2026-12-15T12:45:09.744Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.698Z"
+      "lastSuccess": "2026-12-15T12:45:09.875Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.602Z"
+      "lastSuccess": "2026-12-15T12:45:09.779Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.742Z"
+      "lastSuccess": "2026-12-15T12:45:09.969Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.652Z"
+      "lastSuccess": "2026-12-15T12:45:09.830Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.798Z"
+      "lastSuccess": "2026-12-15T12:45:09.885Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T12:40:09.773Z"
+      "lastErrorAt": "2026-12-15T12:45:09.879Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.657Z"
+      "lastSuccess": "2026-12-15T12:45:09.832Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.821Z"
+      "lastSuccess": "2026-12-15T12:45:09.920Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T12:40:09.812Z"
+      "lastSuccess": "2026-12-15T12:45:11.522Z"
     }
   },
   "items": [
+    {
+      "id": "story_ffbcd190deb04948",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’",
+      "snippet": "President Trump on Monday said there were some Group of 20 (G20) leaders who have not earned his respect. Trump, during a dinner held at his Mar-a-Lago resort on the sidelines of the G20 summit, that there were some world leaders he has kno",
+      "link": "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348788853478-e1797337916353.jpg?w=900",
+      "publishedAt": "2026-12-15T12:40:32.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
+    },
     {
       "id": "story_90613a5aea7c2d87",
       "source": "Reuters",
@@ -222,6 +236,19 @@
       "link": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office",
       "imageUrl": "https://s.france24.com/media/display/2b1419d8-f879-11f1-aac7-9da4d4abbad2/w:1024/p:16x9/6ebfffd51270939c2920d6c87f0fb11173efcf56.jpg",
       "publishedAt": "2026-12-15T12:26:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5dddb5566efc84fb",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Sicilian politician charters plane to fly northern Italy workers home for Christmas",
+      "snippet": "Ismaele La Vardera, leader of opposition party Controcorrente, takes action as fares soar\nA Sicilian politician has chartered an Airbus A320 to fly students and workers based in northern Italy home for Christmas free of charge, as soaring a",
+      "link": "https://www.theguardian.com/world/2026/dec/15/sicilian-politician-charters-plane-to-fly-northern-italy-workers-home-for-christmas",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T12:25:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2666,32 +2693,6 @@
       "link": "https://www.france24.com/en/live-news/20261215-eu-top-diplomat-in-israel-as-new-government-seeks-reset",
       "imageUrl": "https://s.france24.com/media/display/5920b6d4-f855-11f1-8afa-69cf48cc74da/w:1024/p:16x9/2593fc2cf48d395e9ca6f797d1016b73d52cbc3e.jpg",
       "publishedAt": "2026-12-15T07:01:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3bfb8fd965bc5c25",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "EU top chief visits Israel as new government seeks to mend ties with West",
-      "snippet": "EU foreign policy chief Kaja Kallas is in Israel on Tuesday for talks with the new government of Gadi Eisenkot, which is looking to repair ties with Europe damaged under Benjamin Netanyahu. The visit, which includes a stop in the occupied W",
-      "link": "https://www.france24.com/en/middle-east/20261215-eu-top-chief-visits-israel-as-new-government-seeks-to-mend-ties-with-west",
-      "imageUrl": "https://s.france24.com/media/display/5920b6d4-f855-11f1-8afa-69cf48cc74da/w:1024/p:16x9/2593fc2cf48d395e9ca6f797d1016b73d52cbc3e.jpg",
-      "publishedAt": "2026-12-15T07:01:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f67929f94c1eff2c",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "It’s tweakmas: aesthetic clinics at luxury retailers report surge in pre-festive work",
-      "snippet": "Exclusive: Affluent spending thousands on Botox or other treatments while Christmas shopping at stores such as Harrods\nWealthy shoppers are increasingly getting a Botox fix alongside their Christmas shopping, with aesthetic clinics inside l",
-      "link": "https://www.theguardian.com/lifeandstyle/2026/dec/15/aesthetic-clinics-luxury-retailers-department-stores-surge-pre-festive-treatments",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T07:00:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
