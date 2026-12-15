@@ -1,103 +1,140 @@
 {
-  "updatedAt": "2026-12-15T16:05:07.032Z",
+  "updatedAt": "2026-12-15T16:10:11.121Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.188Z"
+      "lastSuccess": "2026-12-15T16:10:11.215Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.245Z"
+      "lastSuccess": "2026-12-15T16:10:11.315Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-15T16:05:07.491Z"
+      "online": true,
+      "lastSuccess": "2026-12-15T16:10:11.666Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-15T16:05:07.331Z"
+      "online": true,
+      "lastSuccess": "2026-12-15T16:10:11.614Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.347Z"
+      "lastSuccess": "2026-12-15T16:10:11.446Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.154Z"
+      "lastSuccess": "2026-12-15T16:10:11.285Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.248Z"
+      "lastSuccess": "2026-12-15T16:10:11.351Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.197Z"
+      "lastSuccess": "2026-12-15T16:10:11.507Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.446Z"
+      "lastSuccess": "2026-12-15T16:10:11.497Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.373Z"
+      "lastSuccess": "2026-12-15T16:10:11.459Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.328Z"
+      "lastSuccess": "2026-12-15T16:10:11.450Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.233Z"
+      "lastSuccess": "2026-12-15T16:10:11.354Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.230Z"
+      "lastSuccess": "2026-12-15T16:10:11.348Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.255Z"
+      "lastSuccess": "2026-12-15T16:10:11.456Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.368Z"
+      "lastSuccess": "2026-12-15T16:10:11.468Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.322Z"
+      "lastSuccess": "2026-12-15T16:10:11.429Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.584Z"
+      "lastSuccess": "2026-12-15T16:10:11.648Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.351Z"
+      "lastSuccess": "2026-12-15T16:10:11.472Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.391Z"
+      "lastSuccess": "2026-12-15T16:10:11.480Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T16:05:07.375Z"
+      "lastErrorAt": "2026-12-15T16:10:11.460Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.375Z"
+      "lastSuccess": "2026-12-15T16:10:11.500Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:07.466Z"
+      "lastSuccess": "2026-12-15T16:10:11.565Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:05:09.920Z"
+      "lastSuccess": "2026-12-15T16:10:13.386Z"
     }
   },
   "items": [
+    {
+      "id": "story_89df90390ab0e046",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Russia sentences 2 Americans to prison on drug smuggling charges",
+      "snippet": "The jailing and timing of the announcement have raised speculation about a possible U.S.-Russia prisoner swap.",
+      "link": "https://www.cbsnews.com/news/russia-sentences-americans-prison-drug-smuggling-charges/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:02:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fa5a4449f75caa45",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "DOJ channels Trump to warn court of \"harm and death\" without arch",
+      "snippet": "\"[I]f the Courts do not allow this Arch (a Military necessity long planned in different forms), ongoing and developing threats will subject the public to dramatic risks of harm and death,\" the filing said.",
+      "link": "https://www.cbsnews.com/news/trump-justice-department-arch-construction-appeals-court/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:02:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f49f3e6261a68c21",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Senate sends Melania Trump-backed foster care bill to president's desk",
+      "snippet": "The United States Senate passed the Fostering The Future Act, legislation that first Lady Melania Trump has been advocating in favor of.",
+      "link": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:00:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_fe3521cf90b71952",
       "source": "Wash Examiner",
@@ -1035,6 +1072,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_67db027792488815",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "European Commission proposes new recycling rules to boost industry, security - Reuters",
+      "snippet": "European Commission proposes new recycling rules to boost industry, security  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaUlsUDlmRnZtb3lVQlFnMkRuZk9xd1k0OUNvYnFtNUl6VGhRb2U0WWhDRGpnVHhhRnFEY2hpcE1WVHBNbGtUeE9FTHFOUHBublBRaVoxOFc1aFI5QWFuWlhRTE1CUDZfYTFfSGZiek9iNWdyeW1qVzRkRWJrNG1QRTJmVUVudmVtLVU0aC1qT0R3UXZzQ1o2VEhFcWNUSHkyaHR4azdUMjRVT2MxeFZkcURMbVllM1V2TTAzdWxVNURQbFg4eEtnbQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T14:35:52.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_9f16523ae9925f88",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -1265,6 +1315,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-15T14:11:18.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_08525950fc6edf03",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Oracle rises as cloud growth eases funding worries, but AI fears linger - Reuters",
+      "snippet": "Oracle rises as cloud growth eases funding worries, but AI fears linger  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSzFvTXhPb0UzUUZhcDJodFo1clhROUthbkFYM1pxSnRrVDlpMENsb2ZIMGoyazhBOUtHNGxqdnpBLVIzZUFUY2xFc2NyLUhEblFXclFXS3F3ajJEVWhkSy02dkdBNWJHU3hSdHh0Z0ltTTQtUUFiblVDc1lmRWc1RGdYWEJlSlUzTXQ2b0hBdzh1b0FuRVBoSkV6M0ZIbEF6Q2VGOGEwbnZxaHZw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T14:10:52.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2630,71 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-15T12:48:59.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aa622c4018c99c2e",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Military procurement requests rise in Italy under Meloni, watchdog says - Reuters",
-      "snippet": "Military procurement requests rise in Italy under Meloni, watchdog says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMW10M3R2RGZ1dFYxNU1YWEFMbHdNZnVOY3VkMlc3b1RLcXZHNEZqUGdHVE5CRnRqRXB6SXg4MEZHeTZrZWROZWpFSzE2MDFvbnZ4Y2tqbG5kbTZWdnFQRWozNW01R0xZbzlTTGw5RUdSMnhDYXg5VjNSbTFIa25rNFNxcFFnZHBoRWhOaVg5Nk1zY1ItN3dTM3ZRMUt1MlZKR0xrYVZjMEJaM19Td3JZQUhEeWt5SWpNUHNEV0pVTmF6RjI4eV9KOXRn?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:46:53.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bf7d5db599906788",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US stock futures up as Oracle results boost AI sentiment - Reuters",
-      "snippet": "US stock futures up as Oracle results boost AI sentiment  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQT3A3Tl9NbTNHdExmQUhVQ1pIOUdqbFJtZFpPcjQydnBYTlpVdkktaHFiZE5DOV9SRGE3RXhtZUN2OHNnMjlYeThDZVJieUEzTXBmWkFPUm81WFFBQ0QyUlhlODZFQ0x3QVVWZDJQNmVhRTI4Mzk1LUd3RlZwRmw0eFZ5NENHUjZhdlBWWV8xMS1VWm5LWWd5MWYtZl9fZzlJTUZxNFN3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:45:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a0f4b2b20565ea8e",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports - Reuters",
-      "snippet": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVuWk94b3FsRGZCY3JGLTZLa2dFT0ZUYjJjczNMQ3hwRU5ReUNLS3Zjb1dWa29jdUNwT3hXQU1OTkFNZUtPT0hCS0lyZVlqU3JlN1FHeG9FMEpNXy1GTVNfQ3Jjb0tvVVNrbmt5cFIwOGR2RXFGZ3dkRFpQVXpsWUdUN3JyYnc2QlBzQkhWeEJCZFRCWHR2QThFb3FBelpHYnkzTWJQeTh3dDdQelhxV3VzS0Y0N2syeWdiQXVQek5Lb1FYWGc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:41:23.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ffbcd190deb04948",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump tells G20 leaders he doesn’t respect some of them ‘even the slightest’",
-      "snippet": "President Trump on Monday said there were some Group of 20 (G20) leaders who have not earned his respect. Trump, during a dinner held at his Mar-a-Lago resort on the sidelines of the G20 summit, that there were some world leaders he has kno",
-      "link": "https://thehill.com/homenews/administration/6280742-donald-trump-g20-leaders-criticism-florida/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348788853478-e1797337916353.jpg?w=900",
-      "publishedAt": "2026-12-15T12:40:32.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_90613a5aea7c2d87",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material - Reuters",
-      "snippet": "Australia says Big Tech failing to tackle AI-generated child sexual abuse material  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWVhMEpMRTdlT0twRm1Pa1Zoc3JaVkdKdU5nSWtJZFQ1YWRWc3hKYlliYks2SEk3VmxOZVM5WmwzVFZ3b0lvX1FudmFTdWg1N3BxUl8tMnZYY0hGdkFSMXpBMzl1YXdiSXZSbHZMckFhM0dLZHRya1JqV1BWNDdBczMzd0IySGNNYWdmbXlwSHMtclMtR3g5WHdLbm16Tm1KdXhWU2NxM3lSSVl3RWZhbTJZLXZsYzZIM1BtY3drOWF3b3hzejRmcnpQbjA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:38:41.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
