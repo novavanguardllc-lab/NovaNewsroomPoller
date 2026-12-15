@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-15T07:20:09.301Z",
+  "updatedAt": "2026-12-15T07:25:06.681Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.391Z"
+      "lastSuccess": "2026-12-15T07:25:06.735Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.492Z"
+      "lastSuccess": "2026-12-15T07:25:06.749Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.819Z"
+      "lastSuccess": "2026-12-15T07:25:07.130Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.811Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T07:25:06.946Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.628Z"
+      "lastSuccess": "2026-12-15T07:25:06.829Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.528Z"
+      "lastSuccess": "2026-12-15T07:25:06.723Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.407Z"
+      "lastSuccess": "2026-12-15T07:25:06.767Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.613Z"
+      "lastSuccess": "2026-12-15T07:25:06.808Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.552Z"
+      "lastSuccess": "2026-12-15T07:25:06.839Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.695Z"
+      "lastSuccess": "2026-12-15T07:25:06.822Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.685Z"
+      "lastSuccess": "2026-12-15T07:25:06.777Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.448Z"
+      "lastSuccess": "2026-12-15T07:25:06.740Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.606Z"
+      "lastSuccess": "2026-12-15T07:25:06.761Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.431Z"
+      "lastSuccess": "2026-12-15T07:25:06.772Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.637Z"
+      "lastSuccess": "2026-12-15T07:25:06.855Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.674Z"
+      "lastSuccess": "2026-12-15T07:25:06.805Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.771Z"
+      "lastSuccess": "2026-12-15T07:25:06.912Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.708Z"
+      "lastSuccess": "2026-12-15T07:25:06.916Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.690Z"
+      "lastSuccess": "2026-12-15T07:25:06.852Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T07:20:09.642Z"
+      "lastErrorAt": "2026-12-15T07:25:06.871Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.686Z"
+      "lastSuccess": "2026-12-15T07:25:06.858Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:09.797Z"
+      "lastSuccess": "2026-12-15T07:25:06.930Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T07:20:11.514Z"
+      "lastSuccess": "2026-12-15T07:25:06.869Z"
     }
   },
   "items": [
+    {
+      "id": "story_ffd5bd1ded505980",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Seth Meyers Slams Trump for Hosting the G20 Summit So Close to Home",
+      "snippet": "The meeting kicked off in Miami, “where all great diplomacy occurs,” Meyers said. “At a golf course.”",
+      "link": "https://www.nytimes.com/2026/12/15/arts/television/late-night-seth-meyers-trump-g20.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T07:04:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_53a005770764da7d",
       "source": "Al Jazeera",
@@ -2679,19 +2693,6 @@
       "link": "https://www.pbs.org/newshour/show/how-femas-outdated-flood-maps-leave-homeowners-exposed-to-hidden-risks",
       "imageUrl": null,
       "publishedAt": "2026-12-14T23:30:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_21fd2cc433ec9265",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Unions and Trump administration reach settlement over mass federal worker firings",
-      "snippet": "The Trump administration reached a proposed settlement with a coalition of labor unions and nonprofit organizations, and local governments on Monday, bringing an end to a nearly two-year legal battle over President Donald Trump’s efforts to",
-      "link": "https://www.washingtonexaminer.com/news/justice/4834223/unions-trump-administration-settlement-doge-mass-firings/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-14T23:30:11.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
