@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-15T11:15:09.112Z",
+  "updatedAt": "2026-12-15T11:20:10.130Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.148Z"
+      "lastSuccess": "2026-12-15T11:20:10.462Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.190Z"
+      "lastSuccess": "2026-12-15T11:20:10.529Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.177Z"
+      "lastSuccess": "2026-12-15T11:20:10.406Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.570Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T11:20:10.868Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.346Z"
+      "lastSuccess": "2026-12-15T11:20:10.493Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.164Z"
+      "lastSuccess": "2026-12-15T11:20:10.490Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.150Z"
+      "lastSuccess": "2026-12-15T11:20:10.315Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.199Z"
+      "lastSuccess": "2026-12-15T11:20:10.344Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.308Z"
+      "lastSuccess": "2026-12-15T11:20:10.856Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.273Z"
+      "lastSuccess": "2026-12-15T11:20:10.667Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.211Z"
+      "lastSuccess": "2026-12-15T11:20:10.508Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.153Z"
+      "lastSuccess": "2026-12-15T11:20:10.549Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.196Z"
+      "lastSuccess": "2026-12-15T11:20:10.661Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.170Z"
+      "lastSuccess": "2026-12-15T11:20:10.570Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.295Z"
+      "lastSuccess": "2026-12-15T11:20:10.790Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.269Z"
+      "lastSuccess": "2026-12-15T11:20:10.769Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.337Z"
+      "lastSuccess": "2026-12-15T11:20:11.169Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.288Z"
+      "lastSuccess": "2026-12-15T11:20:10.886Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.351Z"
+      "lastSuccess": "2026-12-15T11:20:10.909Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T11:15:09.343Z"
+      "lastErrorAt": "2026-12-15T11:20:10.910Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.290Z"
+      "lastSuccess": "2026-12-15T11:20:10.890Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:09.361Z"
+      "lastSuccess": "2026-12-15T11:20:11.033Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T11:15:10.987Z"
+      "lastSuccess": "2026-12-15T11:20:11.009Z"
     }
   },
   "items": [
+    {
+      "id": "story_0aa0ebe7558b7c4b",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "India to buy $500bn of US goods under trade deal: How did they get here?",
+      "snippet": "After months of tricky negotiations, New Delhi and Washington have reached an interim trade deal.",
+      "link": "https://www.aljazeera.com/features/2026/12/15/india-to-buy-500bn-of-us-goods-under-trade-deal-how-did-they-get-here?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T11:15:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_686b78989e6ea37e",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+      "snippet": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+      "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T11:11:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b8fdabad16be1061",
       "source": "BBC",
@@ -2667,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-15T03:37:37.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_793b44b7e4a9c097",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Gold drifts higher, US inflation data on radar - Reuters",
-      "snippet": "Gold drifts higher, US inflation data on radar  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T03:32:53.000Z",
-      "tier": "major",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9fe9003c8b247bd3",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "Syrian forces detain ISIS leader linked to attack that killed Americans",
-      "snippet": "Syria has detained a senior Islamic State operative linked to the deaths of at least four Americans and the murder of a Jordanian fighter pilot.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/14/syria-IS-leader-detained/1771797300078/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/1771797300078/2026/i/17973042233094/v1.5/Syria-detains-ISIS-leader-linked-to-attack-that-killed-4-Americans.jpg",
-      "publishedAt": "2026-12-15T03:24:30.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
