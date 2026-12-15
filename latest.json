@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-15T17:25:06.888Z",
+  "updatedAt": "2026-12-15T17:30:12.865Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.108Z"
+      "lastSuccess": "2026-12-15T17:30:12.947Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.171Z"
+      "lastSuccess": "2026-12-15T17:30:13.123Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.032Z"
+      "lastSuccess": "2026-12-15T17:30:13.405Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.208Z"
+      "lastSuccess": "2026-12-15T17:30:13.027Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.000Z"
+      "lastSuccess": "2026-12-15T17:30:13.094Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.467Z"
+      "lastSuccess": "2026-12-15T17:30:13.088Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.129Z"
+      "lastSuccess": "2026-12-15T17:30:13.092Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.327Z"
+      "lastSuccess": "2026-12-15T17:30:13.247Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.522Z"
+      "lastSuccess": "2026-12-15T17:30:13.082Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.340Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-15T17:30:13.000Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.440Z"
+      "lastSuccess": "2026-12-15T17:30:13.183Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.578Z"
+      "lastSuccess": "2026-12-15T17:30:13.265Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.569Z"
+      "lastSuccess": "2026-12-15T17:30:13.211Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.607Z"
+      "lastSuccess": "2026-12-15T17:30:13.240Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.311Z"
+      "lastSuccess": "2026-12-15T17:30:13.206Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.573Z"
+      "lastSuccess": "2026-12-15T17:30:13.249Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.600Z"
+      "lastSuccess": "2026-12-15T17:30:13.244Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.614Z"
+      "lastSuccess": "2026-12-15T17:30:13.234Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T17:25:07.624Z"
+      "lastErrorAt": "2026-12-15T17:30:13.230Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.880Z"
+      "lastSuccess": "2026-12-15T17:30:13.454Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.725Z"
+      "lastSuccess": "2026-12-15T17:30:13.316Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.565Z"
+      "lastSuccess": "2026-12-15T17:30:12.990Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T17:25:07.718Z"
+      "lastSuccess": "2026-12-15T17:30:16.055Z"
     }
   },
   "items": [
+    {
+      "id": "story_e7163a0cc9b3693f",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Congress could cut off the corporate moonshiners this week",
+      "snippet": "If you own a lawn mower or a gas-powered weed whacker or a motorcycle, you probably hate ethanol, which has been gumming up your small engines for decades. If, on the other hand, you own large swaths of cropland in Iowa, you probably love e",
+      "link": "https://www.washingtonexaminer.com/opinion/columnists/4834635/congress-moonshiners-ethanol-corporate-welfare/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T17:26:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6b3f8160f404266e",
       "source": "BBC",
@@ -144,6 +158,19 @@
       "link": "https://thehill.com/blogs/in-the-know/6282012-hallmark-christmas-painting-copyright-lawsuit/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/FEATURED-IMAGE-BACKGROUND-3-1-e1797354206227.png?w=900",
       "publishedAt": "2026-12-15T17:16:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1e0fc9153737144e",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "New Israeli foreign minister says settler violence in West Bank ‘brings shame on us’",
+      "snippet": "Yair Lapid hopes to rebuild relations with EU and says Netanyahu government did not do enough to stop attacks\nIsrael’s new foreign minister promised to crack down on militant Israeli extremists, as he sought to rebuild relations with the EU",
+      "link": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T17:13:39.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2667,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-15T14:07:47.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9f16fcf29bcee20c",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iran hardliners upset after sidelined reformist Khatami calls for change",
-      "snippet": "Former President Mohammad Khatami believes people are ‘exhausted’, but the Islamic Republic must remain in power.",
-      "link": "https://www.aljazeera.com/news/2026/12/15/iran-hardliners-upset-after-sidelined-reformist-khatami-calls-for-change?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T14:07:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4849404295ad64d4",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say - AP News",
-      "snippet": "Sudanese army drone strikes kill at least 160 fighters at Darfur camp, officials say  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWFQZllVQXhTbnpEcjg5UkFHbEpSdG9NN2FnNzVBRFgtT1p4eFplOTE3VEFSSmx5Z0JkUWZiT2dBXzR0WjI1VWRBamxNY2l2Zmc1OUQ2dF91V09sbGZNSFhPZG1FUjZGQTVqR2p2MnBIeEtwdWNWM0E4TVNrR0VPektwZjBJdkFCRW9uMXBzOGJEdUhpWXNCb0I3RmR3RWkwbG1WbjdvcV9VZENxMlk5V0FMTQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T14:07:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
