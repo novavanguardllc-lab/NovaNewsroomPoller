@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-15T16:30:13.011Z",
+  "updatedAt": "2026-12-15T16:35:07.777Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.129Z"
+      "lastSuccess": "2026-12-15T16:35:07.865Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.094Z"
+      "lastSuccess": "2026-12-15T16:35:08.013Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.252Z"
+      "lastSuccess": "2026-12-15T16:35:08.142Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.255Z"
+      "lastSuccess": "2026-12-15T16:35:08.118Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.148Z"
+      "lastSuccess": "2026-12-15T16:35:07.938Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.171Z"
+      "lastSuccess": "2026-12-15T16:35:07.934Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.190Z"
+      "lastSuccess": "2026-12-15T16:35:07.968Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.216Z"
+      "lastSuccess": "2026-12-15T16:35:08.125Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.356Z"
+      "lastSuccess": "2026-12-15T16:35:08.045Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.231Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-15T16:35:08.130Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.336Z"
+      "lastSuccess": "2026-12-15T16:35:08.113Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.419Z"
+      "lastSuccess": "2026-12-15T16:35:08.192Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.388Z"
+      "lastSuccess": "2026-12-15T16:35:08.129Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.408Z"
+      "lastSuccess": "2026-12-15T16:35:08.168Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.375Z"
+      "lastSuccess": "2026-12-15T16:35:08.328Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.411Z"
+      "lastSuccess": "2026-12-15T16:35:08.176Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.424Z"
+      "lastSuccess": "2026-12-15T16:35:08.174Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.415Z"
+      "lastSuccess": "2026-12-15T16:35:08.184Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T16:30:13.397Z"
+      "lastErrorAt": "2026-12-15T16:35:08.159Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.706Z"
+      "lastSuccess": "2026-12-15T16:35:08.543Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.492Z"
+      "lastSuccess": "2026-12-15T16:35:08.283Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.500Z"
+      "lastSuccess": "2026-12-15T16:35:07.991Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:30:13.439Z"
+      "lastSuccess": "2026-12-15T16:35:08.209Z"
     }
   },
   "items": [
+    {
+      "id": "story_8950902f883771a2",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "WATCH LIVE: Mike Johnson delivers final floor speech as House speaker",
+      "snippet": "Rep. Mike Johnson (R-LA) is set to deliver his final floor speech as speaker of the House at noon Tuesday. The speech comes as the House is teeing up three separate votes on the annual defense authorization bill, a college athletics bill, a",
+      "link": "https://www.washingtonexaminer.com/news/house/4834594/watch-live-mike-johnson-final-floor-speech-as-speaker/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:34:38.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_88efde2b02140b14",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Victim of Milwaukee mosque shooting to be laid to rest",
+      "snippet": "David Alston, 21, died while on his first day of volunteer security-guard duty.",
+      "link": "https://www.washingtonpost.com/nation/2026/12/15/victim-milwaukee-mosque-shooting-be-laid-rest/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_31cf616833b2314d",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "A 6-point Republican plan for healthcare reform",
+      "snippet": "Author Merrill Matthews outlines several proposed healthcare reforms aimed at introducing free-market principles and reducing government control within the American system.",
+      "link": "https://thehill.com/opinion/healthcare/6280627-republican-healthcare-reform-proposals/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2025/04/GettyImages-2166856899.jpg?w=900",
+      "publishedAt": "2026-12-15T16:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_a34e6a538cddabe7",
       "source": "UPI",
@@ -132,6 +172,19 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/4271797351331/2026/upi_com/ef86c63f3d211599a0e115f6f225e1c5/v1.5/UNICEF-Latin-Americas-child-homicide-rate-triples-global-average.jpg",
       "publishedAt": "2026-12-15T16:27:28.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b85dba3e5d014110",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Suspected serial killer tormented ex-wives years before four women's bodies were found: report",
+      "snippet": "Duane Reynolds Sr. allegedly stalked and threatened his ex-wives for years before the remains of four missing women were found at his former property.",
+      "link": "https://www.foxnews.com/us/suspected-serial-killer-tormented-ex-wives-years-before-four-women-bodies-found-report",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:26:20.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -175,6 +228,19 @@
       "corroboratedCount": 4
     },
     {
+      "id": "story_9efcf7ec016d4c83",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Russia and Ukraine conduct largest prisoner swap of war",
+      "snippet": "The exchange of 500 prisoners from each side was mediated by the US and the United Arab Emirates.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:18:17.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
+    },
+    {
       "id": "story_6207bcf424cf241b",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -183,6 +249,19 @@
       "link": "https://www.foxnews.com/politics/sickening-pelosi-tribute-president-bush-sparks-conservative-firestorm",
       "imageUrl": null,
       "publishedAt": "2026-12-15T16:17:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_001d56974f42f0d7",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+      "snippet": "Israel's foreign minister says the Eisenkot government will change policy towards the occupied West Bank.",
+      "link": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:12:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -279,6 +358,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_228d891e0b4ab127",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Planes collide at JFK Airport, injuring three",
+      "snippet": "At least three people were injured after the tails of two aircraft collided at the JFK International Airport.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/planes-collide-at-jfk-airport-injuring-three?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:06:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_90a730366ade8fb0",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -331,6 +423,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_cda60fabdbb801dc",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Jerusalem Daily: Israel arrests 100 Palestinians including two journalists",
+      "snippet": "Arbitrary arrests and home demolitions continue in the occupied West Bank, despite a new Israeli government.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/jerusalem-daily-israel-arrests-100-palestinians-including-two-journalists?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:01:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_0e498d458899acd0",
       "source": "PBS",
       "sourceColor": "#4A7A8C",
@@ -352,6 +457,19 @@
       "link": "https://www.foxnews.com/politics/senate-sends-melania-trump-backed-foster-care-bill-presidents-desk",
       "imageUrl": null,
       "publishedAt": "2026-12-15T16:00:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_83c0582926c9461e",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+      "snippet": "Same city, new fight for Algeria’s Olympic champion Imane Khelif",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/same-city-new-fight-for-algerias-olympic-champion-imane-khelif?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:00:07.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2575,123 +2693,6 @@
       "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/15/opec-says-it-is-working-to-guarantee-stability-for-oil-producers-and-buyers?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-15T13:35:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7a3ba50d28481ee5",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Saudi crown prince appears virtually at G20, still clinches deal ",
-      "snippet": "Saudi Arabia and the US agreed on the $24.3 billion purchase of 48 F-35 fighter jets.",
-      "link": "https://www.semafor.com/article/12/15/2026/saudi-crown-prince-mohammed-bin-salman-makes-virtual-appeal-to-g20",
-      "imageUrl": "https://img.semafor.com/d7d6bc9bbaf16c7a656cd5924495da5f38f960ae-1364x768.jpg",
-      "publishedAt": "2026-12-15T13:34:15.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aeec6d515601514b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Pfizer forecasts downbeat 2027 as patent cliff looks too steep - Reuters",
-      "snippet": "Pfizer forecasts downbeat 2027 as patent cliff looks too steep  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeVlYTERQUDFCZ2FEaFpRYjliSXREUnNKaVZ0dGU1RkFZZUdWSVk3UVpicXQ4YUlOTk12cEdHYlM2bkowdkFpZ19qYnlNN1JhNDN5ZzNfaGM3eEZJeTRVX2tFUnZzdFRXOGpBN19id2ZENEg0S29MLVY0MmJmMWp5NHc0SlVQNjhXbk9Ic1prNXRibkozd3FmRnVZWC00bzN6SWFWSUNGRG8zeTVaaXp1M2ozbTBTUjA0bXhF?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:33:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bb620db3638596e1",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers",
-      "snippet": "DK Metcalf's heated fourth-quarter shoving match with Travis Hunter spilled past the whistle, and the Heisman winner didn't hold back afterward.",
-      "link": "https://www.foxnews.com/outkick-sports/travis-hunter-last-laugh-dk-metcalf-heated-exchange-jaguars-beatdown-steelers",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:32:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cd76f095b7e123ce",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Iran live updates: Several tankers attacked in Strait of Hormuz, UKMTO says",
-      "snippet": "Iranian forces have continued to claim attacks on shipping in the Strait of Hormuz.",
-      "link": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:31:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e08d7515755c3275",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "The Killers guitarist shares chilling footage of intruders after wife leaps from window with baby to escape",
-      "snippet": "The Killers guitarist Dave Keuning has released surveillance footage and a heartfelt update following Friday night's break-in at his Los Angeles home.",
-      "link": "https://www.foxnews.com/entertainment/killers-guitarist-shares-chilling-footage-intruders-after-wife-leaps-from-window-baby-escape",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:31:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_95076b65b1cf58bc",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "EU greenlights assisted driving software for Musk's Tesla",
-      "snippet": "The technology takes over most driving functions but still requires a person to be behind the wheel. The EU decision comes despite repeated criticism from Tesla founder Elon Musk.",
-      "link": "https://www.dw.com/en/eu-greenlights-assisted-driving-software-for-musk-s-tesla/a-80229749?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:30:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_8f333baa08accac5",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "The Supreme Court might bless Trump’s third-country removals",
-      "snippet": "The court majority seemed skeptical about Trump’s cornerstone practice — but uncertain as to how courts could respond.",
-      "link": "https://thehill.com/opinion/judiciary/supreme-court/6278366-supreme-court-trump-deportation-case/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/migrants_deportation_el-salvador_venezuela_07182025_AP25323763236025-2.jpg?w=900",
-      "publishedAt": "2026-12-15T13:30:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_64e727393e552a08",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "UK's Sainsbury's says customer data exposed in cyberattack - Reuters",
-      "snippet": "UK's Sainsbury's says customer data exposed in cyberattack  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRWR0dmk2cnh1X2lCekMyRXJ3dGY2bHVpOFZiTXM2cjMxVlN1MFBoczVISDM0WEMwRmw4cmdlNUNsR0ViQV94QUdhYnA5SGlzNW9mVVVKUnVSbUlkbmRSLW0tZEVOWXVmQ1dMNkhoTkk1YmRjTHdtLUdhOTJfN2tmaTdIMmktRG1xb3V1aU5xcW1oMGNXNzZ0SGo1R0dNaW1HVXFxTDVib0VXUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:29:49.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6d6f4ac97fedb345",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
-      "snippet": "Footage filmed on a Queens-bound R train at the 23rd Street station captures straphangers stepping between a disheveled passenger and a 13-year-old girl before her mother confronts the man.",
-      "link": "https://www.foxnews.com/us/brave-new-york-city-subway-riders-form-human-shield-around-teen-being-yelled-unstable-man",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T13:27:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
