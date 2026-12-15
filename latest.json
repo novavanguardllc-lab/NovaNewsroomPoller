@@ -1,101 +1,168 @@
 {
-  "updatedAt": "2026-12-15T16:00:18.035Z",
+  "updatedAt": "2026-12-15T16:05:07.032Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.145Z"
+      "lastSuccess": "2026-12-15T16:05:07.188Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.230Z"
+      "lastSuccess": "2026-12-15T16:05:07.245Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.307Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T16:05:07.491Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.326Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T16:05:07.331Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.370Z"
+      "lastSuccess": "2026-12-15T16:05:07.347Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.192Z"
+      "lastSuccess": "2026-12-15T16:05:07.154Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.251Z"
+      "lastSuccess": "2026-12-15T16:05:07.248Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.367Z"
+      "lastSuccess": "2026-12-15T16:05:07.197Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.718Z"
+      "lastSuccess": "2026-12-15T16:05:07.446Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.386Z"
+      "lastSuccess": "2026-12-15T16:05:07.373Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.511Z"
+      "lastSuccess": "2026-12-15T16:05:07.328Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.351Z"
+      "lastSuccess": "2026-12-15T16:05:07.233Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.284Z"
+      "lastSuccess": "2026-12-15T16:05:07.230Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.347Z"
+      "lastSuccess": "2026-12-15T16:05:07.255Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.506Z"
+      "lastSuccess": "2026-12-15T16:05:07.368Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.458Z"
+      "lastSuccess": "2026-12-15T16:05:07.322Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:19.005Z"
+      "lastSuccess": "2026-12-15T16:05:07.584Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.485Z"
+      "lastSuccess": "2026-12-15T16:05:07.351Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.493Z"
+      "lastSuccess": "2026-12-15T16:05:07.391Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T16:00:18.486Z"
+      "lastErrorAt": "2026-12-15T16:05:07.375Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.509Z"
+      "lastSuccess": "2026-12-15T16:05:07.375Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.587Z"
+      "lastSuccess": "2026-12-15T16:05:07.466Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T16:00:18.528Z"
+      "lastSuccess": "2026-12-15T16:05:09.920Z"
     }
   },
   "items": [
+    {
+      "id": "story_fe3521cf90b71952",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "America’s cyber responders can’t be everywhere at once",
+      "snippet": "Three governors can each buy an around-the-clock cybersecurity response contract. But if all three call for help on the same afternoon, will three separate teams be available? The answer matters more than the number of contracts on file. On",
+      "link": "https://www.washingtonexaminer.com/op-eds/4833654/cybersecurity-incident-response-surge-capacity-cannot-call-same-responder/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a239da538c6b25dc",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "First Columbus, now the wrong Jackson",
+      "snippet": "Apparently, Chicago has figured out how to rename something without actually changing its name. Jackson Park will remain Jackson Park. The word “Jackson” isn’t going anywhere. The Chicago Park District simply wants to swap out which Jackson",
+      "link": "https://www.washingtonexaminer.com/op-eds/4833801/jackson-park-renamed-chicago/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9c224b7d8356965a",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Democrats should push to settle the Ukraine War through diplomacy",
+      "snippet": "Even after so many years of horrific war, calls for genuine diplomacy to end the carnage are faint on Capitol Hill, especially among Democrats.",
+      "link": "https://thehill.com/opinion/congress-blog/6279249-ukraine-diplomacy-warning-ignored/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2265405971.jpg?w=900",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_58a034f3866a358e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Trump admin agrees to unwind DOGE layoff plans — but the union victory only goes so far",
+      "snippet": "The Trump administration will scrap federal layoff plans and dismantle Elon Musk's Department of Government Efficiency (DOGE) tools in a union settlement.",
+      "link": "https://www.foxnews.com/politics/trump-admin-agrees-unwind-doge-layoff-plans-union-victory-only-goes-so-far",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T15:59:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bd3254b4fc951b27",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Tesla surges forward in EV battle as its assisted driving system wins EU approval",
+      "snippet": "Tesla's assisted driving software, which controls steering and speed on roads while requiring the driver to pay attention, won approval from European Union member states on Tuesday, clearing a major hurdle in the company's push to roll out ",
+      "link": "https://www.france24.com/en/europe/20261215-tesla-surges-forward-in-ev-battle-as-its-assisted-driving-system-wins-eu-approval",
+      "imageUrl": "https://s.france24.com/media/display/c9f8cb84-f89c-11f1-a522-c96e65c7c051/w:1024/p:16x9/AP26106115461395.jpg",
+      "publishedAt": "2026-12-15T15:59:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_03dab6e6f35b1457",
       "source": "Wash Examiner",
@@ -105,6 +172,19 @@
       "link": "https://www.washingtonexaminer.com/news/justice/4834500/doj-warns-washington-vulnerable-terrorist-attack-without-trump-arch/",
       "imageUrl": null,
       "publishedAt": "2026-12-15T15:59:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9b1754d45566ed4c",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "EXCLUSIVE: College football coaches press House to reject changes to bill",
+      "snippet": "The American Football Coaches Association (AFCA) has issued a blistering statement calling on the House to reject a new version of the Protect College Sports Act, which the House hopes to move toward a final vote on Tuesday. The amended ver",
+      "link": "https://thehill.com/homenews/house/6281638-house-votes-on-college-sports-bill/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/KeepingScore_Mastrangelo_AP_ArtieWalkerJr.jpg?w=900",
+      "publishedAt": "2026-12-15T15:58:31.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2614,84 +2694,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQUWVhMEpMRTdlT0twRm1Pa1Zoc3JaVkdKdU5nSWtJZFQ1YWRWc3hKYlliYks2SEk3VmxOZVM5WmwzVFZ3b0lvX1FudmFTdWg1N3BxUl8tMnZYY0hGdkFSMXpBMzl1YXdiSXZSbHZMckFhM0dLZHRya1JqV1BWNDdBczMzd0IySGNNYWdmbXlwSHMtclMtR3g5WHdLbm16Tm1KdXhWU2NxM3lSSVl3RWZhbTJZLXZsYzZIM1BtY3drOWF3b3hzejRmcnpQbjA?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-15T12:38:41.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d2973fa874348c26",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "Russian strikes on regions in eastern Ukraine kill 5, injure 46",
-      "snippet": "Deadly Russian drone and artillery strikes rained down on the eastern half Ukraine overnight, including Zaporizhzhia, days after 20 people were killed.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/15/Ukraine-deadly-Russian-strikes/6331797333230/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/6331797333230/2026/upi_com/d569a921e1d9068af3bb8aa43bba1d35/v1.5/Russian-strikes-on-regions-in-eastern-Ukraine-kill-5-injure-46.jpg",
-      "publishedAt": "2026-12-15T12:37:43.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2c85e5eec35dfe7f",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "China yields hit record low as economic growth cools",
-      "snippet": "China is an outlier among major countries in seeing its borrowing costs plummet; analysts argue the downward trajectory is a result of deflationary fears.",
-      "link": "https://www.semafor.com/article/12/15/2026/china-yields-hit-record-low-as-economic-growth-cools",
-      "imageUrl": "https://img.semafor.com/50e72ea09298d392d287e824b168903bd24b0878-4438x2958.jpg",
-      "publishedAt": "2026-12-15T12:35:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_68259eea0197a4f9",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Pope Leo urges global action to avert AI warfare spiral - Reuters",
-      "snippet": "Pope Leo urges global action to avert AI warfare spiral  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNX2tCMkJQS05LdFB2dHZhRkVzR3Z4cWFsQjRHZk42WGpCVl9zS3JWeEg4dWloSzVYVm9UWlFZWmJYQmNGdDlaYWU0ekV1Ny1tZU9wVnByOGthMm9YSzQtRjY2ZnB0RFpxMU92SW1jS2pIVERsWGlFSnpKdmZmZDlQa3FxQ0htX3p1UDdhUEV5ZU5pdnpkMFp0X3Jn?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:35:18.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1ad2aa32794513b4",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Chipmaking giant Nvidia turns away from Chinese customers",
-      "snippet": "The California-based firm reportedly told Chinese customers it was suspending shipments of less advanced AI chips the US allows to be sold to China.",
-      "link": "https://www.semafor.com/article/12/15/2026/chipmaking-giant-nvidia-turns-away-from-chinese-customers",
-      "imageUrl": "https://img.semafor.com/d868b9c7e58d8fde71bf30dd762c93bdda745c09-6404x4270.jpg",
-      "publishedAt": "2026-12-15T12:34:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cbb9db4aff67f405",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "AI regulation set to dominate Trump-Xi meeting",
-      "snippet": "Big Tech titans attended after the first day of the G20 leaders’ talks in Miami, but few experts see much movement when it comes to strengthening AI guardrails.",
-      "link": "https://www.semafor.com/article/12/15/2026/ai-regulation-set-to-dominate-trump-xi-meeting",
-      "imageUrl": "https://img.semafor.com/86680c4249b667ca7b33d93262604760372b43a8-1969x1313.jpg",
-      "publishedAt": "2026-12-15T12:34:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_539e264f44e98571",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Insurance giant MetLife reveals data breach as cyber hacks surge - Reuters",
-      "snippet": "Insurance giant MetLife reveals data breach as cyber hacks surge  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRnZ3Rkp4UW1rQ0ZCWS1qelFidTBkeGE4cGp1Z1BpM0xvcmRUUXdkOXltcU10Mk5Kc3gxc2ZDelpGcWZzbUhEeTZDN3BRZHFFUGF2QnY4QXlyNThxSFdxMjBRRGoycFE2WE9WWndpTVdsRXk1bzFNT3J4X1Z2WnNZTU1BZUxuZlhsdTQ4Z0FramhfMHRKM0oyeFE4Q1NkYTg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:31:56.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
