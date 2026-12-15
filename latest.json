@@ -1,102 +1,128 @@
 {
-  "updatedAt": "2026-12-15T15:40:11.337Z",
+  "updatedAt": "2026-12-15T15:45:09.884Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.438Z"
+      "lastSuccess": "2026-12-15T15:45:09.995Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.477Z"
+      "lastSuccess": "2026-12-15T15:45:10.168Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.414Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-15T15:45:10.455Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.454Z"
+      "lastSuccess": "2026-12-15T15:45:10.049Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.523Z"
+      "lastSuccess": "2026-12-15T15:45:10.055Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.387Z"
+      "lastSuccess": "2026-12-15T15:45:10.091Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.394Z"
+      "lastSuccess": "2026-12-15T15:45:10.127Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-15T15:40:11.529Z"
+      "online": true,
+      "lastSuccess": "2026-12-15T15:45:10.191Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.570Z"
+      "lastSuccess": "2026-12-15T15:45:10.249Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.520Z"
+      "lastSuccess": "2026-12-15T15:45:10.099Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.510Z"
+      "lastSuccess": "2026-12-15T15:45:10.094Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.486Z"
+      "lastSuccess": "2026-12-15T15:45:10.115Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.507Z"
+      "lastSuccess": "2026-12-15T15:45:10.225Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.493Z"
+      "lastSuccess": "2026-12-15T15:45:10.149Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.606Z"
+      "lastSuccess": "2026-12-15T15:45:10.271Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.557Z"
+      "lastSuccess": "2026-12-15T15:45:10.339Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.668Z"
+      "lastSuccess": "2026-12-15T15:45:10.436Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.528Z"
+      "lastSuccess": "2026-12-15T15:45:10.275Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.631Z"
+      "lastSuccess": "2026-12-15T15:45:10.471Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T15:40:11.631Z"
+      "lastErrorAt": "2026-12-15T15:45:10.474Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.576Z"
+      "lastSuccess": "2026-12-15T15:45:10.363Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:11.729Z"
+      "lastSuccess": "2026-12-15T15:45:10.522Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T15:40:13.593Z"
+      "lastSuccess": "2026-12-15T15:45:11.439Z"
     }
   },
   "items": [
+    {
+      "id": "story_6b2254ce8159d212",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "BBC faces further cuts under Andy Burnham’s funding plans, chair warns",
+      "snippet": "Samir Shah signals more services could close as ministers prepare to announce plans for future of licence fee\nThe BBC will have to make even more cuts as part of Andy Burnham’s “cost of living” funding plan for the corporation, the broadcas",
+      "link": "https://www.theguardian.com/media/2026/dec/15/bbc-further-cuts-under-andy-burnham-funding-plans-chair-warns",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T15:39:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_18d1562478538bd8",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Trump-Xi bilateral dinner planned as 2nd day of G20 kicks off",
+      "snippet": "The dinner will be the leaders' fourth face-to-face meeting this year.",
+      "link": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T15:39:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_b1818a8f48e6c6c1",
       "source": "The Hill",
@@ -158,6 +184,32 @@
       "link": "https://www.semafor.com/article/12/15/2026/trumps-tenuous-energy-detente-with-china",
       "imageUrl": "https://img.semafor.com/b35caaa35ee4edf75ff159ad202b576ff409bf51-5500x3667.jpg",
       "publishedAt": "2026-12-15T15:29:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_283452d52a827c48",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Couple running unlicensed daycare arrested after baby fatally mauled by raccoon",
+      "snippet": "Investigators found 13 other children younger than four in home, with only one adult supervising them\nA husband and wife operating an evidently unlicensed childcare facility in Florida were arrested after a four-month-old girl was fatally m",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/unlicensed-daycare-baby-mauled-raccoon",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T15:26:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_992f27a577777b73",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Trump’s ‘friendship’ with Putin hindering Ukraine peace deal, says UK ambassador",
+      "snippet": "In private memo to Andy Burnham, Christian Turner warns US president will be ‘angry bird’ rather than lame duck in wake of midterms defeat \nThe UK’s ambassador to the US Christian Turner expressed concern over Donald Trump’s “friendship” wi",
+      "link": "https://www.theguardian.com/us-news/2026/dec/15/trump-friendship-putin-ukraine-uk-ambassador",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T15:26:04.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2641,58 +2693,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/15/tunisias-court-upholds-life-sentence-for-rached-ghannouchi?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-15T12:14:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_be3544e2d9c55653",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Trump chides world leaders at G20 dinner and 2 planes collide at JFK: Morning Rundown",
-      "snippet": "Congressional Republicans race to tackle the farm bill and other priorities before Democrats take over.",
-      "link": "https://www.nbcnews.com/news/us-news/republican-congress-priorities-james-comey-case-dropped-morning-rundow-rcna614668",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:12:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_26673cb43675e43c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Ex-missionary from Ohio who admitted abusing 30 boys in Haiti faces sentencing in federal court - AP News",
-      "snippet": "Ex-missionary from Ohio who admitted abusing 30 boys in Haiti faces sentencing in federal court  AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZUVxUWIwU0NNSDhYMTdQaXRjQWZQcVkwTFJQVkRwSl93ZV9pNEJlQjB5NlI5QlJWbzVBMzhicDR5Vm1tQlZwbUQ4ZU5LdnJISy1IQkJmaFZlcThtbEZ6ZkQ0T1lCaTMydnRSX1p6azJZbWdQUlJZakVBa09DeEx3MUxBaGtHZmFyV2hWalJlQVVGRHhCSXFlcXZoLXM0UQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:11:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7385a1cf845bd3e0",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "St Helens killer who kept victim’s body in freezer found guilty of murder",
-      "snippet": "George Gordon, 65, convicted at Liverpool crown court of murdering his friend  Delia McInerney, 62, in April 2023\nA convicted fraudster who killed his friend and kept her dismembered body in his freezer for almost three years has been found",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/15/st-helens-murder-george-gordon-guilty",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:09:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_746cb459ebf66c00",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Eagles doc coincidentally takes leave amid Hurts investigation; Bills' Superman returns; Browns' big chance",
-      "snippet": "Eagles chief medical officer Dr. Arsh Dhanota is on personal leave as the NFL and NFLPA probe Jalen Hurts' blood clot care, raising fall guy questions.",
-      "link": "https://www.foxnews.com/outkick-sports/eagles-doc-coincidentally-takes-leave-amid-hurts-investigation-bills-superman-returns-browns-big-chance",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T12:06:12.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
