@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-15T08:40:09.486Z",
+  "updatedAt": "2026-12-15T08:45:09.571Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.554Z"
+      "lastSuccess": "2026-12-15T08:45:09.689Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.562Z"
+      "lastSuccess": "2026-12-15T08:45:09.790Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.892Z"
+      "lastSuccess": "2026-12-15T08:45:09.853Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.957Z"
+      "lastSuccess": "2026-12-15T08:45:09.833Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.594Z"
+      "lastSuccess": "2026-12-15T08:45:09.914Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.531Z"
+      "lastSuccess": "2026-12-15T08:45:09.750Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.563Z"
+      "lastSuccess": "2026-12-15T08:45:09.794Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.611Z"
+      "lastSuccess": "2026-12-15T08:45:09.934Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.656Z"
+      "lastSuccess": "2026-12-15T08:45:10.083Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.597Z"
+      "lastSuccess": "2026-12-15T08:45:09.951Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.590Z"
+      "lastSuccess": "2026-12-15T08:45:10.038Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.558Z"
+      "lastSuccess": "2026-12-15T08:45:09.770Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.572Z"
+      "lastSuccess": "2026-12-15T08:45:09.879Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.578Z"
+      "lastSuccess": "2026-12-15T08:45:09.864Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.718Z"
+      "lastSuccess": "2026-12-15T08:45:10.025Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.641Z"
+      "lastSuccess": "2026-12-15T08:45:10.022Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.832Z"
+      "lastSuccess": "2026-12-15T08:45:10.155Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.602Z"
+      "lastSuccess": "2026-12-15T08:45:09.912Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.706Z"
+      "lastSuccess": "2026-12-15T08:45:10.092Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-15T08:40:09.657Z"
+      "lastErrorAt": "2026-12-15T08:45:10.072Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.660Z"
+      "lastSuccess": "2026-12-15T08:45:09.953Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:09.780Z"
+      "lastSuccess": "2026-12-15T08:45:10.164Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-15T08:40:11.450Z"
+      "lastSuccess": "2026-12-15T08:45:10.108Z"
     }
   },
   "items": [
+    {
+      "id": "story_6a156fd60a8a3095",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "3 injured after 2 aircraft collide at John F. Kennedy airport",
+      "snippet": "Port Authority Police Department said three injuries were reported after two aircraft tails made contact with each other on a taxiway at John F. Kennedy Airport.",
+      "link": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-15T08:36:51.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_3db527ccde84a4f5",
       "source": "DW",
@@ -2682,19 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_34169e4d2fc52158",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iran war live: Rezaei threatens to hit ‘any location’ used for US attacks",
-      "snippet": "Warning comes as Iran's armed forces claim eight tankers have hit naval mines in the Strait of Hormuz over the past day.",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
