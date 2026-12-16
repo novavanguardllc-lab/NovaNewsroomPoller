@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-16T09:55:07.006Z",
+  "updatedAt": "2026-12-16T10:00:16.243Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.305Z"
+      "lastSuccess": "2026-12-16T10:00:16.338Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.222Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T10:00:16.619Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.182Z"
+      "lastSuccess": "2026-12-16T10:00:16.480Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.289Z"
+      "lastSuccess": "2026-12-16T10:00:16.566Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.225Z"
+      "lastSuccess": "2026-12-16T10:00:16.482Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.130Z"
+      "lastSuccess": "2026-12-16T10:00:16.464Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.165Z"
+      "lastSuccess": "2026-12-16T10:00:16.639Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.330Z"
+      "lastSuccess": "2026-12-16T10:00:16.549Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.144Z"
+      "lastSuccess": "2026-12-16T10:00:16.523Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.159Z"
+      "lastSuccess": "2026-12-16T10:00:16.540Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.343Z"
+      "lastSuccess": "2026-12-16T10:00:16.574Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.270Z"
+      "lastSuccess": "2026-12-16T10:00:16.610Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.484Z"
+      "lastSuccess": "2026-12-16T10:00:16.681Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.184Z"
+      "lastSuccess": "2026-12-16T10:00:16.685Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T09:55:07.470Z"
+      "lastErrorAt": "2026-12-16T10:00:16.659Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.121Z"
+      "lastSuccess": "2026-12-16T10:00:16.627Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.324Z"
+      "lastSuccess": "2026-12-16T10:00:16.440Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.348Z"
+      "lastSuccess": "2026-12-16T10:00:16.624Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.462Z"
+      "lastSuccess": "2026-12-16T10:00:16.784Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.481Z"
+      "lastSuccess": "2026-12-16T10:00:16.643Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.539Z"
+      "lastSuccess": "2026-12-16T10:00:16.801Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.652Z"
+      "lastSuccess": "2026-12-16T10:00:16.722Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T09:55:07.283Z"
+      "lastSuccess": "2026-12-16T10:00:16.503Z"
     }
   },
   "items": [
+    {
+      "id": "story_8d4522e32136c7f6",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Pakistan: 10 dead in Balochistan militant attack, army says",
+      "snippet": "Pakistan has accused arch-rival India of orchestrating the attack, calling the militants in Balochistan province \"Indian-sponsored terrorists.\"",
+      "link": "https://www.dw.com/en/pakistan-10-dead-in-balochistan-militant-attack-army-says/a-80237540?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T09:54:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5b7702e096b8c2d5",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "The higher AOC climbs, the greater the threat to the Founders' vision",
+      "snippet": "New York Democratic Rep. Alexandria Ocasio-Cortez skips a 2028 presidential run to eye Chuck Schumer's Senate seat, but her ambition is a trap.",
+      "link": "https://www.foxnews.com/opinion/higher-aoc-climbs-greater-threat-founders-vision",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T09:50:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_78e5ecfb7ff9be51",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "It's time to destroy the status quo and rescue the American Dream",
+      "snippet": "Young Americans face soaring home prices, college tuition and wages lagging the cost of living, and distrust in the American Dream and institutions.",
+      "link": "https://www.foxnews.com/opinion/time-destroy-status-quo-rescue-american-dream",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T09:50:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8ce5f8a6cb799964",
       "source": "DW",
@@ -394,6 +434,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_e17442261a5a21df",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "South Korea says North Korea has launched an unidentified projectile toward the sea - AP News",
+      "snippet": "South Korea says North Korea has launched an unidentified projectile toward the sea  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaWZNZU9xMVJEdl9XRFR0VVBWLUtYdmV6Qjk0VUU5aXJfRHQ5QW9rYXBfcnhwOXA3YVN1YWlSRmRRNUZCQkJ4c0lJaTRrZ0pGN3RiZnFoNHlxRnlCRnFXNmlwaS11UDJ2VHdKNnhnZnBjZnZPczhfaUk1cXBYLWkxa2k4YXh6X0pvUEtxemx5TmNKZjFfUFB3Zw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T08:09:25.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_c5ff2c457b682da9",
@@ -1020,6 +1073,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_6c794d2ec7506ffc",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies - AP News",
+      "snippet": "From Asia to Latin America, small merchants are riding the cashless boom across emerging economies  AP News",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWnJyM3BDVWdRWUZtc1ZFZ2ozWVZOZnUtcENpLVdlZXJVMjV4RFdNdFgwa21lYnlwVDJEWkIzSDdRWFBXcWhhNTNSUExpa2U5b2NPRmtpakxmNnhUYngtbHBTc2xfS21nanZMTllTdWUwNW55XzlfNjVFcW1qUTg4bnB2XzNsSS03MUxtQkt3RQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T05:29:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b7606e73d0e8dfe2",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -1133,6 +1199,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T05:02:25.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5eedf9a12a33b48a",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are' - AP News",
+      "snippet": "Outgoing Ohio governor DeWine says after midterms both major parties must figure out 'who they are'  AP News",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPTjYyRmVXV1FhNWd4ckQ0LVEya1ROTm4tZnBNS0JwWnl1b2E1Rm1aM1dBdUZjSEo2MlV1ZG1sMEl2anJpaVRKT2lpYml4bk5HVHMtZ19YRjNxeGZfU0lCWG1JR0dGV1h4cnJ3Qk9tdkhuU1pVYTZ2RUc1X2xUZXpyM21mQS10Q2NsWlhmN2ZlTUtkZ1hmdmFmOUt3VHFVU3FzLTljVUhIZ28xclZ4UkFLbnp3?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T05:02:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2617,84 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_10ceae85823f3a66",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
-      "snippet": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards. His position puts him at odds with other G20 le",
-      "link": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
-      "imageUrl": "https://s.france24.com/media/display/290db234-f8dd-11f1-9d28-dda51d11c6f2/w:1024/p:16x9/bad52f8349385bf18efa3a8a7b3516c4fbd8d181.jpg",
-      "publishedAt": "2026-12-16T00:54:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cca6f28a45f70d89",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports - Reuters",
-      "snippet": "Nvidia CEO Huang disclosed more sexual encounters with foreign nationals, NYT reports  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T00:54:34.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_a0b21ed1420469b4",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
-      "snippet": "Christian Pulisic and Megan Moroney were spotted holding hands in Milan, grabbing coffee and visiting a Cartier store after months of dating rumors.",
-      "link": "https://www.foxnews.com/outkick-sports/christian-pulisic-moved-up-hold-hands-public-status-megan-moroney-singer-embraces-wag-life",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T00:52:21.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b8f5f5f350eae2a2",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Salute to Veterans bowl honors America's heroes, kicks off college football FBS bowl season",
-      "snippet": "After Prairie View A&M beat South Carolina State in the Celebration Bowl, Kennesaw State and Tulsa opened the FBS postseason at the Salute to Service Bowl.",
-      "link": "https://www.foxnews.com/outkick-sports/salute-veterans-bowl-honors-americas-heroes-kicks-college-football-fbs-bowl-season",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T00:50:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6a156fd60a8a3095",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "3 injured after 2 planes collide at John F. Kennedy airport",
-      "snippet": "Three injuries were reported after two plane tails made contact with each other on a taxiway at John F. Kennedy International Airport, authorities said.",
-      "link": "https://www.cbsnews.com/news/plane-collision-jfk-airport-el-al-endeavor-tail-strike/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T00:49:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cab0f50ddc6a0ccc",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "6-in-10 want Congress to investigate decision to launch Iran war: Poll",
-      "snippet": "{beacon} Defense &National Security Defense &National Security   The Big Story  6-in-10 want Congress to investigate decision to launch Iran war: Poll More than six-in-10 American voters, 62 percent, want Congress to investigate the Trump a",
-      "link": "https://thehill.com/newsletters/defense-national-security/6283690-poll-iran-war-investigation-60-percent/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342639166422-e1797381479423.jpg?w=900",
-      "publishedAt": "2026-12-16T00:49:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
