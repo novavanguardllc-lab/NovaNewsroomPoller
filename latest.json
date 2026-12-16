@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-16T17:30:14.344Z",
+  "updatedAt": "2026-12-16T17:35:07.259Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.435Z"
+      "lastSuccess": "2026-12-16T17:35:07.374Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.863Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T17:35:07.736Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.526Z"
+      "lastSuccess": "2026-12-16T17:35:07.443Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.576Z"
+      "lastSuccess": "2026-12-16T17:35:07.581Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.593Z"
+      "lastSuccess": "2026-12-16T17:35:07.463Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.648Z"
+      "lastSuccess": "2026-12-16T17:35:07.583Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.640Z"
+      "lastSuccess": "2026-12-16T17:35:07.615Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.661Z"
+      "lastSuccess": "2026-12-16T17:35:07.578Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.714Z"
+      "lastSuccess": "2026-12-16T17:35:07.799Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:15.301Z"
+      "lastSuccess": "2026-12-16T17:35:07.619Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.633Z"
+      "lastSuccess": "2026-12-16T17:35:07.501Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.601Z"
+      "lastSuccess": "2026-12-16T17:35:07.598Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.599Z"
+      "lastSuccess": "2026-12-16T17:35:07.559Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.483Z"
+      "lastSuccess": "2026-12-16T17:35:07.397Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.646Z"
+      "lastSuccess": "2026-12-16T17:35:07.636Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.674Z"
+      "lastSuccess": "2026-12-16T17:35:07.732Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.709Z"
+      "lastSuccess": "2026-12-16T17:35:07.550Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.825Z"
+      "lastSuccess": "2026-12-16T17:35:07.720Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.542Z"
+      "lastSuccess": "2026-12-16T17:35:07.839Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T17:30:14.719Z"
+      "lastErrorAt": "2026-12-16T17:35:07.741Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.742Z"
+      "lastSuccess": "2026-12-16T17:35:07.756Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:14.854Z"
+      "lastSuccess": "2026-12-16T17:35:07.875Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:30:15.060Z"
+      "lastSuccess": "2026-12-16T17:35:07.942Z"
     }
   },
   "items": [
+    {
+      "id": "story_2075e341221d6b9a",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Over $200 million in stolen Nvidia chips recovered from trailers in California",
+      "snippet": "Over $200 million in Nvidia chips were recovered from trailers in California, the Fontana Police Department announced on Tuesday. Local California police said they discovered Nvidia chips last week after they pulled over a tractor-trailer t",
+      "link": "https://www.washingtonexaminer.com/news/crime/4835992/200-million-stolen-nvidia-chips-recovered-trailer-california-technology-hub-near-los-angeles/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:32:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_75c5a1ef40a9c946",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
+      "snippet": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
+      "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:32:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9f8235905f6a5df3",
       "source": "UPI",
@@ -110,6 +137,45 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_603bc64add7f1b3e",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+      "snippet": "NAHB says confidence is at lowest level since December 2011 due to ‘high mortgage rates and economic uncertainty’ \nUS homebuilder sentiment reached its 15-year low in December, missing analysts’ expectations, despite the dip in mortgage int",
+      "link": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:28:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6be8f5e8e637a16e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
+      "snippet": "Last-minute gift ideas include bestsellers like \"The Angels Among Us\" and \"Cooking with Friends,\" plus an Audible subscription at 99 cents for four months.",
+      "link": "https://www.foxnews.com/deals/last-minute-book-gifts",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:27:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4ddf1f3fcea71968",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
+      "snippet": "The Sex Pistols axed UK shows in Portsmouth and Bristol after Steve Jones was rushed to the hospital, with Frank Carter breaking the news to fans.",
+      "link": "https://www.foxnews.com/entertainment/sex-pistols-cancel-concerts-last-minute-guitarist-steve-jones-hospitalized",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:26:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_37c621cb18e1aaf9",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -117,6 +183,19 @@
       "snippet": "A new poll shows that Americans’ self-assessments of their mental health are mired at levels worse than before the 2020 COVID-19 pandemic. The Gallup poll released Wednesday and conducted in partnership with the West Health-Gallup Center on",
       "link": "https://thehill.com/policy/healthcare/6284909-gallup-poll-us-mental-health/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2024/03/Mental-Health_033024_Illustration_CourtneyJonesandAdobeStock.png?w=900",
+      "publishedAt": "2026-12-16T17:25:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5b0624c3615f9552",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Swedish teacher fined for taping shut mouths of six-year-old pupils",
+      "snippet": "Teacher not justified in resorting to ‘physical and humiliating violations’ because of high noise levels, court rules\nA Swedish court has ordered a teacher to pay 91,000 kronor (£6,700) for taping shut the mouths of some of her six-year-old",
+      "link": "https://www.theguardian.com/world/2026/dec/16/sweden-teacher-fined-for-taping-shut-mouths-of-six-year-old-pupils",
+      "imageUrl": null,
       "publishedAt": "2026-12-16T17:25:18.000Z",
       "tier": "routine",
       "topic": "news",
@@ -188,6 +267,71 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_6aa084a5785cafd9",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Trump is in the midst of a lengthy holiday stay in Florida. The White House says it's no vacation",
+      "snippet": "It is Trump's longest stretch outside Washington of either term and will leave lots of time for golfing, as he did on Sunday.",
+      "link": "https://www.pbs.org/newshour/politics/trump-is-in-the-midst-of-a-lengthy-holiday-stay-in-florida-the-white-house-says-its-no-vacation",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:19:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8dc451dfac66df1e",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"There is no democracy without free, independent, verified and balanced information\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-there-is-no-democracy-without-free-independent-verified-and-balanced-information",
+      "imageUrl": "https://s.france24.com/media/display/ded11d48-f894-11f1-a4a7-dda51d11c6f2/w:1024/p:16x9/saragosse-en.png",
+      "publishedAt": "2026-12-16T17:19:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5323262c6c36681f",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"People need reliable information to make their own opinion based on facts\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-people-need-reliable-information-to-make-their-own-opinion-based-on-facts",
+      "imageUrl": "https://s.france24.com/media/display/b8231c20-f8a1-11f1-9c8f-b345180e84f4/w:1024/p:16x9/massing-en.png",
+      "publishedAt": "2026-12-16T17:19:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b9a4c24fa461457f",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"Our media are under attack, especially when our brands are impersonated by fake identities\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-our-media-are-under-attack-especially-when-our-brands-are-impersonated-by-fake-identities",
+      "imageUrl": "https://s.france24.com/media/display/1b569c88-f8b9-11f1-9f32-dda51d11c6f2/w:1024/p:16x9/four-en.png",
+      "publishedAt": "2026-12-16T17:19:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bb91569d0cc045c4",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"The Democracy Shield is also about protecting journalists that are more and more under pressure\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-also-about-protecting-journalists-that-are-more-and-more-under-pressure",
+      "imageUrl": "https://s.france24.com/media/display/582c9916-f8b7-11f1-8020-c96e65c7c051/w:1024/p:16x9/lahbib-en.png",
+      "publishedAt": "2026-12-16T17:18:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b71994f535dd8943",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -201,6 +345,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_d8fdb7923653971b",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"We can never be complacent about the risk of interference in our elections\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-we-can-never-be-complacent-about-the-risk-of-interference-in-our-elections",
+      "imageUrl": "https://s.france24.com/media/display/27343122-f8ba-11f1-a910-216aed18483f/w:1024/p:16x9/mcgrath-en.png",
+      "publishedAt": "2026-12-16T17:18:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2895df9d0b743f9b",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"We need independent and trustworthy information so that people can make up their mind\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-we-need-independent-and-trustworthy-information-so-that-people-can-make-up-their-mind",
+      "imageUrl": "https://s.france24.com/media/display/4e1d643a-f8b9-11f1-8049-b345180e84f4/w:1024/p:16x9/ripa-en.png",
+      "publishedAt": "2026-12-16T17:17:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b7095e6a7ee19963",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -209,6 +379,32 @@
       "link": "https://www.foxnews.com/media/agriculture-secretary-brooke-rollins-vows-supreme-court-fight-judge-blocks-christian-holiday-emails",
       "imageUrl": null,
       "publishedAt": "2026-12-16T17:17:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2f2279d92d8c38e4",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Chipotle to ditch Teflon grills and cookware after social media backlash",
+      "snippet": "Company announces it will replace cookware after video of employee using nonstick grill went viral amid Pfas concerns\nChipotle has announced it will ditch its Teflon grills and cookware as it faces social media outrage over the company’s us",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/chipotle-teflon-grills-pfas-forever-chemicals",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:17:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ccc4c1f8162c3a15",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Shocking video of farmed Norwegian salmon prompts call for ban",
+      "snippet": "European consumer group Foodwatch is calling for a ban on Norwegian salmon after releasing footage documenting what it describes as a \"food scandal\" at fish farms. According to Foodwatch, the images were taken last summer at three fish farm",
+      "link": "https://www.france24.com/en/video/20261216-shocking-video-of-farmed-norwegian-salmon-prompts-call-for-ban",
+      "imageUrl": "https://s.france24.com/media/display/fff0033a-f971-11f1-a9e3-c96e65c7c051/w:1024/p:16x9/MINISAUMON.jpg",
+      "publishedAt": "2026-12-16T17:16:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -487,6 +683,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_d7909e2bb4711081",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"It is essential for the EU to have its own cloud, social networks and AI\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-it-is-essential-for-the-eu-to-have-its-own-cloud-social-networks-and-ai",
+      "imageUrl": "https://s.france24.com/media/display/79867c26-f970-11f1-a5aa-c96e65c7c051/w:1024/p:16x9/gomart-en-1.png",
+      "publishedAt": "2026-12-16T16:49:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_44122e2a7a30d0d1",
       "source": "ABC News",
       "sourceColor": "#3E5A7A",
@@ -500,6 +709,19 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_28e27d4a366d3400",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"I very much like the initiative presented by French and German journalists\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-it-is-important-for-journalists-to-work-together-to-counter-disinformation",
+      "imageUrl": "https://s.france24.com/media/display/79e1e8ae-f8b7-11f1-8e3d-b345180e84f4/w:1024/p:16x9/leggeri-en.png",
+      "publishedAt": "2026-12-16T16:47:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b72153fea97263fa",
       "source": "PBS",
       "sourceColor": "#4A7A8C",
@@ -508,6 +730,32 @@
       "link": "https://www.pbs.org/newshour/world/macron-rebukes-trump-over-his-ukraine-remarks-as-zelenskyy-seeks-missile-defense-help-in-paris",
       "imageUrl": null,
       "publishedAt": "2026-12-16T16:47:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c4cec2d2694146f0",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"Democracy is being challenged by authoritarian regimes that are growing around the world\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-democracy-is-being-challenged-by-authoritarian-regimes-that-are-growing-around-the-world",
+      "imageUrl": "https://s.france24.com/media/display/a079f868-f8a7-11f1-8aac-93f4f5b28d02/w:1024/p:16x9/ridel-en.png",
+      "publishedAt": "2026-12-16T16:47:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4cd1585c44cfc16c",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"The media must be free, especially from the power of big companies\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-the-media-must-be-free-especially-from-the-power-of-big-companies",
+      "imageUrl": "https://s.france24.com/media/display/ced1ab52-f8a7-11f1-8651-b345180e84f4/w:1024/p:16x9/clergeau-en.png",
+      "publishedAt": "2026-12-16T16:46:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -524,6 +772,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_50d9293d6f602a26",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"There are a lot of attacks and disinformation against gender equality\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-there-are-a-lot-of-attacks-and-disinformation-against-gender-equality",
+      "imageUrl": "https://s.france24.com/media/display/975a5680-f8b9-11f1-9120-c96e65c7c051/w:1024/p:16x9/galvez-en.png",
+      "publishedAt": "2026-12-16T16:45:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_a1819dbad05fae48",
@@ -565,6 +826,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_4446dd63f48c6022",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"The Democracy Shield is absolutely vital as it recognises that our democracy is under threat\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-absolutely-vital-as-it-recognises-that-our-democracy-is-under-threat",
+      "imageUrl": "https://s.france24.com/media/display/9221f428-f8a7-11f1-9e78-216aed18483f/w:1024/p:16x9/kelly-en.png",
+      "publishedAt": "2026-12-16T16:42:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c27cc511ef61fdb0",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -586,6 +860,19 @@
       "link": "https://www.washingtonexaminer.com/news/crime/4835903/tiffany-henyard-arrest-embezzlement-charges/",
       "imageUrl": null,
       "publishedAt": "2026-12-16T16:41:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2c538809c055e2c9",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"Democracy is under attack both from outside and from inside the EU, we need to defend it\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-democracy-is-under-attack-both-from-outside-and-from-inside-the-eu-we-need-to-defend-it",
+      "imageUrl": "https://s.france24.com/media/display/b27a4176-f8a7-11f1-8b32-c96e65c7c051/w:1024/p:16x9/freund-en.png",
+      "publishedAt": "2026-12-16T16:41:39.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -617,6 +904,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_01c798293cf78690",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"China, the U.S and Russia are attacking the freedom of our minds\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-china-the-u-s-and-russia-are-attacking-the-freedom-of-our-minds",
+      "imageUrl": "https://s.france24.com/media/display/c2aa77dc-f8a7-11f1-a6a0-c96e65c7c051/w:1024/p:16x9/rafowicz-en.png",
+      "publishedAt": "2026-12-16T16:40:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_4a5fd97389d38e03",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -625,6 +925,19 @@
       "link": "https://www.foxnews.com/tech/how-stream-safely-while-traveling-holidays",
       "imageUrl": null,
       "publishedAt": "2026-12-16T16:38:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a045657d84eafacd",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "\"The Democracy Shield is very important to fight disinformation\"",
+      "snippet": "",
+      "link": "https://www.france24.com/en/europe/20261216-the-democracy-shield-is-very-important-to-fight-disinformation",
+      "imageUrl": "https://s.france24.com/media/display/dafe3a80-f8a7-11f1-aa6b-b345180e84f4/w:1024/p:16x9/grudler-en.png",
+      "publishedAt": "2026-12-16T16:38:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2383,318 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 9
-    },
-    {
-      "id": "story_d445aea64f2c3864",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Doechii blames record label for uncleared Gotye sample amid $10m lawsuit",
-      "snippet": "Rapper says label was ‘solely responsible’ for payments to musician after her hit Anxiety sampled Somebody That I Used to Know\nThe musician Gotye has sued Doechii and her record label over the sampling of his hit Somebody That I Used to Kno",
-      "link": "https://www.theguardian.com/music/2026/dec/11/gotye-sues-doechii-sampling-anxiety",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:06:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_822b3d73f88f6dbf",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Cotton, Warner ask DNI for intelligence on semiconductor diversions going back to 2020",
-      "snippet": "Senate Intelligence Committee Chairman Tom Cotton (R-Ark.) and Sen. Mark Warner (D-Va.), the vice chair of the Intelligence panel, have sent a letter to Director of National Intelligence Jay Clayton requesting “all” intelligence since Janua",
-      "link": "https://thehill.com/homenews/senate/6284438-senate-probes-gpu-diversion-china/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/04/cottontom_warnermark_012926gn02_w.jpg?w=900",
-      "publishedAt": "2026-12-16T15:05:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_87953b40299aef36",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-      "snippet": "The two American envoys are seeking to show results in peace talks after criticism that they have been too soft on Russia.",
-      "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:05:34.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_5837c5ab20f9ab3c",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
-      "snippet": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate\nMeanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday, the defence min",
-      "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:05:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b927d58eff95d4d6",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Lower gasoline prices curb US retail sales in November, but other spending strong - Reuters",
-      "snippet": "Lower gasoline prices curb US retail sales in November, but other spending strong  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUV1UlhjSkVJem13WHpjY0JNY1VhR2RqaUw3RmNYT1lwVDRrSlpSaDNCV3k4c1ZwUVo4elhxaUN3eHh0azdDZnh4dFBicGY5Y0RlU3Jua1dVRl9xLTgwWXNBazBWUzBBWGZqWFk3ejVBMHB6am9BcWJwYXVHY29GS0lJVmNJZ3FEcVhCSjQyZjJCdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:05:17.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ae94c54a9f921d11",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Two arrests in Leeds as Serious Fraud Office investigates courier firm Evri",
-      "snippet": "Staff members are claimed to have categorised parcels incorrectly so drivers would be paid less for their delivery\nSenior staff at the courier firm Evri have been accused of ripping off hundreds of delivery drivers to boost the company’s re",
-      "link": "https://www.theguardian.com/business/2026/dec/16/two-arrests-leeds-serious-fraud-office-investigates-courier-firm-evri",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:05:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_111bf2f1a0f21116",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Supreme Court agrees to hear DOJ appeal of E. Jean Carroll verdict ",
-      "snippet": "The Supreme Court on Wednesday agreed to hear a Department of Justice (DOJ) appeal over the $83.3 million verdict writer E. Jean Carroll won in defamation damages after President Trump denied her sexual assault claims.  Previously, the Supr",
-      "link": "https://thehill.com/regulation/court-battles/6284376-e-jean-carroll-case-supreme-court-doj-appeal-sexual-assault/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/Donald-Trump-E.-Jean-Carroll-08.17.png?w=900",
-      "publishedAt": "2026-12-16T15:02:12.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 10
-    },
-    {
-      "id": "story_9da5eeb04d548556",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "BBC will die without licence fee overhaul, says Lisa Nandy",
-      "snippet": "Culture secretary confirms every household in UK will have to pay new cheaper TV licence fee\n\nUK politics live – latest updates\n\nThe BBC will die without an overhaul of its funding, the culture secretary has said, as she confirmed every hou",
-      "link": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:02:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f8d055bfd2b86110",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters - AP News",
-      "snippet": "The Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQmNXYmI1dDB2OGlSRzJPZGtMOGpoTURvM3BpY1Naa0Z0clVfRWFfZncxb3hwck43bnNwYjRBMjROME5KaURpc3FZQkc5S2U5YUpkZURzUWQyeXdvNE5Ub1dlX0QyU0ZPNkhzTHRqaUpsS1Q4WnJKaXNYREdWU29lVWVUNWlNaEtmYU9vYlRIeGROOU9uSFdLZXdndlliX29aMXJnSlFiR0hQRlBqZ0NtT2pTVC1yTnRMS0t1b3Z1NW0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:02:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_b72e4a2fffc00c0e",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Supreme Court will hear Trump's appeal of $83M E. Jean Carroll defamation suit",
-      "snippet": "The Supreme Court says it will hear President Trump's appeal of the $83 million judgment against him in the defamation case brought by the writer E. Jean Carroll.",
-      "link": "https://abcnews.com/US/supreme-court-hear-trumps-appeal-83-million-jean/story?id=138974069",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:00:18.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 10
-    },
-    {
-      "id": "story_e0514eccc16d4331",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Want strings on police money? Make Congress tie them",
-      "snippet": "On Nov. 23, the Justice Department announced nearly $150 million in police hiring grants. The next day, a federal judge in Chicago permanently barred it from attaching certain strings to three cities’ 2025 awards from the same office. I thi",
-      "link": "https://www.washingtonexaminer.com/op-eds/4834872/congress-must-write-immigration-conditions-police-future-grants-unambiguously/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_14842416103d4bf1",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Israel’s leadership has changed, but its commitments to Trump have not",
-      "snippet": "A change in political leadership presents an opportunity to build upon the diplomatic achievements of a previous administration. For Israel, that opportunity comes at a particularly consequential moment in its relationship with Washington a",
-      "link": "https://www.washingtonexaminer.com/op-eds/4834943/eisenkot-trump-20-point-peace-plan-gaza/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7a2ffb010f6fd5e8",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "The dangerous illusion of Congress’s new aviation safety bill",
-      "snippet": "The Washington collision shows how easily lawmakers can confuse visible action with effective action. A tragedy demands a response. But not every response makes the public safer.",
-      "link": "https://thehill.com/opinion/congress-blog/6281722-rotor-act-aviation-safety/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25035453906125.jpg?w=900",
-      "publishedAt": "2026-12-16T15:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_14809ebff02bfeb8",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
-      "snippet": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit\n\nSign up for the Breaking News US email\n\nAlso from the US supreme court today, justices have agre",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:59:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 10
-    },
-    {
-      "id": "story_61b5d7b1eb61c76b",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Baby dies after raccoon attack at unlicensed Florida day care",
-      "snippet": "A husband and wife were charged with manslaughter after a pet raccoon fatally mauled a 4-month-old girl inside a home.",
-      "link": "https://www.washingtonpost.com/nation/2026/12/16/baby-dies-after-raccoon-attack-unlicensed-florida-day-care/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:59:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c78781238971dbe4",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
-      "snippet": "A British court sentenced Robinson, whose real name is Stephen Yaxley-Lennon, for harassing two journalists.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:58:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_053aac36e03f40f2",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner - Reuters",
-      "snippet": "Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:57:55.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_0a733a7f0199cada",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump - AP News",
-      "snippet": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:57:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 11
-    },
-    {
-      "id": "story_82f819659d3b4283",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Supreme Court formally ends bitter Alabama redistricting fight",
-      "snippet": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
-      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:56:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_92c4b3067f0d71e6",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Most now support government-run healthcare: Gallup",
-      "snippet": "A majority of Americans now support a government-run healthcare system as lawmakers scuffle over Medicaid and Medicare expansion, according to a new poll. The Gallup-West Health survey found 53 percent of respondents supported a government-",
-      "link": "https://thehill.com/policy/healthcare/6284267-most-support-government-run-healthcare-gallup-survey/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26280621874724-e1796687063452.jpg?w=900",
-      "publishedAt": "2026-12-16T14:56:01.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4c5277c50ab8d738",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Supreme Court takes up Justice Department appeal of Trump loss in E. Jean Carroll defamation case - Reuters",
-      "snippet": "Supreme Court takes up Justice Department appeal of Trump loss in E. Jean Carroll defamation case  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:55:46.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_ab749f103e3b92f9",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Papuan protesters clash with Indonesian police after deadly riots",
-      "snippet": "Papuan protesters clashed with Indonesian police during a week-long demonstration to demand independence.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/papuan-protesters-clash-with-indonesian-police-after-deadly-riots?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:55:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_34aa139f8318b7d8",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Historic city rakes in $18M from tourist tax as locals clash over cash grab",
-      "snippet": "A \"visitor levy\" in Edinburgh, Scotland, hauled in about $18.36 million so far, beating forecasts by 56%, as locals debate whether the tourist tax windfall is really improving the city.",
-      "link": "https://www.foxnews.com/travel/historic-city-rakes-18m-tourist-tax-locals-clash-cash-grab",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:54:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c25123fa1f8c06b3",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
-      "snippet": "Senate Democrats plan to repeal roughly $1 trillion in Republican health care cuts, per a memo from Sen. Ron Wyden targeting Trump's Medicaid changes.",
-      "link": "https://www.foxnews.com/politics/ill-served-dems-push-1t-spending-hike-amid-inflation-rising-rates-warn-against-debate-over-how-pay",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T14:54:27.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
     }
   ]
 }
