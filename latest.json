@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-16T11:55:09.166Z",
+  "updatedAt": "2026-12-16T12:00:15.532Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.357Z"
+      "lastSuccess": "2026-12-16T12:00:15.740Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.515Z"
+      "lastSuccess": "2026-12-16T12:00:16.103Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.306Z"
+      "lastSuccess": "2026-12-16T12:00:15.764Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.535Z"
+      "lastSuccess": "2026-12-16T12:00:15.898Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.261Z"
+      "lastSuccess": "2026-12-16T12:00:15.798Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.243Z"
+      "lastSuccess": "2026-12-16T12:00:15.780Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.580Z"
+      "lastSuccess": "2026-12-16T12:00:16.004Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.380Z"
+      "lastSuccess": "2026-12-16T12:00:16.063Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.321Z"
+      "lastSuccess": "2026-12-16T12:00:15.978Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.335Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-16T12:00:15.975Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.494Z"
+      "lastSuccess": "2026-12-16T12:00:16.021Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.477Z"
+      "lastSuccess": "2026-12-16T12:00:15.971Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.593Z"
+      "lastSuccess": "2026-12-16T12:00:16.133Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.573Z"
+      "lastSuccess": "2026-12-16T12:00:16.118Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T11:55:09.594Z"
+      "lastErrorAt": "2026-12-16T12:00:16.134Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.316Z"
+      "lastSuccess": "2026-12-16T12:00:15.860Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.295Z"
+      "lastSuccess": "2026-12-16T12:00:15.678Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.585Z"
+      "lastSuccess": "2026-12-16T12:00:17.616Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.823Z"
+      "lastSuccess": "2026-12-16T12:00:16.180Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.564Z"
+      "lastSuccess": "2026-12-16T12:00:15.982Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.650Z"
+      "lastSuccess": "2026-12-16T12:00:16.273Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.634Z"
+      "lastSuccess": "2026-12-16T12:00:16.217Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T11:55:09.720Z"
+      "lastSuccess": "2026-12-16T12:00:15.837Z"
     }
   },
   "items": [
@@ -147,6 +148,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_866cc0df90940858",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  College carolers carry on great tradition by phone",
+      "snippet": "Dial-a-Carol involves a group of students at the University of Illinois who take 24-hour requests for Christmas carols over the phone during finals week.",
+      "link": "https://abcnews.com/video/138967428/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T11:32:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_9ae5babc964c9c26",
@@ -209,6 +223,19 @@
       "link": "https://www.foxnews.com/media/colorado-school-district-battles-aclu-over-right-ban-sexually-explicit-library-books",
       "imageUrl": null,
       "publishedAt": "2026-12-16T11:30:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f52b60d550400734",
+      "source": "ProPublica",
+      "sourceColor": "#7A6A4A",
+      "headline": "Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign",
+      "snippet": "The post Defense Contractor Told FBI He Illegally Bankrolled Top Senate Democrat’s Campaign appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/Final-PP3-Beatrice-Caciotti.jpg?w=1149",
+      "publishedAt": "2026-12-16T11:30:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1683,6 +1710,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_026593f7d40d1c40",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "AI is dangerous and out of control. But can it save local news?",
+      "snippet": "As The Washington Post sheds jobs under Jeff Bezos, Axios and OpenAI are betting AI can rebuild local news from the ground up in hundreds of cities.",
+      "link": "https://www.foxnews.com/media/ai-dangerous-out-of-control-save-local-news",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T08:00:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_8353dcf49c1feb21",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T04:49:01.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a207a829f5a8adc2",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Man faces 29 manslaughter charges over 2010 New Zealand mine disaster",
-      "snippet": "Police seek extradition of unnamed suspect arrested abroad on Tuesday.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/man-faces-29-manslaughter-charges-over-2010-new-zealand-mine-disaster?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T04:44:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4d613602e7f73cbb",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "L.A. model sentenced to 4 years for stealing from wealthy people using dating apps",
-      "snippet": "Adva Lavie, a social media influencer who was also known as Mia Ventura, was sentenced to four years in prison after she pleaded no contest to several charges. Authorities say she stole money and other valuables from people she met on datin",
-      "link": "https://www.nbcnews.com/video/l-a-model-sentenced-to-4-years-for-stealing-from-wealthy-people-using-dating-apps-275351109624",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T04:32:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6a0e6f5eb7a5afbd",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters",
-      "snippet": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T04:30:36.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
