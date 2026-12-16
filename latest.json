@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-16T17:35:07.259Z",
+  "updatedAt": "2026-12-16T17:40:10.214Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.374Z"
+      "lastSuccess": "2026-12-16T17:40:10.255Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-16T17:35:07.736Z"
+      "online": true,
+      "lastSuccess": "2026-12-16T17:40:10.740Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.443Z"
+      "lastSuccess": "2026-12-16T17:40:10.277Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.581Z"
+      "lastSuccess": "2026-12-16T17:40:10.305Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.463Z"
+      "lastSuccess": "2026-12-16T17:40:10.298Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.583Z"
+      "lastSuccess": "2026-12-16T17:40:10.371Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.615Z"
+      "lastSuccess": "2026-12-16T17:40:10.291Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.578Z"
+      "lastSuccess": "2026-12-16T17:40:10.310Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.799Z"
+      "lastSuccess": "2026-12-16T17:40:10.498Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.619Z"
+      "lastSuccess": "2026-12-16T17:40:10.448Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.501Z"
+      "lastSuccess": "2026-12-16T17:40:10.363Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.598Z"
+      "lastSuccess": "2026-12-16T17:40:10.396Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.559Z"
+      "lastSuccess": "2026-12-16T17:40:10.303Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.397Z"
+      "lastSuccess": "2026-12-16T17:40:10.285Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.636Z"
+      "lastSuccess": "2026-12-16T17:40:10.368Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.732Z"
+      "lastSuccess": "2026-12-16T17:40:10.441Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.550Z"
+      "lastSuccess": "2026-12-16T17:40:10.355Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.720Z"
+      "lastSuccess": "2026-12-16T17:40:10.487Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.839Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T17:40:10.512Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T17:35:07.741Z"
+      "lastErrorAt": "2026-12-16T17:40:10.373Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.756Z"
+      "lastSuccess": "2026-12-16T17:40:10.393Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.875Z"
+      "lastSuccess": "2026-12-16T17:40:11.556Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:35:07.942Z"
+      "lastSuccess": "2026-12-16T17:40:10.618Z"
     }
   },
   "items": [
+    {
+      "id": "story_349c12cb63455dba",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Five major banks debanked Trump, conservatives and Christian groups, Pirro says",
+      "snippet": "Five of the nation’s largest banks allegedly denied customers financial services over their political or religious beliefs, U.S. Attorney Jeanine Pirro said Wednesday, accusing JPMorgan Chase and Capital One of cutting ties with President D",
+      "link": "https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:39:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2075e341221d6b9a",
       "source": "Wash Examiner",
@@ -119,6 +132,32 @@
       "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
       "imageUrl": null,
       "publishedAt": "2026-12-16T17:32:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c1682fa7dfbeff41",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Stephen A. Smith to Don Lemon: ‘You’re full of s‑‑‑’",
+      "snippet": "Sports commentator Stephen A. Smith on Tuesday fired back at independent journalist Don Lemon over his recent criticism of Smith’s remarks about the COVID-19 vaccine in an NPR interview. “You’re full of s—, Don Lemon,” Smith said in a video",
+      "link": "https://thehill.com/media/6285058-smith-responds-lemon-criticism/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MixCollage-16-Dec-2026-12-29-PM-3608.jpg?w=900",
+      "publishedAt": "2026-12-16T17:31:08.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a5edd5035e76d426",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Iran’s real challenge is not military defeat. It’s the return of the state",
+      "snippet": "While American policymakers seek to diminish Iranian influence by weakening Hezbollah and disrupting supply lines, the ultimate challenge lies in rebuilding state authority in Lebanon and Iraq.",
+      "link": "https://thehill.com/opinion/international/6283727-iranian-influence-lebanon-iraq/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349494903869.jpg?w=900",
+      "publishedAt": "2026-12-16T17:30:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1095,6 +1134,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T16:29:28.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1c94e76c79afacdb",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Ex-Proskauer partner sues law firm over firing, seeks $100 million - Reuters",
+      "snippet": "Ex-Proskauer partner sues law firm over firing, seeks $100 million  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVZNZHBfNURJRG1QUUthU1JfQVlZU0ZjSWdkY3pVbWlQY3pOOXM5a2drUFRQU2NkVEtqV2JBVVIxbUVnMzNyaWVRWTNZeXoxTVQzQTFyWUliS2dFbGtwQUx6Tjd0SFdCNnpGMUQ4Um5oVFMxdmNsb2pMb2dZeW5DbUtlY21jX0loYTdPRDZFQUpOaHAxRnM2S2lZRDRidnR4SUJSbE02QU1yVEpyV0hXMFgxRUFuczRU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T16:29:24.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2644,58 +2696,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_01eb3af4e95cd1cc",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-      "snippet": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-      "link": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:07:47.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 10
-    },
-    {
-      "id": "story_3bd2221eb7cb4d66",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
-      "snippet": "The culture secretary says, with the exception of the chair who is appointed by the government, the BBC will no longer have political appointees on its board\nAndy Burnham’s growth agenda risks being undermined if he delays welfare changes a",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:07:17.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ac8c668ee8cee4eb",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
-      "snippet": "Far-right figure, whose real name is Stephen Yaxley-Lennon, has forced innocent people to change their name, go into hiding and even flee the country\n\nTommy Robinson given suspended sentence for campaign of harassment against journalists\n\nI",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:06:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d3b73d6530b5c5be",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Supreme Court to take up E. Jean Carroll case",
-      "snippet": "The Supreme Court agreed to take up an appeal that could void an $83 million verdict against President Donald Trump for defaming writer E. Jean Carroll. NBC News’ Gary Grumbach explains what the justices will consider in this case.",
-      "link": "https://www.nbcnews.com/video/supreme-court-to-take-up-e-jean-carroll-case-275366469967",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:06:36.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 9
     }
   ]
 }
