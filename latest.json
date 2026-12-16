@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-16T10:55:06.352Z",
+  "updatedAt": "2026-12-16T11:00:17.314Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.446Z"
+      "lastSuccess": "2026-12-16T11:00:17.362Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.925Z"
+      "lastSuccess": "2026-12-16T11:00:17.395Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.434Z"
+      "lastSuccess": "2026-12-16T11:00:17.400Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.429Z"
+      "lastSuccess": "2026-12-16T11:00:17.564Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.431Z"
+      "lastSuccess": "2026-12-16T11:00:17.386Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.408Z"
+      "lastSuccess": "2026-12-16T11:00:17.384Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.539Z"
+      "lastSuccess": "2026-12-16T11:00:17.488Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.461Z"
+      "lastSuccess": "2026-12-16T11:00:17.541Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.491Z"
+      "lastSuccess": "2026-12-16T11:00:17.471Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.496Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-16T11:00:17.491Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.413Z"
+      "lastSuccess": "2026-12-16T11:00:17.458Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.575Z"
+      "lastSuccess": "2026-12-16T11:00:17.448Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.658Z"
+      "lastSuccess": "2026-12-16T11:00:17.579Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.541Z"
+      "lastSuccess": "2026-12-16T11:00:17.568Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T10:55:06.633Z"
+      "lastErrorAt": "2026-12-16T11:00:17.580Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.474Z"
+      "lastSuccess": "2026-12-16T11:00:17.490Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.395Z"
+      "lastSuccess": "2026-12-16T11:00:17.380Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.618Z"
+      "lastSuccess": "2026-12-16T11:00:17.573Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.614Z"
+      "lastSuccess": "2026-12-16T11:00:17.675Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.545Z"
+      "lastSuccess": "2026-12-16T11:00:17.549Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.692Z"
+      "lastSuccess": "2026-12-16T11:00:17.628Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.714Z"
+      "lastSuccess": "2026-12-16T11:00:17.618Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:55:06.421Z"
+      "lastSuccess": "2026-12-16T11:00:17.411Z"
     }
   },
   "items": [
+    {
+      "id": "story_974f6acbd3a01375",
+      "source": "Politico",
+      "sourceColor": "#A65A2E",
+      "headline": "Republicans’ newest 2028 problem: Texas",
+      "snippet": "Democrats see an opening in Texas. A new poll suggests voters do, too.",
+      "link": "https://www.politico.com/news/2026/12/16/texas-2028-battleground-swing-state-poll-01213261",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T10:55:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_59752cafff7d2e47",
       "source": "Politico",
@@ -131,6 +145,19 @@
       "link": "https://thehill.com/homenews/house/6283978-house-gop-fast-track-defense-spy-bills/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/dome_capitol_121126gn01_w.jpg?w=900",
       "publishedAt": "2026-12-16T10:30:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1f1ffafd9ce21475",
+      "source": "ProPublica",
+      "sourceColor": "#7A6A4A",
+      "headline": "Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office",
+      "snippet": "The post Election Deniers Scramble to Keep Hold Over Georgia’s Election Board Before Democrats Take Office appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/georgia-election-board-ein-new-bylaws",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/Janelle_King_3_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95.jpg?w=1149",
+      "publishedAt": "2026-12-16T10:30:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -586,6 +613,19 @@
       "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-missile-launch-Yellow-Sea/3881797412310/",
       "imageUrl": "https://cdnph.upi.com/ph/st/th/3881797412310/2026/upi_com/05d61ae37baf0b161c2ccbcc5fc4046c/v1.5/North-Korea-fires-ballistic-missiles-toward-Yellow-Sea.jpg",
       "publishedAt": "2026-12-16T09:25:07.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7add17094d898c71",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Volkswagen plans to adjust its China-made car software for European market, source says - Reuters",
+      "snippet": "Volkswagen plans to adjust its China-made car software for European market, source says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMkdVLVZ5VlA2Q285ZUpnZ2prV19JQ1J6TWdndlJzX3NaeTg2MUlHdlY0Z2Npd1RuWFN2MjlRb3N5Y005ZjNadW1XbExsU2RwalJucFoyTDktNjVSUlYteThSZDQ2NlNVWmI2dXltR2p2cTJhUFNEbTFUMGhuT1U2cXNPRFJOeEV5S2wtcFE4ajNILTRfakdRTUJ0V3poSTRUcG5XVFdSVFRKNUxPLWZMTmxxZzBrVHZmVDJlOTRycVg1dG1fUHB0bU8teVFoaXVsN2RyS04yWGRRVmxSaGc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T09:19:23.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T01:47:23.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_18242001953d5662",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "G20 exposes rifts between Trump and allies on Russia",
-      "snippet": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "link": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T01:44:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4ae1a2045a88aadb",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "Nvidia boss admits having more affairs - as shares fall further ",
-      "snippet": "Nvidia's CEO admitted to having multiple affairs with foreign nationals during a classified congressional hearing last week.",
-      "link": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-nvidia-ceo-jensen-huang_7429364.jpg?20261210071610",
-      "publishedAt": "2026-12-16T01:44:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9c6d7ec3394f7972",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers - AP News",
-      "snippet": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblBKbFpzbWw2b3hnQVhySnRQVURjbzJoaFZjOERrODRVRXA1aFdoMUlFVXMzVVN5VF9uM2cwdmhRdWYycExoU3FOelc3Ukx5Qm1EMHZJRV9SeTRXalhhZU1RN0h6WlVZZTZBbU4xUGpxRlRnTGlKVzFUa0hwS043dkJvTU9KcF9EMjdaNzlaUktaLTNfak9UckFn?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T01:42:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
