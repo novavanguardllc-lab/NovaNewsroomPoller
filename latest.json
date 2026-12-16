@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-16T14:35:06.969Z",
+  "updatedAt": "2026-12-16T14:40:09.835Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.185Z"
+      "lastSuccess": "2026-12-16T14:40:09.936Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.228Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T14:40:10.186Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.293Z"
+      "lastSuccess": "2026-12-16T14:40:09.957Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.328Z"
+      "lastSuccess": "2026-12-16T14:40:10.047Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.276Z"
+      "lastSuccess": "2026-12-16T14:40:10.013Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.387Z"
+      "lastSuccess": "2026-12-16T14:40:10.009Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.395Z"
+      "lastSuccess": "2026-12-16T14:40:10.169Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.421Z"
+      "lastSuccess": "2026-12-16T14:40:10.181Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.400Z"
+      "lastSuccess": "2026-12-16T14:40:10.158Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.398Z"
+      "lastSuccess": "2026-12-16T14:40:10.087Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.405Z"
+      "lastSuccess": "2026-12-16T14:40:10.058Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.384Z"
+      "lastSuccess": "2026-12-16T14:40:10.151Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.450Z"
+      "lastSuccess": "2026-12-16T14:40:10.196Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.428Z"
+      "lastSuccess": "2026-12-16T14:40:10.185Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T14:35:07.434Z"
+      "lastErrorAt": "2026-12-16T14:40:10.190Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.296Z"
+      "lastSuccess": "2026-12-16T14:40:10.090Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.088Z"
+      "lastSuccess": "2026-12-16T14:40:09.997Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.425Z"
+      "lastSuccess": "2026-12-16T14:40:10.155Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.541Z"
+      "lastSuccess": "2026-12-16T14:40:10.287Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.432Z"
+      "lastSuccess": "2026-12-16T14:40:10.161Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.634Z"
+      "lastSuccess": "2026-12-16T14:40:10.346Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:09.692Z"
+      "lastSuccess": "2026-12-16T14:40:12.813Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:35:07.254Z"
+      "lastSuccess": "2026-12-16T14:40:10.341Z"
     }
   },
   "items": [
+    {
+      "id": "story_200849925d4a7df0",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "AI companies need to start policing their models, Pat Gelsinger says",
+      "snippet": "The idea the government should step in to regulate AI models to ensure they’re safe for public release is “just a bogus argument,” Gelsinger said.",
+      "link": "https://www.semafor.com/article/12/16/2026/ai-companies-need-to-start-policing-their-models-pat-gelsinger-says",
+      "imageUrl": "https://img.semafor.com/aee56d2cdd6a59167bb7a2879cccef16d27d54be-2048x2048.jpg",
+      "publishedAt": "2026-12-16T14:36:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f158f6c753325608",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "FDA approves first-of-its-kind blood test that could screen for cancer",
+      "snippet": "The FDA approved a blood test that's designed to screen for nearly 100 cancers. Dr. Céline Gounder joins with more on what to know.",
+      "link": "https://www.cbsnews.com/video/fda-approves-first-of-its-kind-blood-test-that-could-screen-for-cancer/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:32:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9733eb9810b8ed20",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Tennessee wants to keep Christa Pike's execution drug supplier secret",
+      "snippet": "Tennessee said it's prepared to test the drugs used in Christa Pike's failed execution, but the state is concerned that turning over the evidence would expose its lethal drug supplier.",
+      "link": "https://www.cbsnews.com/news/christa-pike-botched-execution-tennessee-test-drugs-wants-supplier-secret/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:31:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_535ec7e216dcf50b",
       "source": "DW",
@@ -123,6 +163,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_d209312f012d519a",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Growing concerns that Trump could be planning operations in Cuba",
+      "snippet": "The Pentagon plans to send hundreds of troops to Guantanamo Bay, officials say. This comes as the Trump administration is piling pressure on the Cuban government. CBS News' Charlie D'Agata has more on this.",
+      "link": "https://www.cbsnews.com/video/growing-concerns-that-trump-could-be-planning-cuba/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:28:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_2d1afd3a867605d5",
       "source": "DW",
       "sourceColor": "#B08A3E",
@@ -131,6 +184,19 @@
       "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-16T14:27:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_78d167d89e35953d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+      "snippet": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:25:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -235,6 +301,19 @@
       "link": "https://www.theguardian.com/media/2026/dec/16/will-upsides-of-new-universal-bbc-tv-licence-fee-outweigh-downsides",
       "imageUrl": null,
       "publishedAt": "2026-12-16T14:17:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_104371314a094746",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Erdogan says political will growing for Turkiye rejoining F-35 programme",
+      "snippet": "This is a breaking news story.",
+      "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:16:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -574,6 +653,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T14:00:27.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_14dd513014737f34",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer - AP News",
+      "snippet": "Police recover an estimated $200M in stolen Nvidia chips after pursuing a fleeing tractor-trailer  AP News",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:00:20.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2601,97 +2693,6 @@
       "link": "https://www.france24.com/en/video/20261216-olympic-champion-khelif-beats-france-s-hemat-to-win-first-fight-as-a-pro",
       "imageUrl": "https://s.france24.com/media/display/aa8b8a04-f93f-11f1-abfc-93f4f5b28d02/w:1024/p:16x9/EN-20261216-102242-102431-CS-01.jpg",
       "publishedAt": "2026-12-16T11:13:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8e5e24e0b14e6635",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Kenya: Anthrax-infected hippo meat kills five, infects dozens",
-      "snippet": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-      "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-five-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:11:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8cfe16b80a7c5147",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Kenya: Anthrax-infected hippo meat kills 5, infects dozens",
-      "snippet": "At least five people have been killed and 23 hospitalized after eating contaminated meat from the carcass of a hippo found dead on a river bank. Officials in Kenya say the animal was infected with anthrax bacteria.",
-      "link": "https://www.dw.com/en/kenya-anthrax-infected-hippo-meat-kills-5-infects-dozens/a-80238714?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:11:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d9443923fe83ab54",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language",
-      "snippet": "Team behind 100 new AI-related signs hope they will give deaf people greater ability to discuss the technology\n“Deepfake”, “AI slop” and “machine learning” have been added as terms to British Sign Language, which has been updated with 100 n",
-      "link": "https://www.theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:08:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_534f33092cbd18a8",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US-China trade tensions run high as tariff truce deadline looms",
-      "snippet": "While the G20 summit in Miami saw the US ink some preliminary trade agreements, a lasting deal with China remains unrealised, with a trade war truce set to expire in early January. Also in this edition: French drivers brace for higher tolls",
-      "link": "https://www.france24.com/en/tv-shows/business/20261216-us-china-trade-tensions-run-high-as-tariff-truce-deadline-looms",
-      "imageUrl": "https://s.france24.com/media/display/88e2a922-f931-11f1-9fdd-93f4f5b28d02/w:1024/p:16x9/161226-BUSINESS-DAILY.jpg",
-      "publishedAt": "2026-12-16T11:06:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a3838441ba7b3cff",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "New-gas powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
-      "snippet": "At least 130 new gas-fired power plants are planned to meet AI datacenters’ growing energy needs, potentially releasing 864m tons of greenhouse gas emissions a year\nThe galloping pace of new datacenter construction in the US will add at lea",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:01:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9cd3fa5a6aaa0031",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Florida HOA battle leaves man, 78, behind bars after standing up for homeowners alleging corruption",
-      "snippet": "Florida attorney Bruce Burtoff has spent nine months in jail for contempt of court after refusing to name homeowners suing their HOA over election claims.",
-      "link": "https://www.foxnews.com/us/florida-hoa-battle-leaves-man-78-behind-bars-standing-homeowners-alleging-corruption",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:00:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c9c2f18fc6cf7158",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Democratic senators lend support to suit by Palestinians challenging military aid to Israel",
-      "snippet": "Senators ask court to reject US bid to dismiss case that invokes Leahy law barring aid to foreign security forces that commit human rights violations\nThree Democratic senators have urged a federal judge to let Palestinians pursue a lawsuit ",
-      "link": "https://www.theguardian.com/world/2026/dec/16/democratic-senators-palestinian-suit-military-aid-israel",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:00:37.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
