@@ -1,101 +1,181 @@
 {
-  "updatedAt": "2026-12-16T18:20:10.163Z",
+  "updatedAt": "2026-12-16T18:25:07.151Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.394Z"
+      "lastSuccess": "2026-12-16T18:25:07.215Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.769Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T18:25:07.452Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.529Z"
+      "lastSuccess": "2026-12-16T18:25:07.199Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.258Z"
+      "lastSuccess": "2026-12-16T18:25:07.275Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.516Z"
+      "lastSuccess": "2026-12-16T18:25:07.226Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.293Z"
+      "lastSuccess": "2026-12-16T18:25:07.292Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.268Z"
+      "lastSuccess": "2026-12-16T18:25:07.287Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.276Z"
+      "lastSuccess": "2026-12-16T18:25:07.351Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.598Z"
+      "lastSuccess": "2026-12-16T18:25:07.788Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:11.944Z"
+      "lastSuccess": "2026-12-16T18:25:07.471Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.430Z"
+      "lastSuccess": "2026-12-16T18:25:07.283Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.511Z"
+      "lastSuccess": "2026-12-16T18:25:07.516Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.289Z"
+      "lastSuccess": "2026-12-16T18:25:07.301Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.328Z"
+      "lastSuccess": "2026-12-16T18:25:07.221Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.409Z"
+      "lastSuccess": "2026-12-16T18:25:07.329Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.544Z"
+      "lastSuccess": "2026-12-16T18:25:07.499Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.500Z"
+      "lastSuccess": "2026-12-16T18:25:07.272Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.747Z"
+      "lastSuccess": "2026-12-16T18:25:07.410Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.756Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T18:25:07.653Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T18:20:10.546Z"
+      "lastErrorAt": "2026-12-16T18:25:07.314Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.552Z"
+      "lastSuccess": "2026-12-16T18:25:07.307Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:12.301Z"
+      "lastSuccess": "2026-12-16T18:25:07.344Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T18:20:10.846Z"
+      "lastSuccess": "2026-12-16T18:25:07.892Z"
     }
   },
   "items": [
+    {
+      "id": "story_bef114894da2a2d6",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Nicaragua accuses Colombia of evading court rulings after rupture",
+      "snippet": "Nicaragua accused Colombia of evading international obligations by severing diplomatic ties and demanded compliance with maritime court rulings.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/16/latam-nicaragua-colombia-maritime-dispute/7381797444888/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/7381797444888/2026/upi_com/79581b794cc1fb419fa5825090e20ae1/v1.5/Nicaragua-accuses-Colombia-of-evading-court-rulings-after-rupture.jpg",
+      "publishedAt": "2026-12-16T18:22:15.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_46a5721e54525544",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "McBride says she’s ‘living rent free in’ Mace’s mind after last floor speech mention",
+      "snippet": "Rep. Sarah McBride (D-Del.) struck back at outgoing Rep. Nancy Mace after the South Carolina Republican took a verbal jab at her during Mace’s farewell address on the House floor. “The soon-to-be former representative from South Carolina is",
+      "link": "https://thehill.com/homenews/house/6285332-mace-farewell-speech-transgender-jab/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/macenancy_091626gn02_w.jpg?w=900",
+      "publishedAt": "2026-12-16T18:21:28.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6d5ba53fff7b56ef",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Buccaneers release statement amid Bucky Irving retirement speculation after running back's cryptic posts",
+      "snippet": "Bucky Irving wiped his Instagram and shared a cryptic farewell appearing to announce his retirement, prompting a statement from coach Todd Bowles.",
+      "link": "https://www.foxnews.com/outkick-sports/buccaneers-release-statement-bucky-irving-retirement-speculation-running-backs-cryptic-posts",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T18:20:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3dfd269343181323",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "New York’s attorney general opens investigation into Nvidia",
+      "snippet": "The investigation will focus on how much the company’s board knew about CEO Jensen Huang’s relationship with an alleged Chinese spy, a person familiar with the situation said.",
+      "link": "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T18:19:39.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
+    },
+    {
+      "id": "story_611abcf97bb6b3a0",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "G20 declaration uses ‘super intelligence’ term ‘out of respect’ for presidency",
+      "snippet": "The “Doral Declaration” from attendees of the recent Group of 20 (G20) summit uses the Trump administration’s preferred term for artificial intelligence (AI), “super intelligence” due to “respect of the presidency.” President Trump on Tuesd",
+      "link": "https://thehill.com/policy/technology/6285316-trump-ai-rebranded-super-intelligence/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Leading-G20_121526_Julie-Demaree-Nikhinson.jpg?w=900",
+      "publishedAt": "2026-12-16T18:17:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fe6eb786e2548b21",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "NY attorney general probing Nvidia over Jensen Huang, Megaspeed",
+      "snippet": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
+      "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T18:16:49.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_98a75ca73b0f91a0",
       "source": "Guardian",
@@ -2614,84 +2694,6 @@
       "link": "https://thehill.com/homenews/state-watch/6284473-minnesota-renee-good-alex-pretti-shootings-dhs-force-attorney/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/02/AP26025601602125-e1770062531374_f8cb3b.jpg?w=900",
       "publishedAt": "2026-12-16T15:34:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ededaf3f36f56ba",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " US plans to send additional troops to Guantanamo Bay for exercises: Sources",
-      "snippet": "The planned move comes amid an ongoing U.S. pressure campaign against Cuba.",
-      "link": "https://abcnews.com/International/us-plans-send-additional-troops-guantanamo-bay-exercises/story?id=138962713",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:34:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0aba59d55dd68e45",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case - AP News",
-      "snippet": "Supreme Court will weigh state bans on large-capacity magazines in the latest major gun case  AP News",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVXZtcDM5X2hTdkxMWnVZSV9kdnNtN1lTelA2UUc4NG82dmVhaVV4UjM5R2M1dXV0bGxGSjZwSnRrVG54cmpTVlNYV2NTdURhcElTX2k5enRwc3dlNVdOTi1ldVdONVZoNTJueWs0S3lFejZfUFl3T0o1ZWhQaWxTcjlGTFdSS2tONl9sMWZORzRFVllEZ1p0OHlhMDFEZklFQXdGVmVwVzdhSWMzRlZMRA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:34:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_80842b6cfb316f34",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Supreme Court to consider whether bans on high-capacity gun magazines are constitutional",
-      "snippet": "The Supreme Court will decide whether high-capacity magazine bans are unconstitutional, adding to its major Second Amendment cases. The justices agreed Wednesday to hear an appeal in Davenport v. Association of New Jersey Rifle and Pistol C",
-      "link": "https://www.washingtonexaminer.com/news/supreme-court/4835828/justices-consider-constitutionality-bans-high-capacity-magazines/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:33:38.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_63d3fb256f3c1d31",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Lightning pull goalie under a minute into third period, give up earliest ENG in NHL history",
-      "snippet": "Jon Cooper pulled goalie Dennis Hildeby under a minute into the third period, and Erik Karlsson's empty-net goal became the earliest in NHL history.",
-      "link": "https://www.foxnews.com/outkick-sports/lightning-pull-goalie-under-minute-third-period-give-up-earliest-eng-nhl-history",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:31:52.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9ff86d77102fd739",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Watch live: Pirro outlines probe of major banks over political debanking",
-      "snippet": "Jeanine Pirro, the U.S. attorney for the District of Columbia, will speak Wednesday about her office’s investigation into allegations that major banks closed customers’ accounts for political reasons. Prosecutors have subpoenaed JPMorgan Ch",
-      "link": "https://thehill.com/business/6284294-watch-live-jeanine-pirro-doj-political-debanking-investigation/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26342838593024-e1797432044128.jpg?w=900",
-      "publishedAt": "2026-12-16T15:30:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_79201361ba588e8b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Beyond Narcan: Could naltrexone stop opioid overdoses before they start?",
-      "snippet": "While typically considered a treatment for opioid use disorder, naltrexone could also support overdose prevention efforts.",
-      "link": "https://thehill.com/opinion/healthcare/6282321-expanding-naltrexone-access-treatment/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/naloxone_narcan_07272021_AP24078813331713-2.jpg?w=900",
-      "publishedAt": "2026-12-16T15:30:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
