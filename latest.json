@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-16T15:05:06.834Z",
+  "updatedAt": "2026-12-16T15:10:09.551Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.054Z"
+      "lastSuccess": "2026-12-16T15:10:09.765Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.122Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T15:10:09.923Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.105Z"
+      "lastSuccess": "2026-12-16T15:10:09.718Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.143Z"
+      "lastSuccess": "2026-12-16T15:10:09.884Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.060Z"
+      "lastSuccess": "2026-12-16T15:10:09.725Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.078Z"
+      "lastSuccess": "2026-12-16T15:10:09.817Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.360Z"
+      "lastSuccess": "2026-12-16T15:10:09.840Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.187Z"
+      "lastSuccess": "2026-12-16T15:10:09.944Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.347Z"
+      "lastSuccess": "2026-12-16T15:10:09.846Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.344Z"
+      "lastSuccess": "2026-12-16T15:10:09.860Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.095Z"
+      "lastSuccess": "2026-12-16T15:10:09.875Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.340Z"
+      "lastSuccess": "2026-12-16T15:10:09.918Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.351Z"
+      "lastSuccess": "2026-12-16T15:10:09.962Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.354Z"
+      "lastSuccess": "2026-12-16T15:10:09.857Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T15:05:07.352Z"
+      "lastErrorAt": "2026-12-16T15:10:09.949Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.207Z"
+      "lastSuccess": "2026-12-16T15:10:09.854Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:06.960Z"
+      "lastSuccess": "2026-12-16T15:10:09.682Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.232Z"
+      "lastSuccess": "2026-12-16T15:10:09.922Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.568Z"
+      "lastSuccess": "2026-12-16T15:10:10.043Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.241Z"
+      "lastSuccess": "2026-12-16T15:10:09.978Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:07.444Z"
+      "lastSuccess": "2026-12-16T15:10:10.101Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T15:05:09.957Z"
+      "lastSuccess": "2026-12-16T15:10:11.830Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-16T15:05:07.362Z"
+      "online": true,
+      "lastSuccess": "2026-12-16T15:10:10.068Z"
     }
   },
   "items": [
+    {
+      "id": "story_822b3d73f88f6dbf",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Cotton, Warner ask DNI for intelligence on semiconductor diversions going back to 2020",
+      "snippet": "Senate Intelligence Committee Chairman Tom Cotton (R-Ark.) and Sen. Mark Warner (D-Va.), the vice chair of the Intelligence panel, have sent a letter to Director of National Intelligence Jay Clayton requesting “all” intelligence since Janua",
+      "link": "https://thehill.com/homenews/senate/6284438-senate-probes-gpu-diversion-china/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/04/cottontom_warnermark_012926gn02_w.jpg?w=900",
+      "publishedAt": "2026-12-16T15:05:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_111bf2f1a0f21116",
       "source": "The Hill",
@@ -158,6 +171,19 @@
       "link": "https://thehill.com/opinion/congress-blog/6281722-rotor-act-aviation-safety/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25035453906125.jpg?w=900",
       "publishedAt": "2026-12-16T15:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_82f819659d3b4283",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Supreme Court formally ends bitter Alabama redistricting fight",
+      "snippet": "Ending a long-running saga that saw Republicans win in court but not at the ballot box, the Supreme Court on Wednesday formally terminated a legal challenge to congressional redistricting in Alabama.",
+      "link": "https://www.nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:56:53.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2668,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T11:44:47.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b5270aa81d82bb01",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "European Commission accepts AliExpress' action plan to comply with EU's digital act - Reuters",
-      "snippet": "European Commission accepts AliExpress' action plan to comply with EU's digital act  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOUtnXzJQek93dE11N01ibHNiNHNGa2NtLUFSeGV2aVI5Yl9MRGRhbUNRVF9OSDRnaWhrbXNhaHFpNkxsWlJlQTJLeXVHSzlsRFhnT09nV3ppdVFybldUMXVMZDBMelQ0WjFhWWpkcXhxazE0QU1aZVlNb21BZTNPQi1jSFpCalpYOHFGNERjSnZ1N2ZxUk5yQkIwdGRRemJKQU9uNG9VZVRLRGxpZjNLc2VULXhKN1Ixd0s0YnpTUWxPTWdfY3JtWWViMlVUaGlYYk5ZS1N3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:44:09.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_44fb1d08e86d7449",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "COMMENTARY: Morning Bid: Nvidia halved - Reuters",
-      "snippet": "COMMENTARY: Morning Bid: Nvidia halved  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHEteWpJTlJleWdrNHc0OWJLRnk4Mi12MU9lYkpFbUJSaXc4S1UtMU5hbFNPWHNuLTcwMjZjbzhKZHFsX1hvMGFWeEpYUE1UdmVocnV6VVZsaDVZMDdKcUhycFVwRW1DTXQ1RlhQUjZ4OGZnanpralI3UEIzQ1VSU1k5Z0d4ZTA5NkhRVFhJX2dHSjZCdXQ0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T11:38:27.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
