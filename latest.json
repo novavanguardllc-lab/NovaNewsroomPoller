@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-16T17:40:10.214Z",
+  "updatedAt": "2026-12-16T17:45:10.379Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.255Z"
+      "lastSuccess": "2026-12-16T17:45:10.506Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.740Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T17:45:10.876Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.277Z"
+      "lastSuccess": "2026-12-16T17:45:10.613Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.305Z"
+      "lastSuccess": "2026-12-16T17:45:10.721Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.298Z"
+      "lastSuccess": "2026-12-16T17:45:10.716Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.371Z"
+      "lastSuccess": "2026-12-16T17:45:10.620Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.291Z"
+      "lastSuccess": "2026-12-16T17:45:10.737Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.310Z"
+      "lastSuccess": "2026-12-16T17:45:10.856Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.498Z"
+      "lastSuccess": "2026-12-16T17:45:10.917Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.448Z"
+      "lastSuccess": "2026-12-16T17:45:10.953Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.363Z"
+      "lastSuccess": "2026-12-16T17:45:10.693Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.396Z"
+      "lastSuccess": "2026-12-16T17:45:10.797Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.303Z"
+      "lastSuccess": "2026-12-16T17:45:10.828Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.285Z"
+      "lastSuccess": "2026-12-16T17:45:10.641Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.368Z"
+      "lastSuccess": "2026-12-16T17:45:10.818Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.441Z"
+      "lastSuccess": "2026-12-16T17:45:10.872Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.355Z"
+      "lastSuccess": "2026-12-16T17:45:10.785Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.487Z"
+      "lastSuccess": "2026-12-16T17:45:11.034Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-16T17:40:10.512Z"
+      "online": true,
+      "lastSuccess": "2026-12-16T17:45:10.554Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T17:40:10.373Z"
+      "lastErrorAt": "2026-12-16T17:45:10.874Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.393Z"
+      "lastSuccess": "2026-12-16T17:45:10.861Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:11.556Z"
+      "lastSuccess": "2026-12-16T17:45:10.888Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T17:40:10.618Z"
+      "lastSuccess": "2026-12-16T17:45:10.970Z"
     }
   },
   "items": [
+    {
+      "id": "story_980c3546ad3a0232",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Sen Rand Paul suggests VP JD Vance believes 'the way we win is being softer on socialism'",
+      "snippet": "Sen. Rand Paul suggested to the Washington Examiner that Vice President JD Vance believes 'that the way we win is being softer on socialism'",
+      "link": "https://www.foxnews.com/politics/sen-rand-paul-suggests-vp-jd-vance-believes-way-we-win-being-softer-socialism",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:40:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_349c12cb63455dba",
       "source": "Wash Examiner",
@@ -106,6 +119,32 @@
       "link": "https://www.washingtonexaminer.com/news/justice/4836083/five-banks-trump-conservatives-christian-pirro/",
       "imageUrl": null,
       "publishedAt": "2026-12-16T17:39:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_47daac719c84435d",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Mainstream media admits data center backlash is a foreign communist plot ",
+      "snippet": "The Bitcoin Policy Institute, a pro-tech and pro-data center think tank, published a series of reports on the activities of these pro-Chinese communists and how they’ve been successful at stopping data centers all over the country.",
+      "link": "https://thehill.com/opinion/robbys-radar/6285221-ccp-guiding-data-center-revolt/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/a-block-thumb-121626_B.jpg?w=900",
+      "publishedAt": "2026-12-16T17:39:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_836fc03e5e7b5fc5",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "France: Le Pen's RN rejects calls to skip Holocaust survivor memorial",
+      "snippet": "The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine Le Pen struggles to distance the RN from its unsavory past.",
+      "link": "https://www.dw.com/en/france-le-pen-s-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T17:39:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -811,6 +850,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_51dff750dc17b615",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US - AP News",
+      "snippet": "India and the EU sign ‘mother of all deals’ as they build trade partnerships away from the US  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcXc2Sy12ZGhIaWVRU0wtXy1fbkhLSnktbVI1S2MwN0RuUVpNaGlrak13RWZVampOT0s1WVl2eVBFUU90a014R2FiYlc2N3RweVhvT3NQX1FjdUUtTTFBd1lMTDh5OGZZczRYSDJJaXZLY3p4WXhQMzdOVUl6Wl9EQTZtRDJYdTN5SW5LMXN5MVFvRUlpSlo0cVB0SU1SbDNsemlockRsWHM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T16:46:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_50d9293d6f602a26",
@@ -2641,58 +2693,6 @@
       "link": "https://www.cbsnews.com/news/carey-vinson-florida-camping-shooting-no-charges/",
       "imageUrl": null,
       "publishedAt": "2026-12-16T15:11:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2cde097183317d5b",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Romania on the front line against Russian hybrid warfare",
-      "snippet": "Sharing a 600-kilometre border with Ukraine, Romania is particularly vulnerable to Russia's hybrid war. As host to 3,500 NATO troops, and with the largest NATO base in Europe under construction near the Black Sea, it occupies a vital strate",
-      "link": "https://www.france24.com/en/tv-shows/focus/20261216-romania-on-the-front-line-against-russian-hybrid-warfare",
-      "imageUrl": "https://s.france24.com/media/display/dd51a3a4-f8a6-11f1-9c37-b345180e84f4/w:1024/p:16x9/EN-NW-OOV-ECRAN-FREEZE-ROMANIA-HYBRID-WAR-BAIN-Lauren-transfer.jpg",
-      "publishedAt": "2026-12-16T15:10:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_72298d92022f317a",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "No charges filed in fatal Florida campsite shooting of 19-year-old",
-      "snippet": "Authorities announced no charges will be filed in the fatal shooting of 19-year-old Carey Washington Vinson at a Florida campsite. Tom Hanson reports.",
-      "link": "https://www.cbsnews.com/video/no-charges-filed-in-fatal-florida-campsite-shooting-of-19-year-old/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:10:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c53959c31cdf6ea8",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Welsh health board criticised over ‘serious failings’ that contributed to two deaths",
-      "snippet": "Public services ombudsman report raises concerns over patient care at Betsi Cadwaladr University health board\nA Welsh health board, one of the most troubled in the UK, has been criticised for “serious failings” that contributed to two recen",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/16/welsh-health-board-criticised-over-serious-failings-contributed-to-two-deaths",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:10:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c41d0dbe24e709e2",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans",
-      "snippet": "A longtime soup was discontinued in September, sending loyal fans on missions to stock up before the cans vanish from shelves forever.",
-      "link": "https://www.foxnews.com/food-drink/campbells-confirms-beloved-soup-gone-good-while-fans-race-find-remaining-cans",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T15:08:36.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
