@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-16T03:40:08.895Z",
+  "updatedAt": "2026-12-16T03:45:08.942Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.011Z"
+      "lastSuccess": "2026-12-16T03:45:09.035Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.252Z"
+      "lastSuccess": "2026-12-16T03:45:09.490Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.209Z"
+      "lastSuccess": "2026-12-16T03:45:09.247Z"
     },
     "Politico": {
-      "online": false,
-      "lastError": "Status code 406",
-      "lastErrorAt": "2026-12-16T03:40:09.132Z"
+      "online": true,
+      "lastSuccess": "2026-12-16T03:45:09.229Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.086Z"
+      "lastSuccess": "2026-12-16T03:45:09.675Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.130Z"
+      "lastSuccess": "2026-12-16T03:45:09.232Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.391Z"
+      "lastSuccess": "2026-12-16T03:45:09.435Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.387Z"
+      "lastSuccess": "2026-12-16T03:45:09.150Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.335Z"
+      "lastSuccess": "2026-12-16T03:45:09.166Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.369Z"
+      "lastSuccess": "2026-12-16T03:45:09.269Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.188Z"
+      "lastSuccess": "2026-12-16T03:45:09.251Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.306Z"
+      "lastSuccess": "2026-12-16T03:45:09.390Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.353Z"
+      "lastSuccess": "2026-12-16T03:45:09.505Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.345Z"
+      "lastSuccess": "2026-12-16T03:45:09.446Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T03:40:09.331Z"
+      "lastErrorAt": "2026-12-16T03:45:09.493Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.326Z"
+      "lastSuccess": "2026-12-16T03:45:09.410Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.050Z"
+      "lastSuccess": "2026-12-16T03:45:09.087Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.339Z"
+      "lastSuccess": "2026-12-16T03:45:09.453Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.550Z"
+      "lastSuccess": "2026-12-16T03:45:09.614Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.348Z"
+      "lastSuccess": "2026-12-16T03:45:09.532Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.468Z"
+      "lastSuccess": "2026-12-16T03:45:09.530Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.608Z"
+      "lastSuccess": "2026-12-16T03:45:09.661Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:40:09.074Z"
+      "lastSuccess": "2026-12-16T03:45:09.470Z"
     }
   },
   "items": [
+    {
+      "id": "story_ea512f541898702c",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’",
+      "snippet": "A border patrol agent from Texas was charged Tuesday with the murder of Alex Pretti, one of two U.S. citizens killed during the Trump administration’s immigration crackdown in Minnesota earlier this year.",
+      "link": "https://www.nbcnews.com/news/us-news/immigration-agent-alex-pretti-murder-jesus-ochoa-rcna614837",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T03:33:56.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_ec4c6690964ffa21",
       "source": "Wash Examiner",
@@ -106,6 +118,19 @@
       "link": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
       "imageUrl": null,
       "publishedAt": "2026-12-16T03:33:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1f153aef83d3c647",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Crew member sues, says she had to jump to safety and was seriously hurt when tanker slammed into riverboat in New Orleans",
+      "snippet": "A crew member who was on a river cruise boat in New Orleans when it was struck by a wayward tanker last month is suing the operators of both ships for negligence.",
+      "link": "https://www.nbcnews.com/news/us-news/crew-member-sues-new-orleans-tanker-riverboat-crash-rcna614833",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T03:29:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -718,6 +743,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T01:24:22.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3cfd4e38d8b27b61",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Bombardier's Montreal workers approve five-year deal after two rejections - Reuters",
+      "snippet": "Bombardier's Montreal workers approve five-year deal after two rejections  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONF82bnBrWC0teXRDV2ZCV0dxa0FfNmNza1FRc014dkU5MThIU2dkbnVPejdoNG45eFUtOUU0aXVsdlIzNzlaQ1o2aVhQeXZmYURkOVpkYTNiM000YmNtdG00RnJ4NThRS1AwUVBvVGlEZEhEX0o1U2Q1aDNNS3FncEtSS21XU0tCanR0dC10SlBkandBNXJxQ0VpRUNETElfS05IVTlPeDdIOWVwYWJtYnB6Z0JkWE9VX2JBSy1EUFRCRXBkVHE0aFltNA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T01:21:44.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2654,45 +2692,6 @@
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhsNFNYdE1VVG8tdTZJTFBjM09DNXJXd1RLNWZlMW15LXlDMVQwTnRsS19WMm1Rdl9TT0JvSGpncGYtQlNCVWhKX3p2UDFGblpBdU5fVUJOUTJQaTdneEhPci1IdTZnR09IVjNxaFhRaEV4ZUJseXVzNVBsRkNSX3hSX3NuQk5pNlZIUGFEYmZtUDJiWEdZTU5Ha0p0aWtV?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-15T23:17:25.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_056ddaf6d26045f1",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Watch: Trump talks Russia, Ukraine, Jensen Huang, AI and more in post-G20 news conference",
-      "snippet": "President Trump delivered remarks Tuesday after the G20 summit wrapped up in Florida. He addressed tariffs, the war in Ukraine, working with China on AI regulation and more. Following the president's comments, Matt Kroenig, a senior fellow ",
-      "link": "https://www.cbsnews.com/video/watch-trump-holds-press-conference-after-most-consequential-g20-summit/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T23:17:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e1cb7c8d702aa867",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "San Francisco teacher threatened to kill federal officer in fatal road rage confrontation",
-      "snippet": "Dashcam video released Tuesday by San Francisco police shows school teacher Olivia Kim Quinn driving erratically and threatening to kill an off-duty federal officer before he fatally shoots her. The shooter is a Customs and Border Protectio",
-      "link": "https://www.nbcnews.com/news/us-news/san-francisco-teacher-threatened-kill-federal-officer-fatal-road-rage-rcna614773",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T23:15:14.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_39c9e1275025a53a",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "California governor’s mass clemency bid hits a snag at the state Supreme Court - AP News",
-      "snippet": "California governor’s mass clemency bid hits a snag at the state Supreme Court  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb1dVaXZ2SkpWUkphVjFzWXVWLXdQY0FIUFFuSWwtWUdkdlN2aUpDcHk1ZjhONUtYdWEtRi1kOEpGRml4UmhHUll2bHhZSUl6ZEJ1djJpWWpwZVJBbkl0ZE5ZRlNCUU5NYWtYWWNQQzk4SFVfQ3pfbDhyNkN3aDd6Y01iRDNKM01iNmYzRjJRYndJelVqTG5peHpmOGxjWjVRRjFJVmZPZHpkQ1Q2TUdYaHVQdkZLQ3NtLWc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T23:15:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
