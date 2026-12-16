@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-16T03:05:06.818Z",
+  "updatedAt": "2026-12-16T03:10:09.455Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.048Z"
+      "lastSuccess": "2026-12-16T03:10:09.594Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.108Z"
+      "lastSuccess": "2026-12-16T03:10:09.974Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.073Z"
+      "lastSuccess": "2026-12-16T03:10:09.729Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.069Z"
+      "lastSuccess": "2026-12-16T03:10:09.869Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:06.909Z"
+      "lastSuccess": "2026-12-16T03:10:09.935Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.027Z"
+      "lastSuccess": "2026-12-16T03:10:09.671Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:06.969Z"
+      "lastSuccess": "2026-12-16T03:10:09.956Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.195Z"
+      "lastSuccess": "2026-12-16T03:10:09.830Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:06.877Z"
+      "lastSuccess": "2026-12-16T03:10:09.932Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.011Z"
+      "lastSuccess": "2026-12-16T03:10:09.609Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:06.949Z"
+      "lastSuccess": "2026-12-16T03:10:09.552Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.157Z"
+      "lastSuccess": "2026-12-16T03:10:09.910Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.179Z"
+      "lastSuccess": "2026-12-16T03:10:09.996Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.110Z"
+      "lastSuccess": "2026-12-16T03:10:09.997Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T03:05:07.196Z"
+      "lastErrorAt": "2026-12-16T03:10:09.991Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:06.889Z"
+      "lastSuccess": "2026-12-16T03:10:09.950Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.127Z"
+      "lastSuccess": "2026-12-16T03:10:09.929Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.209Z"
+      "lastSuccess": "2026-12-16T03:10:09.988Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.378Z"
+      "lastSuccess": "2026-12-16T03:10:10.208Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.211Z"
+      "lastSuccess": "2026-12-16T03:10:09.980Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.250Z"
+      "lastSuccess": "2026-12-16T03:10:10.080Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.412Z"
+      "lastSuccess": "2026-12-16T03:10:10.236Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-16T03:05:07.273Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T03:10:09.946Z"
     }
   },
   "items": [
+    {
+      "id": "story_2c0d6b3d2f4a9b63",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
+      "snippet": "A conservative nonprofit is urging House leadership to make the China select committee a permanent fixture, citing its Nvidia probe and TikTok scrutiny.",
+      "link": "https://www.foxnews.com/politics/conservative-group-urges-house-leaders-reauthorize-select-committee-china-wake-nvidia-scandal",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T02:58:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_92c8ad0de97f41c9",
       "source": "Wash Examiner",
@@ -238,6 +252,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_04b0a33c688bfb64",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Dashcam Video Captures Slain Driver Olivia Kim Quinn’s Rage",
+      "snippet": "A video shared by the San Francisco police shows Olivia Kim Quinn and an off-duty federal agent engaged in a driving confrontation that ends in Ms. Quinn’s death.",
+      "link": "https://www.nytimes.com/2026/12/15/us/sf-road-rage-shooting-dashcam-olivia-quinn.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T02:03:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_3ca61db022ae2ac9",
@@ -2669,32 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_080f87ac76751e3e",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "FDA approves first blood test to screen for dozens of cancers in older adults",
-      "snippet": "The FDA's landmark approval of Galleri follows trials of more than 175,000 adults, detecting 35% of cancers over 12 months in a North American study.",
-      "link": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
-      "imageUrl": null,
-      "publishedAt": "2026-12-15T23:02:51.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_b22dd64b91e4318c",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensky to step down",
-      "snippet": "Russian ​forces struck the Ukrainian capital Kyiv with missiles on Tuesday evening, killing at least 7 people and injuring 10. On the sidelines of the G20 summit in Florida, US President Donald Trump encouraged Ukraine's leader, Volodymyr Z",
-      "link": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down",
-      "imageUrl": "https://s.france24.com/media/display/eceb67ec-f8d7-11f1-b36a-dda51d11c6f2/w:1024/p:16x9/AP26349762943749.jpg",
-      "publishedAt": "2026-12-15T23:02:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
