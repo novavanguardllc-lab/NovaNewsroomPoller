@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-16T22:30:13.285Z",
+  "updatedAt": "2026-12-16T22:35:06.235Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.564Z"
+      "lastSuccess": "2026-12-16T22:35:06.294Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.985Z"
+      "lastSuccess": "2026-12-16T22:35:06.709Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.629Z"
+      "lastSuccess": "2026-12-16T22:35:06.374Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.736Z"
+      "lastSuccess": "2026-12-16T22:35:06.430Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.492Z"
+      "lastSuccess": "2026-12-16T22:35:06.311Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.507Z"
+      "lastSuccess": "2026-12-16T22:35:06.314Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.712Z"
+      "lastSuccess": "2026-12-16T22:35:06.338Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.943Z"
+      "lastSuccess": "2026-12-16T22:35:06.449Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.788Z"
+      "lastSuccess": "2026-12-16T22:35:06.436Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.830Z"
+      "lastSuccess": "2026-12-16T22:35:06.459Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.684Z"
+      "lastSuccess": "2026-12-16T22:35:06.355Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.423Z"
+      "lastSuccess": "2026-12-16T22:35:06.359Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.732Z"
+      "lastSuccess": "2026-12-16T22:35:06.347Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.449Z"
+      "lastSuccess": "2026-12-16T22:35:06.362Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.850Z"
+      "lastSuccess": "2026-12-16T22:35:06.444Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.923Z"
+      "lastSuccess": "2026-12-16T22:35:06.427Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.828Z"
+      "lastSuccess": "2026-12-16T22:35:06.403Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:14.109Z"
+      "lastSuccess": "2026-12-16T22:35:06.519Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.953Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T22:35:06.555Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T22:30:13.993Z"
+      "lastErrorAt": "2026-12-16T22:35:06.444Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:13.991Z"
+      "lastSuccess": "2026-12-16T22:35:06.457Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:14.133Z"
+      "lastSuccess": "2026-12-16T22:35:07.428Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T22:30:14.117Z"
+      "lastSuccess": "2026-12-16T22:35:06.532Z"
     }
   },
   "items": [
+    {
+      "id": "story_d8117afdd6d7ce91",
+      "source": "Politico",
+      "sourceColor": "#A65A2E",
+      "headline": "Deluzio taps former Fetterman finance director as he readies Senate challenge",
+      "snippet": "Rep. Chris Deluzio is gearing up to launch a bid for Fetterman’s Senate seat in January.",
+      "link": "https://www.politico.com/news/2026/12/16/deluzio-fetterman-finance-director-senate-01216701",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T22:33:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0981d2e2d5adfdf5",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "NYPD expediting deployment of 200 officers to subway system after Jacky Liang killing",
+      "snippet": "The New York City Police Department is deploying an additional 200 officers to the city’s subway system next week after Jacky Liang was attacked at a Brooklyn station last month. The newly announced deployment comes on top of the 100 police",
+      "link": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T22:32:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_05a1372bd736fd82",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "US troops could lose out on pay raises as defense bill stalls in Congress",
+      "snippet": "Congress is on the verge of failing to pass its annual defense policy bill this year for the first time in 65 years, jeopardizing a 5%-6% pay raise for American service members amid a standoff over the war in Iran. With just days left in th",
+      "link": "https://www.washingtonexaminer.com/policy/defense/4836882/us-troops-could-lose-out-on-pay-raises-as-defense-bill-stalls-in-congress/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T22:30:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc59586178b7903b",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
+      "snippet": "Surveillance video shows a barefoot man bite an inflatable snowman in Burlington, Wisconsin, on Thanksgiving Day before the display deflated.",
+      "link": "https://www.foxnews.com/us/possible-vampire-frosty-bitten-video-barefoot-man-leaves-inflatable-christmas-snowman-deflated",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T22:27:35.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9e885b16f654e0de",
       "source": "The Hill",
@@ -209,6 +262,19 @@
       "link": "https://thehill.com/homenews/senate/6286155-senator-targets-amazon-apple-nike-refunds/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26245082547783-e1788318568787.jpg?w=900",
       "publishedAt": "2026-12-16T22:19:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fefbc207ad53fdf3",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Russia and Ukraine conduct their biggest prisoner swap of the war as US envoys watch",
+      "snippet": "Russia and Ukraine exchanged 502 prisoners from each side Wednesday in a deal overseen by U.S. envoys, officials said, bringing the total released in two days to just over 2,000 — the biggest such swap of the nearly 5-year-old war.",
+      "link": "https://www.pbs.org/newshour/world/russia-and-ukraine-conduct-their-biggest-prisoner-swap-of-the-war-as-us-envoys-watch",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T22:19:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2628,71 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T18:43:12.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_49e7d3d361606c26",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Carney: No progress on trade talks at G20",
-      "snippet": "Canadian Prime Minister Mark Carney on Tuesday said there has been no progress in trade talks with the U.S. during the Group of 20 (G20) summit, but he said that an agreement between both countries was still possible. Carney told The Associ",
-      "link": "https://thehill.com/policy/international/6285172-carney-us-trade-talks-stalled/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/carneymark_meloni_g20_AP_121426-e1797279256270.jpg?w=900",
-      "publishedAt": "2026-12-16T18:42:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f69c07ea4fef6850",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "BBC scrambles to work out if it will be better off with new £150 universal licence fee",
-      "snippet": "BBC was cut out of final discussions and corporation is now drawing up projections about impact of proposals\n• Beyond the licence fee: five key measures proposed for the BBC’s future\nThe BBC has been scrambling to work out whether it will b",
-      "link": "https://www.theguardian.com/media/2026/dec/16/bbc-calculates-better-off-new-funding-plans-licence-fee",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T18:42:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6ad5f993982094b0",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "AI is moving faster than the world can digest it",
-      "snippet": "If AI companies want to build real business models around these consumer-facing products, they also need to work across the broader tech ecosystem to bring everyone else along.",
-      "link": "https://www.semafor.com/article/12/16/2026/ai-is-moving-faster-than-the-world-can-digest-it-openai-skydive",
-      "imageUrl": "https://img.semafor.com/0544a846cad605e16a4fb8e4cfe8bd793bac2f71-1920x1080.webp",
-      "publishedAt": "2026-12-16T18:41:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_23175810ba9d9448",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "'I Love Lucy' celebrates its 75th birthday with a CBS special, 2 episodes and, of course, chocolate - AP News",
-      "snippet": "'I Love Lucy' celebrates its 75th birthday with a CBS special, 2 episodes and, of course, chocolate  AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc0FWWnB5Q2pnUmhxVlBQNDNHclE4Q0s1VnBEc2dPTzJWZzVQWFlJQkh3NHgyZzA1TThhYkVDLVF5VUM5LWhTTUdObzB6NzZ1RW5KNFMtdG9kQVNRUVdaa2Nhb0V4S2g5dHRKMEJvS3AtclRMbXV0TjBWMHJCNi1NWmFPR0t3RkhHRlVEM0ZkZk9yd3FqY0E?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T18:41:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a5f322c989439365",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
-      "snippet": "LA Mayor Nithya Raman's new Department of Homelessness Response would give City Hall direct control of $900 million in annual homelessness spending.",
-      "link": "https://www.foxnews.com/politics/socialist-mayor-takes-credit-la-homelessness-overhaul-hud-chief-calls-claim-fake-news",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T18:40:07.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
