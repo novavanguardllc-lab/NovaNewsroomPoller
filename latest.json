@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-16T10:45:09.344Z",
+  "updatedAt": "2026-12-16T10:50:09.515Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.608Z"
+      "lastSuccess": "2026-12-16T10:50:09.569Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.689Z"
+      "lastSuccess": "2026-12-16T10:50:09.607Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.592Z"
+      "lastSuccess": "2026-12-16T10:50:09.580Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.536Z"
+      "lastSuccess": "2026-12-16T10:50:09.640Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.549Z"
+      "lastSuccess": "2026-12-16T10:50:09.650Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.413Z"
+      "lastSuccess": "2026-12-16T10:50:09.576Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.615Z"
+      "lastSuccess": "2026-12-16T10:50:09.740Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.633Z"
+      "lastSuccess": "2026-12-16T10:50:09.763Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.488Z"
+      "lastSuccess": "2026-12-16T10:50:09.626Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.674Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-16T10:50:09.730Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.589Z"
+      "lastSuccess": "2026-12-16T10:50:09.619Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.669Z"
+      "lastSuccess": "2026-12-16T10:50:09.729Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.761Z"
+      "lastSuccess": "2026-12-16T10:50:09.791Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.750Z"
+      "lastSuccess": "2026-12-16T10:50:09.743Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T10:45:09.762Z"
+      "lastErrorAt": "2026-12-16T10:50:09.792Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.476Z"
+      "lastSuccess": "2026-12-16T10:50:09.628Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.471Z"
+      "lastSuccess": "2026-12-16T10:50:09.594Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.756Z"
+      "lastSuccess": "2026-12-16T10:50:09.747Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:10.029Z"
+      "lastSuccess": "2026-12-16T10:50:09.938Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.727Z"
+      "lastSuccess": "2026-12-16T10:50:09.770Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.797Z"
+      "lastSuccess": "2026-12-16T10:50:09.863Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.817Z"
+      "lastSuccess": "2026-12-16T10:50:09.827Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T10:45:09.711Z"
+      "lastSuccess": "2026-12-16T10:50:10.000Z"
     }
   },
   "items": [
+    {
+      "id": "story_59752cafff7d2e47",
+      "source": "Politico",
+      "sourceColor": "#A65A2E",
+      "headline": "Could Texas swing purple?",
+      "snippet": "",
+      "link": "https://www.politico.com/video/2026/12/16/could-texas-swing-purple-2256156",
+      "imageUrl": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/a08b737c-22a4-4dde-bac1-4815846aaa3f/9f658dd5-ef72-437f-a7f9-0eb9564d38fa/1280x720/match/image.jpg",
+      "publishedAt": "2026-12-16T10:45:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_12cc7b75e9204f9c",
       "source": "France24",
@@ -2680,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T01:40:58.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ff4db6a1f6c41059",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort - AP News",
-      "snippet": "Trump says ‘there’s no corruption from me’ when asked about hosting G20 at his resort  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0M1eDAzd2dha2k4NmFmcnBTUm1Xd05IUmlVRndxVGlnQzA2RnZSYWdGTjc4aVdjeFdrUGxWVUpabm9qbURlVVhhSUhVbWN1V0lMZC1fTmtIMXJWajAxX2F4NXRvbUw5ZEdhb1B2N2VRa3dmLUlPaUdJMUFxZHlfQVZrYUpGcHJpazhOVk1OUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T01:38:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
