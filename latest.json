@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-16T14:05:08.432Z",
+  "updatedAt": "2026-12-16T14:10:08.806Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.648Z"
+      "lastSuccess": "2026-12-16T14:10:08.877Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.552Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-16T14:10:09.136Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.652Z"
+      "lastSuccess": "2026-12-16T14:10:08.897Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.618Z"
+      "lastSuccess": "2026-12-16T14:10:08.892Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.814Z"
+      "lastSuccess": "2026-12-16T14:10:08.857Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.575Z"
+      "lastSuccess": "2026-12-16T14:10:08.947Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.593Z"
+      "lastSuccess": "2026-12-16T14:10:09.067Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.836Z"
+      "lastSuccess": "2026-12-16T14:10:09.306Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.538Z"
+      "lastSuccess": "2026-12-16T14:10:08.931Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.657Z"
+      "lastSuccess": "2026-12-16T14:10:09.069Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.817Z"
+      "lastSuccess": "2026-12-16T14:10:08.909Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.731Z"
+      "lastSuccess": "2026-12-16T14:10:09.053Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.849Z"
+      "lastSuccess": "2026-12-16T14:10:09.095Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.813Z"
+      "lastSuccess": "2026-12-16T14:10:09.072Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-16T14:05:08.854Z"
+      "lastErrorAt": "2026-12-16T14:10:09.091Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.542Z"
+      "lastSuccess": "2026-12-16T14:10:08.969Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.612Z"
+      "lastSuccess": "2026-12-16T14:10:08.855Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.754Z"
+      "lastSuccess": "2026-12-16T14:10:09.086Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.809Z"
+      "lastSuccess": "2026-12-16T14:10:09.133Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.689Z"
+      "lastSuccess": "2026-12-16T14:10:09.075Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.987Z"
+      "lastSuccess": "2026-12-16T14:10:09.420Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.993Z"
+      "lastSuccess": "2026-12-16T14:10:09.171Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-16T14:05:08.572Z"
+      "lastSuccess": "2026-12-16T14:10:08.917Z"
     }
   },
   "items": [
+    {
+      "id": "story_b290b37e960652ea",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Retail sales flatten in November from October as shoppers spent less on gas",
+      "snippet": "Americans eased back on spending in November as the holiday shopping season kicked off, but the pause in shopping was mostly due to shoppers spending less at the pump as gas prices eased",
+      "link": "https://abcnews.com/US/wireStory/retail-sales-flatten-november-october-shoppers-spent-gas-138970349",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:04:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6ab76d7c138435b2",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Cricket: Why IPL players are being poached by Pakistan",
+      "snippet": "Since its inception, the Indian Premier League (IPL) has been the preferred destination for the world's best T20 cricketers. But now the rival Pakistan Super League is luring top foreign talent away from India.",
+      "link": "https://www.dw.com/en/cricket-why-ipl-players-are-being-poached-by-pakistan/a-80239545?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:03:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5756973ba36ab5d9",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Trump ends G20 by hosting family style dinner with Xi Jinping",
+      "snippet": "President Trump and Chinese President Xi Jinping shared a family-style dinner to close out the G20 summit at Mr. Trump's Florida golf resort.",
+      "link": "https://www.cbsnews.com/video/trump-ends-g20-by-hosting-family-style-dinner-with-xi-jinping/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T14:00:27.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6d6aa1adf041a09b",
       "source": "Wash Examiner",
@@ -136,6 +176,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_9dee1d997cc77457",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
+      "snippet": "Embattled Nvidia CEO Jensen Huang admitted to more extramarital relationships with foreign nationals in closed-door congressional testimony last week, two reports said.",
+      "link": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T13:59:55.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_f0cc349bea0c9666",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "State charges in Alex Pretti murder case ignite tensions between federal and state governments",
+      "snippet": "Alex Pretti was shot and killed amid weeks of protests against ICE detentions in Minnesota. Now, a Border Patrol agent faces state murder charges in his killing. CBS News legal analyst Rebecca Roiphe explains more about this case.",
+      "link": "https://www.cbsnews.com/video/murder-charges-alex-pretti-murder-case/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T13:58:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_69735264d4f4540f",
       "source": "NPR",
       "sourceColor": "#8D68B8",
@@ -144,6 +210,19 @@
       "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
       "imageUrl": null,
       "publishedAt": "2026-12-16T13:58:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9f3cec2e7a009ee0",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Key takeaways from Trump's dinner with Xi Jinping at G20 as global fears about AI fester",
+      "snippet": "Nvidia CEO Jensen Huang's affairs are back in the spotlight amid a new report from The New York Times. Meanwhile, President Trump dined with Chinese President Xi Jinping, but their dinner did not yield visible progress on AI guardrails yet.",
+      "link": "https://www.cbsnews.com/video/trump-dinner-with-chinas-xi-jinping-ai/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T13:57:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2614,84 +2693,6 @@
       "link": "https://www.nytimes.com/video/business/100000011327119/nvidia-chips-ai.html",
       "imageUrl": null,
       "publishedAt": "2026-12-16T10:06:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_553701b6dbce1fa0",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Howard Lutnick Failed the Country. He Should Answer These Five Questions.",
-      "snippet": "The Lutnick hearing should be merely the next step in the federal investigation of Nvidia.",
-      "link": "https://www.nytimes.com/2026/12/16/opinion/howard-lutnick-nvidia-hearing.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:05:49.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_26dd1be7a300c4dc",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Warren Buffett, Susie Buffett and a Marriage That Led to a $160 Billion Fortune Being Given Away",
-      "snippet": "Susie Buffett was married to the “Oracle of Omaha” for 52 years, through affairs and homes in different cities. Her influence is seen in the way the bulk of his $160 billion fortune will be given away.",
-      "link": "https://www.nytimes.com/2026/12/16/style/susie-buffett-legacy.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:05:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5a4f2dcc0743a17a",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "What a new food insecurity survey found months after USDA halted its annual hunger report",
-      "snippet": "On average, around 20% of adults and 29% of children were found to be living in a household experiencing food insecurity in the past 30 days, the Center for Strategic and International Studies said.",
-      "link": "https://www.pbs.org/newshour/nation/what-a-new-food-insecurity-survey-found-months-after-usda-halted-its-annual-hunger-report",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:05:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1d9bef252dcc73e3",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "These Are Our Best Dishes in America for 2026",
-      "snippet": "From small-town Maine to the shores of the Pacific Northwest, the dishes that delighted us this year.",
-      "link": "https://www.nytimes.com/2026/12/16/dining/best-dishes-america-2026.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:05:19.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b1f4568492787b23",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "The Best Dishes in New York in 2026",
-      "snippet": "Our critics report back from a year of magical dining.",
-      "link": "https://www.nytimes.com/2026/12/16/dining/best-dishes-new-york-2026.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:04:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bb5623773f7e0479",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "How to Protect Your Private Information From Hackers",
-      "snippet": "You can’t prevent data breaches, but you can try to limit your exposure.",
-      "link": "https://www.nytimes.com/2026/12/16/technology/personaltech/passwords-digital-security-tips.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T10:04:28.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
