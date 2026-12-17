@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-17T08:30:13.281Z",
+  "updatedAt": "2026-12-17T08:35:06.810Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.442Z"
+      "lastSuccess": "2026-12-17T08:35:07.039Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.342Z"
+      "lastSuccess": "2026-12-17T08:35:06.940Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.447Z"
+      "lastSuccess": "2026-12-17T08:35:06.984Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.488Z"
+      "lastSuccess": "2026-12-17T08:35:07.241Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.648Z"
+      "lastSuccess": "2026-12-17T08:35:06.958Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.361Z"
+      "lastSuccess": "2026-12-17T08:35:07.101Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.689Z"
+      "lastSuccess": "2026-12-17T08:35:07.087Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.651Z"
+      "lastSuccess": "2026-12-17T08:35:07.084Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.623Z"
+      "lastSuccess": "2026-12-17T08:35:07.281Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.685Z"
+      "lastSuccess": "2026-12-17T08:35:07.001Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.723Z"
+      "lastSuccess": "2026-12-17T08:35:07.270Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.670Z"
+      "lastSuccess": "2026-12-17T08:35:06.978Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.743Z"
+      "lastSuccess": "2026-12-17T08:35:07.305Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.646Z"
+      "lastSuccess": "2026-12-17T08:35:07.081Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.642Z"
+      "lastSuccess": "2026-12-17T08:35:07.110Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.823Z"
+      "lastSuccess": "2026-12-17T08:35:07.440Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.662Z"
+      "lastSuccess": "2026-12-17T08:35:07.120Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.841Z"
+      "lastSuccess": "2026-12-17T08:35:07.322Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.588Z"
+      "lastSuccess": "2026-12-17T08:35:07.064Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.787Z"
+      "lastSuccess": "2026-12-17T08:35:07.225Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.608Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-17T08:35:07.286Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T08:30:13.806Z"
+      "lastSuccess": "2026-12-17T08:35:07.328Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T08:30:13.731Z"
+      "lastErrorAt": "2026-12-17T08:35:07.299Z"
     }
   },
   "items": [
+    {
+      "id": "story_fea521a5f72e2f2a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "US House rejects $1.15 trillion defence bill for third time",
+      "snippet": "Row over US-Iran war funding could block passage of the bill for the first time in 65 years.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/us-house-rejects-1-15-trillion-defence-bill-for-third-time?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T08:28:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_d41c882cee22019f",
       "source": "France24",
@@ -2679,19 +2693,6 @@
       "link": "https://www.foxnews.com/lifestyle/6-thoughtful-gifts-under-30-you-can-still-buy-time-christmas",
       "imageUrl": null,
       "publishedAt": "2026-12-17T00:16:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_632ac521a24cdc9b",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "State Department warned of \"industrial scale\" Nvidia chip smuggling earlier this year",
-      "snippet": "A State Department cable from six months ago, exclusively reviewed by CBS News, revealed that U.S. officials in Taiwan blamed the Commerce Department for failing to police runaway smuggling of AI chip exports to China. Jo Ling Kent has more",
-      "link": "https://www.cbsnews.com/video/state-department-warned-of-industrial-scale-nvidia-chip-smuggling-earlier-this-year/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T00:15:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
