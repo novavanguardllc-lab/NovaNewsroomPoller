@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-17T01:30:12.740Z",
+  "updatedAt": "2026-12-17T01:35:06.429Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.817Z"
+      "lastSuccess": "2026-12-17T01:35:06.785Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.182Z"
+      "lastSuccess": "2026-12-17T01:35:06.556Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.898Z"
+      "lastSuccess": "2026-12-17T01:35:06.536Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.931Z"
+      "lastSuccess": "2026-12-17T01:35:06.515Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.997Z"
+      "lastSuccess": "2026-12-17T01:35:06.541Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.916Z"
+      "lastSuccess": "2026-12-17T01:35:06.619Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.966Z"
+      "lastSuccess": "2026-12-17T01:35:06.600Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.046Z"
+      "lastSuccess": "2026-12-17T01:35:06.757Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.945Z"
+      "lastSuccess": "2026-12-17T01:35:06.665Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.985Z"
+      "lastSuccess": "2026-12-17T01:35:06.520Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.036Z"
+      "lastSuccess": "2026-12-17T01:35:06.744Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.040Z"
+      "lastSuccess": "2026-12-17T01:35:06.918Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.085Z"
+      "lastSuccess": "2026-12-17T01:35:06.822Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.068Z"
+      "lastSuccess": "2026-12-17T01:35:06.832Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.070Z"
+      "lastSuccess": "2026-12-17T01:35:06.842Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.308Z"
+      "lastSuccess": "2026-12-17T01:35:06.946Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.043Z"
+      "lastSuccess": "2026-12-17T01:35:06.848Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.227Z"
+      "lastSuccess": "2026-12-17T01:35:06.913Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.056Z"
+      "lastSuccess": "2026-12-17T01:35:06.800Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.177Z"
+      "lastSuccess": "2026-12-17T01:35:07.088Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T01:30:12.885Z"
+      "lastSuccess": "2026-12-17T01:35:06.643Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-17T01:30:13.274Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-17T01:35:06.801Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T01:30:13.075Z"
+      "lastErrorAt": "2026-12-17T01:35:06.812Z"
     }
   },
   "items": [
+    {
+      "id": "story_830f88c8ad293fbb",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Young Africans hired to play video games for Chinese players",
+      "snippet": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "link": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T01:28:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2c6371b04b431d0a",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Kylie Kelce shocked by husband Jason Kelce’s Christmas gift for their girls: ‘You’re out of your mind’",
+      "snippet": "Jason Kelce revealed on the \"New Heights\" podcast that he bought professional-grade laser tag guns for his girls, and Kylie's reaction was not festive.",
+      "link": "https://www.foxnews.com/outkick-sports/kylie-kelce-shocked-husband-jason-kelce-christmas-gift-girls-out-mind",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T01:26:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_414a814ef8741080",
       "source": "CBS News",
@@ -1423,6 +1450,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_9d5e07af37acdc49",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Philippines VP Duterte faces make-or-break ruling in impeachment trial - Reuters",
+      "snippet": "Philippines VP Duterte faces make-or-break ruling in impeachment trial  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNk9WbGdNNWIxMVZLNlA1bjVBTG1wdENCdVlDZ01JZE9aQ1dBSm1BaElsZnl3NGxJcEVsSHdrblFubkVLSkNOd2FfbnlRMGhPNTRCQnlVbjBuOFAwTWh0ZGRHYnFKRUotcWNtLVE1dUo5aVRrRkRhNVVLVkdlazZCOElndExzMzhQSmRlUnhjblEtMHpLZU9Ld1NBeEtzeUJNOF9ucFBORVM1d2o5ZE5MYUpacEo5dE95QlJBdWZoMA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T23:09:03.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_41fe7e8d50705df3",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-16T21:44:02.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_af04c5e387ef92bc",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
-      "snippet": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way  AP News",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T21:44:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7faf8892adf93acc",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "UN faces leadership vacuum as security council deadlock exposes divisions",
-      "snippet": "Failure to agree on secretary general will probably mean caretaker appointed for only second time in history\nThe UN will probably be forced to appoint an interim caretaker secretary general for the first time since 1961 after the UN securit",
-      "link": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T21:41:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e52988869292ed34",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections - Reuters",
-      "snippet": "Altria, Japan Tobacco sweeten Imperial bid to $36.4 billion after two rejections  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTFZod3c2NGFnWkFCd0p2Rzllem1pVHMzVXRNQ1lfNG9UeUpQNVdMSWdHbWtEX3FJNGNKekl1SE9XU3czb2xGYWxZdEtXTXh6UGg0VWFrZkFQd1NLVmdnVld1YTFNMVo0MFBTUnVyNXZtSGQxbTFYRm9pa01IRnZpTjdCZ2JLQWhEempGZEV3eHRYYWtqRFpmNjdVVkpISVNMSWdwN0NCaVVwT2Q3N2Z2UVRkbw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T21:40:40.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
