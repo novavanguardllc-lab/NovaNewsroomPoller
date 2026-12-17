@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-17T12:05:07.081Z",
+  "updatedAt": "2026-12-17T12:10:10.423Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.140Z"
+      "lastSuccess": "2026-12-17T12:10:10.501Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.146Z"
+      "lastSuccess": "2026-12-17T12:10:10.465Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.226Z"
+      "lastSuccess": "2026-12-17T12:10:10.532Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.224Z"
+      "lastSuccess": "2026-12-17T12:10:10.520Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.251Z"
+      "lastSuccess": "2026-12-17T12:10:10.473Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.164Z"
+      "lastSuccess": "2026-12-17T12:10:10.541Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.187Z"
+      "lastSuccess": "2026-12-17T12:10:10.483Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.308Z"
+      "lastSuccess": "2026-12-17T12:10:10.523Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.198Z"
+      "lastSuccess": "2026-12-17T12:10:10.531Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.260Z"
+      "lastSuccess": "2026-12-17T12:10:10.469Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.292Z"
+      "lastSuccess": "2026-12-17T12:10:10.593Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.302Z"
+      "lastSuccess": "2026-12-17T12:10:10.487Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.366Z"
+      "lastSuccess": "2026-12-17T12:10:10.629Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.323Z"
+      "lastSuccess": "2026-12-17T12:10:10.609Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.304Z"
+      "lastSuccess": "2026-12-17T12:10:10.716Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.479Z"
+      "lastSuccess": "2026-12-17T12:10:10.652Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.297Z"
+      "lastSuccess": "2026-12-17T12:10:10.602Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.450Z"
+      "lastSuccess": "2026-12-17T12:10:10.662Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.249Z"
+      "lastSuccess": "2026-12-17T12:10:10.555Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.442Z"
+      "lastSuccess": "2026-12-17T12:10:10.712Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.571Z"
+      "lastSuccess": "2026-12-17T12:10:10.509Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-17T12:05:07.237Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-17T12:10:10.959Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T12:05:07.348Z"
+      "lastErrorAt": "2026-12-17T12:10:10.613Z"
     }
   },
   "items": [
+    {
+      "id": "story_5f287dc933ab580f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Beloved Christmas markets on high security alert amid terror fears",
+      "snippet": "The U.S. and the United Kingdom are warning that Europe's popular Christmas markets could become \"targets for terrorist attacks\" and potential violence.",
+      "link": "https://www.foxnews.com/world/beloved-christmas-markets-high-security-alert-amid-terror-fears",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:05:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f071590dbac4e2d1",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "France honors Holocaust survivor, amid row over far right attendees",
+      "snippet": "A national tribute honoring Holocaust survivor Ginette Kolinka has divided France, with the far-right National Rally (RN) insisting members attend and her family calling RN's presence \"an outrage to her memory.\"",
+      "link": "https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:04:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_153c131f0b35a2b5",
       "source": "UPI",
@@ -144,6 +171,45 @@
       "link": "https://www.foxnews.com/health/early-alzheimers-signs-differ-between-men-women-new-study-finds",
       "imageUrl": null,
       "publishedAt": "2026-12-17T12:00:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4010a9edc5a95ab7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Bank of England leaves interest rates on hold at 4%",
+      "snippet": "MPC vote wrongfoots City predictions of rise and underlines fears over strength of UK economy\n\nBusiness live – latest updates\n\nThe Bank of England has kept interest rates on hold at 4%, underscoring concerns over the strength of the UK econ",
+      "link": "https://www.theguardian.com/business/2026/dec/17/bank-of-england-interest-rates-hold-uk-economy",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:00:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_172d364a7275e1ad",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "John Prescott was given emergency powers to authorise nuclear strikes, files reveal",
+      "snippet": "Documents released by the National Archives show Tony Blair nominated three ministers to act should he be incapacitated\nJohn Prescott was one of three cabinet ministers under Tony Blair given the authority to launch Britain’s nuclear deterr",
+      "link": "https://www.theguardian.com/politics/2026/dec/17/john-prescott-nuclear-weapons-tony-blair-national-archives",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:00:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f38de2bfc4d9c07b",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Fired Apple employees set up worker-owned rival to company’s ‘Genius Bar’",
+      "snippet": "Maryland store was first to unionize, and after Apple shut it down workers decided to stay together\nFormer Apple workers who lost their jobs after unionizing the tech giant’s first store are setting up a rival to the company’s “Genius Bar” ",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:00:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -253,6 +319,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_b1fafd57f3fa67e5",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "How to stop trying to fix yourself and unlock contentment",
+      "snippet": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_e94199724c5c122f",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -274,6 +353,19 @@
       "link": "https://www.foxnews.com/outkick-sports/john-harbaugh-gets-praise-tom-coughlin-tells-giants-pick-ourselves-off-floor",
       "imageUrl": null,
       "publishedAt": "2026-12-17T11:57:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_81e83c28b5ed827f",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Will the ‘mother of all deals’ solve all tensions between the EU and India?",
+      "snippet": "Some trade analysts remain sceptical about whether the agreement will meaningfully strengthen EU-India ties.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/will-the-mother-of-all-deals-solve-all-tensions-between-the-eu-and-india?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T11:56:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -303,6 +395,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_f1530adda30c1845",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Wall St futures advance as chips extend rally; Micron results awaited - Reuters",
+      "snippet": "Wall St futures advance as chips extend rally; Micron results awaited  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T11:46:35.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_257ebaf1197c06fb",
@@ -2589,110 +2694,6 @@
       "imageUrl": "https://img.semafor.com/80e3e1a5689ca4d5f834b0e6765578554d35ab71-5184x3456.jpg",
       "publishedAt": "2026-12-17T06:17:03.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1f7972d8ea79bb98",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Former fighter pilot extradited from Australia to face charges in US",
-      "snippet": "The Australian citizen is accused of breaking US arms-control laws by training Chinese fighter pilots.",
-      "link": "https://www.bbc.co.uk/news/articles/cqlykk99401eo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:05:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0ba2cb0d484aa1b9",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Blair was advised to tell Sinn Féin he had ‘turned a blind eye’ to IRA activity, documents suggest",
-      "snippet": "In newly released 2004 note PM is urged to tell Gerry Adams and Martin McGuinness ‘the game is up’ for paramilitaries\nTony Blair was advised to tell Irish republicans he had “turned a blind eye” to IRA activities for the good of the Norther",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/17/tony-blair-sinn-fein-blind-eye-ira-national-archives-gerry-adams-martin-mcguinness",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:01:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aeafcc2dd9148866",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Mini-fracked’ gas could power Yorkshire datacentre despite fracking ban",
-      "snippet": "Permission granted for ‘proppant squeeze’ in West Newton despite local council voting unanimously against the plans\nPermission has been granted for “mini-fracking” of gas on the site of a potential bitcoin mining datacentre in a Yorkshire v",
-      "link": "https://www.theguardian.com/environment/2026/dec/17/west-newton-yorkshire-datacentre-bitcoin-fracking-ban",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:00:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6476bccf89fe44b0",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Iran War Pushed Global Coal Use to a Record High",
-      "snippet": "Oil and gas disruptions in the Strait of Hormuz reversed a projected decline in global coal demand, the International Energy Agency found.",
-      "link": "https://www.nytimes.com/2026/12/17/business/energy-environment/iran-war-coal-prices.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:00:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9050e4f13c8786c0",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "The First Lady Has Done Something Remarkable",
-      "snippet": "Melania Trump is quietly transforming the parameters of the first lady’s role.",
-      "link": "https://www.nytimes.com/2026/12/17/opinion/melania-trump-first-lady-ukraine.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:00:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e2c80e89e15c31c3",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Treasury committee demands powers to veto appointment of FCA chair",
-      "snippet": "Exclusive: Meg Hillier, chair of the cross-party group of MPs, cited need for backstop against political appointments by ‘mad, bad or dangerous governments’\nThe influential Treasury committee is demanding veto powers over the appointment of",
-      "link": "https://www.theguardian.com/business/2026/dec/17/treasury-committee-demands-powers-to-veto-appointment-of-fca-chair",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T06:00:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0595913f5b9dc61d",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Where does Maduro’s trial stand, and is he immune from US prosecution?",
-      "snippet": "Thursday hearing will determine whether Venezuela's Maduro and his wife are immune from US prosecution.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/where-does-maduros-trial-stand-and-is-he-immune-from-us-prosecution?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T05:59:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f5dbbb27cd204ba3",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Morning Bid: Four central banks, three growth scares, but few nervous doves - Reuters",
-      "snippet": "Morning Bid: Four central banks, three growth scares, but few nervous doves  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOU1V5V0VkaDF6LW9KQk1IZ2hfU0hsYVl0N3FCOXUtN0pxWVZYMzZjaFJsTzN5SDc0MHBHSHBaNWhIMm0zUVoxMDEyZUNmekVVR3Jld2xVUnR6ZzlEbWtyOHcxZ1h6dVFFQ1FTbGcwaUdLWnBOZHAxQ1ZSRjlPemh4eDdZSmNRX1NISl95OXZVVVM?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T05:56:26.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
