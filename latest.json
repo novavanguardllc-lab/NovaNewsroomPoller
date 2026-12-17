@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-17T20:35:07.091Z",
+  "updatedAt": "2026-12-17T20:40:10.082Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.181Z"
+      "lastSuccess": "2026-12-17T20:40:10.135Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.236Z"
+      "lastSuccess": "2026-12-17T20:40:10.198Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.206Z"
+      "lastSuccess": "2026-12-17T20:40:10.196Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.577Z"
+      "lastSuccess": "2026-12-17T20:40:10.563Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.301Z"
+      "lastSuccess": "2026-12-17T20:40:10.231Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.222Z"
+      "lastSuccess": "2026-12-17T20:40:10.209Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.197Z"
+      "lastSuccess": "2026-12-17T20:40:10.186Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.219Z"
+      "lastSuccess": "2026-12-17T20:40:10.300Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.246Z"
+      "lastSuccess": "2026-12-17T20:40:10.173Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.230Z"
+      "lastSuccess": "2026-12-17T20:40:10.216Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.636Z"
+      "lastSuccess": "2026-12-17T20:40:10.404Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.224Z"
+      "lastSuccess": "2026-12-17T20:40:10.235Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.285Z"
+      "lastSuccess": "2026-12-17T20:40:10.228Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.277Z"
+      "lastSuccess": "2026-12-17T20:40:10.276Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.315Z"
+      "lastSuccess": "2026-12-17T20:40:10.238Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.245Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-17T20:40:10.371Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.312Z"
+      "lastSuccess": "2026-12-17T20:40:10.282Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.241Z"
+      "lastSuccess": "2026-12-17T20:40:10.220Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T20:35:07.247Z"
+      "lastErrorAt": "2026-12-17T20:40:10.278Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.342Z"
+      "lastSuccess": "2026-12-17T20:40:10.291Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.549Z"
+      "lastSuccess": "2026-12-17T20:40:11.058Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:07.363Z"
+      "lastSuccess": "2026-12-17T20:40:10.321Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T20:35:09.340Z"
+      "lastSuccess": "2026-12-17T20:40:10.370Z"
     }
   },
   "items": [
+    {
+      "id": "story_71c53aecee76300a",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Federal judge facing antisemitic threats wants to carry a gun to synagogue — now he’s suing his county",
+      "snippet": "Three Orthodox Jews, including Judge Matthew Solomson, sue Montgomery County over a firearm buffer zone they say creates a \"Catch-22\" on the Sabbath.",
+      "link": "https://www.foxnews.com/politics/federal-judge-facing-antisemitic-threats-wants-carry-gun-synagogue-suing-county",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T20:34:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6373b585866e5d2c",
       "source": "UPI",
@@ -173,6 +187,45 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
+    },
+    {
+      "id": "story_120e9db80b0ab925",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+      "snippet": "\"Right now, in this AI race, China is six to nine months behind us and we're seeing that gap close because of smuggling and exporting of our chips,\" Blunt Rochester said during a Thursday Senate Banking Committee hearing.",
+      "link": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T20:25:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b12835d6726af31d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "‘You’re hurting your country’: Lutnick grilled over Nvidia scandal",
+      "snippet": "The hours-long hearing amounted to a contentious back-and-forth between lawmakers and the US Commerce secretary.",
+      "link": "https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T20:21:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_de2a2c1dd04ecf0c",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Iranian FM visits western Africa to build trade and security relations",
+      "snippet": "Sahel region countries are changing their alliances with Western powers.",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/17/iranian-fm-visits-western-africa-to-build-trade-and-security-relations?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T20:20:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_43192c708e1e3540",
@@ -261,6 +314,19 @@
       "link": "https://www.theguardian.com/politics/2026/dec/17/andy-burnham-plan-for-house-of-lords-prompts-concern-from-buckingham-palace",
       "imageUrl": null,
       "publishedAt": "2026-12-17T20:11:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0bf6ee9b0f26222e",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "‘Small and fat’: Ronaldo accused of body shaming stadium steward",
+      "snippet": "Cristiano Ronaldo has come under fire after a viral video showed him appearing to mock a stadium steward in Saudi Arabia",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-clip-cristiano-ronaldo-bullying-remark-steward-controversy?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T20:11:10.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -591,6 +657,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_74618b0433273c1f",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "UNSC deadlock: Why the United Nations has failed to appoint its next leader",
+      "snippet": "UN Security Council fails to agree on new UN leader, exposing deep political divisions among its members.",
+      "link": "https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T19:37:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_fa44eb2e6ca17fda",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -903,6 +982,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_76b52d4ccbacc123",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Senate and House override Trump's veto of Epstein files bill",
+      "snippet": "The Senate voted to override President Trump's veto of the Epstein Files Transparency Act II, assuring that the bill will become law now that both chambers of Congress have approved of it. NBC News' Ryan Nobles and Gabe Gutierrez report on ",
+      "link": "https://www.nbcnews.com/video/senate-and-house-override-trump-s-veto-of-epstein-files-bill-275463237714",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T19:17:53.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
+    },
+    {
       "id": "story_f00687d0dd1e7973",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
@@ -951,6 +1043,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-17T19:12:27.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c86609dba59f5e5a",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare - AP News",
+      "snippet": "Carney says cyberattacks could cut off cities as Canada urges citizens to prepare  AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNLVpLczQ0REFHdGRiOVNIYnNWN2FaLWxJZW5CbHF0QzFrUjBVTk5ocDJqdHE5UDdwZkdCSVRQb202NlJzdFBBTG5QNjB5YmdOR2VVYVg5b2ZLNXZyMW1nTlQwOVJacDBWdmNFcE95TjVpV0RCWUthUkVhSkQ2amRYZk1VbWIwanZYS1ZlX0h3aE9YeW51RjM1a1hmV3U?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T19:12:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2591,110 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_7d1de0fa2380df60",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Kennedy scolds Lutnick for blaming Biden: \"So, President Biden ate your homework?\"",
-      "snippet": "Sen. John Kennedy, a Republican from Louisiana, questioned Commerce Secretary Howard Lutnick about his oversight of Nvidia and Megaspeed.",
-      "link": "https://www.cbsnews.com/video/kennedy-scolds-lutnick-for-blaming-biden-so-president-biden-ate-your-homework/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:21:25.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_75dc107713c7ffe3",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
-      "snippet": "\"Yesterday was my last day serving in the Trump administration,\" Bruce said Thursday on social media. \"And soon, on my own terms, I'll tell my story.\"",
-      "link": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:19:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e1746657e37437f9",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "US population grew at slowest rate in history amid Trump immigration crackdown",
-      "snippet": "The U.S. population grew at the slowest rate in its history, new Census data showed, driven by the Trump administration’s immigration crackdown, which led to more people leaving the country than arriving. The U.S. Census Bureau said Thursda",
-      "link": "https://thehill.com/homenews/administration/6288110-us-population-growth-census-trump-immigration-crackdown-florida-texas-california/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/6af77064d9d6c9.92360840-e1797526175683.jpeg?w=900",
-      "publishedAt": "2026-12-17T17:18:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ca9c12b721e4fad5",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "How much power does Germany's first AfD state premier have?",
-      "snippet": "The AfD's Ulrich Siegmund is the first far-right head of government in Germany since World War II. What powers do state premiers in Germany have, and what is beyond their authority?",
-      "link": "https://www.dw.com/en/how-much-power-does-germany-s-first-afd-state-premier-have/a-80255079?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:18:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dee12882e7896392",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Nvidia shares jump as Lutnick defends China chip controls - Reuters",
-      "snippet": "Nvidia shares jump as Lutnick defends China chip controls  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:16:58.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cc7b232b23d53949",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Why the Delivery Protection Act should scare every New Yorker",
-      "snippet": "New York City politicians claim that they’re protecting delivery drivers. But by effectively dismantling Amazon’s existing Delivery Service Partner business model, the Delivery Protection Act that New York City Council members will vote on ",
-      "link": "https://www.washingtonexaminer.com/restoring-america/faith-freedom-self-reliance/4837879/why-delivery-protection-act-should-scare-new-yorkers/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:16:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_73f97107edac18f1",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Germany: Former transport minister sentenced for deceiving parliament",
-      "snippet": "Former German Transport Minister Andreas Scheuer has been found guilty of making false statements in connection with a failed scheme to charge foreign motorists highway tolls.",
-      "link": "https://www.dw.com/en/germany-former-transport-minister-sentenced-for-deceiving-parliament/a-80259282?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:14:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_287f7b56d4dc2e3b",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Mike Lee vows to delay FISA renewal over lack of warrant requirement",
-      "snippet": "Sen. Mike Lee (R-UT) is threatening to delay the renewal of a key spy power, vowing on Wednesday night to “use every procedural tool at my disposal to stop it in the Senate.” Lee, a right-wing senator who is demanding that congressional lea",
-      "link": "https://www.washingtonexaminer.com/news/senate/4837868/mike-lee-vows-delay-spy-power-renewal-warrant-requirement/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T17:12:49.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
