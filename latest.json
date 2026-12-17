@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-17T14:30:14.026Z",
+  "updatedAt": "2026-12-17T14:35:06.831Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.086Z"
+      "lastSuccess": "2026-12-17T14:35:06.871Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.092Z"
+      "lastSuccess": "2026-12-17T14:35:06.894Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.106Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-17T14:35:07.108Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.115Z"
+      "lastSuccess": "2026-12-17T14:35:06.912Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.124Z"
+      "lastSuccess": "2026-12-17T14:35:06.946Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.128Z"
+      "lastSuccess": "2026-12-17T14:35:06.920Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.064Z"
+      "lastSuccess": "2026-12-17T14:35:06.889Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.132Z"
+      "lastSuccess": "2026-12-17T14:35:06.934Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.068Z"
+      "lastSuccess": "2026-12-17T14:35:07.071Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.226Z"
+      "lastSuccess": "2026-12-17T14:35:06.972Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.197Z"
+      "lastSuccess": "2026-12-17T14:35:07.162Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.173Z"
+      "lastSuccess": "2026-12-17T14:35:06.951Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.168Z"
+      "lastSuccess": "2026-12-17T14:35:06.932Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.271Z"
+      "lastSuccess": "2026-12-17T14:35:07.026Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.233Z"
+      "lastSuccess": "2026-12-17T14:35:06.985Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.231Z"
+      "lastSuccess": "2026-12-17T14:35:07.030Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.274Z"
+      "lastSuccess": "2026-12-17T14:35:07.050Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.135Z"
+      "lastSuccess": "2026-12-17T14:35:06.966Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T14:30:14.317Z"
+      "lastErrorAt": "2026-12-17T14:35:07.055Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.327Z"
+      "lastSuccess": "2026-12-17T14:35:07.067Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.311Z"
+      "lastSuccess": "2026-12-17T14:35:07.151Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.373Z"
+      "lastSuccess": "2026-12-17T14:35:07.091Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T14:30:14.428Z"
+      "lastSuccess": "2026-12-17T14:35:08.963Z"
     }
   },
   "items": [
+    {
+      "id": "story_16c04abb39b37eae",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "High-yield savings accounts: Best rates and top picks of December 2026",
+      "snippet": "Today's high-yield savings accounts offer hefty returns on your deposits. Here's where your money belongs now.",
+      "link": "https://www.cbsnews.com/moneywatch/banking/best-high-yield-savings-account/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T14:31:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1329775caf551144",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "The US needs to crack down on ISIS’s American media operatives",
+      "snippet": "The Sunni terrorist group continues to spread its extremist message online with the surprising support of everyday Americans and propagandists.",
+      "link": "https://thehill.com/opinion/national-security/6285268-isis-online-propaganda-us-convictions/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/isis_syria_media_03182019_AP23223259678799-2.jpg?w=900",
+      "publishedAt": "2026-12-17T14:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b9bf3431dc0f2f3a",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Pakistan's remote workers and the rights they never had",
+      "snippet": "Western companies rely on IT staff in Pakistan to keep labor costs low, but also because many of these workers can be fired in a heartbeat with no legal recourse.",
+      "link": "https://www.dw.com/en/pakistan-s-remote-workers-and-the-rights-they-never-had/a-80253549?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T14:28:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_be0dae2e5c33b0d5",
       "source": "Wash Examiner",
@@ -107,6 +147,19 @@
       "publishedAt": "2026-12-17T14:27:50.000Z",
       "tier": "routine",
       "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_19af772f98db62b5",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "India's energy security faces major test amid Middle East conflict",
+      "snippet": "India's dependence on imported energy has become a major foreign policy and economic challenge as the conflict in the Middle East disrupts oil and gas supplies.",
+      "link": "https://www.dw.com/en/india-s-energy-security-faces-major-test-amid-middle-east-conflict/a-80254853?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T14:27:00.000Z",
+      "tier": "routine",
+      "topic": "sports",
       "corroboratedCount": 1
     },
     {
@@ -160,6 +213,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_b60da68bb8265363",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "House plans to vote on overriding Trump veto of Epstein Files Transparency Act",
+      "snippet": "Trump doubles down on blocking release of more files, as lawmakers proceed with effort to make bill a law without his signature\n\nUS politics live – latest updates\n\nDonald Trump has vowed to try to block legislation seeking to compel the US ",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T14:15:41.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
     },
     {
       "id": "story_13a3c495d0e7c8e8",
@@ -2630,71 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_b7f6850ea83c92fb",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "The world’s oldest gunmaker marks 500 years under the same family - AP News",
-      "snippet": "The world’s oldest gunmaker marks 500 years under the same family  AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFJnZzB3NkJWVWNzd3dpaFpidkNUWXk3TXlRdU9KQlBRZXhQVkdEM2JNSVkwcnFOaHhQbHVKdEdkc1N6bno0cUxWUnEwWlExTVpVMHA4ZkcwS1FkMW9FcmxqZEhZMEVfVWg1OHIyeC1GbnlPODN0VzgyVUxfaDcwX09zcDdhQUlyZWNlcFBXUnFQXzk0VnpiLXR6VVdEZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T11:19:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_45a01f6d7fdccc0d",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Oil prices extend gains as Middle East tanker attacks fan supply concerns - Reuters",
-      "snippet": "Oil prices extend gains as Middle East tanker attacks fan supply concerns  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T11:18:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_096cfd64273e7faf",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine",
-      "snippet": "PRESS REVIEW – Thursday, December 17: British papers are reacting to the BBC’s funding shakeup and the universal levy of £150 on all households. Next: A Kremlin-run pollster asks Russians about using nuclear weapons in Ukraine. Also: A worl",
-      "link": "https://www.france24.com/en/tv-shows/press-review/20261217-kremlin-run-pollster-asks-russians-about-using-nuclear-weapons-in-ukraine",
-      "imageUrl": "https://s.france24.com/media/display/08920c52-f9ec-11f1-990e-b345180e84f4/w:1024/p:16x9/capture-b61869f2.jpg",
-      "publishedAt": "2026-12-17T11:08:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b55da4b16c5522f7",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "Philippines' vice president removed from post",
-      "snippet": "The vice president of the Philippines has been removed from office after she was found guilty of amassing unexplained wealth.",
-      "link": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-sara-duterte-impeachment_7435387.jpg?20261217113723",
-      "publishedAt": "2026-12-17T11:08:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9c74ca1b0f69d825",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Going overboard for Christmas: German family sets decorated tree world record",
-      "snippet": "A christmas forest... in the middle of the living room. A German family has just broken its own world record for the largest amount of decorated christmas trees in one place. Meet Thomas Jeromin, a man whose passion for christmas goes far b",
-      "link": "https://www.france24.com/en/video/20261217-going-overboard-for-christmas-german-family-sets-decorated-tree-world-record",
-      "imageUrl": "https://s.france24.com/media/display/94a8a9d4-fa06-11f1-a6e4-c96e65c7c051/w:1024/p:16x9/EN-20261217-102356-102551-CS.jpg",
-      "publishedAt": "2026-12-17T11:07:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
