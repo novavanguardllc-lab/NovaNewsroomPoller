@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-17T07:10:10.184Z",
+  "updatedAt": "2026-12-17T07:15:09.896Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.337Z"
+      "lastSuccess": "2026-12-17T07:15:10.160Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.479Z"
+      "lastSuccess": "2026-12-17T07:15:09.996Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.674Z"
+      "lastSuccess": "2026-12-17T07:15:10.112Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.473Z"
+      "lastSuccess": "2026-12-17T07:15:10.198Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.841Z"
+      "lastSuccess": "2026-12-17T07:15:10.095Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.516Z"
+      "lastSuccess": "2026-12-17T07:15:10.131Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.520Z"
+      "lastSuccess": "2026-12-17T07:15:10.201Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.739Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-17T07:15:10.092Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.716Z"
+      "lastSuccess": "2026-12-17T07:15:10.180Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.859Z"
+      "lastSuccess": "2026-12-17T07:15:10.020Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.640Z"
+      "lastSuccess": "2026-12-17T07:15:10.239Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.837Z"
+      "lastSuccess": "2026-12-17T07:15:10.091Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.878Z"
+      "lastSuccess": "2026-12-17T07:15:10.359Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.855Z"
+      "lastSuccess": "2026-12-17T07:15:10.339Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.839Z"
+      "lastSuccess": "2026-12-17T07:15:10.135Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.963Z"
+      "lastSuccess": "2026-12-17T07:15:11.281Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.822Z"
+      "lastSuccess": "2026-12-17T07:15:10.334Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.897Z"
+      "lastSuccess": "2026-12-17T07:15:10.367Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.696Z"
+      "lastSuccess": "2026-12-17T07:15:10.278Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.939Z"
+      "lastSuccess": "2026-12-17T07:15:10.552Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.658Z"
+      "lastSuccess": "2026-12-17T07:15:10.174Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T07:10:10.758Z"
+      "lastSuccess": "2026-12-17T07:15:10.413Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T07:10:10.874Z"
+      "lastErrorAt": "2026-12-17T07:15:10.355Z"
     }
   },
   "items": [
+    {
+      "id": "story_60a952572d3c24cb",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "US President Donald Trump vetoes Epstein files bill",
+      "snippet": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\"",
+      "link": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T07:06:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_a637acbb2a24882a",
       "source": "France24",
@@ -2679,19 +2693,6 @@
       "link": "https://www.washingtonexaminer.com/policy/technology/4836997/doj-ai-cyberattack-microsoft-systems/",
       "imageUrl": null,
       "publishedAt": "2026-12-16T23:38:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6003727e63731058",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Senate Bids Farewell to Mitch McConnell After Historic Tenure",
-      "snippet": "The longest-serving leader drove a reshaping of the Supreme Court and used arcane rules to partisan advantage, crafting a disputed legacy in an institution he revered.",
-      "link": "https://www.nytimes.com/2026/12/16/us/politics/mitch-mcconnell-retires-senate.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T23:37:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
