@@ -1,101 +1,127 @@
 {
-  "updatedAt": "2026-12-17T13:45:09.817Z",
+  "updatedAt": "2026-12-17T13:50:09.823Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:09.909Z"
+      "lastSuccess": "2026-12-17T13:50:09.958Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:09.939Z"
+      "lastSuccess": "2026-12-17T13:50:09.976Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.334Z"
+      "lastSuccess": "2026-12-17T13:50:10.017Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.252Z"
+      "lastSuccess": "2026-12-17T13:50:10.372Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.049Z"
+      "lastSuccess": "2026-12-17T13:50:09.992Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.163Z"
+      "lastSuccess": "2026-12-17T13:50:10.105Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.033Z"
+      "lastSuccess": "2026-12-17T13:50:09.933Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.194Z"
+      "lastSuccess": "2026-12-17T13:50:10.241Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.052Z"
+      "lastSuccess": "2026-12-17T13:50:09.962Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.224Z"
+      "lastSuccess": "2026-12-17T13:50:10.081Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.191Z"
+      "lastSuccess": "2026-12-17T13:50:10.237Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.219Z"
+      "lastSuccess": "2026-12-17T13:50:10.256Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.175Z"
+      "lastSuccess": "2026-12-17T13:50:10.060Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.157Z"
+      "lastSuccess": "2026-12-17T13:50:10.190Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.410Z"
+      "lastSuccess": "2026-12-17T13:50:10.253Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.211Z"
+      "lastSuccess": "2026-12-17T13:50:10.102Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.239Z"
+      "lastSuccess": "2026-12-17T13:50:10.136Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.234Z"
+      "lastSuccess": "2026-12-17T13:50:10.117Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T13:45:10.253Z"
+      "lastErrorAt": "2026-12-17T13:50:10.262Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.257Z"
+      "lastSuccess": "2026-12-17T13:50:10.271Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.398Z"
+      "lastSuccess": "2026-12-17T13:50:10.355Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.290Z"
+      "lastSuccess": "2026-12-17T13:50:10.291Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T13:45:10.315Z"
+      "lastSuccess": "2026-12-17T13:50:12.128Z"
     }
   },
   "items": [
+    {
+      "id": "story_e8a7c16503852cc5",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Anthropic's $17B chip deal takes shape",
+      "snippet": "Anthropic is in talks to borrow $17 billion from a group of Wall Street lenders to buy more Nvidia chips.",
+      "link": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape",
+      "imageUrl": "https://img.semafor.com/bac21d51ab731465bb4c3bbcb34708c61c76c68f-5223x3482.jpg",
+      "publishedAt": "2026-12-17T13:46:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b4874a74c89c1221",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Trump expected to meet with new Israeli prime minister, sources say",
+      "snippet": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+      "link": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T13:45:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_7d8226e0e0c4bbc6",
       "source": "UPI",
@@ -108,6 +134,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_e65156c1336e5f85",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Trump vetoes Epstein files transparency bill minutes before deadline",
+      "snippet": "US President Donald Trump vetoed a bill that would have forced the release of more files on Jeffrey Epstein minutes before it was due to become law on Thursday, sparking fury among lawmakers who said they would vote on overriding his decisi",
+      "link": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline",
+      "imageUrl": "https://s.france24.com/media/display/407d4e96-fa15-11f1-9203-dda51d11c6f2/w:1024/p:16x9/EN-20261217-130627-130820-CS.jpg",
+      "publishedAt": "2026-12-17T13:42:41.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_93f113c65c65b704",
@@ -2656,45 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 3
-    },
-    {
-      "id": "story_d57682cd35e972c1",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "With time running out, UN Security Council fails to break deadlock over UN chief",
-      "snippet": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-General Antonio Guterres steps down after a ",
-      "link": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
-      "imageUrl": "https://s.france24.com/media/display/4e310a7e-fa05-11f1-a233-216aed18483f/w:1024/p:16x9/EN-20261217-101912-102042-CS.jpg",
-      "publishedAt": "2026-12-17T10:50:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_40ddd1620bdbf02e",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "DR Congo hits back over Belgian probe into President Tshisekedi’s family",
-      "snippet": "Kinshasa also suspends French broadcaster TV5Monde for 78 days over its reporting on the investigation.",
-      "link": "https://www.aljazeera.com/news/2026/12/17/dr-congo-hits-back-over-belgian-probe-into-president-tshisekedis-family?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T10:49:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3918cad9377c23d3",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free - AP News",
-      "snippet": "Oklahoma man who had 3 ‘last meals’ on death row is back in court and hopes to stay free  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T10:48:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
