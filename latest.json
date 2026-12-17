@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-17T00:15:09.284Z",
+  "updatedAt": "2026-12-17T00:20:09.726Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.347Z"
+      "lastSuccess": "2026-12-17T00:20:09.777Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.426Z"
+      "lastSuccess": "2026-12-17T00:20:09.855Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.335Z"
+      "lastSuccess": "2026-12-17T00:20:09.852Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.331Z"
+      "lastSuccess": "2026-12-17T00:20:09.832Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.457Z"
+      "lastSuccess": "2026-12-17T00:20:09.919Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.363Z"
+      "lastSuccess": "2026-12-17T00:20:09.877Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.501Z"
+      "lastSuccess": "2026-12-17T00:20:09.850Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.454Z"
+      "lastSuccess": "2026-12-17T00:20:09.957Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.496Z"
+      "lastSuccess": "2026-12-17T00:20:09.811Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.450Z"
+      "lastSuccess": "2026-12-17T00:20:09.924Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.423Z"
+      "lastSuccess": "2026-12-17T00:20:09.917Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.463Z"
+      "lastSuccess": "2026-12-17T00:20:09.963Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.519Z"
+      "lastSuccess": "2026-12-17T00:20:09.977Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.507Z"
+      "lastSuccess": "2026-12-17T00:20:09.969Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.487Z"
+      "lastSuccess": "2026-12-17T00:20:09.980Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:11.082Z"
+      "lastSuccess": "2026-12-17T00:20:12.492Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.514Z"
+      "lastSuccess": "2026-12-17T00:20:10.112Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.558Z"
+      "lastSuccess": "2026-12-17T00:20:10.017Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.484Z"
+      "lastSuccess": "2026-12-17T00:20:09.951Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.628Z"
+      "lastSuccess": "2026-12-17T00:20:10.108Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.772Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-17T00:20:09.980Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T00:15:09.356Z"
+      "lastSuccess": "2026-12-17T00:20:09.795Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T00:15:09.529Z"
+      "lastErrorAt": "2026-12-17T00:20:09.969Z"
     }
   },
   "items": [
+    {
+      "id": "story_2d23d3f350234a19",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+      "snippet": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+      "link": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:19:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7924faa5bb42e6a0",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Bread sold in 12 states recalled over possible aluminum contamination",
+      "snippet": "Several popular bread products, including those sold under the Dave's Killer Bread or Great Value brands, are being recalled due to possible contamination with aluminum fragments.",
+      "link": "https://thehill.com/homenews/6286189-bread-recalled-over-possible-aluminum-contamination/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-1289252710-e1797456334354.jpg?w=900",
+      "publishedAt": "2026-12-17T00:17:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bd93e6894a67851f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "6 thoughtful gifts under $30 you can still buy in time for Christmas",
+      "snippet": "Shop these 6 last-minute gifts under $30 for coworkers, friends, family members and more. There's still time ahead of Christmas to get these gifts in place.",
+      "link": "https://www.foxnews.com/lifestyle/6-thoughtful-gifts-under-30-you-can-still-buy-time-christmas",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:16:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ca8808fcd2054303",
       "source": "Wash Examiner",
@@ -144,6 +184,45 @@
       "link": "https://www.nytimes.com/2026/12/16/world/canada/carney-trump-china-trade.html",
       "imageUrl": null,
       "publishedAt": "2026-12-17T00:03:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c7e6d77ba25cd727",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Blair wished to do business with Putin despite Chechen casualties, archives reveal",
+      "snippet": "Two leaders first spoke in December 1999 when concerns over civilian victims of Russia’s war in Chechnya were growing\nTony Blair wished to “create a firm basis for doing business” with Vladimir Putin despite international concerns over civi",
+      "link": "https://www.theguardian.com/world/2026/dec/17/blair-putin-files-chechen-casualties-national-archives",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:01:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c94c6ca6e9303cd7",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Lower the bar for compensation for those wrongfully convicted, says Law Commission",
+      "snippet": "Proposed changes set out ‘principled and humane response’ to miscarriages of justice including removal of caps on payments\nPeople who have been wrongfully convicted should no longer have to prove their innocence to get compensation, the Law",
+      "link": "https://www.theguardian.com/law/2026/dec/17/compensation-wrongfully-convicted-law-commission",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:01:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6acb6f465ddcdc1a",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "2026 likely to have been UK’s hottest year on record, Met Office says",
+      "snippet": "Average mean temperature expected to be about 10.25C, beating record set last year\nThis year will be the UK’s warmest since records began in 1884, the Met Office predicted on Thursday, as scientists warned of “an extraordinary time in UK cl",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/17/2026-uk-hottest-year-record-met-office-predicts",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T00:01:58.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -222,6 +301,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-16T23:57:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3990044478cd86f8",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Prosecutors Use Federal Law to Intervene in Subway Attacks, Following Jacky Liang’s Death",
+      "snippet": "Police Commissioner Jessica Tisch, along with federal officials, announced the charges on Wednesday amid growing concerns about safety in the subway system.",
+      "link": "https://www.nytimes.com/2026/12/16/nyregion/subway-attacks-tisch-indictment-fbi.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T23:57:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -560,6 +652,19 @@
       "link": "https://www.foxnews.com/entertainment/landman-stars-ali-larter-billy-bob-thornton-spark-fan-frenzy-dramatic-season-3-photos-lets-gooo",
       "imageUrl": null,
       "publishedAt": "2026-12-16T23:26:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d0e55df2115f501f",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "A Brief But Spectacular take on talking with people who disagree with you",
+      "snippet": "At a time when political divisions can make conversation feel impossible, Manu Meel believes democracy depends on our willingness to keep talking. He is the founder and CEO of BridgeUSA, a student-led organization bringing young people toge",
+      "link": "https://www.pbs.org/newshour/show/a-brief-but-spectacular-take-on-talking-with-people-who-disagree-with-you",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T23:25:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2242,6 +2347,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_23e4da927b7f540a",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "NYPD to Deploy 200 Additional Officers in Subway, Addressing Fears After Jacky Liang’s Killing",
+      "snippet": "The announcement follows renewed fears about safety in the subway after several fatal attacks.",
+      "link": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-16T21:22:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_cd228259b60677dd",
       "source": "PBS",
       "sourceColor": "#4A7A8C",
@@ -2578,123 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_41721886062a16a0",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Vance accuses Rand Paul of ‘doing the bidding’ of communist China",
-      "snippet": "Vice President JD Vance isn’t letting Sen. Rand Paul’s (R-KY) attacks go unanswered, telling the Washington Examiner through a spokesman that he’s lying about his stance on socialism. “I’m surprised Rand has the time to lie about the Vice P",
-      "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4836753/vance-accuses-rand-paul-doing-bidding-communist-china/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T21:00:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_53ccb3d862432e68",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Barack Obama, influencer in chief",
-      "snippet": "In a 2010 interview with Rolling Stone, Barack Obama, then 49, explained that his musical tastes were rooted in the music of his youth. “I am probably still more heavily weighted toward the music of my childhood than I am the new stuff,” he",
-      "link": "https://www.washingtonexaminer.com/in_focus/4833484/barack-obama-influencer-in-chief/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T21:00:00.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_477bd7c8778fe3ba",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US Supreme Court to review DOJ push to shield Trump from defamation verdict",
-      "snippet": "High court has agreed to hear DOJ bid to scrap $83.3m E Jean Carroll defamation ruling over sexual assault allegations.",
-      "link": "https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:59:38.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_fec8b8dab0120e3c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Lexie Hull had such a good time on her bikini-filled honeymoon she's already thinking about a return trip",
-      "snippet": "Indiana Fever guard Lexie Hull kicked off her Cabo San Lucas honeymoon with bikini backflips off a boat after tying the knot with Will Matthiessen.",
-      "link": "https://www.foxnews.com/outkick-sports/lexie-hull-bikini-filled-honeymoon-return-trip",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:59:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e8e5eaca7e9f992f",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US Justice Department breached as part of AI-powered hacking wave - Reuters",
-      "snippet": "US Justice Department breached as part of AI-powered hacking wave  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTViOXJyaUdoaDhEN0tyYms1SXBKLVJVZldlWTBkM05TdkhrWURnVFJ3Z0YtWXRyWERQVmxyY1lyZFItaXo2N2tyODRZRWthNURMWF94WW4ySTVIMkE3NEhiWnk3Zk15M0VsdnQ4Qi1KeEZxMVBaZjJKelFaUTBkWlFHRUI2eXZGNkhjRmN0WEZJU051UnBxUGt2YXlCeFVSbXJMR3hfSWl2UklPX0xPZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:59:16.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8f678705783ae87c",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "6 Fatal Shootings by Immigration Agents: Where the Local Cases Stand",
-      "snippet": "Murder charges were brought against a federal agent in the killing of Alex Pretti in Minneapolis. Here’s the status of that case and five other high-profile shootings.",
-      "link": "https://www.nytimes.com/2026/12/16/us/what-to-know-investigations-ice-agents-immigration.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:58:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3ccfedef27e95838",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "New Epstein files bill set to become law, despite Trump inaction",
-      "snippet": "The newly passed Epstein Files Transparency Act II is set to become law at midnight on Thursday, even if President Donald Trump declines to sign the legislation.",
-      "link": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:57:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_75c5a1ef40a9c946",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Google Agrees to Pay $1 Billion and Let Students Search Online Without A.I.",
-      "snippet": "Google agreed to allow students to use its search tools without its artificial intelligence features, part of a settlement with the Federal Trade Commission.",
-      "link": "https://www.nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-16T20:56:02.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_273b8a2b698c0b90",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Ethics panel finds Cuellar violated House rules in accepting foreign payments",
-      "snippet": "The House Ethics Committee announced Wednesday that Rep. Henry Cuellar (D-Texas) violated House rules for his role in accepting foreign payments to his wife’s business ventures. The bipartisan committee charged Cuellar with four specific vi",
-      "link": "https://thehill.com/homenews/house/6285907-cuellar-violations-foreign-gifts/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/05/cuellarhenry_051226gn01_w.jpg?w=900",
-      "publishedAt": "2026-12-16T20:54:41.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
