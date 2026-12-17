@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-17T16:15:09.914Z",
+  "updatedAt": "2026-12-17T16:20:09.177Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.013Z"
+      "lastSuccess": "2026-12-17T16:20:09.403Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.187Z"
+      "lastSuccess": "2026-12-17T16:20:09.428Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.485Z"
+      "lastSuccess": "2026-12-17T16:20:09.286Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.144Z"
+      "lastSuccess": "2026-12-17T16:20:09.410Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.092Z"
+      "lastSuccess": "2026-12-17T16:20:09.433Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.267Z"
+      "lastSuccess": "2026-12-17T16:20:09.414Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.070Z"
+      "lastSuccess": "2026-12-17T16:20:09.360Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.247Z"
+      "lastSuccess": "2026-12-17T16:20:09.416Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.313Z"
+      "lastSuccess": "2026-12-17T16:20:09.449Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.227Z"
+      "lastSuccess": "2026-12-17T16:20:09.444Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.244Z"
+      "lastSuccess": "2026-12-17T16:20:09.491Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.255Z"
+      "lastSuccess": "2026-12-17T16:20:09.581Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.173Z"
+      "lastSuccess": "2026-12-17T16:20:09.470Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.311Z"
+      "lastSuccess": "2026-12-17T16:20:09.554Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.470Z"
+      "lastSuccess": "2026-12-17T16:20:09.601Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.272Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-17T16:20:09.446Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.275Z"
+      "lastSuccess": "2026-12-17T16:20:09.588Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.251Z"
+      "lastSuccess": "2026-12-17T16:20:09.604Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-17T16:15:10.318Z"
+      "lastErrorAt": "2026-12-17T16:20:09.595Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.327Z"
+      "lastSuccess": "2026-12-17T16:20:09.594Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.465Z"
+      "lastSuccess": "2026-12-17T16:20:09.979Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:10.383Z"
+      "lastSuccess": "2026-12-17T16:20:09.654Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-17T16:15:11.638Z"
+      "lastSuccess": "2026-12-17T16:20:11.897Z"
     }
   },
   "items": [
+    {
+      "id": "story_0c39187fe1b8d1c9",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "New Asheville mayor skips Pledge of Allegiance, continuing her longstanding practice",
+      "snippet": "Asheville, North Carolina Mayor Kim Roney stood, but did not place her hand over her heart or recite the pledge of allegiance during a city council meeting.",
+      "link": "https://www.foxnews.com/politics/new-asheville-mayor-skips-pledge-allegiance-continuing-her-longstanding-practice",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T16:17:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_898945cf05d3ee39",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Talarico meets with pope: ‘It was the highest honor’",
+      "snippet": "Texas Sen.-elect James Talarico met with Pope Leo XIV’s and said he invited the pope to visit the Lone Star State, which he called “one of God’s finest works.” “It was the highest honor to meet and pray with Pope Leo,” Talarico wrote in a p",
+      "link": "https://thehill.com/homenews/state-watch/6287974-talarico-invites-pope-texas/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Talarico_James-e1797524165630.jpg?w=900",
+      "publishedAt": "2026-12-17T16:16:13.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_ae99f861d13ad15d",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "When did a GOP Congress last override a Republican president’s veto?",
+      "snippet": "The U.S. Constitution gives the president power to veto congressional legislation, and Congress can override a veto as a check on executive power.  Rarely has a president’s veto been overridden by Congress, especially when his own party hol",
+      "link": "https://thehill.com/homenews/administration/6287731-gop-congress-veto-override-republican-president/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1a327fd77f56.10644148-e1797522167221.jpeg?w=900",
+      "publishedAt": "2026-12-17T16:14:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9a201202357caadc",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Tillis asks ‘whose throat should I choke’; Lutnick says Bessent and Greer",
+      "snippet": "Sen. Thom Tillis (R-N.C.) on Thursday pressed Commerce Secretary Lutnick on who is to blame for the Commerce Department not putting certain Chinese companies on a trade blacklist, with Lutnick naming Treasury Secretary Scott Bessent and U.S",
+      "link": "https://thehill.com/homenews/senate/6287852-howard-lutnick-testimony-senate-hearing-nvidia-bessent/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337615486126-e1796651070474.jpg?w=900",
+      "publishedAt": "2026-12-17T16:11:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8a8dce7e42f0f8b1",
       "source": "Wash Examiner",
@@ -144,6 +197,19 @@
       "link": "https://www.washingtonpost.com/nation/2026/12/17/when-simpsons-debuted-toymakers-drew-line-bart-doll-that-burped/",
       "imageUrl": null,
       "publishedAt": "2026-12-17T16:07:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b3e1eb6f2758386e",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Lutnick Blames Everyone but Himself (and Trump) for Chip Sales to China",
+      "snippet": "Commerce Secretary Howard Lutnick said that Treasury Secretary Scott Bessent was “wrong” about his handling of the export control blacklist.",
+      "link": "https://www.nytimes.com/2026/12/17/technology/lutnick-blame-bessent-nvidia-chips.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T16:07:28.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2627,71 +2693,6 @@
       "link": "https://www.foxnews.com/outkick-sports/redskins-logo-respectful-acknowledgment-native-american-community-commanders-president-says",
       "imageUrl": null,
       "publishedAt": "2026-12-17T13:10:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a99a2149f1927f69",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Commerce Secretary Howard Lutnick testifies before Congress on Nvidia",
-      "snippet": "Watch live coverage of Commerce Secretary Howard Lutnick testifying before the Senate Banking Committee over national security concerns regarding the expanding Nvidia scandal.",
-      "link": "https://www.nbcnews.com/video/commerce-secretary-howard-lutnick-testifies-before-congress-on-nvidia-275363397777",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:10:25.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_1a0eec8a7823fd02",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Lutnick faces questions about how restricted Nvidia chips allegedly ended up in China",
-      "snippet": "The Senate Banking Committee earlier this month grilled Nvidia CEO Jensen Huang.",
-      "link": "https://abcnews.com/Politics/lutnick-face-questions-restricted-nvidia-chips-allegedly-ended/story?id=138827082",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:09:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0ed5ea73317a37cf",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "UK PM Andy Burnham vows to abolish the House of Lords",
-      "snippet": "British Prime Minister Andy Burnham unveiled plans to replace the House of Lords with an elected Senate. He has said he also wants to undo 40 years of damage he blames on deregulation and privatization.",
-      "link": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:09:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 6
-    },
-    {
-      "id": "story_82a2d7455fb6f46d",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets - Reuters",
-      "snippet": "Crypto crash punishes Trump-backed firms over aggressive bitcoin bets  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQXZGM0doT3hEc1JNSWIzTGxmNFlxUkV4Ty0tSjB1WVZtbXE1U0JrTlV3X1hDNXY4bGlYYVFXSzVKWWRMN1VyaEJGVEhSTWFEWmM0TmE2NkZGRHdlaWVrVU9idmlfeURwYzBxQmpFQm1BVDlTNmJGODQxYUlDVGRPeTdSVlpzM0g0Z2gwRWFyNEphX0tCaHhEcE1md3UxcUhaZ1NhakNPLWZabGI3MmFQTFlXRVc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:08:06.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d98d2ebe0f069f2f",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Indigenous leader Chief Raoni laid to rest in the Amazon forest",
-      "snippet": "Brazilian Indigenous leader Chief Raoni has been laid to rest in his ancestral village in the Amazon rainforest.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/indigenous-leader-chief-raoni-laid-to-rest-in-the-amazon-forest?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T13:07:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
