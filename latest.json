@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-18T12:10:10.409Z",
+  "updatedAt": "2026-12-18T12:15:09.290Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.496Z"
+      "lastSuccess": "2026-12-18T12:15:09.378Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.473Z"
+      "lastSuccess": "2026-12-18T12:15:09.339Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.522Z"
+      "lastSuccess": "2026-12-18T12:15:09.361Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.519Z"
+      "lastSuccess": "2026-12-18T12:15:09.355Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.618Z"
+      "lastSuccess": "2026-12-18T12:15:09.359Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.580Z"
+      "lastSuccess": "2026-12-18T12:15:09.390Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.658Z"
+      "lastSuccess": "2026-12-18T12:15:09.343Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.656Z"
+      "lastSuccess": "2026-12-18T12:15:09.381Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.610Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-18T12:15:09.813Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.603Z"
+      "lastSuccess": "2026-12-18T12:15:09.415Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.515Z"
+      "lastSuccess": "2026-12-18T12:15:09.484Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.577Z"
+      "lastSuccess": "2026-12-18T12:15:09.477Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.612Z"
+      "lastSuccess": "2026-12-18T12:15:09.505Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.631Z"
+      "lastSuccess": "2026-12-18T12:15:09.497Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T12:10:10.636Z"
+      "lastErrorAt": "2026-12-18T12:15:09.506Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.651Z"
+      "lastSuccess": "2026-12-18T12:15:09.517Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.662Z"
+      "lastSuccess": "2026-12-18T12:15:09.502Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.678Z"
+      "lastSuccess": "2026-12-18T12:15:09.512Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.672Z"
+      "lastSuccess": "2026-12-18T12:15:09.535Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.693Z"
+      "lastSuccess": "2026-12-18T12:15:09.595Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.689Z"
+      "lastSuccess": "2026-12-18T12:15:09.582Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.590Z"
+      "lastSuccess": "2026-12-18T12:15:09.399Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T12:10:10.813Z"
+      "lastSuccess": "2026-12-18T12:15:09.638Z"
     }
   },
   "items": [
+    {
+      "id": "story_5ad1cbd4686a5b48",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Luigi Mangione to be sentenced in UnitedHealthcare CEO killing",
+      "snippet": "Luigi Mangione will be sentenced in his federal case Friday after he pleaded guilty​ to stalking UnitedHealthcare CEO Brian Thompson, which led to his death in 2024.",
+      "link": "https://www.cbsnews.com/news/luigi-mangione-sentencing-federal-trial-unitedhealthcare-brian-thompson-murder/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T12:10:31.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_75b9e4f0d4ac5602",
       "source": "Semafor",
@@ -2679,19 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNm12dHNGQVNVNzVWTms5SXJsdXFzQko4ajJXb09rbFRpd2V5bVpLeFFrLXVtYmFIakR2M2xqcGRmRTVDRGs1Y2JaUUVRRWxzcjduQXRsWHExVUtyQ3NLTVAzNHROYVZMVGwzcTNGSHllMDl2WlZvbXJ1blVtQzhmZzJEb05DSkZxd1JiNmZ5M2pUNGJvVmRCQm5WOXItS3hGS2ln?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-18T07:54:34.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_67059c8ca1bf4c57",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Lutnick says chip-tracking requirement in the works - Reuters",
-      "snippet": "Lutnick says chip-tracking requirement in the works  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T07:53:14.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
