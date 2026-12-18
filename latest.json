@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-18T18:00:17.536Z",
+  "updatedAt": "2026-12-18T18:05:07.972Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.744Z"
+      "lastSuccess": "2026-12-18T18:05:08.068Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.598Z"
+      "lastSuccess": "2026-12-18T18:05:08.110Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.716Z"
+      "lastSuccess": "2026-12-18T18:05:08.188Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.718Z"
+      "lastSuccess": "2026-12-18T18:05:08.114Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.722Z"
+      "lastSuccess": "2026-12-18T18:05:08.096Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.617Z"
+      "lastSuccess": "2026-12-18T18:05:08.085Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.713Z"
+      "lastSuccess": "2026-12-18T18:05:08.122Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.709Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-18T18:05:08.157Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.578Z"
+      "lastSuccess": "2026-12-18T18:05:08.024Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.732Z"
+      "lastSuccess": "2026-12-18T18:05:08.211Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.642Z"
+      "lastSuccess": "2026-12-18T18:05:08.082Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.704Z"
+      "lastSuccess": "2026-12-18T18:05:08.154Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.776Z"
+      "lastSuccess": "2026-12-18T18:05:08.124Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.768Z"
+      "lastSuccess": "2026-12-18T18:05:08.184Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T18:00:17.780Z"
+      "lastErrorAt": "2026-12-18T18:05:08.162Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.802Z"
+      "lastSuccess": "2026-12-18T18:05:08.162Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.766Z"
+      "lastSuccess": "2026-12-18T18:05:08.178Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.780Z"
+      "lastSuccess": "2026-12-18T18:05:08.130Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.812Z"
+      "lastSuccess": "2026-12-18T18:05:08.266Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.785Z"
+      "lastSuccess": "2026-12-18T18:05:08.181Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:21.386Z"
+      "lastSuccess": "2026-12-18T18:05:10.651Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:17.612Z"
+      "lastSuccess": "2026-12-18T18:05:08.466Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:00:18.010Z"
+      "lastSuccess": "2026-12-18T18:05:08.316Z"
     }
   },
   "items": [
@@ -105,6 +106,58 @@
       "link": "https://www.cbsnews.com/video/121826-48-hours-case-by-case-episode-35/",
       "imageUrl": null,
       "publishedAt": "2026-12-19T00:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e6a31bbd9557e883",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Watch live: Duffy outlines holiday travel outlook amid FAA scrutiny",
+      "snippet": "Transportation Secretary Sean Duffy will speak to reporters Friday in Arizona about the upcoming holiday travel season, as the Trump administration faces renewed scrutiny over aging infrastructure. The Transportation Department is expecting",
+      "link": "https://thehill.com/policy/transportation/6291098-watch-live-sean-duffy-holiday-travel-outlook-faa-modernization/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26211638256241-e1785436116849_242b64.jpg?w=900",
+      "publishedAt": "2026-12-18T18:02:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6f12ea3fb0671a30",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Trump allows tax-free dyed diesel use for three more months",
+      "snippet": "The Trump administration is extending its efforts to allow for more use of red-dyed diesel for three extra months as part of its efforts to bring down fuel prices. This type of diesel simply has red dye added to it to signal that it is tax ",
+      "link": "https://thehill.com/policy/energy-environment/6291181-tax-free-dyed-diesel-gas-prices-irs/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26313768387776-e1794322958734.jpg?w=900",
+      "publishedAt": "2026-12-18T18:00:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6a405c8b859bb53d",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Log off. Life is better than you think",
+      "snippet": "If you spend any measurable time online, especially on social media, you’ll come across this idea: Things are bad. And they’re only getting worse. Like most trends, these sentiments catch fire in corners of the internet, take hold, and spre",
+      "link": "https://www.washingtonexaminer.com/restoring-america/community-family/4839479/log-off-life-is-better-than-you-think/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T18:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5aba04ed71575042",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "\"Time capsule\" asteroid samples shed light on formation of universe",
+      "snippet": "Research focused on an ancient asteroid called Bennu has allowed scientists to learn more about the early formation of life on Earth.",
+      "link": "https://www.cbsnews.com/news/nasa-samples-asteroid-bennu-life-building-blocks-earth/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T17:59:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -379,6 +432,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-18T17:17:26.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dcae1a914815d407",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi - AP News",
+      "snippet": "US State Department disputes China’s account of Trump’s Taiwan remarks at dinner with Xi  AP News",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ0JkU2RMc0JMSEdRR2w5NXlETE9zeXNfNWw1QVZfVk0tdF94UnhtSFJxbFlHak1vU3FuX2Nkb3VGWlExNm9NcEJNQzU3WVBRUWl0MF9xWV9SS3k0TndhT2xYWjZQOWF1OWlJSkxjclg5Z29PNmNydXAwaXVYNUYzRmlJa0JUODZOSFB1WmlQeVZCOFhDYjZOYUxoRHJ0aWRo?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T17:17:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -695,6 +761,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_5e1f6d65420c4fce",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "CVC nears takeover bid for H&F-backed Verisure a year after IPO, sources say - Reuters",
+      "snippet": "CVC nears takeover bid for H&F-backed Verisure a year after IPO, sources say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcF9MLTZRUThHclViNjJHeHNBTnczdjBleFhBRnNueElyUjJOa2JjdVcybml4aFpPcEE3NW9fVVFuX3NyUmR3Q2RxXzV1cmM3T0QzaUgxMzQ2a01EZktDTlBFc1pVXzluMTZLbTNkOWF0VHBXVDkzSVNUcE52RmthQm5FV1ZPRXYxRDNoX20tR0VHRTF4SDJKWDFnb2x3d2o2cUVCdHNXWTdtc1I3UjJj?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T16:49:42.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_e30875af6bd67ece",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -732,6 +811,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
+    },
+    {
+      "id": "story_6c3013abbb78f5f8",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization - Reuters",
+      "snippet": "US designates nihilist group Maniac Murder Cult a foreign terrorist organization  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcDFMZ3JWWk8tb1RXdWF6bjZPY2lUcEhheEFvQ2VQd0FSQ09POU9NbmRKUWNLWjM2cW84eHUxd0h2T3k5Q1lJTHpvd05JZjhVR3JIWlIwYkstOWJESFZGeVpOekc3QmJwZFE1OUdBZ25ydFp3S2VZeFBLaTFaR3pIYXU2Y3YyNXRHbXk3dEhPSnA0clMwMEpCc01xemw5N1NPT190OTdQTjhFbE5o?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T16:41:19.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_00fb800999bdfc43",
@@ -2601,97 +2693,6 @@
       "link": "https://thehill.com/opinion/criminal-justice/6286197-mangione-unitedhealthcare-murder-case/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/mangione_luigi_12102026_AP26344527094067-2.jpg?w=900",
       "publishedAt": "2026-12-18T14:30:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f756c27919c50ab4",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "At a rescue center in Miami, injured pelicans, ibises and other seabirds can recover - AP News",
-      "snippet": "At a rescue center in Miami, injured pelicans, ibises and other seabirds can recover  AP News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYS16UVBwOWpaeVBaTlhWN1lWZUdaNGZCZkNLNUwwV01aQ0pYblJuZWMtdUVzallPNnZMdkN5cUVORi1pWUdLZ0Q0QmRIUnlBcG1wZE5HVUJiSVBVR3ZDTmN1d3Y3b2VNUm45VlctN2xuNEpGRmE4TUVOcE5fS1ZPNUR1S3F5V3JQTWxMTEtwWmk1QQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:29:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_37e0bbf00ee23bdf",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
-      "snippet": "Emaciated Ukrainian POWs freed in the largest exchange since 2022 reveal harsh captivity as Steve Witkoff and Jared Kushner witness the deal in Belarus.",
-      "link": "https://www.foxnews.com/world/torture-norm-freed-ukrainian-pows-expose-horrors-beyond-haunting-images-reveal",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:28:07.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f32f30cf09b0335c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
-      "snippet": "A Bay Area board chairwoman allegedly recorded ICE agents in a Redwood City restroom, and ICE says charges are now being considered against Noelia Corzo.",
-      "link": "https://www.foxnews.com/politics/photos-california-dem-accused-barging-jail-restroom-film-ice",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:27:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2bd8f58aded84053",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Democrats ice-cold on Kamala Harris 3.0",
-      "snippet": "According to a new Washington Post poll, a majority of Democratic voters do not wish to see former vice president and twice-failed presidential candidate Kamala Harris take a third crack at winning the White House. Fifty-four percent of sel",
-      "link": "https://www.washingtonexaminer.com/opinion/4839178/democrats-ice-cold-kamala-harris-2028-elections/",
-      "imageUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/1f7e5.png",
-      "publishedAt": "2026-12-18T14:26:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_04a4479cff3a668f",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Union accuses ministers of going back on plan to give BBC staff place on the board",
-      "snippet": "The NUJ said the government had missed an opportunity to make the corporation more representative\nMinisters have been accused of reneging on their support to give BBC workers a place on the corporation’s board, after the measure was not inc",
-      "link": "https://www.theguardian.com/media/2026/dec/18/union-accuses-ministers-of-going-back-on-plan-to-give-bbc-staff-place-on-the-board",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:26:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0a2ae23e87119c4a",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Trump administration reawakens ire over Epstein files as Lutnick faces grilling on Nvidia",
-      "snippet": "Lawmakers reacted with anger after President Trump vetoed the Epstein files bill that both chambers of Congress had approved. Meanwhile, Commerce Secretary Howard Lutnick testified before a panel of Republican and Democratic senators, with ",
-      "link": "https://www.cbsnews.com/video/trump-administration-reawakens-ire-over-epstein-files-as-lutnick-faces-grilling-on-nvidia/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:24:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dd09fc0890fe5f3b",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Booker aborts overnight speech but delays farm bill",
-      "snippet": "Sen. Cory Booker’s (D-N.J.) threatened to hold the Senate floor overnight on Thursday going into Friday to delay President Trump’s Senate agenda but he stopped the marathon speech before midnight instead — still delaying the five-year farm ",
-      "link": "https://thehill.com/homenews/senate/6290229-booker-delays-farm-bill/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/bookercory_111226gn01_w.jpg?w=900",
-      "publishedAt": "2026-12-18T14:23:41.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
