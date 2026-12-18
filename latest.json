@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-18T18:15:09.188Z",
+  "updatedAt": "2026-12-18T18:20:09.260Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.324Z"
+      "lastSuccess": "2026-12-18T18:20:09.445Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.392Z"
+      "lastSuccess": "2026-12-18T18:20:09.400Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.394Z"
+      "lastSuccess": "2026-12-18T18:20:09.480Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.240Z"
+      "lastSuccess": "2026-12-18T18:20:09.341Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.442Z"
+      "lastSuccess": "2026-12-18T18:20:09.530Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.367Z"
+      "lastSuccess": "2026-12-18T18:20:09.485Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.492Z"
+      "lastSuccess": "2026-12-18T18:20:09.650Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.487Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-18T18:20:09.627Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.348Z"
+      "lastSuccess": "2026-12-18T18:20:09.505Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.513Z"
+      "lastSuccess": "2026-12-18T18:20:09.589Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.427Z"
+      "lastSuccess": "2026-12-18T18:20:09.468Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.483Z"
+      "lastSuccess": "2026-12-18T18:20:09.571Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.450Z"
+      "lastSuccess": "2026-12-18T18:20:09.603Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:10.906Z"
+      "lastSuccess": "2026-12-18T18:20:09.664Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T18:15:09.566Z"
+      "lastErrorAt": "2026-12-18T18:20:09.667Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.503Z"
+      "lastSuccess": "2026-12-18T18:20:09.672Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.550Z"
+      "lastSuccess": "2026-12-18T18:20:09.694Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.455Z"
+      "lastSuccess": "2026-12-18T18:20:09.684Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.682Z"
+      "lastSuccess": "2026-12-18T18:20:09.733Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.497Z"
+      "lastSuccess": "2026-12-18T18:20:09.687Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.625Z"
+      "lastSuccess": "2026-12-18T18:20:09.723Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.653Z"
+      "lastSuccess": "2026-12-18T18:20:09.752Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T18:15:09.607Z"
+      "lastSuccess": "2026-12-18T18:20:09.828Z"
     }
   },
   "items": [
@@ -121,6 +122,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_5a31f313c0e1b95a",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "UnitedHealthcare CEO’s widow denounces Luigi Mangione at sentencing",
+      "snippet": "The wife of slain UnitedHealthcare CEO Brian Thompson excoriated Luigi Mangione at the admitted killer’s federal sentencing hearing Friday and cast doubt on the sincerity of his recent apology.",
+      "link": "https://www.nbcnews.com/news/us-news/unitedhealthcare-ceos-widow-denounces-luigi-mangione-sentencing-rcna615381",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T18:08:59.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_cdce1ee2cb7d80a3",
@@ -431,6 +445,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-18T17:35:09.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cfff8900e1e1f5ac",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Turkey wants to dispose of Russian S-400s, defence minister says - Reuters",
+      "snippet": "Turkey wants to dispose of Russian S-400s, defence minister says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ2RfS1RCYVJ4dkozRUZvSE1EOWlBb24zdC1nd3BnNnd2QnRSYnV1ZU0wTzBNWVlRYVI4RjFvb19tWWZlT0g0djJieHpsUXFhZmpiVU05blk0REdXZEt1Y1FCYjZoTi1sZEk5MG13Z1ZRb050NlJHNERrOFczZ3pwZHQtNzB1bDMxYjN2N01OR0tRcTJmXzVZc3lyY25zeVI0aVM5OFZFNkpINHc1MVVuUkFn?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T17:34:42.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2666,32 +2693,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/al-jazeera-tracks-growth-of-israeli-weapons-factories-overseas?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-18T14:46:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2982307fec00b690",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "US man who faced nine execution dates told by judge he can walk free from court",
-      "snippet": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
-      "link": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:43:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_359a180e7c18ae0c",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Sophie Cunningham & Caitlin Clark get into an Instagram content battle that mesmerizes fans",
-      "snippet": "Screencaps, America's Best Daily Column, sees readers defend Peyton Manning against Jose C's sellout rant as the Bud Light debate rages onward.",
-      "link": "https://www.foxnews.com/outkick-sports/sophie-cunningham-caitlin-clark-instagram-content-battle-mesmerizes-fans",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T14:41:42.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
