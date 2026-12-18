@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-18T03:50:10.086Z",
+  "updatedAt": "2026-12-18T03:55:08.372Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.541Z"
+      "lastSuccess": "2026-12-18T03:55:08.562Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.368Z"
+      "lastSuccess": "2026-12-18T03:55:08.845Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.404Z"
+      "lastSuccess": "2026-12-18T03:55:08.462Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.407Z"
+      "lastSuccess": "2026-12-18T03:55:08.584Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.745Z"
+      "lastSuccess": "2026-12-18T03:55:08.521Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.624Z"
+      "lastSuccess": "2026-12-18T03:55:08.494Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.485Z"
+      "lastSuccess": "2026-12-18T03:55:08.526Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.260Z"
+      "lastSuccess": "2026-12-18T03:55:08.565Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.266Z"
+      "lastSuccess": "2026-12-18T03:55:08.468Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.505Z"
+      "lastSuccess": "2026-12-18T03:55:08.481Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.640Z"
+      "lastSuccess": "2026-12-18T03:55:08.532Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.823Z"
+      "lastSuccess": "2026-12-18T03:55:08.569Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.464Z"
+      "lastSuccess": "2026-12-18T03:55:08.473Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.569Z"
+      "lastSuccess": "2026-12-18T03:55:08.608Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.661Z"
+      "lastSuccess": "2026-12-18T03:55:08.530Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.428Z"
+      "lastSuccess": "2026-12-18T03:55:08.581Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T03:50:10.782Z"
+      "lastErrorAt": "2026-12-18T03:55:08.609Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.806Z"
+      "lastSuccess": "2026-12-18T03:55:08.625Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.883Z"
+      "lastSuccess": "2026-12-18T03:55:08.667Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.947Z"
+      "lastSuccess": "2026-12-18T03:55:08.686Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.921Z"
+      "lastSuccess": "2026-12-18T03:55:10.440Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.410Z"
+      "lastSuccess": "2026-12-18T03:55:08.476Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:50:10.324Z"
+      "lastSuccess": "2026-12-18T03:55:08.815Z"
     }
   },
   "items": [
+    {
+      "id": "story_0ab5dc8257789297",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israelis block roads in violent anti-government protests",
+      "snippet": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:53:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_e947a187dbedac0b",
       "source": "Al Jazeera",
@@ -2680,19 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-17T22:28:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7220b42572afeb05",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Washington Post's response to mom worried about 'toxic masculinity' in sports is absurd",
-      "snippet": "Shane O'Neill defends youth sports after Carolyn Hax claimed misogyny is everywhere, citing studies linking team sports to less anxiety and better grades.",
-      "link": "https://www.foxnews.com/outkick-sports/washington-post-response-mom-worried-toxic-masculinity-sports-absurd",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:27:28.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
