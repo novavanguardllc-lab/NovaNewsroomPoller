@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-18T00:50:09.510Z",
+  "updatedAt": "2026-12-18T00:55:06.578Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.571Z"
+      "lastSuccess": "2026-12-18T00:55:06.771Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.560Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-18T00:55:07.055Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.588Z"
+      "lastSuccess": "2026-12-18T00:55:06.642Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.626Z"
+      "lastSuccess": "2026-12-18T00:55:06.779Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.664Z"
+      "lastSuccess": "2026-12-18T00:55:06.923Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.623Z"
+      "lastSuccess": "2026-12-18T00:55:06.937Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.608Z"
+      "lastSuccess": "2026-12-18T00:55:06.661Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.594Z"
+      "lastSuccess": "2026-12-18T00:55:06.782Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.573Z"
+      "lastSuccess": "2026-12-18T00:55:06.807Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.603Z"
+      "lastSuccess": "2026-12-18T00:55:06.805Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.599Z"
+      "lastSuccess": "2026-12-18T00:55:06.822Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.726Z"
+      "lastSuccess": "2026-12-18T00:55:06.854Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.709Z"
+      "lastSuccess": "2026-12-18T00:55:06.858Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.722Z"
+      "lastSuccess": "2026-12-18T00:55:06.982Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.734Z"
+      "lastSuccess": "2026-12-18T00:55:06.929Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.591Z"
+      "lastSuccess": "2026-12-18T00:55:06.847Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T00:50:09.741Z"
+      "lastErrorAt": "2026-12-18T00:55:07.055Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.747Z"
+      "lastSuccess": "2026-12-18T00:55:07.069Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.888Z"
+      "lastSuccess": "2026-12-18T00:55:07.049Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.788Z"
+      "lastSuccess": "2026-12-18T00:55:07.111Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.846Z"
+      "lastSuccess": "2026-12-18T00:55:09.035Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:09.704Z"
+      "lastSuccess": "2026-12-18T00:55:06.925Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T00:50:10.055Z"
+      "lastSuccess": "2026-12-18T00:55:07.064Z"
     }
   },
   "items": [
+    {
+      "id": "story_057dba7fa9b59939",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "San Francisco launches new initiative after cash handout programs gain momentum nationwide",
+      "snippet": "San Francisco Mayor Daniel Lurie announced Baby Boost, offering direct cash assistance to as many as 900 new and expectant mothers over three years.",
+      "link": "https://www.foxnews.com/media/san-francisco-launches-new-initiative-after-cash-handout-programs-gain-momentum-nationwide",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T00:49:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_d5c4cb3fa62148d1",
       "source": "The Hill",
@@ -105,6 +119,19 @@
       "link": "https://thehill.com/newsletters/healthcare/6289732-federal-hemp-ban-business-impacts/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP25329644078127-e1764374359790.jpg?w=900",
       "publishedAt": "2026-12-18T00:46:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b5da8557c17502c6",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "New investigation into deadly Florida campsite shooting of 19-year-old",
+      "snippet": "Just two days after prosecutors said no one would be charged in the shooting death of 19-year-old Carey Washington Vinson, a Florida state attorney now says new witness accounts raised \"questions requiring further investigation.\" Tom Hanson",
+      "link": "https://www.cbsnews.com/video/new-investigation-into-deadly-florida-campsite-shooting-19-year-old/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T00:44:07.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -808,6 +835,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-17T23:25:22.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7f776a818588d4e9",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case - AP News",
+      "snippet": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON2tqZ2xEbkdEeDJ1bzRZRHRvSnhYMHJTc2FnVGp6UDB2RDFSNzdzR2JtVlc0Q3RpbjFtWWxNZ3g0b3NHWVpzeWNYQm5yaTRWQmx0MTZxaG05czFQOERWd1FxOHhvb2pwODkzYzlqamdsM2VlU2VLanc3ejlTdDRDOWNpMUc0V0pFbVd2NlFhSzFHNGwwZk1ibXYyS2ZEcV9HUTREb19oQ194am5IMWY3TXdnWQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-17T23:24:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2653,45 +2693,6 @@
       "link": "https://www.foxnews.com/media/view-hosts-debate-viral-clip-michelle-obama-talking-sex-toys-admit-uncomfortable",
       "imageUrl": null,
       "publishedAt": "2026-12-17T21:01:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_444ddfaf65334470",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "NASCAR's Natalie Decker shares behind-the-scenes of best day of her life, the day she wore a checkered bikini",
-      "snippet": "Natalie Decker shares behind-the-scenes footage from her viral QuicShine99 commercial, showing the checkered flag bikini and creative process on set.",
-      "link": "https://www.foxnews.com/outkick-sports/nascars-natalie-decker-shares-behind-scenes-best-day-her-life-day-she-wore-checkered-bikini",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T21:00:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_472a60b5a5e49859",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Apple News ran 652 negative Trump headlines in 11 months with only 3.4% positive, study finds",
-      "snippet": "The Media Research Center says Apple News ran 652 negative headlines about President Donald Trump in 11 months, with just 3.4% of its top stories framed as positive.",
-      "link": "https://www.foxnews.com/media/apple-news-ran-652-negative-trump-headlines-11-months-34-percent-positive-study-finds",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T21:00:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_421eab3caa161052",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Celtics' Jordan Walsh blanks on Ella Langley, mega-celebrities in 'Name That Random Celebrity' competition",
-      "snippet": "Jordan Walsh stumbled through the Celtics' celebrity guessing game, whiffing on Ben Stiller, Hilary Duff, Lady Gaga and Rory McIlroy during a TV timeout.",
-      "link": "https://www.foxnews.com/outkick-sports/celtics-jordan-walsh-blanks-ella-langley-mega-celebrities-name-that-random-celebrity-competition",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T21:00:12.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
