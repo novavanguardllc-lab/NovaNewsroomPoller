@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-18T03:10:09.710Z",
+  "updatedAt": "2026-12-18T03:15:09.099Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:09.923Z"
+      "lastSuccess": "2026-12-18T03:15:09.415Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.315Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-18T03:15:09.484Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:09.824Z"
+      "lastSuccess": "2026-12-18T03:15:09.234Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:09.940Z"
+      "lastSuccess": "2026-12-18T03:15:09.260Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.086Z"
+      "lastSuccess": "2026-12-18T03:15:09.393Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.042Z"
+      "lastSuccess": "2026-12-18T03:15:09.321Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:09.982Z"
+      "lastSuccess": "2026-12-18T03:15:09.298Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:09.961Z"
+      "lastSuccess": "2026-12-18T03:15:09.242Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.135Z"
+      "lastSuccess": "2026-12-18T03:15:09.440Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.093Z"
+      "lastSuccess": "2026-12-18T03:15:09.283Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.186Z"
+      "lastSuccess": "2026-12-18T03:15:09.469Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.148Z"
+      "lastSuccess": "2026-12-18T03:15:09.483Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.145Z"
+      "lastSuccess": "2026-12-18T03:15:09.488Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.177Z"
+      "lastSuccess": "2026-12-18T03:15:09.479Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.183Z"
+      "lastSuccess": "2026-12-18T03:15:09.458Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.124Z"
+      "lastSuccess": "2026-12-18T03:15:09.461Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T03:10:10.192Z"
+      "lastErrorAt": "2026-12-18T03:15:09.506Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.202Z"
+      "lastSuccess": "2026-12-18T03:15:09.500Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.402Z"
+      "lastSuccess": "2026-12-18T03:15:09.718Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.235Z"
+      "lastSuccess": "2026-12-18T03:15:09.584Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.299Z"
+      "lastSuccess": "2026-12-18T03:15:09.667Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.151Z"
+      "lastSuccess": "2026-12-18T03:15:09.567Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T03:10:10.287Z"
+      "lastSuccess": "2026-12-18T03:15:09.601Z"
     }
   },
   "items": [
+    {
+      "id": "story_ce3a4c0b875a6ad9",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+      "snippet": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
+      "link": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:11:43.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_27948eb45e3704d3",
       "source": "Wash Examiner",
@@ -105,6 +119,45 @@
       "link": "https://www.washingtonexaminer.com/news/investigations/4838673/national-somali-american-council-child-nutrition-fraud-operation/",
       "imageUrl": null,
       "publishedAt": "2026-12-18T03:06:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f4d9f72ef14ac188",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "What’s the latest update on the Woolworths cyber-attack? And is Coles going to cope with a Christmas rush?",
+      "snippet": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket.\nWoolworths has now been offline for more than week as one of the worst-affected victims of a cyber-hacking wave that has swept A",
+      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:04:53.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_a44f159fe95bba85",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+      "snippet": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm\nElizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors conceal",
+      "link": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:04:26.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_0b438c3608f00638",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Gabrielle Williams elected Victorian Labor leader as party of just nine MPs seeks to rebuild",
+      "snippet": "Former deputy premier takes on leadership after state election wipe-out as Natalie Suleyman named deputy leader\n\nGet our breaking news email, free app or daily news podcast\n\nThe former Victorian deputy premier, Gabrielle Williams, has been ",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/18/gabrielle-williams-elected-victorian-labor-leader-natalie-suleyman-deputy",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T03:02:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2643,58 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_a6430b34671f8616",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Jeffrey Epstein - AP News",
-      "snippet": "Jeffrey Epstein  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fd2RCQmRjRHlNRHlYZWdNTFZBRXpzeTZiLUhIMDJoY2xGLVJraFk3UmE4OUxsUEJ5RTVETF8xclJJMjFBR0x3S2NBaVJRWkE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:14:40.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cde6fe25e5341eed",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - Reuters",
-      "snippet": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:14:09.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d1a28cd65b4a572e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "James Taylor speaks for the first time about the ‘shocking news’ that fire destroyed his home - AP News",
-      "snippet": "James Taylor speaks for the first time about the ‘shocking news’ that fire destroyed his home  AP News",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTRiWmV5TWszMTI2dHVmMmlMSG9NWmhEZy1ZdTJlRUR6ZF9CWVp3RC1qYzFHX2pQUENoVzNMMEdGUjE2U1B0eGF1YTBLMDF1aDlzM0lxVFpCTXc1bEVpUWQ0WnI4MWZ1ek0tN0g0X19WSWh4Umc1MDJ2UE5vdlVwckdMdURqREZUeURfVjkzdmFUOVVteU9OY1ZPdEYzZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:14:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_79686bb36987e269",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
-      "snippet": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
-      "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-17T22:13:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
