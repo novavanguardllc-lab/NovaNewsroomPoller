@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-18T20:40:10.034Z",
+  "updatedAt": "2026-12-18T20:45:09.894Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.515Z"
+      "lastSuccess": "2026-12-18T20:45:10.196Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.277Z"
+      "lastSuccess": "2026-12-18T20:45:10.090Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.314Z"
+      "lastSuccess": "2026-12-18T20:45:10.254Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.711Z"
+      "lastSuccess": "2026-12-18T20:45:10.249Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.435Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-18T20:45:10.377Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.613Z"
+      "lastSuccess": "2026-12-18T20:45:10.049Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.574Z"
+      "lastSuccess": "2026-12-18T20:45:09.974Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.536Z"
+      "lastSuccess": "2026-12-18T20:45:10.310Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.558Z"
+      "lastSuccess": "2026-12-18T20:45:10.332Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.656Z"
+      "lastSuccess": "2026-12-18T20:45:10.371Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.038Z"
+      "lastSuccess": "2026-12-18T20:45:10.339Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.856Z"
+      "lastSuccess": "2026-12-18T20:45:10.376Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.555Z"
+      "lastSuccess": "2026-12-18T20:45:10.313Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.837Z"
+      "lastSuccess": "2026-12-18T20:45:10.299Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.259Z"
+      "lastSuccess": "2026-12-18T20:45:10.252Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.052Z"
+      "lastSuccess": "2026-12-18T20:45:10.337Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.092Z"
+      "lastSuccess": "2026-12-18T20:45:10.403Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.875Z"
+      "lastSuccess": "2026-12-18T20:45:10.354Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.325Z"
+      "lastSuccess": "2026-12-18T20:45:10.399Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-18T20:40:11.113Z"
+      "lastErrorAt": "2026-12-18T20:45:10.377Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:10.956Z"
+      "lastSuccess": "2026-12-18T20:45:10.074Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.173Z"
+      "lastSuccess": "2026-12-18T20:45:10.443Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-18T20:40:11.032Z"
+      "lastSuccess": "2026-12-18T20:45:10.534Z"
     }
   },
   "items": [
+    {
+      "id": "story_401dca7036263a9e",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
+      "snippet": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until January.",
+      "link": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks",
+      "imageUrl": "https://s.france24.com/media/display/fa1d9470-fb21-11f1-8180-dda51d11c6f2/w:1024/p:16x9/AFP-20261216-HL-RMILANI-3422616-v1-HighRes-FranceParisBhvMarais.jpg",
+      "publishedAt": "2026-12-18T20:40:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_242aedd87c2dd700",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "David Letterman says he would never work for Skydance's David Ellison, calls his staff 'suck ups'",
+      "snippet": "David Letterman says he would never work for Skydance's David Ellison, calling those who do \"suck-ups\" as his CBS feud over Colbert's canceled show rages on.",
+      "link": "https://www.foxnews.com/media/david-letterman-says-never-work-skydance-david-ellison-calls-staff-suck-ups",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T20:40:17.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d804ab82f2c4ab59",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Canada Supreme Court rules random traffic stops 'racial profiling'",
+      "snippet": "The Supreme Court said that random traffic stops in Quebec impose \"significant harms\" on Black people. The challenge was filed by Joseph-Christopher Luamba, who was stopped nearly a dozen times within 18 months.",
+      "link": "https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T20:39:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9eb0cb7064664a20",
       "source": "CBS News",
@@ -2653,45 +2693,6 @@
       "link": "https://www.nbcnews.com/video/mayor-mamdani-and-gov-hochul-pay-tribute-to-liang-jacky-jie-cai-275527237619",
       "imageUrl": null,
       "publishedAt": "2026-12-18T16:48:30.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5ced0493d51b83f4",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders - AP News",
-      "snippet": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1JWV1lVcHdRcjI4MWZWbXpJR2hmQkh6LXU3d3FOUVY5Z0h1eEc4V3ZmajVDNUJYS0o5ekROS3VhQV8xOUxpZWo3ZWQwM2JIQUdPUVZkVjg0UU1YWUtUbXd6clVVdTZNRGdrQmQwMXE0bjRteEo5SGV2U05SVlRKaXJ1cHR6UDVrNTFxQkxGMUFHZi1CSWZlNERTMS1YTGNYa2FFcy1yNUpZOFBpWmtqTVl2b1JYMnRu?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T16:47:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_b6ebaf3fcf54c21b",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  Music teacher gets life-changing Grammys surprise",
-      "snippet": "Dr. Justin Antos is the latest recipient of the Grammy Museum's Music Educator Award, which honors a current teacher each year.",
-      "link": "https://abcnews.com/video/139034775/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T16:46:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ce2d3a9692602600",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  Soccer star Erling Haaland goes undercover as Santa",
-      "snippet": "Haaland dressed up as Santa Claus and visited the biggest mall in Manchester, England, handing out Christmas gifts. See the reactions from children as they realize Santa is actually a World Cup star.",
-      "link": "https://abcnews.com/video/139032794/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T16:46:37.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
