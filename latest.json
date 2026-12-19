@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-19T00:20:09.534Z",
+  "updatedAt": "2026-12-19T00:25:06.759Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.577Z"
+      "lastSuccess": "2026-12-19T00:25:06.940Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.591Z"
+      "lastSuccess": "2026-12-19T00:25:06.903Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.595Z"
+      "lastSuccess": "2026-12-19T00:25:06.890Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.633Z"
+      "lastSuccess": "2026-12-19T00:25:06.960Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.607Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-19T00:25:07.286Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.588Z"
+      "lastSuccess": "2026-12-19T00:25:06.862Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.621Z"
+      "lastSuccess": "2026-12-19T00:25:07.010Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.626Z"
+      "lastSuccess": "2026-12-19T00:25:07.063Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.655Z"
+      "lastSuccess": "2026-12-19T00:25:07.016Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.798Z"
+      "lastSuccess": "2026-12-19T00:25:06.993Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.640Z"
+      "lastSuccess": "2026-12-19T00:25:07.060Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.778Z"
+      "lastSuccess": "2026-12-19T00:25:07.153Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.643Z"
+      "lastSuccess": "2026-12-19T00:25:07.052Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.702Z"
+      "lastSuccess": "2026-12-19T00:25:07.117Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.598Z"
+      "lastSuccess": "2026-12-19T00:25:06.900Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.670Z"
+      "lastSuccess": "2026-12-19T00:25:07.037Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.807Z"
+      "lastSuccess": "2026-12-19T00:25:07.168Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.707Z"
+      "lastSuccess": "2026-12-19T00:25:07.034Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.836Z"
+      "lastSuccess": "2026-12-19T00:25:07.248Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-19T00:20:09.807Z"
+      "lastErrorAt": "2026-12-19T00:25:07.150Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.615Z"
+      "lastSuccess": "2026-12-19T00:25:07.269Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.853Z"
+      "lastSuccess": "2026-12-19T00:25:07.285Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-19T00:20:09.774Z"
+      "lastSuccess": "2026-12-19T00:25:07.219Z"
     }
   },
   "items": [
@@ -108,6 +109,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_8028952a0b255ea3",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+      "snippet": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain.",
+      "link": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T00:13:48.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
     },
     {
       "id": "story_982ea1cdae24d617",
@@ -144,6 +158,19 @@
       "link": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
       "imageUrl": null,
       "publishedAt": "2026-12-19T00:07:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_77c7909139540d2b",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Luigi Mangione’s sentencing marks end of two-year saga that shocked America",
+      "snippet": "Mangione was sentenced to 35 years in prison for killing the UnitedHealthcare CEO, apologizing in court as Brian Thompson’s family spoke about the impact of his death\nWhen Luigi Mangione walked into a Manhattan federal courtroom Friday morn",
+      "link": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T00:05:56.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1930,6 +1957,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_25fdd134d86f7d01",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84 - AP News",
+      "snippet": "Geneviève Bujold, Oscar-nominated star of ‘Anne of the Thousand Days,’ dies at 84  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPenNkQU4xWE91TV9oTWFFaFp5TUZqZGJubDNVd1Y4STVBNWF1QnBJMHJQMWhlUUNrQmh0LUs2NEx1YWpTaDRzMEh3aUlaemFxTzJPdE1RTGdmaERLV2dERXA4RmhYWlJlTXVhWS03OHlLdmVQbVVfd180WUNDMnNPTkJZSVJEYmZM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-18T21:15:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_9bb84b8c0c05bb6c",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-18T20:08:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e47e41be6103abfe",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Trump administration gears up for a legal fight over new Epstein files law - AP News",
-      "snippet": "Trump administration gears up for a legal fight over new Epstein files law  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObDVteGFFalVKdHAzS2IzWVpaVV9nSVM1TDFZZTVXM3F6dVFhUWVtaFZNRlZERzJtdGlHSWVGemRmRFRGdTJtY2xDNDlMRjItQS1HRWRib0F3V0xNNFo5YmFNQzQxVVlNaUZCenFkY1VCZmNKbnNfT1ZKWHpWT2VJSmY4bUF5TDZaQzVyVHpOa0lyQV9MRDA0OFRQMUl1Ty1Uc1NjNENVbmU?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T20:07:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d7f7008ab8ea64e7",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
-      "snippet": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T20:06:49.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5e68c4bcf6576599",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-      "snippet": "Filimon Ghirmay had sought refuge in the US after fleeing and despite being granted protection against removal, was deported\nAn Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is be",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T20:06:26.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
