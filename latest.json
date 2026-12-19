@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-19T10:25:06.782Z",
+  "updatedAt": "2026-12-19T10:30:12.429Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.851Z"
+      "lastSuccess": "2026-12-19T10:30:12.480Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.856Z"
+      "lastSuccess": "2026-12-19T10:30:12.495Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.875Z"
+      "lastSuccess": "2026-12-19T10:30:12.501Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.966Z"
+      "lastSuccess": "2026-12-19T10:30:12.516Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.183Z"
+      "lastSuccess": "2026-12-19T10:30:12.993Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.949Z"
+      "lastSuccess": "2026-12-19T10:30:12.492Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.905Z"
+      "lastSuccess": "2026-12-19T10:30:12.542Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.981Z"
+      "lastSuccess": "2026-12-19T10:30:12.526Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.989Z"
+      "lastSuccess": "2026-12-19T10:30:12.529Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.960Z"
+      "lastSuccess": "2026-12-19T10:30:12.650Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.999Z"
+      "lastSuccess": "2026-12-19T10:30:12.534Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.023Z"
+      "lastSuccess": "2026-12-19T10:30:12.545Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.021Z"
+      "lastSuccess": "2026-12-19T10:30:12.551Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.929Z"
+      "lastSuccess": "2026-12-19T10:30:12.631Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.860Z"
+      "lastSuccess": "2026-12-19T10:30:12.498Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.979Z"
+      "lastSuccess": "2026-12-19T10:30:12.523Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.005Z"
+      "lastSuccess": "2026-12-19T10:30:12.665Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.995Z"
+      "lastSuccess": "2026-12-19T10:30:12.655Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.017Z"
+      "lastSuccess": "2026-12-19T10:30:12.683Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-19T10:25:06.996Z"
+      "lastErrorAt": "2026-12-19T10:30:12.659Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-19T10:25:06.937Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-19T10:30:12.721Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.039Z"
+      "lastSuccess": "2026-12-19T10:30:12.740Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-19T10:25:07.078Z"
+      "lastSuccess": "2026-12-19T10:30:12.718Z"
     }
   },
   "items": [
+    {
+      "id": "story_8ec78d7641eb740c",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "French cities ramp up as students urge better school conditions",
+      "snippet": "Alice de Brito, UNEF Vice President, is our guest.",
+      "link": "https://www.france24.com/en/french-cities-ramp-up-as-students-urge-better-school-conditions",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T10:28:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0c72501a82afdd9f",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Are you being duped by pro-China communists? Follow the money",
+      "snippet": "Question: What do the anti-data center and anti-Iran war movements have in common? Answer: They’re both pushed by anti-American groups aligned with foreign interests — and they’re both extremely successful at moving public opinion. Recent r",
+      "link": "https://www.washingtonexaminer.com/premium/4837582/china-funding-anti-data-center-iran-war-protests/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T10:26:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_427f83afb3f9cdf0",
       "source": "Wash Examiner",
@@ -118,6 +145,19 @@
       "link": "https://www.washingtonexaminer.com/opinion/4837250/how-eisenkot-successfully-assembled-a-coalition-and-vanquished-netanyahu/",
       "imageUrl": null,
       "publishedAt": "2026-12-19T10:19:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_66227142906c13c1",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "France faces a new day of protests amid Christmas shopping rush",
+      "snippet": "France is deploying heavy security Saturday to police a new day of protests, fearing a repeat on the last weekend of Christmas shopping of the riots and looting that rocked the country two months ago.",
+      "link": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush",
+      "imageUrl": "https://s.france24.com/media/display/3321b980-fb91-11f1-84f0-b345180e84f4/w:1024/p:16x9/EN-20261219-080141-080327-CS.jpg",
+      "publishedAt": "2026-12-19T10:18:49.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2656,45 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_6126c7e77893094a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Nvidia board consulted US national security officials before Huang's return - Reuters",
-      "snippet": "Nvidia board consulted US national security officials before Huang's return  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2J2X3lSUzFUUGRYT1d5U1ZuTGx1YjJEMWJvV3VqNThaYzloZ0pEbUVUV2dndDdodUVqQnlRZXJhTzB1TWZuTnU0bTg3ZWlKZVBmTzRlUzE5c1l4dXFLWHJ2cmh4ZDdDSktWR0dFMVFCeHpVN3NHMmM4TVluVzA4QnMtSC1MUjJhUVFJdEo3WWM3bnZGY1NGUDNrTUUwWll3WjF5WWJab0w2bWJDX2VRYzVWQXg5VU84VDdqUFJpNA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T23:27:40.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_17e82645efe9f546",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Immigrant detainees sue ICE contractor over wages as low as $3 a shift",
-      "snippet": "Private prison operator CoreCivic accused of enriching itself by not paying detainees who perform labor nationwide\nImmigrant detainees are suing private prison operator CoreCivic for wage theft, accusing the company of enriching itself from",
-      "link": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T23:26:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_40461f6e91f9d2c1",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Drones hit three ships off Romania, leaving one captain missing",
-      "snippet": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
-      "link": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-18T23:24:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
