@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-19T13:20:09.622Z",
+  "updatedAt": "2026-12-19T13:25:07.180Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.924Z"
+      "lastSuccess": "2026-12-19T13:25:07.370Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.889Z"
+      "lastSuccess": "2026-12-19T13:25:07.427Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.886Z"
+      "lastSuccess": "2026-12-19T13:25:07.424Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.932Z"
+      "lastSuccess": "2026-12-19T13:25:07.407Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.805Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-19T13:25:07.549Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.864Z"
+      "lastSuccess": "2026-12-19T13:25:07.329Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.883Z"
+      "lastSuccess": "2026-12-19T13:25:07.387Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.742Z"
+      "lastSuccess": "2026-12-19T13:25:07.452Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.717Z"
+      "lastSuccess": "2026-12-19T13:25:07.449Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.900Z"
+      "lastSuccess": "2026-12-19T13:25:07.471Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.784Z"
+      "lastSuccess": "2026-12-19T13:25:07.547Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.907Z"
+      "lastSuccess": "2026-12-19T13:25:07.609Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-19T13:20:09.933Z"
+      "online": true,
+      "lastSuccess": "2026-12-19T13:25:07.446Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.998Z"
+      "lastSuccess": "2026-12-19T13:25:07.536Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.724Z"
+      "lastSuccess": "2026-12-19T13:25:07.269Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.904Z"
+      "lastSuccess": "2026-12-19T13:25:07.627Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:10.063Z"
+      "lastSuccess": "2026-12-19T13:25:07.608Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.961Z"
+      "lastSuccess": "2026-12-19T13:25:07.584Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:10.144Z"
+      "lastSuccess": "2026-12-19T13:25:07.624Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-19T13:20:10.064Z"
+      "lastErrorAt": "2026-12-19T13:25:07.585Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:09.767Z"
+      "lastSuccess": "2026-12-19T13:25:07.655Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:10.088Z"
+      "lastSuccess": "2026-12-19T13:25:07.647Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-19T13:20:10.056Z"
+      "lastSuccess": "2026-12-19T13:25:07.729Z"
     }
   },
   "items": [
+    {
+      "id": "story_b83ac3fb0f8dd4ce",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline",
+      "snippet": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey Epstein.",
+      "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T13:18:24.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_3db2aaee2152e9e8",
       "source": "CBS News",
@@ -551,6 +564,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_dc45b524b5f61752",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Trump’s border wall threatens cacti of spiritual importance for a Native American tribe - AP News",
+      "snippet": "Trump’s border wall threatens cacti of spiritual importance for a Native American tribe  AP News",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWmdTeGJnZHJLcVhtNlBYSDRaS25LV2pIVjhWenZ1VHBBaUhtM0JpWTlyZHB3UHlSRXdQRGFrSTJVWDltSVhhZUdhSEw1RWJ5bUp3VzdUZWlzS05QOThHb0JIOUlOdFRZcHNGRU14cVlWbnc5MkdFcHZCS2s5aDZkcVNXTXppYk9rVWwyY05USnlzcnJ2RHF2cUlrbEdqS01xbFQ3dU9WWGpuNmZz?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T12:00:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_441bd2091eb0260e",
@@ -2667,32 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-19T02:34:43.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_77da0c819cf6b534",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Minnesota legislature drops Easter from calendar despite keeping other religious holidays",
-      "snippet": "Minnesota lawmakers removed Easter from the state’s legislative calendar despite keeping other religious holidays on the schedule, sparking controversy in the state. After Democrats won control of the state House last month, securing a gove",
-      "link": "https://www.washingtonexaminer.com/news/4840409/minnesota-legislature-drops-easter-calendar/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T02:33:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4cf71af6f78b0ebc",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Anthropic expands Claude safeguards, to block pretraining research - Reuters",
-      "snippet": "Anthropic expands Claude safeguards, to block pretraining research  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-19T02:29:01.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
