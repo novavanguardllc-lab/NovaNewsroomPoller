@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-19T03:10:10.187Z",
+  "updatedAt": "2026-12-19T03:15:09.339Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.350Z"
+      "lastSuccess": "2026-12-19T03:15:09.531Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.290Z"
+      "lastSuccess": "2026-12-19T03:15:09.492Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.352Z"
+      "lastSuccess": "2026-12-19T03:15:09.539Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.393Z"
+      "lastSuccess": "2026-12-19T03:15:09.550Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.655Z"
+      "lastSuccess": "2026-12-19T03:15:09.850Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.274Z"
+      "lastSuccess": "2026-12-19T03:15:09.417Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.373Z"
+      "lastSuccess": "2026-12-19T03:15:09.487Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.374Z"
+      "lastSuccess": "2026-12-19T03:15:09.534Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.258Z"
+      "lastSuccess": "2026-12-19T03:15:09.535Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.434Z"
+      "lastSuccess": "2026-12-19T03:15:09.597Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.355Z"
+      "lastSuccess": "2026-12-19T03:15:09.586Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.436Z"
+      "lastSuccess": "2026-12-19T03:15:09.603Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.370Z"
+      "lastSuccess": "2026-12-19T03:15:09.557Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.427Z"
+      "lastSuccess": "2026-12-19T03:15:09.578Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.287Z"
+      "lastSuccess": "2026-12-19T03:15:09.371Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.293Z"
+      "lastSuccess": "2026-12-19T03:15:09.552Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.448Z"
+      "lastSuccess": "2026-12-19T03:15:09.602Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.385Z"
+      "lastSuccess": "2026-12-19T03:15:09.554Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.551Z"
+      "lastSuccess": "2026-12-19T03:15:09.697Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-19T03:10:10.439Z"
+      "lastErrorAt": "2026-12-19T03:15:09.590Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.734Z"
+      "lastSuccess": "2026-12-19T03:15:09.465Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.490Z"
+      "lastSuccess": "2026-12-19T03:15:09.630Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-19T03:10:10.570Z"
+      "lastSuccess": "2026-12-19T03:15:09.676Z"
     }
   },
   "items": [
+    {
+      "id": "story_41d4de0e09f4623f",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Secret burial sites found in Mexico amid outcry over missing",
+      "snippet": "Mexican authorities and relatives of missing people have located at least 10 burial sites in northern Mexico.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/secret-burial-sites-found-in-mexico-amid-outcry-over-missing?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-19T03:06:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_20f35ca382c5491c",
       "source": "NYT",
@@ -2682,19 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 4
-    },
-    {
-      "id": "story_384d1834e2f21d3a",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Military pay on the line with NDAA fight. How much could troops lose?",
-      "snippet": "The House on Wednesday rejected the $1.15 trillion National Defense Authorization Act (NDAA), which included a 5 to 6 percent increase in base pay for troops. And the stall could impact servicemembers’ annual raises for 2027. The lower cham",
-      "link": "https://thehill.com/policy/defense/6291657-congress-ndaa-military-pay-raise-consequences/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/06/6a1e0373b5fb67.62370612-e1797629433134.jpeg?w=900",
-      "publishedAt": "2026-12-18T21:31:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
