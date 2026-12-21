@@ -104,6 +104,15 @@ function extractImage(entry) {
   return match ? match[1] : null;
 }
 
+// CourtListener docket feeds title every entry with just the case name, so
+// build a readable headline from the link (/docket/<id>/<doc>/... = document
+// number; #minute-entry = a text-only docket entry).
+function docketHeadline(source, link) {
+  const doc = (link.match(/\/docket\/\d+\/(\d+)(?:\/(\d+))?\//) || []);
+  const label = doc[1] ? `Doc ${doc[1]}${doc[2] ? ` (attachment ${doc[2]})` : ""}` : "docket entry";
+  return `New filing in ${source.caseName}: ${label}`;
+}
+
 async function pollSource(source, state, existingIds) {
   try {
     const feed = await parser.parseURL(source.url);
@@ -125,15 +134,16 @@ async function pollSource(source, state, existingIds) {
         id,
         source: source.name,
         sourceColor: source.color,
-        headline: entry.title || "(untitled)",
+        headline: source.kind === "docket" ? docketHeadline(source, link) : entry.title || "(untitled)",
         snippet: (entry.contentSnippet || "").slice(0, 240),
         link,
         imageUrl: extractImage(entry),
         publishedAt: entry.isoDate || new Date().toISOString(),
         tier: "routine",
-        topic: "news",
+        topic: source.topic || "news",
         corroboratedCount: 1,
       };
+      if (source.kind === "docket") item.kind = "docket";
       state.items.push(item);
       stored.push(item);
     }
@@ -155,7 +165,7 @@ async function pushToNtfy(item) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "X-Title": item.tier === "major" ? "Major breaking" : item.headline.slice(0, 60),
+        "X-Title": item.kind === "docket" ? "Court filing" : item.tier === "major" ? "Major breaking" : item.headline.slice(0, 60),
         "X-Priority": item.tier === "major" ? "5" : item.tier === "developing" ? "4" : "3",
       },
       body: JSON.stringify(item),
@@ -186,6 +196,9 @@ module.exports = async (req, res) => {
     const prevStatusKey = statusKey(state.sourceStatus);
     const prevItemCount = state.items.length;
 
+    // Docket feeds only alert once they've been seen before, so the first poll
+    // after adding one doesn't push its whole recent history.
+    const seenBefore = new Set(Object.keys(state.sourceStatus || {}).filter((k) => state.sourceStatus[k].lastSuccess));
     const results = await Promise.allSettled(sources.map((s) => pollSource(s, state, existingIds)));
     const newlyStoredItems = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
     // Forget sources that were removed from sources.js, so the phone stops
@@ -196,16 +209,28 @@ module.exports = async (req, res) => {
     }
 
     const windowStart = now.getTime() - CORROBORATION_WINDOW_MINUTES * 60 * 1000;
-    const recentItems = state.items.filter((i) => new Date(i.publishedAt).getTime() >= windowStart);
+    // Docket entries never count as corroboration for news stories.
+    const recentItems = state.items.filter((i) => i.kind !== "docket" && new Date(i.publishedAt).getTime() >= windowStart);
 
-    const rank = { routine: 0, developing: 1, major: 2 };
+    const rank = { routine: 0, developing: 1, major: 2, court: 1 };
     const toPush = [];
+    const docketPushed = new Set();
     for (const item of newlyStoredItems) {
+      if (item.kind === "docket") {
+        // One alert per case per poll (the newest entry); the rest reach the
+        // phone through latest.json.
+        if (seenBefore.has(item.source) && !docketPushed.has(item.source)) {
+          docketPushed.add(item.source);
+          item.alertedTier = "court";
+          toPush.push(item);
+        }
+        continue;
+      }
       const others = recentItems.filter((r) => r.id !== item.id);
       const matches = findCorroboratingItems(item, others);
 
       item.corroboratedCount = new Set([item.source, ...matches.map((m) => m.source)]).size; // distinct outlets
-      item.topic = classifyTopic(item.headline);
+      item.topic = item.topic === "legal" ? "legal" : classifyTopic(item.headline);
       item.tier = classifyTier({ item, matchingItems: matches });
 
       // Push only fresh alert-worthy stories, and only once per story at each

@@ -32,5 +32,13 @@ module.exports = [
   // USA Today removed Dec 21, 2026: its feed returns "402 Payment Required" on every poll.
   // { name: "USA Today",   color: "#3E5A8A", url: "https://rssfeeds.usatoday.com/usatoday-newstopstories", status: "VERIFIED — standard USA Today top-stories feed" },
   { name: "Wash Examiner", color: "#6A5A3E", url: "https://www.washingtonexaminer.com/feed/", status: "NEEDS-CHECK — guessed standard WordPress path, no confirmed source found, verify before trusting" },
+  // Legal sources (added Dec 21, 2026). topic "legal" puts them under the
+  // app's Legal filter. kind "docket" = a CourtListener search feed for one
+  // court case: entries only show up once someone pulls the filing from PACER
+  // into CourtListener's RECAP archive, so they can lag the court's own docket.
+  { name: "DOJ",         color: "#B9783E", topic: "legal", url: "https://www.justice.gov/news/rss?type=press_release&m=1", status: "VERIFIED Dec 21, 2026 — official DOJ press-release RSS" },
+  { name: "SCOTUSblog",  color: "#7E8FB0", topic: "legal", url: "https://www.scotusblog.com/feed/", status: "VERIFIED Dec 21, 2026 — Supreme Court news" },
+  { name: "Bensky docket", color: "#C9A227", topic: "legal", kind: "docket", caseName: "Bensky v. Blanche", url: "https://www.courtlistener.com/feed/search/?type=r&court=nysd&docket_number=26-cv-11140&order_by=entry_date_filed%20desc", status: "VERIFIED Dec 21, 2026 — S.D.N.Y. 1:26-cv-11140 via CourtListener" },
+  { name: "McGee docket",  color: "#C9A227", topic: "legal", kind: "docket", caseName: "McGee v. DOJ", url: "https://www.courtlistener.com/feed/search/?type=r&court=dcd&docket_number=26-cv-04437&order_by=entry_date_filed%20desc", status: "VERIFIED Dec 21, 2026 — D.D.C. 1:26-cv-04437 via CourtListener" },
   { name: "Semafor",     color: "#4A6A8A", url: "https://www.semafor.com/rss.xml", status: "VERIFIED — confirmed by independent users, not official docs, but consistently reported working" },
 ];
