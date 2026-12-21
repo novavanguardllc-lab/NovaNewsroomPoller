@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-21T06:30:12.501Z",
+  "updatedAt": "2026-12-21T06:35:06.366Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.625Z"
+      "lastSuccess": "2026-12-21T06:35:06.427Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.588Z"
+      "lastSuccess": "2026-12-21T06:35:06.419Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.609Z"
+      "lastSuccess": "2026-12-21T06:35:06.443Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.647Z"
+      "lastSuccess": "2026-12-21T06:35:06.505Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.691Z"
+      "lastSuccess": "2026-12-21T06:35:06.509Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.643Z"
+      "lastSuccess": "2026-12-21T06:35:06.465Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.689Z"
+      "lastSuccess": "2026-12-21T06:35:06.502Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.628Z"
+      "lastSuccess": "2026-12-21T06:35:06.461Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.684Z"
+      "lastSuccess": "2026-12-21T06:35:06.705Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.723Z"
+      "lastSuccess": "2026-12-21T06:35:06.586Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.662Z"
+      "lastSuccess": "2026-12-21T06:35:06.620Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.726Z"
+      "lastSuccess": "2026-12-21T06:35:06.629Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.853Z"
+      "lastSuccess": "2026-12-21T06:35:06.591Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.668Z"
+      "lastSuccess": "2026-12-21T06:35:06.559Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T06:30:12.741Z"
+      "lastErrorAt": "2026-12-21T06:35:06.610Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.681Z"
+      "lastSuccess": "2026-12-21T06:35:06.607Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.650Z"
+      "lastSuccess": "2026-12-21T06:35:06.600Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.747Z"
+      "lastSuccess": "2026-12-21T06:35:06.625Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.876Z"
+      "lastSuccess": "2026-12-21T06:35:06.707Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.981Z"
+      "lastSuccess": "2026-12-21T06:35:06.794Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.967Z"
+      "lastSuccess": "2026-12-21T06:35:06.761Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.851Z"
+      "lastSuccess": "2026-12-21T06:35:06.703Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T06:30:12.842Z"
+      "lastSuccess": "2026-12-21T06:35:06.744Z"
     }
   },
   "items": [
+    {
+      "id": "story_b9d7449df54aa59c",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "This NFL team could beat anybody. Their toughest opponent? Injuries.",
+      "snippet": "The Detroit Lions own a share of the lead in the NFL’s toughest division. They also lost yet another star to injury. Can they hold up as the postseason looms?",
+      "link": "https://www.nbcnews.com/sports/nfl/nfl-opponent-detroit-lions-minnesota-vikings-rcna615738",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T06:26:41.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_6086432dc2f9d59a",
       "source": "BBC",
@@ -2680,19 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-20T23:02:03.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3def6d3dffb1be1d",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port - Reuters",
-      "snippet": "Saudi-led coalition says Houthis attack pier at Jazan City industrial port  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYUlnRTQ5YXRuazZYOXZZbTJTMVlSTjBDc3Z3X1RsdE1GUEpLaGJfNWY5NlhmUkZ2VG5mbDF0d1JsSkszaXpRLXlSRVQxQnlVR0xUNFZ0c3FkY2FXbTFrVzBIUHY0d2k2Zm1jLXBoRzJ5RGpHVTFnLXpnaUxnYWlvTkZPUEM2aHhjMlhqbVU0SXM2bi1PMjhPd1FaXzM4ZjRONTd3N0hMSmlfMUdIVTFIR25QRkF3b1hJWDBKaE4zRWtjLXM?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-20T23:01:14.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
