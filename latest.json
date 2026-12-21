@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-21T12:30:13.017Z",
+  "updatedAt": "2026-12-21T12:35:07.292Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.071Z"
+      "lastSuccess": "2026-12-21T12:35:07.351Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.101Z"
+      "lastSuccess": "2026-12-21T12:35:07.399Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.139Z"
+      "lastSuccess": "2026-12-21T12:35:07.355Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.089Z"
+      "lastSuccess": "2026-12-21T12:35:07.333Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.166Z"
+      "lastSuccess": "2026-12-21T12:35:07.392Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.163Z"
+      "lastSuccess": "2026-12-21T12:35:07.394Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.198Z"
+      "lastSuccess": "2026-12-21T12:35:07.417Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.227Z"
+      "lastSuccess": "2026-12-21T12:35:07.557Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.216Z"
+      "lastSuccess": "2026-12-21T12:35:07.420Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.135Z"
+      "lastSuccess": "2026-12-21T12:35:07.389Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.098Z"
+      "lastSuccess": "2026-12-21T12:35:07.359Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.177Z"
+      "lastSuccess": "2026-12-21T12:35:07.441Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.244Z"
+      "lastSuccess": "2026-12-21T12:35:07.380Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.222Z"
+      "lastSuccess": "2026-12-21T12:35:07.457Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.212Z"
+      "lastSuccess": "2026-12-21T12:35:07.490Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.250Z"
+      "lastSuccess": "2026-12-21T12:35:07.449Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.287Z"
+      "lastSuccess": "2026-12-21T12:35:07.550Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.344Z"
+      "lastSuccess": "2026-12-21T12:35:07.520Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.262Z"
+      "lastSuccess": "2026-12-21T12:35:07.503Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T12:30:13.263Z"
+      "lastErrorAt": "2026-12-21T12:35:07.492Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.372Z"
+      "lastSuccess": "2026-12-21T12:35:07.565Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.159Z"
+      "lastSuccess": "2026-12-21T12:35:07.753Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T12:30:13.117Z"
+      "lastSuccess": "2026-12-21T12:35:07.763Z"
     }
   },
   "items": [
+    {
+      "id": "story_d857dccfea5d2f02",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "When Frankie Valli was awarded a star on Hollywood Walk of Fame",
+      "snippet": "In 2024, he was awarded a star on the Hollywood Walk of Fame for his work as the frontman for the band the Four Seasons.",
+      "link": "https://www.bbc.co.uk/news/videos/ckn887pp9090o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T12:31:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_345d1072f4fcdded",
       "source": "DW",
@@ -2680,19 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T08:47:21.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e6fc10b8565add2d",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Senate blocks Trump EEOC pick Matt Zandi after pregnancy rights uproar",
-      "snippet": "The Senate blocked Donald Trump's EEOC nominee Matt Zandi after he refused to say whether a woman fired by her employer for becoming pregnant is illegal.",
-      "link": "https://www.foxnews.com/politics/senate-blocks-trump-eeoc-nominee-matt-zandi",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T08:46:22.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
