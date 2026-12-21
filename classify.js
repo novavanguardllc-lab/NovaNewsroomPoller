@@ -26,21 +26,22 @@ function isSportsHeadline(headline) {
 }
 
 // tier: "major" | "developing" | "routine"
-// - major: wire source (AP/Reuters/UPI) alone, OR 4+ corroborating sources,
-//   OR 3+ sources within a tight 20-min window (fast-breaking pattern).
-// - developing: cleared the 2-source corroboration bar but didn't hit
-//   any major criteria.
-// - routine: single source, no corroboration yet — stored but no push.
-function classifyTier({ item, corroboratedCount, matchingItems, isWireSource }) {
-  if (isWireSource) return "major";
-  if (corroboratedCount >= 4) return "major";
-
+// Counts DISTINCT outlets (two items from the same outlet are one source).
+// - major: 4+ outlets, OR 3+ outlets within 30 minutes (fast-breaking pattern).
+// - developing: 2+ outlets.
+// - routine: one outlet. Wire stories (AP/Reuters/UPI) no longer jump straight
+//   to major on their own: AP and Reuters come in through a Google News search
+//   that runs hours behind, so "wire alone = major" turned every stale wire
+//   headline into a MAJOR BREAKING alert. They still count as corroboration.
+function classifyTier({ item, matchingItems }) {
   const now = Date.now();
-  const within20Min =
-    matchingItems.filter((m) => now - new Date(m.publishedAt).getTime() <= 20 * 60 * 1000).length + 1;
-  if (within20Min >= 3) return "major";
-
-  if (corroboratedCount >= 2) return "developing";
+  const outlets = new Set([item.source, ...matchingItems.map((m) => m.source)]);
+  const fast = new Set([
+    item.source,
+    ...matchingItems.filter((m) => now - new Date(m.publishedAt).getTime() <= 30 * 60 * 1000).map((m) => m.source),
+  ]);
+  if (outlets.size >= 4 || fast.size >= 3) return "major";
+  if (outlets.size >= 2) return "developing";
   return "routine";
 }
 

@@ -29,7 +29,8 @@ module.exports = [
   { name: "ABC News",    color: "#3E5A7A", url: "https://abcnews.go.com/abcnews/topstories", status: "NEEDS-CHECK — couldn't confirm current active endpoint" },
   { name: "NYT",         color: "#3E3E3E", url: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml", status: "VERIFIED — official NYT homepage feed" },
   { name: "Washington Post", color: "#5A3E3E", url: "https://feeds.washingtonpost.com/rss/national", status: "VERIFIED — official WaPo national feed" },
-  { name: "USA Today",   color: "#3E5A8A", url: "https://rssfeeds.usatoday.com/usatoday-newstopstories", status: "VERIFIED — standard USA Today top-stories feed" },
+  // USA Today removed Dec 21, 2026: its feed returns "402 Payment Required" on every poll.
+  // { name: "USA Today",   color: "#3E5A8A", url: "https://rssfeeds.usatoday.com/usatoday-newstopstories", status: "VERIFIED — standard USA Today top-stories feed" },
   { name: "Wash Examiner", color: "#6A5A3E", url: "https://www.washingtonexaminer.com/feed/", status: "NEEDS-CHECK — guessed standard WordPress path, no confirmed source found, verify before trusting" },
   { name: "Semafor",     color: "#4A6A8A", url: "https://www.semafor.com/rss.xml", status: "VERIFIED — confirmed by independent users, not official docs, but consistently reported working" },
 ];

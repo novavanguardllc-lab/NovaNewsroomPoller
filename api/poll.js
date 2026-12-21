@@ -10,7 +10,7 @@ const Parser = require("rss-parser");
 
 const sources = require("../sources");
 const { findCorroboratingItems } = require("../similarity");
-const { classifyTier, classifyTopic, WIRE_SOURCES } = require("../classify");
+const { classifyTier, classifyTopic } = require("../classify");
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN; // fine-grained PAT, Contents: read+write, scoped to this one repo
 const GITHUB_REPO = process.env.GITHUB_REPO; // e.g. "novavanguardllc-lab/novanewsroompoller"
@@ -21,6 +21,14 @@ const POLL_SECRET = process.env.POLL_SECRET; // shared secret — without this, 
 const RETENTION_DAYS = 7;
 const CORROBORATION_WINDOW_MINUTES = 90;
 const LATEST_FEED_SIZE = 200;
+// Feeds (DW, Politico, Semafor, even Reuters via Google News) keep listing
+// articles that are weeks or years old. Anything older than this is ignored,
+// otherwise it gets re-added (and pushed) every poll once retention deletes it.
+const MAX_ENTRY_AGE_HOURS = 48;
+// Only push alerts for stories this fresh; older ones still land in latest.json.
+const ALERT_MAX_AGE_MINUTES = 60;
+// ntfy.sh allows 250 messages a day per sender, so pushes are rationed.
+const MAX_PUSHES_PER_POLL = 8;
 
 const parser = new Parser({ timeout: 10000 });
 
@@ -31,7 +39,20 @@ async function githubGetFile(path) {
   if (res.status === 404) return { content: null, sha: null };
   if (!res.ok) throw new Error(`GitHub GET ${path} failed: ${res.status}`);
   const data = await res.json();
-  const raw = Buffer.from(data.content, "base64").toString("utf8").trim();
+  let raw;
+  if (data.content) {
+    raw = Buffer.from(data.content, "base64").toString("utf8").trim();
+  } else if (data.size > 0) {
+    // Files over 1 MB come back with an empty "content" field. Without this,
+    // a big state.json was read as "no prior state", so every story looked new.
+    const rawRes = await fetch(`https://api.github.com/repos/${GITHUB_REPO}/contents/${path}`, {
+      headers: { Authorization: `Bearer ${GITHUB_TOKEN}`, Accept: "application/vnd.github.raw" },
+    });
+    if (!rawRes.ok) throw new Error(`GitHub raw GET ${path} failed: ${rawRes.status}`);
+    raw = (await rawRes.text()).trim();
+  } else {
+    raw = "";
+  }
   if (!raw) return { content: null, sha: data.sha }; // file exists but is empty — treat like no prior state
   let content;
   try {
@@ -94,6 +115,10 @@ async function pollSource(source, state, existingIds) {
       if (!link) continue;
       const id = hashId(link);
       if (existingIds.has(id)) continue;
+      if (entry.isoDate) {
+        const ageMs = Date.now() - new Date(entry.isoDate).getTime();
+        if (!(ageMs <= MAX_ENTRY_AGE_HOURS * 3600 * 1000)) continue; // old (or unparseable) date: skip
+      }
       existingIds.add(id);
 
       const item = {
@@ -126,7 +151,7 @@ async function pollSource(source, state, existingIds) {
 async function pushToNtfy(item) {
   if (!NTFY_TOPIC) return;
   try {
-    await fetch(`${NTFY_SERVER}/${NTFY_TOPIC}`, {
+    const res = await fetch(`${NTFY_SERVER}/${NTFY_TOPIC}`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -135,6 +160,8 @@ async function pushToNtfy(item) {
       },
       body: JSON.stringify(item),
     });
+    if (!res.ok) console.error(`ntfy push rejected: ${res.status} ${await res.text().catch(() => "")}`);
+    return res.ok;
   } catch (err) {
     console.error("ntfy push failed:", err.message);
   }
@@ -165,16 +192,30 @@ module.exports = async (req, res) => {
     const windowStart = now.getTime() - CORROBORATION_WINDOW_MINUTES * 60 * 1000;
     const recentItems = state.items.filter((i) => new Date(i.publishedAt).getTime() >= windowStart);
 
+    const rank = { routine: 0, developing: 1, major: 2 };
+    const toPush = [];
     for (const item of newlyStoredItems) {
       const others = recentItems.filter((r) => r.id !== item.id);
       const matches = findCorroboratingItems(item, others);
-      const corroboratedCount = matches.length + 1;
-      const isWireSource = WIRE_SOURCES.includes(item.source);
 
-      item.corroboratedCount = corroboratedCount;
+      item.corroboratedCount = new Set([item.source, ...matches.map((m) => m.source)]).size; // distinct outlets
       item.topic = classifyTopic(item.headline);
-      item.tier = classifyTier({ item, corroboratedCount, matchingItems: matches, isWireSource });
+      item.tier = classifyTier({ item, matchingItems: matches });
+
+      // Push only fresh alert-worthy stories, and only once per story at each
+      // tier: if a matching story already alerted at this tier or higher, the
+      // phone has heard about it. (A developing story that becomes major still
+      // alerts once more.)
+      const ageMin = (now.getTime() - new Date(item.publishedAt).getTime()) / 60000;
+      const alreadyAlerted = matches.some((m) => rank[m.alertedTier || "routine"] >= rank[item.tier]);
+      if (rank[item.tier] > 0 && ageMin <= ALERT_MAX_AGE_MINUTES && !alreadyAlerted) {
+        item.alertedTier = item.tier;
+        toPush.push(item);
+      }
     }
+    toPush.sort((a, b) => rank[b.tier] - rank[a.tier]);
+    const pushing = toPush.slice(0, MAX_PUSHES_PER_POLL);
+    for (const item of toPush.slice(MAX_PUSHES_PER_POLL)) delete item.alertedTier;
 
     const cutoff = now.getTime() - RETENTION_DAYS * 24 * 60 * 60 * 1000;
     state.items = state.items
@@ -211,8 +252,17 @@ module.exports = async (req, res) => {
     // Parallel rather than sequential — pushing 10+ new items one at a
     // time could by itself add several seconds, eating into the function's
     // time budget for no reason since these pushes are independent.
-    await Promise.all(newlyStoredItems.map(pushToNtfy));
-    res.status(200).json({ ok: true, newItems: newlyStoredItems.length, total: state.items.length });
+    // Only alert-worthy stories are pushed now (routine ones reach the phone
+    // through latest.json). Pushing every new item blew through ntfy.sh's
+    // daily limit and real alerts were being dropped.
+    const pushResults = await Promise.all(pushing.map(pushToNtfy));
+    res.status(200).json({
+      ok: true,
+      newItems: newlyStoredItems.length,
+      pushed: pushResults.filter(Boolean).length,
+      pushFailed: pushResults.filter((r) => !r).length,
+      total: state.items.length,
+    });
   } catch (err) {
     console.error(err);
     res.status(500).json({ error: err.message });
