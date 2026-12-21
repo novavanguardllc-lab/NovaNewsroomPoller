@@ -188,6 +188,12 @@ module.exports = async (req, res) => {
 
     const results = await Promise.allSettled(sources.map((s) => pollSource(s, state, existingIds)));
     const newlyStoredItems = results.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
+    // Forget sources that were removed from sources.js, so the phone stops
+    // showing an "unavailable" banner for them.
+    const activeNames = new Set(sources.map((s) => s.name));
+    for (const name of Object.keys(state.sourceStatus || {})) {
+      if (!activeNames.has(name)) delete state.sourceStatus[name];
+    }
 
     const windowStart = now.getTime() - CORROBORATION_WINDOW_MINUTES * 60 * 1000;
     const recentItems = state.items.filter((i) => new Date(i.publishedAt).getTime() >= windowStart);
