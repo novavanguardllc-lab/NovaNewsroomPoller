@@ -1,102 +1,128 @@
 {
-  "updatedAt": "2026-12-21T11:10:09.620Z",
+  "updatedAt": "2026-12-21T11:15:09.054Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.713Z"
+      "lastSuccess": "2026-12-21T11:15:09.090Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.773Z"
+      "lastSuccess": "2026-12-21T11:15:09.179Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.679Z"
+      "lastSuccess": "2026-12-21T11:15:09.095Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.663Z"
+      "lastSuccess": "2026-12-21T11:15:09.121Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.763Z"
+      "lastSuccess": "2026-12-21T11:15:09.143Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.758Z"
+      "lastSuccess": "2026-12-21T11:15:09.158Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.781Z"
+      "lastSuccess": "2026-12-21T11:15:09.146Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.878Z"
+      "lastSuccess": "2026-12-21T11:15:09.161Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.771Z"
+      "lastSuccess": "2026-12-21T11:15:09.149Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.745Z"
+      "lastSuccess": "2026-12-21T11:15:09.175Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.684Z"
+      "lastSuccess": "2026-12-21T11:15:09.193Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-21T11:10:09.804Z"
+      "online": true,
+      "lastSuccess": "2026-12-21T11:15:09.213Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.803Z"
+      "lastSuccess": "2026-12-21T11:15:09.241Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.814Z"
+      "lastSuccess": "2026-12-21T11:15:09.180Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.836Z"
+      "lastSuccess": "2026-12-21T11:15:09.310Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.811Z"
+      "lastSuccess": "2026-12-21T11:15:09.199Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.864Z"
+      "lastSuccess": "2026-12-21T11:15:09.296Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.826Z"
+      "lastSuccess": "2026-12-21T11:15:09.325Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.873Z"
+      "lastSuccess": "2026-12-21T11:15:09.315Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T11:10:09.867Z"
+      "lastErrorAt": "2026-12-21T11:15:09.298Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:09.892Z"
+      "lastSuccess": "2026-12-21T11:15:09.347Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-21T11:10:10.044Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-21T11:15:09.420Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T11:10:10.069Z"
+      "lastSuccess": "2026-12-21T11:15:09.129Z"
     }
   },
   "items": [
+    {
+      "id": "story_efc3ca990994600c",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Couple's Christmas tree tradition started with a dropped $20 bill",
+      "snippet": "ABC News' Danny New talks to a New York couple who started an annual tradition with their local tree salesman due to lost money.",
+      "link": "https://abcnews.com/video/139086126/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T11:12:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_082f6054af9abb5b",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "OpenAI halts experiment after AI agents go rogue, host group wedding",
+      "snippet": "OpenAI said in preliminary findings published on Sunday that it had halted an experiment involving an internal AI model after agents began pursuing their own goals, including building a virtual world for a group wedding. The agents, created",
+      "link": "https://www.france24.com/en/technology/20261221-openai-halts-experiment-after-ai-agents-go-rogue-host-group-wedding",
+      "imageUrl": "https://s.france24.com/media/display/9f54aa86-fd2b-11f1-b0ab-b345180e84f4/w:1024/p:16x9/AP26316521033121.jpg",
+      "publishedAt": "2026-12-21T11:07:08.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_57f682f19155a711",
       "source": "AP",
@@ -300,6 +326,19 @@
       "snippet": "Republicans are worried President Trump’s Cabinet will be locked in place because of the difficulty of confirming replacements once Democrats hold firm control of the Senate in January. Presidents usually make course corrections by shaking ",
       "link": "https://thehill.com/homenews/senate/6292217-gop-fear-democrat-senate-control/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/TrumpCabinet_Bolton_AP_MarkSchiefelbein.jpg?w=900",
+      "publishedAt": "2026-12-21T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_834e95b5270001f1",
+      "source": "ProPublica",
+      "sourceColor": "#7A6A4A",
+      "headline": "We Compiled the Private School Regulations of Every State",
+      "snippet": "The post We Compiled the Private School Regulations of Every State appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/private-school-state-regulations-database",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/20261130-von-platen-private-school-research-final_maxHeight_3000_maxWidth_3000.jpg?w=1149",
       "publishedAt": "2026-12-21T11:00:00.000Z",
       "tier": "routine",
       "topic": "news",
@@ -2655,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T05:54:56.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_13afaa0a3e0807fc",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "GraniteShares Autocallable DRAM ETF (DRAC.OQ) | Stock Price & Latest News - Reuters",
-      "snippet": "GraniteShares Autocallable DRAM ETF (DRAC.OQ) | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Oc2ZXVWlYbEtidVlVaGV6aUtTTnN6SWQweUlJV2VMR19QTGFaLUJqdXdKMFNudERRcGIyTEVGUmcwMUY5SW5UcllfR1BZNVluRnlyNHJjWUZXOExHMGJn?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T05:53:09.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_cbe66cf113359cbd",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs - Reuters",
-      "snippet": "Four Chinese tech firms seek up to $275 million in Hong Kong IPOs  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRTBVN3ZjMkhGQ2gzVWpjMm12VHJMbHRKajZOSEZfY1NvOFVRbHBqZGw5ei0xMHdDM3V5MllzMTl4a3oyaHR5eG1NM1JrRnZqdDBqbnYxNkxIekYwQkN2YXo0RGtnYldoQjZ3bkQ3b042cDN1OXpMM1ZtbGlJb1lMTE1WLURNVnJndkdsR2FWZVFSM0x3ZkNxQ0hDVDM0WHZhTkMzbjlFSjVjTWZFWlpyRXBiSUJ4SklGdmZkQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T05:47:04.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f4d9f72ef14ac188",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "What’s the latest on the Woolworths cyber-attack and how is Coles coping with pre-Christmas demand?",
-      "snippet": "Online shopping at Woolworths is still down more than a week after a second hack at the Australian supermarket\n\nGet our breaking news email, free app or daily news podcast\n\nWoolworths has now been offline for more than week as one of the wo",
-      "link": "https://www.theguardian.com/technology/2026/dec/18/woolworths-cyber-attack-hack-coles-supermarkets-online-shopping-update-latest",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T05:45:55.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
