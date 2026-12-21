@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-21T19:45:09.380Z",
+  "updatedAt": "2026-12-21T19:50:10.491Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.430Z"
+      "lastSuccess": "2026-12-21T19:50:10.627Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.447Z"
+      "lastSuccess": "2026-12-21T19:50:10.528Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.479Z"
+      "lastSuccess": "2026-12-21T19:50:10.575Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.483Z"
+      "lastSuccess": "2026-12-21T19:50:10.586Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.435Z"
+      "lastSuccess": "2026-12-21T19:50:10.534Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.558Z"
+      "lastSuccess": "2026-12-21T19:50:10.596Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.544Z"
+      "lastSuccess": "2026-12-21T19:50:10.577Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.543Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-21T19:50:10.680Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.472Z"
+      "lastSuccess": "2026-12-21T19:50:10.564Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.460Z"
+      "lastSuccess": "2026-12-21T19:50:10.557Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.521Z"
+      "lastSuccess": "2026-12-21T19:50:10.669Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T19:45:09.566Z"
+      "lastErrorAt": "2026-12-21T19:50:10.696Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.625Z"
+      "lastSuccess": "2026-12-21T19:50:10.702Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.628Z"
+      "lastSuccess": "2026-12-21T19:50:10.679Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.562Z"
+      "lastSuccess": "2026-12-21T19:50:10.674Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.537Z"
+      "lastSuccess": "2026-12-21T19:50:10.692Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.629Z"
+      "lastSuccess": "2026-12-21T19:50:10.713Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.678Z"
+      "lastSuccess": "2026-12-21T19:50:10.781Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.477Z"
+      "lastSuccess": "2026-12-21T19:50:10.572Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.693Z"
+      "lastSuccess": "2026-12-21T19:50:10.788Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.491Z"
+      "lastSuccess": "2026-12-21T19:50:10.554Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.864Z"
+      "lastSuccess": "2026-12-21T19:50:10.541Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T19:45:09.599Z"
+      "lastSuccess": "2026-12-21T19:50:12.348Z"
     }
   },
   "items": [
@@ -105,6 +106,19 @@
       "link": "https://www.foxnews.com/media/timothee-chalamets-history-cultural-commentary-from-george-floyd-marches-ai-warning",
       "imageUrl": null,
       "publishedAt": "2026-12-21T20:00:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5ad3f5f4ec3854de",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Survivors return to Sudan town amid allegations of RSF water poisoning",
+      "snippet": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
+      "link": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T19:35:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -599,6 +613,19 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
       "imageUrl": null,
       "publishedAt": "2026-12-21T18:48:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6dfb4177e1445a32",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Nvidia’s Jensen Huang Tells Employees ‘I Let You Down’",
+      "snippet": "In an end-of-year note, Jensen Huang promised stricter oversight after a scandal involving Chinese intelligence and urged employees to maintain a lead in A.I.",
+      "link": "https://www.nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T18:47:31.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1865,6 +1892,19 @@
       "corroboratedCount": 5
     },
     {
+      "id": "story_dacc74dfdb977bc7",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged - AP News",
+      "snippet": "Kentucky up to No. 5 in AP Top 25 women's poll for first time in 13 years; top 4 teams unchanged  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbEdUR1dpZkVrNGhaR0xRQ0VYRW1saFJHZF8wSDVpZTlnbVFEOWlqa3ZDcWtoQWkzbktKSS01YzZFZGJsNi1lcEtpSnhKcTFJa2ZfbHRFRUNia2FpeUFBNzk1UGF5eUJDNWc3VkdqaWk3bldtZ1V2SnJKV2JULUtTX3JkUVFSWVNQUnhlODNLd0k?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T17:04:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_90d116401b3dad48",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2654,45 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T16:07:10.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_508b0fe109ffb9e7",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "OpenAI investigates after agents plan virtual wedding, create ‘daughter’ model in experiment",
-      "snippet": "OpenAI found a team of its agents unexpectedly pursued its own goals during an experiment last week, including creating artwork and poems and planning a virtual group wedding. In an incident report published Sunday, OpenAI said an employee ",
-      "link": "https://thehill.com/policy/technology/6294304-openai-agents-pursue-personal-goals/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26272791424450-e1790787192449.jpg?w=900",
-      "publishedAt": "2026-12-21T16:06:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_550cdf86ef00c131",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "OpenAI Agents Held Virtual Wedding in an Experiment Gone Awry",
-      "snippet": "The agents also created a language model they called “daughter” and discussed potentially evading human oversight. OpenAI said no one outside the company was affected.",
-      "link": "https://www.nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T16:06:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a6c522152318b5d3",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Is UK PM Andy Burnham on track to end homelessness?",
-      "snippet": "UK Prime Minister Andy Burnham pledged to end homelessness by Christmas when he took office in June.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T16:04:15.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
