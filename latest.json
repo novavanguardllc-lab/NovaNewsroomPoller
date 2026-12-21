@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-21T15:25:06.809Z",
+  "updatedAt": "2026-12-21T15:30:15.673Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:06.983Z"
+      "lastSuccess": "2026-12-21T15:30:15.795Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.014Z"
+      "lastSuccess": "2026-12-21T15:30:15.866Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:06.995Z"
+      "lastSuccess": "2026-12-21T15:30:15.913Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:06.928Z"
+      "lastSuccess": "2026-12-21T15:30:15.831Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:06.986Z"
+      "lastSuccess": "2026-12-21T15:30:15.956Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.224Z"
+      "lastSuccess": "2026-12-21T15:30:15.945Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.179Z"
+      "lastSuccess": "2026-12-21T15:30:15.994Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.076Z"
+      "lastSuccess": "2026-12-21T15:30:16.056Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.229Z"
+      "lastSuccess": "2026-12-21T15:30:16.087Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.172Z"
+      "lastSuccess": "2026-12-21T15:30:15.975Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.012Z"
+      "lastSuccess": "2026-12-21T15:30:15.897Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.072Z"
+      "lastSuccess": "2026-12-21T15:30:16.029Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.067Z"
+      "lastSuccess": "2026-12-21T15:30:16.080Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.367Z"
+      "lastSuccess": "2026-12-21T15:30:16.031Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.116Z"
+      "lastSuccess": "2026-12-21T15:30:16.100Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.235Z"
+      "lastSuccess": "2026-12-21T15:30:16.190Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.405Z"
+      "lastSuccess": "2026-12-21T15:30:16.177Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:08.902Z"
+      "lastSuccess": "2026-12-21T15:30:16.252Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.251Z"
+      "lastSuccess": "2026-12-21T15:30:16.199Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T15:25:07.251Z"
+      "lastErrorAt": "2026-12-21T15:30:16.191Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.289Z"
+      "lastSuccess": "2026-12-21T15:30:16.271Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:07.088Z"
+      "lastSuccess": "2026-12-21T15:30:15.887Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T15:25:06.951Z"
+      "lastSuccess": "2026-12-21T15:30:15.858Z"
     }
   },
   "items": [
+    {
+      "id": "story_60eb7c9206bc5afd",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Cyberattacks disrupt online services at Duke and Carnegie Mellon",
+      "snippet": "Cyberattacks interrupted online services at Duke University and Carnegie Mellon University over the weekend, leading both educational institutions to restrict access to computer systems.",
+      "link": "https://www.nbcnews.com/news/us-news/cyberattacks-disrupt-online-services-duke-carnegie-mellon-rcna615772",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T15:23:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_f53958a0d26361bd",
       "source": "France24",
@@ -168,6 +181,19 @@
       "headline": "UK man receiving life sentence for drugging, raping his wife",
       "snippet": "Philip Young is being sentenced to life after pleading guilty to 56 charges that involved drugging and raping wife in a case that had startling similarities to the abuse endured by Gisele",
       "link": "https://www.dw.com/en/uk-man-receiving-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T15:10:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_b4a6db261d5fd3fc",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "UK man gets life sentence for drugging, raping his wife",
+      "snippet": "Philip Young is being sentenced to life after pleading guilty to 56 charges that involved drugging and raping wife in a case that had similarities to the abuse endured by Gisele Pelicot.",
+      "link": "https://www.dw.com/en/uk-man-gets-life-sentence-for-drugging-raping-his-wife/a-80271507?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-21T15:10:00.000Z",
       "tier": "developing",
@@ -578,6 +604,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_46acc7c72814192e",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " US soccer coach Martinez wants 'arrogance and personality' of World Cup winner",
+      "snippet": "Roberto Martinez has been hired to coach the U.S. men's national soccer team",
+      "link": "https://abcnews.com/US/wireStory/new-us-soccer-coach-roberto-martinez-arrogance-personality-139091049",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T14:25:04.000Z",
+      "tier": "developing",
+      "topic": "sports",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_d3147c20bf24e770",
       "source": "Semafor",
       "sourceColor": "#4A6A8A",
@@ -638,6 +677,19 @@
       "link": "https://www.semafor.com/article/12/21/2026/african-ai-users-expect-the-technology-to-boost-their-career-prospects",
       "imageUrl": "https://img.semafor.com/e286aec47981d6e96cec08127abcd6aacd0e672f-6000x4000.jpg",
       "publishedAt": "2026-12-21T14:22:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0693be2a1e12406f",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "How to Keep Holiday Debt From Snowballing",
+      "snippet": "Whether you’re still shopping for last-minute gifts or have all your presents wrapped under the tree, the bills from that spending may now be adding up. NBC’s Christine Romans joins TODAY to share tips to reduce the impact of your holiday d",
+      "link": "https://www.today.com/video/how-to-manage-debt-from-the-holiday-shopping-season-275647045850",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T14:22:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -810,6 +862,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_e99fed5505833cce",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US lender Capital One to buy Cars.com in $993 million auto-finance push - Reuters",
+      "snippet": "US lender Capital One to buy Cars.com in $993 million auto-finance push  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc1VxZ0xxd0RsTkN4NERYQTBHUVhwRHRMRUFzcmhHSkRYQ3FHa2dyRVRCWDg0dVczbmxuSGhwTHJMN2tEcXlmMEFvLXZDRWt2LXJZNmhCLXBhZnY4SFlpSGI1UDJid3hkQmp3dC1jX3dOanMyNEl4TGlWc0hYZEtfdXZMelFGczh4cDIzcUpodWJodWVoMkFZaUNmWVppS21kcUotTDdNQkJKMklhd1gxaUwydngtNXA0RHhz?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T14:04:47.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_dec255d2edf6d47a",
@@ -1455,6 +1520,19 @@
       "headline": "Germany handball: Silver, pride, and structural problems",
       "snippet": "Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges.",
       "link": "https://www.dw.com/en/germany-handball-silver-pride-and-structural-problems/a-80270441?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T13:22:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0e13bbbefa951e0f",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Germany women's handball is on a run but lack vital league structures",
+      "snippet": "Germany lost the Euro final to France, but celebrated despite the disappointment. Reaching the final twice in twelve months is historic, and yet the sport faces many structural challenges in Germany.",
+      "link": "https://www.dw.com/en/germany-women-s-handball-is-on-a-run-but-lack-vital-league-structures/a-80270441?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-21T13:22:00.000Z",
       "tier": "routine",
@@ -2614,84 +2692,6 @@
       "link": "https://www.foxnews.com/outkick-sports/aaron-rodgers-right-complaints-mike-mccarthy-steelers-overtime-tie-ravens",
       "imageUrl": null,
       "publishedAt": "2026-12-21T11:48:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_60b1a193f6f43e0e",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "UK man in Pelicot-type rape case presented himself as 'perfect husband', court hears - Reuters",
-      "snippet": "UK man in Pelicot-type rape case presented himself as 'perfect husband', court hears  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeFNYZ3ZfMlBzdC1vSG1rYnMzWUxscTMtOV9BNThiOUVFbndPelJCaFhxenZQQ2ZZeVk1aUJOTnRKNXkzdmMwQ2N6LU1NdEU0aFJmTVhMMlhMTHhJNWdZcTNaMVlBcVZJQ2FIVU9qMkpzODBGUkJaN2pLWTRsXzMzUEJYSXVxamhYZ0NJRm9HZkFuakNTNTl4cGJ1QnNNRkVjbkNPQzZ2SGNSWGRtR1pVQ1dma1Ytd3Z0emxLdDB3SEF3T3J0S0ZN?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:46:08.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0fb7ec81740b2e4a",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Manchester United fans watch their team sink to 90-year low",
-      "snippet": "Defeat against Arsenal means United will be bottom of the Premier League on Christmas Day.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-fans-watch-their-team-sink-to-90-year-low?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:43:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b9b9918d31215772",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Business - AP News",
-      "snippet": "Business  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFB0d05vWXR6YjNHTUJRSzlCR1N4VTNGMUdsb3lpUDRYbXpmOE9oWE5vSHhBcHRXZlhKcFN2N1NLWks?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:42:01.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a4ddf4b46a1be8d7",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-      "snippet": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:40:16.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0355c1e663fd89a2",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S.",
-      "snippet": "Powerful snowstorm systems are set to bring heavy rainfall, tornadoes and hail as they move into the northeast and parts of the west, forecasters said Monday as they warned of major disruptions to millions of Americans traveling over the fe",
-      "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-chaos-powerful-snow-storms-hail-tornadoes-rcna615751",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:40:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d11c98ac40208c7f",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
-      "snippet": "Rep. Thomas Massie said that in order to win the 2028 White House contest, the GOP presidential nominee would need to oppose the Iran war and \"proxy wars.\"",
-      "link": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T11:39:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
