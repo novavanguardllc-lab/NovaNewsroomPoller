@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-21T09:05:06.875Z",
+  "updatedAt": "2026-12-21T09:10:10.506Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:06.914Z"
+      "lastSuccess": "2026-12-21T09:10:10.571Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:06.932Z"
+      "lastSuccess": "2026-12-21T09:10:10.572Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:06.972Z"
+      "lastSuccess": "2026-12-21T09:10:10.550Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.013Z"
+      "lastSuccess": "2026-12-21T09:10:10.637Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.033Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-21T09:10:10.751Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.031Z"
+      "lastSuccess": "2026-12-21T09:10:10.750Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.107Z"
+      "lastSuccess": "2026-12-21T09:10:10.676Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.028Z"
+      "lastSuccess": "2026-12-21T09:10:10.554Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.170Z"
+      "lastSuccess": "2026-12-21T09:10:10.769Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.127Z"
+      "lastSuccess": "2026-12-21T09:10:10.748Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.087Z"
+      "lastSuccess": "2026-12-21T09:10:10.697Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.162Z"
+      "lastSuccess": "2026-12-21T09:10:10.766Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.093Z"
+      "lastSuccess": "2026-12-21T09:10:10.692Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.073Z"
+      "lastSuccess": "2026-12-21T09:10:10.718Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-21T09:05:07.153Z"
+      "lastErrorAt": "2026-12-21T09:10:10.894Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.134Z"
+      "lastSuccess": "2026-12-21T09:10:10.708Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.076Z"
+      "lastSuccess": "2026-12-21T09:10:10.687Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.156Z"
+      "lastSuccess": "2026-12-21T09:10:10.871Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.178Z"
+      "lastSuccess": "2026-12-21T09:10:10.910Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:06.949Z"
+      "lastSuccess": "2026-12-21T09:10:10.651Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.373Z"
+      "lastSuccess": "2026-12-21T09:10:10.657Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.188Z"
+      "lastSuccess": "2026-12-21T09:10:10.893Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-21T09:05:07.233Z"
+      "lastSuccess": "2026-12-21T09:10:10.830Z"
     }
   },
   "items": [
+    {
+      "id": "story_594fabae367d0c9f",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Plans for overhaul of UK corporate reporting put savers at risk, campaigners warn",
+      "snippet": "Exclusive: Letter to select committee chair says proposed dilution of requirements should be ‘seriously interrogated’\nPlans to water down the corporate reporting requirements for companies are putting savers and the UK’s reputation as a pla",
+      "link": "https://www.theguardian.com/business/2026/dec/21/uk-corporate-reporting-rules-changes-letter-campaign-groups-experts",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T09:00:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_732bd09714902bee",
       "source": "DW",
@@ -2680,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T00:51:23.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_edbc134501628670",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30 - AP News",
-      "snippet": "Bo Nix sparks another late stunner, lifting the Broncos past the Raiders 31-30  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNlFyT1Y5QnRkdTI1VHpMU3pFeEZzVE80Q2E1Rkp6X0p4OHlERkUtRG9FYUxHUWd3aGxHMXlCbG5vTk5HUWE1TVU4d18yTEZjeEVlbTE5MnM0NEtESXF0UkZOdFBIMEc5eWMwNDF5SDl3ZXZJQTkxS0VoU2JGbzY4dFlMd2dvbU96WDE4ZHF3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T00:46:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
