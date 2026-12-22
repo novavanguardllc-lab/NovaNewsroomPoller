@@ -1,99 +1,99 @@
 {
-  "updatedAt": "2026-12-22T14:50:09.705Z",
+  "updatedAt": "2026-12-22T14:55:06.992Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.913Z"
+      "lastSuccess": "2026-12-22T14:55:07.136Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.794Z"
+      "lastSuccess": "2026-12-22T14:55:07.078Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.876Z"
+      "lastSuccess": "2026-12-22T14:55:07.274Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-22T14:50:10.037Z"
+      "online": true,
+      "lastSuccess": "2026-12-22T14:55:07.525Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.830Z"
+      "lastSuccess": "2026-12-22T14:55:07.294Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.933Z"
+      "lastSuccess": "2026-12-22T14:55:07.156Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.853Z"
+      "lastSuccess": "2026-12-22T14:55:07.255Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.071Z"
+      "lastSuccess": "2026-12-22T14:55:07.372Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.036Z"
+      "lastSuccess": "2026-12-22T14:55:07.338Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.027Z"
+      "lastSuccess": "2026-12-22T14:55:07.333Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.011Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-22T14:55:07.316Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.008Z"
+      "lastSuccess": "2026-12-22T14:55:07.318Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.990Z"
+      "lastSuccess": "2026-12-22T14:55:07.316Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.074Z"
+      "lastSuccess": "2026-12-22T14:55:07.329Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:09.967Z"
+      "lastSuccess": "2026-12-22T14:55:07.388Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.110Z"
+      "lastSuccess": "2026-12-22T14:55:07.380Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.179Z"
+      "lastSuccess": "2026-12-22T14:55:07.487Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.228Z"
+      "lastSuccess": "2026-12-22T14:55:07.471Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T14:50:10.079Z"
+      "lastErrorAt": "2026-12-22T14:55:07.406Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:11.771Z"
+      "lastSuccess": "2026-12-22T14:55:07.513Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.085Z"
+      "lastSuccess": "2026-12-22T14:55:07.493Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.050Z"
+      "lastSuccess": "2026-12-22T14:55:07.377Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T14:50:10.189Z"
+      "lastSuccess": "2026-12-22T14:55:07.571Z"
     }
   },
   "items": [
@@ -107,6 +107,19 @@
       "imageUrl": "https://cdnph.upi.com/ph/st/th/4541797617824/2026/upi_com/120990bcf0a09aeba13a78bd5d8305b4/v1.5/Venezuela-reshapes-its-economy-but-institutional-reforms-lag.jpg",
       "publishedAt": "2026-12-22T14:47:35.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5078c8f750d31b8f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Justin Thomas promises team chemistry has 'nothing to do' with winning Ryder Cup, claims Euros have drama too",
+      "snippet": "Justin Thomas pushes back on the team chemistry narrative plaguing the U.S. Ryder Cup team, telling \"No Laying Up\" every American squad has felt close.",
+      "link": "https://www.foxnews.com/outkick-sports/justin-thomas-promises-team-chemistry-nothing-winning-ryder-cup-claims-euros-drama-too",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T14:43:29.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2678,19 +2691,6 @@
       "headline": "How 'compute' went from a verb to the tech industry's favorite noun",
       "snippet": "The demand for \"compute\" — shorthand for \"computing power\" — is driving a linguistic shift from corporate boardrooms to Hollywood movies.",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6078859/compute-meaning-ai",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b4584007fd8306a5",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Some Hurricane Helene victims getting buyouts, more than two years later",
-      "snippet": "Hundreds of Hurricane Helene victims who applied for federal buyouts have begun receiving approvals following a drawn-out wait for assistance. Others remain in limbo.",
-      "link": "https://www.washingtonpost.com/health/2026/12/21/two-years-after-hurricane-helene-some-nc-homeowners-secure-buyouts/",
       "imageUrl": null,
       "publishedAt": "2026-12-22T11:00:00.000Z",
       "tier": "routine",
