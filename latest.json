@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-22T20:15:09.057Z",
+  "updatedAt": "2026-12-22T20:20:10.211Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.111Z"
+      "lastSuccess": "2026-12-22T20:20:10.323Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.098Z"
+      "lastSuccess": "2026-12-22T20:20:10.280Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.204Z"
+      "lastSuccess": "2026-12-22T20:20:10.348Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.565Z"
+      "lastSuccess": "2026-12-22T20:20:10.336Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.215Z"
+      "lastSuccess": "2026-12-22T20:20:10.346Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.518Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T20:20:10.572Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.119Z"
+      "lastSuccess": "2026-12-22T20:20:10.329Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.178Z"
+      "lastSuccess": "2026-12-22T20:20:10.372Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.200Z"
+      "lastSuccess": "2026-12-22T20:20:10.416Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.181Z"
+      "lastSuccess": "2026-12-22T20:20:10.389Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.154Z"
+      "lastSuccess": "2026-12-22T20:20:10.422Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.266Z"
+      "lastSuccess": "2026-12-22T20:20:10.383Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.142Z"
+      "lastSuccess": "2026-12-22T20:20:10.352Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.237Z"
+      "lastSuccess": "2026-12-22T20:20:16.628Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.135Z"
+      "lastSuccess": "2026-12-22T20:20:10.344Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.288Z"
+      "lastSuccess": "2026-12-22T20:20:10.411Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.249Z"
+      "lastSuccess": "2026-12-22T20:20:10.434Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.694Z"
+      "lastSuccess": "2026-12-22T20:20:10.517Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T20:15:09.290Z"
+      "lastErrorAt": "2026-12-22T20:20:10.390Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:11.153Z"
+      "lastSuccess": "2026-12-22T20:20:12.328Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.263Z"
+      "lastSuccess": "2026-12-22T20:20:10.408Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.257Z"
+      "lastSuccess": "2026-12-22T20:20:10.397Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T20:15:09.336Z"
+      "lastSuccess": "2026-12-22T20:20:10.549Z"
     }
   },
   "items": [
+    {
+      "id": "story_a561177f62d0e2d6",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Social Security trust fund may run out sooner than officials say, Wharton business study warns",
+      "snippet": "The Social Security retirement trust fund is expected to run out of reserves in June 2032, eight months earlier than trustees projected earlier this year, according to a new university report. The prediction from the University of Pennsylva",
+      "link": "https://www.washingtonexaminer.com/news/white-house/4842737/social-security-trust-fund-wharton-study/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:19:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1788f1b5aa85be32",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "🔴 SpaceX completes historic Starship double-catch in major breakthrough",
+      "snippet": "",
+      "link": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:17:52.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
+      "id": "story_6cd82e22d05e261b",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Hochul pardons 50 Cent for drug possession convictions",
+      "snippet": "Gov. Kathy Hochul (D-NY) pardoned Curtis “50 Cent” Jackson, 51, on Tuesday for his two past convictions on drug possession charges. “I am deeply grateful to Governor Hochul for granting me this pardon and for recognizing that mistakes made ",
+      "link": "https://www.washingtonexaminer.com/news/crime/4842836/hochul-pardons-50-cent-drug-convictions/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:17:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_23fa2fba2e2ba0d3",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Eisenkot to Meet Trump Amid Protests and Political Uncertainty in Israel",
+      "snippet": "Prime Minister Gadi Eisenkot’s first two weeks in office have been roiled by antigovernment demonstrations egged on by his predecessor, Benjamin Netanyahu.",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/eisenkot-israel-protests-trump-meeting.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:13:54.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_5e8acaf0204c63b8",
       "source": "ABC News",
@@ -108,6 +161,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_225f94c1da9a4658",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Live: Israel’s Eisenkot to meet Trump, marking first foreign trip as PM",
+      "snippet": "Eisenkot will meet Trump at his Florida home, bypassing the White House and Washington in first visit to the US.",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/22/live-israels-eisenkot-to-meet-trump-marking-first-foreign-trip-as-pm?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:01:27.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_af360086c1138f4d",
@@ -136,6 +202,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_8bbbf5b80d68e62f",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Cool change brings some relief as Australia’s Christmas Day weather forecast comes into focus",
+      "snippet": "Temperature forecast to drop as much as 20C on Wednesday across south-east, with cool winds, storms and rain expected\n\nGet our breaking news email, free app or daily news podcast\n\nCooler conditions are expected to bring some relief for fire",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T19:59:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_30cdac5dc3396388",
       "source": "DW",
       "sourceColor": "#B08A3E",
@@ -147,6 +226,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_b73f9c10a0487102",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "At least 23 killed after a landslide in Peru sweeps vehicles into a river",
+      "snippet": "This is the second major landslide to hit the country in two weeks, after heavy rains linked to El Nino.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T19:57:51.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_ffe3b30179dfa586",
@@ -251,6 +343,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_e98180e591f6af11",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability - AP News",
+      "snippet": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability  AP News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T19:47:00.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_8ddb34108e190d51",
@@ -872,6 +977,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/22/sixth-man-jailed-for-sexual-abuse-of-british-woman-in-pelicot-like-case?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-22T18:47:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_35aad3891c13acaa",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "What to Know About the Anti-Government Protests in Israel",
+      "snippet": "Thousands of right-wing Israelis have rallied against Prime Minister Gadi Eisenkot’s government, in demonstrations that have often targeted the Arab minority and turned violent.",
+      "link": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T18:47:04.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2575,123 +2693,6 @@
       "link": "https://www.foxnews.com/outkick/washington-huskies-favored-cover-independence-bowl-arizona-state-loses-key-players",
       "imageUrl": null,
       "publishedAt": "2026-12-22T16:37:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8b6144b4a26b4598",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Mystery drone attack kills one Iraqi and three Iranians: What do we know?",
-      "snippet": "Iraq has been caught between the competing ambitions of Tehran and Washington as it aims to strengthen its sovereignty.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:35:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_af2c13856fa4a9b8",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
-      "snippet": "Ocasio-Cortez backed a 2019 bill capping annual rent increases at 3% nationally, as her New York Senate race gains momentum with Hochul's support.",
-      "link": "https://www.foxnews.com/politics/hochul-backs-aoc-senate-affordability-economists-warn-her-rent-agenda-could-backfire",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:34:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_92c9b165de393f40",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Latest on powerful winter storm as it churns across U.S., impacting holiday travel",
-      "snippet": "A powerful winter storm is churning across the U.S., threatening holiday travel plans. CBS News' Rob Marciano has the latest.",
-      "link": "https://www.cbsnews.com/video/latest-on-powerful-winter-storm-as-it-churns-across-u-s-impacting-holiday-travel/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:34:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_59bbbba20e1c919d",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Sen. Jack Reed summons Hegseth to testify about Iran war on Jan. 12",
-      "snippet": "Defense Secretary Pete Hegseth has not appeared publicly before Congress since July.",
-      "link": "https://www.cbsnews.com/news/hegseth-senate-armed-services-january-12-2027/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:32:37.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_ab1611bc547bf49f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation - AP News",
-      "snippet": "Fencing events moved from Europe after sanctions clash with Russian athletes’ participation  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNR2pWU1h3NjVRY1M5NDN4NkJkMUs3SnNxRlNhTldRVElKbGlnbXBRbVg1NE03OXJCTS1yRDhaYjdOT3FBMFo2NkVKMEtyOTY1a0FRd1JTNHl0RkRuUHgtbUV0MGlCSG5UbHY2OG9DSllrSEVsMDdLUXZfRlIyV3BLVWZLOVZuTXk4b3N2Q3dRZEpPbjVySmFFa0ozVlZQdlJKY2ZmRktB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:32:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f72a1483861e3083",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "A simple game plan for cooking during in-between week, from Christmas to New Year’s - AP News",
-      "snippet": "A simple game plan for cooking during in-between week, from Christmas to New Year’s  AP News",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQllJajE4ZHYxUC1YNmpTd2J1TThacjZJa0FEa1kxU3BzUTJrQmNUN0Z1aFM5MFlEb08xQ01PNEhLdnRoTHdZajY0SUtONjdNSlBRM0VVZndRUmt1TksxVVRDQU1uM2lMTFdxTHdYVDhSZ0V2d0JfbE9WenNwb0tYX1VhVDlucjJJTVhIaktYUENlZVNXTXVuTFFwY2J1TEts?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:32:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dc15d33026f2e23e",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Congress actually did something during the lame duck session",
-      "snippet": "Former Rep. Jane Harman argues that recent bipartisan legislative successes in Congress demonstrate that the institution can function effectively despite ongoing political challenges.",
-      "link": "https://thehill.com/opinion/congress-blog/6296115-congress-actually-did-something/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273806278245-1.jpg?w=900",
-      "publishedAt": "2026-12-22T16:30:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_27f6ce16d0db928a",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death - AP News",
-      "snippet": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death  AP News",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPX0Fia1hMaEI4RjJ4MDFUaWZGVGZOeXFPNGhkSV9GYXV0bkh0WmhBeUJBcmdFMGFfMUUxRFhja0lzZDg5TENvODNlOFhWT0hRakhNRWRKVy05T0MydmtjTjJ0RmhIWXc5N3lCUVVwam8tel9kX3JtTVpMSkUzRmJEdlllUWh6ZlJHZ1ZyMVlGQmRDdkZYQjJPYXM3eHdtd091SHo2Nmg0a1h4b0d3YlNDZk1lRmZVQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:30:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_a6dadb267bcfb374",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Lauren Boebert debuts Cameo account hours after resigning from Congress",
-      "snippet": "Former Colorado congresswoman is charging $333 for videos averaging 37 seconds\nFormer Colorado congresswoman Lauren Boebert has started selling personalized video greetings on Cameo hours after abruptly resigning from Congress.\nAccording to",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/lauren-boebert-cameo-congress",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T16:29:28.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
