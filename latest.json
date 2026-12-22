@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-22T09:15:09.531Z",
+  "updatedAt": "2026-12-22T09:20:09.710Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.634Z"
+      "lastSuccess": "2026-12-22T09:20:09.828Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.585Z"
+      "lastSuccess": "2026-12-22T09:20:09.771Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.639Z"
+      "lastSuccess": "2026-12-22T09:20:09.788Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.663Z"
+      "lastSuccess": "2026-12-22T09:20:09.863Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.677Z"
+      "lastSuccess": "2026-12-22T09:20:09.790Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.667Z"
+      "lastSuccess": "2026-12-22T09:20:09.881Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.671Z"
+      "lastSuccess": "2026-12-22T09:20:10.001Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.680Z"
+      "lastSuccess": "2026-12-22T09:20:09.869Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.689Z"
+      "lastSuccess": "2026-12-22T09:20:09.876Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.717Z"
+      "lastSuccess": "2026-12-22T09:20:09.794Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.830Z"
+      "lastSuccess": "2026-12-22T09:20:09.932Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T09:15:09.725Z"
+      "lastErrorAt": "2026-12-22T09:20:09.884Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.835Z"
+      "lastSuccess": "2026-12-22T09:20:10.005Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.675Z"
+      "lastSuccess": "2026-12-22T09:20:09.855Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.714Z"
+      "lastSuccess": "2026-12-22T09:20:09.938Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.710Z"
+      "lastSuccess": "2026-12-22T09:20:09.999Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.697Z"
+      "lastSuccess": "2026-12-22T09:20:09.883Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.809Z"
+      "lastSuccess": "2026-12-22T09:20:09.984Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.695Z"
+      "lastSuccess": "2026-12-22T09:20:09.859Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.924Z"
+      "lastSuccess": "2026-12-22T09:20:10.067Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.938Z"
+      "lastSuccess": "2026-12-22T09:20:09.841Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.648Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T09:20:10.034Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T09:15:09.848Z"
+      "lastSuccess": "2026-12-22T09:20:10.018Z"
     }
   },
   "items": [
@@ -106,6 +107,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T13:00:15.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3e6c39fc0867875d",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Kim Jong Un vows nuclear buildup as North Korea adopts new measures",
+      "snippet": "North Korean leader Kim Jong Un said his country has adopted additional measures to strengthen its nuclear posture, state-run media reported Tuesday.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/22/Kim-Jong-Un-North-Korea-nuclear-buildup-party-meeting/7321797929614/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/7321797929614/2026/upi_com/07164eb3f66688093132bf2c06fbc498/v1.5/Kim-Jong-Un-vows-nuclear-buildup-as-North-Korea-adopts-new-measures.jpg",
+      "publishedAt": "2026-12-22T09:16:08.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -131,6 +145,45 @@
       "link": "https://www.dw.com/en/ai-advances-heighten-cybersecurity-risks-for-digital-banking/a-80268831?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-22T09:04:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3c97123c3a555d0f",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "MPs call in Royal Mail bosses to address ‘national scandal’ of very late deliveries",
+      "snippet": "Delays of up to five weeks to receive post reported despite company being repeatedly fined and told to improve\nRoyal Mail bosses are being summoned before MPs to address a “national scandal” that is leaving some people waiting five weeks to",
+      "link": "https://www.theguardian.com/business/2026/dec/22/mps-call-in-royal-mail-bosses-to-address-national-scandal-of-very-late-deliveries",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T09:00:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7da40ecaaca6a884",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
+      "snippet": "Scientists credit cleaner cars for 10-year turnaround but NO2 levels remain above WHO guidelines in many cities\nTraffic-related nitrogen dioxide pollution has roughly halved in western European cities over the past decade, a study has found",
+      "link": "https://www.theguardian.com/environment/2026/dec/22/nitrogen-dioxide-pollution-vehicles-halved-across-western-europe",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T09:00:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ecdbc525fa2b3a20",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "New Israeli PM Gadi Eisenkot to meet Donald Trump for first time on Tuesday",
+      "snippet": "Israeli leader will attempt to wipe slate clean with Trump, who has vented publicly about his distrust of Netanyahu\nIsrael’s new prime minister, Gadi Eisenkot, will meet Donald Trump on Tuesday for a high-stakes summit that both sides hope ",
+      "link": "https://www.theguardian.com/world/2026/dec/22/gadi-eisenkot-donald-trump-first-meeting",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T09:00:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2640,58 +2693,6 @@
       "link": "https://abcnews.com/Business/jensen-huang-sends-holiday-letter-nvidia-staffers-im/story?id=139101243",
       "imageUrl": null,
       "publishedAt": "2026-12-21T23:35:55.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7fc669a7ff8ed5b4",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iraq orders probe after ‘flagrant violation’ drone strike kills four",
-      "snippet": "Iraq's PM al-Zaidi called the attack a 'flagrant violation' of international law and ordered an immediate investigation.",
-      "link": "https://www.aljazeera.com/news/2026/12/21/iraq-orders-probe-after-flagrant-violation-drone-strike-kills-four?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:35:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c197fa842acf8138",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-      "snippet": "The outgoing Colorado Republican congresswoman delivered a scripture-filled farewell speech, saying she plans to remain politically active \nOutgoing Colorado congresswoman Lauren Boebert resigned Monday, delivering a scripture-referencing f",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:33:40.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_d267a6a216b539cf",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Michigan’s Bryce Underwood disaster proves even the fattest NIL checks can’t buy a franchise quarterback",
-      "snippet": "Bryce Underwood's costly NIL gamble in Ann Arbor fizzled after 17 TDs and 16 picks over two seasons, and Michigan now has money for the portal.",
-      "link": "https://www.foxnews.com/outkick-sports/michigans-bryce-underwood-disaster-proves-even-fattest-nil-checks-cant-buy-franchise-quarterback",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:33:24.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0135d9c16cedc91b",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Greenland’s leader prepared for Maduro-style capture by US over Trump’s Arctic push",
-      "snippet": "Greenland’s prime minister revealed that officials prepared for a U.S. military operation similar to the one that captured Venezuelan dictator Nicolas Maduro as President Donald Trump pushed to annex the self-governing Danish territory. In ",
-      "link": "https://www.washingtonexaminer.com/news/world/4842148/greenland-has-prepared-for-siege-like-leader-nicolas-maduro-capture-trump-minister-calls-it-absurd/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T23:31:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
