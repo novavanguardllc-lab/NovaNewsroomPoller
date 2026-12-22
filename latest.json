@@ -1,98 +1,98 @@
 {
-  "updatedAt": "2026-12-22T11:15:10.904Z",
+  "updatedAt": "2026-12-22T11:20:09.909Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.032Z"
+      "lastSuccess": "2026-12-22T11:20:10.005Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:10.977Z"
+      "lastSuccess": "2026-12-22T11:20:09.972Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.009Z"
+      "lastSuccess": "2026-12-22T11:20:09.980Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:10.997Z"
+      "lastSuccess": "2026-12-22T11:20:10.075Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.006Z"
+      "lastSuccess": "2026-12-22T11:20:09.977Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.095Z"
+      "lastSuccess": "2026-12-22T11:20:10.084Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.005Z"
+      "lastSuccess": "2026-12-22T11:20:10.077Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.002Z"
+      "lastSuccess": "2026-12-22T11:20:10.107Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.073Z"
+      "lastSuccess": "2026-12-22T11:20:10.051Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.018Z"
+      "lastSuccess": "2026-12-22T11:20:10.039Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.062Z"
+      "lastSuccess": "2026-12-22T11:20:10.067Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T11:15:11.097Z"
+      "lastErrorAt": "2026-12-22T11:20:10.133Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.111Z"
+      "lastSuccess": "2026-12-22T11:20:10.142Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.083Z"
+      "lastSuccess": "2026-12-22T11:20:10.086Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.132Z"
+      "lastSuccess": "2026-12-22T11:20:10.117Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.043Z"
+      "lastSuccess": "2026-12-22T11:20:10.103Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.133Z"
+      "lastSuccess": "2026-12-22T11:20:10.111Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.204Z"
+      "lastSuccess": "2026-12-22T11:20:10.205Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.014Z"
+      "lastSuccess": "2026-12-22T11:20:10.091Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.211Z"
+      "lastSuccess": "2026-12-22T11:20:10.178Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.379Z"
+      "lastSuccess": "2026-12-22T11:20:10.323Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.341Z"
+      "lastSuccess": "2026-12-22T11:20:10.036Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T11:15:11.149Z"
+      "lastSuccess": "2026-12-22T11:20:11.811Z"
     }
   },
   "items": [
@@ -105,6 +105,19 @@
       "link": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
       "imageUrl": null,
       "publishedAt": "2026-12-22T13:00:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b4971eb24a7d87bc",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Tens of thousands without power as winter storms threaten year’s busiest travel day",
+      "snippet": "Heavy snow, thunderstorms and flooding are threatening to derail the busiest holiday travel week in 20 years. Here’s where the severe weather is hitting hardest.",
+      "link": "https://www.nbcnews.com/weather/winter-weather/christmas-travel-snow-ice-power-cuts-weather-storms-rcna615932",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T11:11:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2682,19 +2695,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_1de14f2f6dfd067a",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump shares photo of White House ballroom column construction ",
-      "snippet": "President Trump on Monday posted a photo of column construction for his controversial White House ballroom. The photo, which was shared to his Truth Social platform, showed a crane lifting the top of a column with the Washington Monument in",
-      "link": "https://thehill.com/homenews/administration/6296218-trump-white-house-ballroom-construction/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26325786818276-e1795382582882.jpg?w=900",
-      "publishedAt": "2026-12-22T03:33:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
