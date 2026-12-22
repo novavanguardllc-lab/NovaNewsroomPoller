@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-22T18:40:10.730Z",
+  "updatedAt": "2026-12-22T18:45:09.834Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.012Z"
+      "lastSuccess": "2026-12-22T18:45:09.912Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:10.962Z"
+      "lastSuccess": "2026-12-22T18:45:10.045Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.169Z"
+      "lastSuccess": "2026-12-22T18:45:10.053Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.530Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T18:45:10.159Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.110Z"
+      "lastSuccess": "2026-12-22T18:45:10.050Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.466Z"
+      "lastSuccess": "2026-12-22T18:45:10.446Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.208Z"
+      "lastSuccess": "2026-12-22T18:45:10.018Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.277Z"
+      "lastSuccess": "2026-12-22T18:45:10.128Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.151Z"
+      "lastSuccess": "2026-12-22T18:45:10.157Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.127Z"
+      "lastSuccess": "2026-12-22T18:45:09.918Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.047Z"
+      "lastSuccess": "2026-12-22T18:45:09.970Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.114Z"
+      "lastSuccess": "2026-12-22T18:45:09.954Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.187Z"
+      "lastSuccess": "2026-12-22T18:45:10.009Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.316Z"
+      "lastSuccess": "2026-12-22T18:45:10.207Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.075Z"
+      "lastSuccess": "2026-12-22T18:45:10.071Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.472Z"
+      "lastSuccess": "2026-12-22T18:45:10.194Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.369Z"
+      "lastSuccess": "2026-12-22T18:45:10.140Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.448Z"
+      "lastSuccess": "2026-12-22T18:45:10.430Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T18:40:11.568Z"
+      "lastErrorAt": "2026-12-22T18:45:10.175Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:13.374Z"
+      "lastSuccess": "2026-12-22T18:45:10.272Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.556Z"
+      "lastSuccess": "2026-12-22T18:45:10.191Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.497Z"
+      "lastSuccess": "2026-12-22T18:45:10.211Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T18:40:11.649Z"
+      "lastSuccess": "2026-12-22T18:45:10.295Z"
     }
   },
   "items": [
@@ -108,6 +109,32 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_6deaffeea93aea08",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Lebanon: Ex-president Michel Aoun slams port blast indictment",
+      "snippet": "Aoun said \"I am the one who accuses\" after a judge referred him to parliament and several top officials were arrested in connection with the deadly 2020 port blast that killed more than 2020.",
+      "link": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T18:38:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e7af56e4974d2210",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Court dismisses Trump administration's attempt to block Mary Peltola's win in Alaska Senate race",
+      "snippet": "A federal appeals court is dismissing an effort by the Trump administration to block Democrat Mary Peltola's win in Alaska's U.S. Senate race.",
+      "link": "https://www.pbs.org/newshour/politics/court-dismisses-trump-administrations-attempt-to-block-mary-peltolas-win-in-alaska-senate-race",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T18:36:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_6010aaf0d8f8ccce",
@@ -456,6 +483,19 @@
       "link": "https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433",
       "imageUrl": null,
       "publishedAt": "2026-12-22T18:00:28.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dc4a56472051d767",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "The Chaos of Amazon Is Staring Right at Us",
+      "snippet": "Consumers rely on the site more than ever. But actually shopping on Amazon can be maddening.",
+      "link": "https://www.nytimes.com/2026/12/22/technology/amazon-ads-buying-experience.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T18:00:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -977,6 +1017,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T17:14:33.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fa352250be11a343",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "S&P downgrades Nvidia rating to 'AA-' - Reuters",
+      "snippet": "S&P downgrades Nvidia rating to 'AA-'  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T17:13:43.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2641,58 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T15:09:26.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b078427c060a071b",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Richard Portnow, veteran character actor from ‘The Sopranos,’ dies at 79",
-      "snippet": "Richard Portnow, the Brooklyn-born character actor who played Uncle Junior’s slippery defense attorney on HBO’s “The Sopranos,” has died by suicide. He was 79.",
-      "link": "https://www.nbcnews.com/pop-culture/celebrity/richard-portnow-veteran-character-actor-sopranos-dies-79-rcna615952",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T15:06:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_27d47c3bffa9482e",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US approves $12bn ballistic warning system sale to Saudi Arabia",
-      "snippet": "Riyadh has contended with onslaught of attacks from Yemen-based Houthis, raising questions about air defence.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-sale-to-saudi-arabia?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T15:06:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2f119904fdb6a2e9",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
-      "snippet": "Fallynn Everton says a biological male took her playing time as Alliance Defending Freedom fights to defend Proposition 134 in Boulder County Court.",
-      "link": "https://www.foxnews.com/outkick-sports/colorado-female-volleyball-players-fight-defend-ban-biological-males-girls-sports",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T15:05:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_49ad4e07e12aa2ec",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "Tehran threatens revenge for U.S. strike that killed 3 Iranians in Iraq",
-      "snippet": "Iran's security chief vowed to avenge deadly U.S. attacks on Iran and southern Iraq, including the \"assassination\" of three of its citizens.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/22/Iran-threaten-revenge-for-US-strikes/9691797945224/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/9691797945224/2026/upi/242ac0d2dfd29008390a772119bcdb6a/v1.5/Tehran-threatens-revenge-for-US-strike-that-killed-3-Iranians-in-Iraq.jpg",
-      "publishedAt": "2026-12-22T15:04:32.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
