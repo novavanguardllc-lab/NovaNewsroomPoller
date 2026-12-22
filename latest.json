@@ -1,98 +1,98 @@
 {
-  "updatedAt": "2026-12-22T03:00:16.133Z",
+  "updatedAt": "2026-12-22T03:05:07.532Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.270Z"
+      "lastSuccess": "2026-12-22T03:05:07.654Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.174Z"
+      "lastSuccess": "2026-12-22T03:05:07.612Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.210Z"
+      "lastSuccess": "2026-12-22T03:05:07.626Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.213Z"
+      "lastSuccess": "2026-12-22T03:05:07.598Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.193Z"
+      "lastSuccess": "2026-12-22T03:05:07.695Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.275Z"
+      "lastSuccess": "2026-12-22T03:05:07.724Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.255Z"
+      "lastSuccess": "2026-12-22T03:05:07.697Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.252Z"
+      "lastSuccess": "2026-12-22T03:05:07.624Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.202Z"
+      "lastSuccess": "2026-12-22T03:05:07.594Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.206Z"
+      "lastSuccess": "2026-12-22T03:05:07.621Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.240Z"
+      "lastSuccess": "2026-12-22T03:05:07.689Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T03:00:16.332Z"
+      "lastErrorAt": "2026-12-22T03:05:07.752Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.360Z"
+      "lastSuccess": "2026-12-22T03:05:07.764Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.317Z"
+      "lastSuccess": "2026-12-22T03:05:07.744Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.314Z"
+      "lastSuccess": "2026-12-22T03:05:07.748Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.471Z"
+      "lastSuccess": "2026-12-22T03:05:07.737Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.333Z"
+      "lastSuccess": "2026-12-22T03:05:07.792Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.772Z"
+      "lastSuccess": "2026-12-22T03:05:07.789Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.248Z"
+      "lastSuccess": "2026-12-22T03:05:07.617Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.400Z"
+      "lastSuccess": "2026-12-22T03:05:07.797Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.598Z"
+      "lastSuccess": "2026-12-22T03:05:07.982Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.190Z"
+      "lastSuccess": "2026-12-22T03:05:07.962Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T03:00:16.426Z"
+      "lastSuccess": "2026-12-22T03:05:07.836Z"
     }
   },
   "items": [
@@ -1341,6 +1341,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T23:06:00.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e36d4f9e0d7960b6",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Sports Law Seen as Imperfect Solution to College Athletics Problems",
+      "snippet": "The legislation to overhaul college athletics, which dominates campus culture at many schools, will solve some, but not all, of their sports-related problems.",
+      "link": "https://www.nytimes.com/2026/12/21/us/protect-college-sports-act-universities-student-athletes.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T23:05:50.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2679,19 +2692,6 @@
       "link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
       "imageUrl": null,
       "publishedAt": "2026-12-21T21:14:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_358ba2c7133b4841",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "White House says proposed health insurance rule could cut small business premiums by 16 percent",
-      "snippet": "A new proposed rule from the Labor Department would allow small businesses to pool for health insurance, a policy that the White House praised on Monday. Under the proposal from Labor’s Employee Benefits Security Administration, small emplo",
-      "link": "https://thehill.com/policy/healthcare/6295428-labor-proposes-small-business-ahp/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/07/sonderlingkeith_071626gn02_w.jpg?w=900",
-      "publishedAt": "2026-12-21T21:13:03.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
