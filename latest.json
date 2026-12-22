@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-22T15:25:07.649Z",
+  "updatedAt": "2026-12-22T15:30:14.622Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.981Z"
+      "lastSuccess": "2026-12-22T15:30:14.772Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.960Z"
+      "lastSuccess": "2026-12-22T15:30:14.694Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.930Z"
+      "lastSuccess": "2026-12-22T15:30:14.776Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.773Z"
+      "lastSuccess": "2026-12-22T15:30:15.157Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.814Z"
+      "lastSuccess": "2026-12-22T15:30:14.879Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.916Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T15:30:15.129Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.896Z"
+      "lastSuccess": "2026-12-22T15:30:14.735Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.045Z"
+      "lastSuccess": "2026-12-22T15:30:14.851Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.966Z"
+      "lastSuccess": "2026-12-22T15:30:14.902Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.801Z"
+      "lastSuccess": "2026-12-22T15:30:14.888Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.753Z"
+      "lastSuccess": "2026-12-22T15:30:14.918Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.740Z"
+      "lastSuccess": "2026-12-22T15:30:14.885Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.856Z"
+      "lastSuccess": "2026-12-22T15:30:14.908Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.052Z"
+      "lastSuccess": "2026-12-22T15:30:15.051Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.013Z"
+      "lastSuccess": "2026-12-22T15:30:14.874Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.152Z"
+      "lastSuccess": "2026-12-22T15:30:14.956Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:07.993Z"
+      "lastSuccess": "2026-12-22T15:30:14.988Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.143Z"
+      "lastSuccess": "2026-12-22T15:30:15.040Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T15:25:08.148Z"
+      "lastErrorAt": "2026-12-22T15:30:14.957Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.725Z"
+      "lastSuccess": "2026-12-22T15:30:14.933Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.073Z"
+      "lastSuccess": "2026-12-22T15:30:14.915Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.020Z"
+      "lastSuccess": "2026-12-22T15:30:14.953Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T15:25:08.212Z"
+      "lastSuccess": "2026-12-22T15:30:15.103Z"
     }
   },
   "items": [
+    {
+      "id": "story_e6cbd7ee9ad6b322",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Syrian mother, daughter stuck at Munich Airport amid asylum dispute",
+      "snippet": "The Munich Administrative Court says the mother and her child arrived without valid papers and should not have been allowed in the country. The Bavarian Refugee Council has criticized their living conditions.",
+      "link": "https://www.dw.com/en/syrian-mother-daughter-stuck-at-munich-airport-amid-asylum-dispute/a-80279246?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T15:24:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ac36a095c6f9b49d",
       "source": "The Hill",
@@ -105,6 +119,19 @@
       "link": "https://thehill.com/homenews/campaign/6296925-sarah-matthews-vance-white-house/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Sarah-Matthews-JD-Vance-122126.png?w=900",
       "publishedAt": "2026-12-22T15:20:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_848d8f280f8bf0d4",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Netanyahu claims successor rejected last-minute Iran strike plan in ‘tragic decision’",
+      "snippet": "Former Israeli Prime Minister Benjamin Netanyahu says Gadi Eisenkot rejected a last-minute Iran strike, a \"tragic decision\" that cost Israel a key window.",
+      "link": "https://www.foxnews.com/media/netanyahu-claims-successor-rejected-last-minute-iran-strike-plan-tragic-decision",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T15:20:14.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2666,32 +2693,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXBha2xIcWc0NFV3eHF5ZXpHd2JqbUpOV3B3OEdwU3NuS19SdmNJQS1hVk8xQ2FIWmI4M1NORFN0MVpIV2l4Q2hBTHBGaWxOWVNjWHJ2S3ZHZ2NLU1kwQmx3REV2Z00xUVdGSEZsT3hYbW1lU1NaektRYjdKTENMZDRiYzM1YVMyTHFSUHA2UWVta01hMWhldnlyNXJyT1JmbGd6N2lpTDN3OGpQdXc?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-22T11:36:33.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ae7712152822bf8",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "As measles roars back in richer nations, Romania points to a grim future - Reuters",
-      "snippet": "As measles roars back in richer nations, Romania points to a grim future  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdzBYeDl3azJlVzFaaHRXaEpfNDVFUHpWUDZoZzRSZnJKNzQ5UEt2LUtEVUoxUVRVVVFibEZsLWNHTTRJSE1aVTl2LVhWSFJSeW9VWkhHWm1ZTlh4ZG9FWVpYd1Z5ajgtaDR4WmlzMGNwc1Rsd1Q0UWRHeTNwR21zS0xkUXZ1ZGpKZTNMbDZSdGxsdnpOc2tmdHpIRzI0NzJEdzR4VGVrY0twVEpuajdZZW55VkFIR1N6T0NEY2JMRkN4TkVJQ1FHSW5QMXo?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T11:35:55.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_00adae4509aeebd8",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Brazil police carry out searches in money-laundering probe involving Flavio Bolsonaro, sources say - Reuters",
-      "snippet": "Brazil police carry out searches in money-laundering probe involving Flavio Bolsonaro, sources say  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3VidWNNM1VoSEc1QWhSLUZRb1E1SjJId2tobGxNTTRVVmwtUTZQejJOMFNDNi1TS3BYMzJ5R1N2b3FNbHhwYldDc0t6S1BadGtZTUF5bjBUZFlybXJYbEVZTDY3T2FoQVFVMHpBTWZOYXpfVTc1MU5LRnY2aThLSHp4cEc3WkFCNTBSTjJDQ1oxVWtUcWw4NTJmZENjR3ljX0hvdEJLODNJaE44N0NkX25IR3Q1Tlk1NE1MSV9tRXg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T11:35:18.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
