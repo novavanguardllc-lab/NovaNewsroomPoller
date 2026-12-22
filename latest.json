@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-22T00:35:07.522Z",
+  "updatedAt": "2026-12-22T00:40:10.875Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.733Z"
+      "lastSuccess": "2026-12-22T00:40:10.951Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.594Z"
+      "lastSuccess": "2026-12-22T00:40:10.933Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.768Z"
+      "lastSuccess": "2026-12-22T00:40:11.083Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.930Z"
+      "lastSuccess": "2026-12-22T00:40:10.988Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.652Z"
+      "lastSuccess": "2026-12-22T00:40:10.978Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.871Z"
+      "lastSuccess": "2026-12-22T00:40:11.123Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.812Z"
+      "lastSuccess": "2026-12-22T00:40:10.991Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.887Z"
+      "lastSuccess": "2026-12-22T00:40:10.995Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.776Z"
+      "lastSuccess": "2026-12-22T00:40:11.013Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.690Z"
+      "lastSuccess": "2026-12-22T00:40:11.023Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.866Z"
+      "lastSuccess": "2026-12-22T00:40:11.080Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T00:35:07.827Z"
+      "lastErrorAt": "2026-12-22T00:40:11.095Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.878Z"
+      "lastSuccess": "2026-12-22T00:40:11.132Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.874Z"
+      "lastSuccess": "2026-12-22T00:40:11.136Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.824Z"
+      "lastSuccess": "2026-12-22T00:40:11.105Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.794Z"
+      "lastSuccess": "2026-12-22T00:40:11.049Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.832Z"
+      "lastSuccess": "2026-12-22T00:40:11.156Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.992Z"
+      "lastSuccess": "2026-12-22T00:40:11.247Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.630Z"
+      "lastSuccess": "2026-12-22T00:40:11.019Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.998Z"
+      "lastSuccess": "2026-12-22T00:40:11.145Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.753Z"
+      "lastSuccess": "2026-12-22T00:40:11.337Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.714Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T00:40:11.308Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T00:35:07.844Z"
+      "lastSuccess": "2026-12-22T00:40:11.119Z"
     }
   },
   "items": [
@@ -105,6 +106,58 @@
       "link": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
       "imageUrl": null,
       "publishedAt": "2026-12-22T13:00:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8393ba694cf9ee3b",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Ruby Franke, YouTuber convicted of child abuse, denied parole",
+      "snippet": "Ruby Franke and her codefendant Jodi Hildebrandt will next have an opportunity to make their cases for parole at hearings in April 2032.",
+      "link": "https://www.cbsnews.com/news/ruby-franke-denied-parole-utah-2032/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T00:38:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_50f9fc57bc921bc8",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Some Democratic governors opting into Trump education tax program after others reject it",
+      "snippet": "Gov. Mikie Sherrill opts New Jersey into President Donald Trump's federal scholarship tax credit, citing expanded resources for students ahead of Jan. 1.",
+      "link": "https://www.foxnews.com/media/democratic-governors-opting-trump-education-tax-program-after-others-reject",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T00:32:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4005a17d07750c1e",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "'Looksmaxxing' streamer Clavicular pleads not guilty to rape of 17-year-old",
+      "snippet": "The \"looksmaxxing\" livestreamer Braden Peters, known as Clavicular, pleaded not guilty Monday to charges that he gave a 17-year-old girl alcohol and then raped her at his family's Cape Cod home.",
+      "link": "https://www.pbs.org/newshour/nation/looksmaxxing-streamer-clavicular-pleads-not-guilty-to-rape-of-17-year-old",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T00:30:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_308f2658db37747c",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "‘They’re Here’ and the Year the People of Minneapolis Saved America",
+      "snippet": "Watching the new documentary ‘They’re Here’ is a reminder of how far America has traveled in 2026, from true dread to the beginnings of hope.",
+      "link": "https://www.nytimes.com/2026/12/21/opinion/minneapolis-ice-theyre-here-documentary.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T00:29:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -548,6 +601,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-21T23:25:56.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e6451ce58296698d",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together - AP News",
+      "snippet": "Nike terminates relationship with Rockets star Kevin Durant after nearly 20 years together  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdHZDUGs3ZXptaG1PT0NPNmpiYnE2WFVaWXdmaFNVcjE5ckIxR0d5bzI2WjAtbDRqNWU4ZnFsZWxYOEZ5b3ljV3ZNTEJYdzczTzJfejJYcVlnaVQ1T0ltYkxmZ3NNOTFRbl83ektyLWk5bmRwclB0WXZnaWJhM1FMdy1hMFhUbHBFM1E?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T23:24:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2628,71 +2694,6 @@
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/10/OP_Prediction-markets_102826_Illo_CJ-Adobe.png?w=900",
       "publishedAt": "2026-12-21T20:15:11.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_81e10775fa4775d2",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Buffalo mass shooter convicted in federal trial, could get death penalty",
-      "snippet": "The white supremacist who killed 10 people and wounded three others in a Buffalo, New York, mass shooting has been found guilty of federal hate crimes and firearms violations.",
-      "link": "https://www.cbsnews.com/news/buffalo-hate-crime-trial-veridct-could-lead-to-death-penalty/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T20:14:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_86c2b8fd4575acda",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage - AP News",
-      "snippet": "Ex-Olympian takes 1st step toward suing government for charging him with Reflecting Pool damage  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWmJmN0dvWWRBVlh4MHJmTmlSQVFBdWU0TGd6N1lwN0RhNGRub2hMT3BYQlhCOW9Ycm9jWS04RlVCd0RlSzVJOGtTVDBpeG1DcmRxMS05TjJPUURXTFdXRmxadjFWbFNrb3gzVUNzWUJoTWRDd1RqelNYZ2k5UzJfcElIY2tYeTZ3RXhtRXFjMVE0TVZQbVJwZF9ybVB3QjIxNDl3Ug?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T20:11:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ac3930b00010240",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "U.S. revokes visas of 9 Latin Americans accused of helping China undermine American interests",
-      "snippet": "The State Department announced Monday that Secretary of State Marco Rubio had taken action against the nine over allegations of involvement with Beijing to promote pro-China rhetoric and policies at the expense of U.S. policy and business i",
-      "link": "https://www.pbs.org/newshour/politics/u-s-revokes-visas-of-9-latin-americans-accused-of-helping-china-undermine-american-interests",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T20:10:34.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_350a3233cb06fc12",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants",
-      "snippet": "A boat decked out in Christmas decor was carrying 19 suspected illegal immigrants. It was stopped off Point Loma, one of seven alleged smuggling attempts off Southern California.",
-      "link": "https://www.foxnews.com/us/christmas-boat-parade-disguise-fails-coast-guard-intercepts-19-suspected-illegal-immigrants",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T20:08:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f9aa59d2d5bfc812",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Michigan denies Consumers’ plan to sell 13 dams to a private equity firm - AP News",
-      "snippet": "Michigan denies Consumers’ plan to sell 13 dams to a private equity firm  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYXZoR3duSl81RDRkNjlMTEdpN2VRQ25FdUN2ajRXQ2hWREx5ZnNHNkExamV2RXdIckl0TllfaTVSM3lZeHNnMFREWkltV2R0T09CQU9QZ0pSZHZZVHZWNHZkempGd0lqSzkwdTVQSmgzdTQ3V0x1dFhlVGswUWUzSXdXRVpIS0tiWm8yVWUxYWEwdkpLcFFhLXFrMlZpOW9CM1NxREdTTVpLMmdT?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-21T20:08:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
