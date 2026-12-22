@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-22T12:10:10.071Z",
+  "updatedAt": "2026-12-22T12:15:09.610Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.107Z"
+      "lastSuccess": "2026-12-22T12:15:09.801Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.120Z"
+      "lastSuccess": "2026-12-22T12:15:09.710Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.124Z"
+      "lastSuccess": "2026-12-22T12:15:09.757Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.132Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-22T12:15:09.872Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.134Z"
+      "lastSuccess": "2026-12-22T12:15:09.735Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.143Z"
+      "lastSuccess": "2026-12-22T12:15:10.082Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.147Z"
+      "lastSuccess": "2026-12-22T12:15:09.779Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.171Z"
+      "lastSuccess": "2026-12-22T12:15:09.910Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.176Z"
+      "lastSuccess": "2026-12-22T12:15:09.921Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.178Z"
+      "lastSuccess": "2026-12-22T12:15:09.879Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.181Z"
+      "lastSuccess": "2026-12-22T12:15:09.884Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.183Z"
+      "lastSuccess": "2026-12-22T12:15:09.871Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.193Z"
+      "lastSuccess": "2026-12-22T12:15:09.817Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.195Z"
+      "lastSuccess": "2026-12-22T12:15:09.874Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.202Z"
+      "lastSuccess": "2026-12-22T12:15:09.856Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.206Z"
+      "lastSuccess": "2026-12-22T12:15:09.864Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.220Z"
+      "lastSuccess": "2026-12-22T12:15:09.840Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.254Z"
+      "lastSuccess": "2026-12-22T12:15:10.018Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T12:10:10.257Z"
+      "lastErrorAt": "2026-12-22T12:15:09.933Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.271Z"
+      "lastSuccess": "2026-12-22T12:15:10.042Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.276Z"
+      "lastSuccess": "2026-12-22T12:15:09.954Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.284Z"
+      "lastSuccess": "2026-12-22T12:15:09.931Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:10:10.332Z"
+      "lastSuccess": "2026-12-22T12:15:10.065Z"
     }
   },
   "items": [
@@ -108,6 +109,45 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_87fbc56b2efd46ca",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Enemies on Yemen’s battlefield, loving brothers on the phone",
+      "snippet": "Across enemy lines, two brothers maintain family ties despite fighting for opposing sides in Yemen's war.",
+      "link": "https://www.aljazeera.com/features/2026/12/22/enemies-on-yemens-battlefield-loving-brothers-on-the-phone?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:13:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_43655d2e7af749ed",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israeli forces besiege Balata camp, arrest dozens in West Bank raids",
+      "snippet": "Residents fear mass displacement as soldiers seize homes.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/israeli-forces-besiege-balata-camp-arrest-dozens-in-west-bank-raids?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:12:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0f638a08fb0020c2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Bodies of Iranians killed in drone strike arrive in Iran",
+      "snippet": "The bodies of three Iranian nationals killed in a drone strike in southern Iraq have arrived in Iran",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:12:33.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_819a3fcec3c7e2b3",
@@ -287,6 +327,19 @@
       "link": "https://www.theguardian.com/politics/live/2026/dec/22/energy-support-poorer-households-andy-burnham-labour-kemi-badenoch-conservatives-uk-politics-latest-news",
       "imageUrl": null,
       "publishedAt": "2026-12-22T11:52:21.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_20cd143c61938aa9",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "India bans ‘overseas citizens’, foreigners from antigovernment protests",
+      "snippet": "People holding Overseas Citizen of India cards and foreign nationals barred from participating in strikes and protests.",
+      "link": "https://www.aljazeera.com/news/2026/12/22/india-bans-overseas-citizens-foreigners-from-antigovernment-protests?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T11:52:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2643,58 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
-    },
-    {
-      "id": "story_0e49a1b80449c850",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Nigeria shuts some Niger border crossings over refugee influx - Reuters",
-      "snippet": "Nigeria shuts some Niger border crossings over refugee influx  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXZ2Qjk5eWxaSlFUN2VnakZERGpNelM1aVYyRGdFaVU4ekQ0MzBBRW5yRFBwOHEtbE9ObjJ0VW5DYlBNVzV2SnFYTWhlaE1XVjBBZ0dQaVBWckEyTW9lM0xPNEUzYUVPeVFmZExhZEIwcDhIc19HUlU0MkdSa3NvSG9HWHU5QTBTZFJkbGpsSlVSUzVTNWo1dUhFLXNUV3VTbVhsNzhMTnNETmNjdDBR?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T06:43:12.000Z",
-      "tier": "major",
-      "topic": "sports",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_9a63b8bed4794e94",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Argentine court to rule if Maradona killed by negligent doctors",
-      "snippet": "The high-intensity six-month trial of Diego Maradona's medical team will come to a climax in Buenos Aires Tuesday as judges rule whether the three doctors, two nurses, and a psychologist caring for the football legend after a minor brain su",
-      "link": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-      "imageUrl": "https://s.france24.com/media/display/fd3a809e-ce87-11f1-825c-bd65831edece/w:1024/p:16x9/AP26294565079879.jpg",
-      "publishedAt": "2026-12-22T06:40:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b9cd67f4404e0c56",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "‘We joke about dying while dancing’: How Kyiv’s techno scene helps Daryna live with war",
-      "snippet": "Daryna, 25, is a cybersecurity journalist. A music lover, she discovered techno after Russia's full-scale invasion of Ukraine. Music helps her process her emotions and feel part of a community, especially at Kyiv's legendary K41 club. FRANC",
-      "link": "https://www.france24.com/en/europe/20261222-kyiv-techno-scene-dancing-war-daryna",
-      "imageUrl": "https://s.france24.com/media/display/4bb927ae-f1ae-11f1-8499-39135063a4e7/w:1024/p:16x9/C9221T01.jpg",
-      "publishedAt": "2026-12-22T06:16:48.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_0b74dbc1ad68cddd",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks - AP News",
-      "snippet": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks  AP News",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T06:15:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
