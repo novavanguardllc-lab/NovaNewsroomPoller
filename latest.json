@@ -1,101 +1,127 @@
 {
-  "updatedAt": "2026-12-22T23:40:09.989Z",
+  "updatedAt": "2026-12-22T23:45:09.700Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.152Z"
+      "lastSuccess": "2026-12-22T23:45:09.760Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.116Z"
+      "lastSuccess": "2026-12-22T23:45:09.874Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.456Z"
+      "lastSuccess": "2026-12-22T23:45:10.012Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.479Z"
+      "lastSuccess": "2026-12-22T23:45:10.182Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.190Z"
+      "lastSuccess": "2026-12-22T23:45:09.933Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.377Z"
+      "lastSuccess": "2026-12-22T23:45:10.000Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.079Z"
+      "lastSuccess": "2026-12-22T23:45:09.896Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.234Z"
+      "lastSuccess": "2026-12-22T23:45:10.022Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.155Z"
+      "lastSuccess": "2026-12-22T23:45:09.922Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.196Z"
+      "lastSuccess": "2026-12-22T23:45:09.893Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.319Z"
+      "lastSuccess": "2026-12-22T23:45:09.993Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.159Z"
+      "lastSuccess": "2026-12-22T23:45:09.780Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.219Z"
+      "lastSuccess": "2026-12-22T23:45:09.914Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.416Z"
+      "lastSuccess": "2026-12-22T23:45:10.064Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T23:40:10.427Z"
+      "lastErrorAt": "2026-12-22T23:45:10.026Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.281Z"
+      "lastSuccess": "2026-12-22T23:45:10.004Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.215Z"
+      "lastSuccess": "2026-12-22T23:45:09.941Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.433Z"
+      "lastSuccess": "2026-12-22T23:45:10.034Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.422Z"
+      "lastSuccess": "2026-12-22T23:45:10.018Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.540Z"
+      "lastSuccess": "2026-12-22T23:45:10.051Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.642Z"
+      "lastSuccess": "2026-12-22T23:45:10.156Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.570Z"
+      "lastSuccess": "2026-12-22T23:45:10.080Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T23:40:10.239Z"
+      "lastSuccess": "2026-12-22T23:45:10.487Z"
     }
   },
   "items": [
+    {
+      "id": "story_5b01457667595894",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "William Kennedy: An Appreciation",
+      "snippet": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
+      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:41:18.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_4e6afa02fa984312",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " 'We'll see': Trump noncommittal on signing chip export control bill",
+      "snippet": "The bill will create two tiers of chips based on metrics established by Congress",
+      "link": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:40:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8d9ec5d56694a204",
       "source": "Semafor",
@@ -108,6 +134,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_f2002b83b43d39ca",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "William Kennedy, Novelist Best Known for ‘Ironweed,’ Dies at 98",
+      "snippet": "A Pulitzer Prize-winner, he wrote often of his hometown, Albany, N.Y., elevating its status on the nation’s literary map.",
+      "link": "https://www.nytimes.com/2026/12/22/books/william-kennedy-dead.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:27:14.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_ab7020da7b4dc956",
@@ -170,6 +209,19 @@
       "link": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24354116455289-e1797980844596.jpg?w=900",
       "publishedAt": "2026-12-22T23:15:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d54f7df25443528b",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
+      "snippet": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
+      "link": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:13:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2255,6 +2307,19 @@
       "corroboratedCount": 4
     },
     {
+      "id": "story_b309733e78cfcb19",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Trump sparks backlash over library foundation buying Red Cross HQ from the government",
+      "snippet": "The GSA has agreed to sell a city block containing the historic headquarters of the American Red Cross to President Donald Trump’s presidential library foundation.",
+      "link": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T20:17:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_f75fe7c22c63e172",
       "source": "NBC News",
       "sourceColor": "#8A5A3E",
@@ -2629,71 +2694,6 @@
       "publishedAt": "2026-12-22T19:50:00.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cf77a9cf73e3f990",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Archaeologists uncover ancient mosaic at site where Aristotle taught Alexander the Great",
-      "snippet": "Archaeologists in northern Greece have uncovered a stunning mid-fourth-century B.C. mosaic at the site where Aristotle is believed to have taught Alexander the Great.",
-      "link": "https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T19:49:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7228a5b5f09847b0",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Betr Promo Code FOXNEWS: Get a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Pistons vs Thunder",
-      "snippet": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 plus a Mystery Free Entry for Pistons vs Thunder on Tuesday night.",
-      "link": "https://www.foxnews.com/outkick-betting/betr-promo-code-foxnews-get-50-deposit-match-up-100-mystery-free-entry-ahead-pistons-vs-thunder",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T19:49:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e277f9ec4dd4d15d",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " CDC presents 'five pillars' to regain measles elimination status",
-      "snippet": "The Centers for Disease Control and Prevention released its plan on Tuesday to regain the United States' lost measles elimination status. Here's what to know.",
-      "link": "https://abcnews.com/Health/us-lost-measles-elimination-status-cdc-plans-regain/story?id=139120490",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T19:47:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e98180e591f6af11",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability - AP News",
-      "snippet": "SpaceX scores its first double catch of Starship in Elon Musk’s drive for full rocket reusability  AP News",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMHlZOVpOYjF0ZjdXOVo5OExlaGJuQ0RVdWtXZWkzNExwbXdDUHJ3V29GWDNpOGVscUhmV29hWkJKTXRLV2ZZRXc1eExfQzNGclBsaUE5MERzekZka1hxRkw4RDBGa0o2TDhnaWNGbElROVRkVVVsdTVGMG0yaHVJeDBOTlJVeDFGWXBUR21PMmpQUnZhRUxB?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T19:47:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_b1c4643f1563cd0d",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters",
-      "snippet": "Gold hits more than three-week low as energy-driven inflation fears lift yields  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T19:42:37.000Z",
-      "tier": "major",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
