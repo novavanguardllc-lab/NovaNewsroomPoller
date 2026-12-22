@@ -1,99 +1,99 @@
 {
-  "updatedAt": "2026-12-22T12:15:09.610Z",
+  "updatedAt": "2026-12-22T12:20:11.027Z",
   "sourceStatus": {
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.801Z"
+      "lastSuccess": "2026-12-22T12:20:11.076Z"
     },
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.710Z"
+      "lastSuccess": "2026-12-22T12:20:11.093Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.757Z"
+      "lastSuccess": "2026-12-22T12:20:11.078Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-22T12:15:09.872Z"
+      "online": true,
+      "lastSuccess": "2026-12-22T12:20:11.469Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.735Z"
+      "lastSuccess": "2026-12-22T12:20:11.104Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:10.082Z"
+      "lastSuccess": "2026-12-22T12:20:11.435Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.779Z"
+      "lastSuccess": "2026-12-22T12:20:11.135Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.910Z"
+      "lastSuccess": "2026-12-22T12:20:11.132Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.921Z"
+      "lastSuccess": "2026-12-22T12:20:11.218Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.879Z"
+      "lastSuccess": "2026-12-22T12:20:11.160Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.884Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-22T12:20:11.171Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.871Z"
+      "lastSuccess": "2026-12-22T12:20:11.215Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.817Z"
+      "lastSuccess": "2026-12-22T12:20:11.176Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.874Z"
+      "lastSuccess": "2026-12-22T12:20:11.194Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.856Z"
+      "lastSuccess": "2026-12-22T12:20:11.155Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.864Z"
+      "lastSuccess": "2026-12-22T12:20:11.244Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.840Z"
+      "lastSuccess": "2026-12-22T12:20:11.241Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:10.018Z"
+      "lastSuccess": "2026-12-22T12:20:11.278Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-22T12:15:09.933Z"
+      "lastErrorAt": "2026-12-22T12:20:11.288Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:10.042Z"
+      "lastSuccess": "2026-12-22T12:20:11.327Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.954Z"
+      "lastSuccess": "2026-12-22T12:20:11.283Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:09.931Z"
+      "lastSuccess": "2026-12-22T12:20:11.230Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-22T12:15:10.065Z"
+      "lastSuccess": "2026-12-22T12:20:11.360Z"
     }
   },
   "items": [
@@ -106,6 +106,32 @@
       "link": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
       "imageUrl": null,
       "publishedAt": "2026-12-22T13:00:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a7300a04822104da",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Migrant recounts ordeal at traffickers’ detention camp on Thai island",
+      "snippet": "A migrant rescued from an uninhabited Thai island told Al Jazeera they were kidnapped, beaten and held for ransom.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:15:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7c9d3aa405a08a1c",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Ben Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+      "snippet": "The ex-England all-rounder will lead KKR as he returns to the Indian Premier League for the first time since 2023.",
+      "link": "https://www.aljazeera.com/sports/2026/12/22/ben-stokes-named-kolkata-knight-riders-captain-for-2027-ipl-season?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T12:15:24.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -587,6 +613,19 @@
       "link": "https://www.semafor.com/article/12/21/2026/ernsts-final-mission-replace-hegseth-with-sullivan",
       "imageUrl": "https://img.semafor.com/22a4e6ad355bdf8dcfb52cd796b8b00f0b700efb-5500x3668.jpg",
       "publishedAt": "2026-12-22T11:31:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8f529e010bb7a7fe",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Tribunal overturns order for Mark Latham to pay Sydney MP Alex Greenwich $100,000",
+      "snippet": "New South Wales civil and administrative tribunal (Ncat) finds it lacks authority to judge Latham’s claim of constitutional breach\nA tribunal has thrown out a previous decision ordering Mark Latham to pay $100,000 to independent Sydney MP A",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/22/mark-latham-not-pay-sydney-mp-alex-greenwich-100000-tribunal-ntwnfb",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T11:29:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2256,6 +2295,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_d049d1b8da41a620",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "In the lands of Hitler, Mussolini and Franco, the far right is rising again - AP News",
+      "snippet": "In the lands of Hitler, Mussolini and Franco, the far right is rising again  AP News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaER5TFRWaFdSbEZJMXVqVllicVZNR192TGZxeVR4MW5laGpzUDhJZGt5bFZJZzF2OU16OE5JWHRFd1hDLXVwLWhNakExeWhYR2tPWHNGaDN1RThTelg0UThOWFlXT1JiaUFTVENjNTdsUTdjRTRzNjFTZktuRFVYcE9yUWVXYlBHZ1NyMTc0SVBHLUJhMHFRQjZTNko?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T08:33:33.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c276a848e5f610d7",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2644,58 +2696,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_35b6c3e2e50fb609",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Are Israel’s far-right media outlets and Nation State Law under attack?",
-      "snippet": "PM Eisenkot denies plans to repeal the law or shut down far-right media outlets following accusations by Netanyahu.",
-      "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:02:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bb65f4dbf143de89",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Sweden has highest rate of post-Brexit residency rejections in EU, data shows",
-      "snippet": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden\nBritish people had a higher chance of being refused post-Brexit residency in Sweden than in any other country in the EU, data shows.",
-      "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T07:00:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_97a19aade4d15b1a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars - Reuters",
-      "snippet": "Andrew and Tristan Tate moved from special Miami jail unit, but remain behind bars  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNHl6OUxXQXF0ak50NURYUFlmY0cyM3poX2puTjBOSHBDLVdhc29nalptZVREcklCcTFZZGZHNzBpbnMxWk83dW94R2RQNEEtNDBkaTlva2ZCN3lpZmE0S3loWW5hSDdqSHEtM29FZUh1RTI2WnUwd0dLbEJ4VFFpY3lTbW9MLWpSaDZFNEhSSWxBNHdtd3Q5VDh1ekhxMUdZSW1iYVNQeFVyam9IN09Wcms1QQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T06:58:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bc45c01fbe45e0a6",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "US Congress approves restrictions on AI chip exports",
-      "snippet": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
-      "link": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T06:45:00.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
