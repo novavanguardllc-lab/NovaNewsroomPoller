@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-23T09:15:10.471Z",
+  "updatedAt": "2026-12-23T09:20:11.054Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.541Z"
+      "lastSuccess": "2026-12-23T09:20:11.120Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.661Z"
+      "lastSuccess": "2026-12-23T09:20:11.099Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.902Z"
+      "lastSuccess": "2026-12-23T09:20:11.520Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.923Z"
+      "lastSuccess": "2026-12-23T09:20:11.451Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.741Z"
+      "lastSuccess": "2026-12-23T09:20:11.160Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.726Z"
+      "lastSuccess": "2026-12-23T09:20:11.195Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.697Z"
+      "lastSuccess": "2026-12-23T09:20:11.223Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.774Z"
+      "lastSuccess": "2026-12-23T09:20:11.233Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.801Z"
+      "lastSuccess": "2026-12-23T09:20:11.221Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.664Z"
+      "lastSuccess": "2026-12-23T09:20:11.139Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.798Z"
+      "lastSuccess": "2026-12-23T09:20:11.218Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.558Z"
+      "lastSuccess": "2026-12-23T09:20:11.154Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.716Z"
+      "lastSuccess": "2026-12-23T09:20:11.237Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.824Z"
+      "lastSuccess": "2026-12-23T09:20:11.281Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T09:15:10.828Z"
+      "lastErrorAt": "2026-12-23T09:20:11.245Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.806Z"
+      "lastSuccess": "2026-12-23T09:20:11.245Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.813Z"
+      "lastSuccess": "2026-12-23T09:20:11.172Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.837Z"
+      "lastSuccess": "2026-12-23T09:20:11.250Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.744Z"
+      "lastSuccess": "2026-12-23T09:20:11.287Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:11.148Z"
+      "lastSuccess": "2026-12-23T09:20:11.266Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.894Z"
+      "lastSuccess": "2026-12-23T09:20:11.342Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.962Z"
+      "lastSuccess": "2026-12-23T09:20:11.301Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:15:10.755Z"
+      "lastSuccess": "2026-12-23T09:20:11.251Z"
     }
   },
   "items": [
+    {
+      "id": "story_794cee1206f2190e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+      "snippet": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
+      "link": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:13:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_56d49db1140be4f2",
       "source": "UPI",
@@ -105,6 +118,58 @@
       "link": "https://www.upi.com/Top_News/World-News/2026/12/23/latam-bolivia-flash-floods-trap-dozens-miners/6121798015005/",
       "imageUrl": "https://cdnph.upi.com/ph/st/th/6121798015005/2026/upi_com/114522b5ab7d84210d9fe5e22de0fd13/v1.5/Rescuers-race-to-reach-dozens-of-miners-trapped-by-Bolivia-floods.jpg",
       "publishedAt": "2026-12-23T09:10:32.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_54a224d02f134571",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Plan to close a women’s prison in England shelved as recalls surge",
+      "snippet": "Projections show number of female prisoners exceeding capacity next year, sources say\nA Labour ambition to close one of the 12 female prisons in England has stalled amid a large increase in the number of women offending, and the “astonishin",
+      "link": "https://www.theguardian.com/society/2026/dec/23/plan-to-close-a-womens-prison-in-england-shelved-as-recalls-surge",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:00:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dc18221d83999836",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "‘Nonsense’: Polanski rejects criticism over handling of Zionism motion",
+      "snippet": "The leader of the Green party in England and Wales also says he is likely to sit out any upcoming byelections in order to ‘platform other people’\nZack Polanski has said he is likely to sit out any upcoming parliamentary byelections as a way",
+      "link": "https://www.theguardian.com/politics/2026/dec/23/zach-polanski-rejects-criticism-handling-zionism-motion-green-party",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:00:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_fec242bdbf7909aa",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "‘Greens will rise again’: why Zack Polanski believes his party is still relevant – podcast",
+      "snippet": "The leader of the Green party of England and Wales sits down with the Guardian’s Peter Walker to look back at the highs and lows of 2026, from winning the Gorton and Denton byelection to the controversial ‘Zionism is racism’ vote that has c",
+      "link": "https://www.theguardian.com/politics/audio/2026/dec/23/zack-polanski-green-party-still-relevant-podcast",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:00:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1d4b1ce8a012aeb4",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say - Reuters",
+      "snippet": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T08:49:57.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2628,71 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T23:42:52.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_78ebb6c3e78f8a17",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "SpaceX makes historic rocket catch",
-      "snippet": "It was a double catch today for Elon Musk’s SpaceX when the Starship rocket was caught by steel launch pad arms just a day after the rocket’s booster was also caught. The double catch is considered a major step forward for spaceship reusabi",
-      "link": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:41:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5b01457667595894",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "William Kennedy: An Appreciation",
-      "snippet": "With his passing, much of the city’s unofficial barroom and back-street history passes along with him.",
-      "link": "https://www.nytimes.com/2026/12/22/books/review/william-kennedy-appreciation.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:41:18.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_c6a9fe8653db79a3",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Trump's plan to sell Red Cross HQ to his library foundation draws scrutiny",
-      "snippet": "The Trump administration is looking to expand the White House grounds through the controversial sale of the historic American Red Cross headquarters. The building is being sold to the president's library foundation for just $25 million, a f",
-      "link": "https://www.pbs.org/newshour/show/trumps-plan-to-sell-red-cross-hq-to-his-library-foundation-draws-scrutiny",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:40:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4e6afa02fa984312",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " 'We'll see': Trump noncommittal on signing chip export control bill",
-      "snippet": "The bill will create two tiers of chips based on metrics established by Congress",
-      "link": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:40:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ac354fe9fe8ed1fd",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "US and Brazil recognize each other’s ambassadors, easing recent tensions - AP News",
-      "snippet": "US and Brazil recognize each other’s ambassadors, easing recent tensions  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWlBKUG51Wm9Uc3JEWnVuUVJXZmstTk1kOXVjdnpyeEFwWk1rMTN6cnZRb1Z0Z1RoNGJVZGN4c3J6aUU3TTlUWmdxR09oZzk2MEtjMUQzaFlRV1RiX0NodG5ucThxaGQ2UFE5TkdQT0tvVlFfRUlfUHFhVzQxYWtCdkUzWkVHcEQ5ajBtVk1ITQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:38:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
