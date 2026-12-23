@@ -1,100 +1,98 @@
 {
-  "updatedAt": "2026-12-23T11:20:11.405Z",
+  "updatedAt": "2026-12-23T11:25:07.764Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.596Z"
+      "lastSuccess": "2026-12-23T11:25:07.836Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.513Z"
+      "lastSuccess": "2026-12-23T11:25:07.894Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T11:20:11.895Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T11:25:08.253Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T11:20:11.772Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T11:25:08.057Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.551Z"
+      "lastSuccess": "2026-12-23T11:25:07.910Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.616Z"
+      "lastSuccess": "2026-12-23T11:25:08.034Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.639Z"
+      "lastSuccess": "2026-12-23T11:25:08.110Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.674Z"
+      "lastSuccess": "2026-12-23T11:25:08.176Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.648Z"
+      "lastSuccess": "2026-12-23T11:25:08.153Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.531Z"
+      "lastSuccess": "2026-12-23T11:25:07.927Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.713Z"
+      "lastSuccess": "2026-12-23T11:25:08.097Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.556Z"
+      "lastSuccess": "2026-12-23T11:25:08.047Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.652Z"
+      "lastSuccess": "2026-12-23T11:25:08.121Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.760Z"
+      "lastSuccess": "2026-12-23T11:25:08.197Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T11:20:11.789Z"
+      "lastErrorAt": "2026-12-23T11:25:08.122Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.735Z"
+      "lastSuccess": "2026-12-23T11:25:08.142Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.659Z"
+      "lastSuccess": "2026-12-23T11:25:07.970Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.881Z"
+      "lastSuccess": "2026-12-23T11:25:08.150Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.720Z"
+      "lastSuccess": "2026-12-23T11:25:08.155Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:14.216Z"
+      "lastSuccess": "2026-12-23T11:25:08.137Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.873Z"
+      "lastSuccess": "2026-12-23T11:25:08.317Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.906Z"
+      "lastSuccess": "2026-12-23T11:25:08.227Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:20:11.723Z"
+      "lastSuccess": "2026-12-23T11:25:08.159Z"
     }
   },
   "items": [
@@ -497,6 +495,19 @@
       "link": "https://www.foxnews.com/us/wheres-beef-philadelphia-police-investigate-string-meat-truck-thefts",
       "imageUrl": null,
       "publishedAt": "2026-12-23T10:19:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_285fc822cc68824e",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Dozens killed in second deadly mudslide in Peru in a week",
+      "snippet": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:18:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2681,19 +2692,6 @@
       "link": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
       "imageUrl": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
       "publishedAt": "2026-12-23T02:41:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bdf26a623a32ba66",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump on US aid to Israel: ‘They don’t need it anymore’",
-      "snippet": "President Donald Trump said Tuesday that Israel no longer needs financial assistance from the United States, signaling a possible end to a decades-long arrangement under which Washington provided billions of dollars annually to bolster Isra",
-      "link": "https://www.washingtonexaminer.com/news/white-house/4843297/trump-us-aid-israel-they-dont-need-it-anymore/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:33:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
