@@ -1,101 +1,129 @@
 {
-  "updatedAt": "2026-12-23T11:15:10.446Z",
+  "updatedAt": "2026-12-23T11:20:11.405Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.516Z"
+      "lastSuccess": "2026-12-23T11:20:11.596Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.497Z"
+      "lastSuccess": "2026-12-23T11:20:11.513Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.921Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T11:20:11.895Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.599Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T11:20:11.772Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.553Z"
+      "lastSuccess": "2026-12-23T11:20:11.551Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.579Z"
+      "lastSuccess": "2026-12-23T11:20:11.616Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.630Z"
+      "lastSuccess": "2026-12-23T11:20:11.639Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.676Z"
+      "lastSuccess": "2026-12-23T11:20:11.674Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.642Z"
+      "lastSuccess": "2026-12-23T11:20:11.648Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.538Z"
+      "lastSuccess": "2026-12-23T11:20:11.531Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.618Z"
+      "lastSuccess": "2026-12-23T11:20:11.713Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.582Z"
+      "lastSuccess": "2026-12-23T11:20:11.556Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.638Z"
+      "lastSuccess": "2026-12-23T11:20:11.652Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.667Z"
+      "lastSuccess": "2026-12-23T11:20:11.760Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T11:15:10.644Z"
+      "lastErrorAt": "2026-12-23T11:20:11.789Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.672Z"
+      "lastSuccess": "2026-12-23T11:20:11.735Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.588Z"
+      "lastSuccess": "2026-12-23T11:20:11.659Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.653Z"
+      "lastSuccess": "2026-12-23T11:20:11.881Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.633Z"
+      "lastSuccess": "2026-12-23T11:20:11.720Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:11.257Z"
+      "lastSuccess": "2026-12-23T11:20:14.216Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.755Z"
+      "lastSuccess": "2026-12-23T11:20:11.873Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.771Z"
+      "lastSuccess": "2026-12-23T11:20:11.906Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T11:15:10.679Z"
+      "lastSuccess": "2026-12-23T11:20:11.723Z"
     }
   },
   "items": [
+    {
+      "id": "story_04244e8d6cf84dad",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+      "snippet": "New York City teachers' pension divestment push targets Israeli corporations as 419 delegates back advancing the UFT resolution before its defeat.",
+      "link": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:12:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_efd53d236aeb3091",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Steven Spielberg, Morgan Freeman and Others Remember Clint Eastwood",
+      "snippet": "Some of Hollywood’s biggest stars praised the actor, who died on Tuesday at 96, for his long and varied career as well as for his friendship.",
+      "link": "https://www.nytimes.com/2026/12/23/arts/clint-eastwood-death-celebrity-tributes-reactions.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:11:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_16a4c23f6facf065",
       "source": "Fox News",
@@ -120,6 +148,45 @@
       "publishedAt": "2026-12-23T11:00:38.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_15041f9069358fcc",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Trump says a shrinking US population is a ‘major win’ – but it’s bad news for jobs",
+      "snippet": "The immigration crackdown has stalled population growth but the evidence suggests US-born workers will not benefit\nIn 2016, when Donald Trump launched his first successful run for the presidency, Joseph Chamie, a demographer who once headed",
+      "link": "https://www.theguardian.com/business/2026/dec/23/trump-shrinking-population-immigration-jobs",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:00:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_406b18d5575f8e7e",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Three Kentucky jail inmates pull children and grandmother out of burning home",
+      "snippet": "Men were en route to work detail when they saw heavy smoke and flames and ran toward the home\nThree men completing sentences at a Kentucky jail pulled two small children and their grandmother out of their burning home while heading to a wor",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/kentucky-inmates-burning-house",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:00:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_954bf28b3068aa0a",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "snippet": "San Francisco and the Bay Area could see some of the coldest temperatures the region has ever recorded\nMillions of Californians are bracing for a major high tide event that is expected to peak beginning on Wednesday afternoon, with the pote",
+      "link": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:00:30.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2630,71 +2697,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ded12c0715016f2",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
-      "snippet": "Rep. James Gallagher says two Chico City Council members who stayed seated for the Pledge of Allegiance don't belong in public office, sparking a feud.",
-      "link": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:31:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_530dd95df4fc67f0",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-      "snippet": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban President Miguel Diaz",
-      "link": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-      "imageUrl": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
-      "publishedAt": "2026-12-23T02:22:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8a48eea4ab468375",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Gold holds ground as markets await US inflation data - Reuters",
-      "snippet": "Gold holds ground as markets await US inflation data  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:20:14.000Z",
-      "tier": "major",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6ffb1c1c882922f6",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
-      "snippet": "Actor and director Clint Eastwood, who portrayed loners and tough guys in “The Good, the Bad and the Ugly,” “Dirty Harry” and more, won four Academy Awards during his career. NBC News' Joe Fryer reports.",
-      "link": "https://www.nbcnews.com/video/clint-eastwood-dead-at-96-looking-back-on-his-acting-career-and-legacy-275769925587",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:17:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b22842573be6d766",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Clint Eastwood, Hollywood icon, dies at 96 | Special Report",
-      "snippet": "Clint Eastwood, the film icon famous for Spaghetti Westerns and Oscar-winning directorial work, has died at 96. Jessi Mitchell anchors a CBS News special report.",
-      "link": "https://www.cbsnews.com/video/clint-eastwood-hollywood-icon-dies-at-96-special-report/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T02:16:04.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
     }
   ]
 }
