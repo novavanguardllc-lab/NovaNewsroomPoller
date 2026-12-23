@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-23T06:30:14.741Z",
+  "updatedAt": "2026-12-23T06:35:08.177Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.825Z"
+      "lastSuccess": "2026-12-23T06:35:08.262Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.898Z"
+      "lastSuccess": "2026-12-23T06:35:08.365Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T06:30:15.228Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T06:35:08.668Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.984Z"
+      "lastSuccess": "2026-12-23T06:35:08.623Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.959Z"
+      "lastSuccess": "2026-12-23T06:35:08.390Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.008Z"
+      "lastSuccess": "2026-12-23T06:35:08.458Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.011Z"
+      "lastSuccess": "2026-12-23T06:35:08.426Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.072Z"
+      "lastSuccess": "2026-12-23T06:35:08.526Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.027Z"
+      "lastSuccess": "2026-12-23T06:35:08.439Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.921Z"
+      "lastSuccess": "2026-12-23T06:35:08.379Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.109Z"
+      "lastSuccess": "2026-12-23T06:35:08.495Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:14.943Z"
+      "lastSuccess": "2026-12-23T06:35:08.407Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.023Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-23T06:35:08.607Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.048Z"
+      "lastSuccess": "2026-12-23T06:35:08.569Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T06:30:15.115Z"
+      "lastErrorAt": "2026-12-23T06:35:08.517Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.087Z"
+      "lastSuccess": "2026-12-23T06:35:08.509Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.083Z"
+      "lastSuccess": "2026-12-23T06:35:08.421Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.120Z"
+      "lastSuccess": "2026-12-23T06:35:08.531Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.065Z"
+      "lastSuccess": "2026-12-23T06:35:08.501Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.142Z"
+      "lastSuccess": "2026-12-23T06:35:08.606Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.226Z"
+      "lastSuccess": "2026-12-23T06:35:08.659Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.246Z"
+      "lastSuccess": "2026-12-23T06:35:08.686Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:30:15.066Z"
+      "lastSuccess": "2026-12-23T06:35:08.516Z"
     }
   },
   "items": [
+    {
+      "id": "story_1f916569d129cd6e",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Kenya: Ebola outbreak over, says Health Ministry",
+      "snippet": "The countdown to Ebola-free status began when the last patient was discharged from the hospital on November 11. But the outbreak continues in DR Congo.",
+      "link": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T06:32:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_41a266b5923b298f",
       "source": "France24",
@@ -2680,19 +2693,6 @@
       "link": "https://www.pbs.org/newshour/world/north-koreas-kim-calls-for-further-expansion-of-nuclear-forces-in-2027",
       "imageUrl": null,
       "publishedAt": "2026-12-22T22:45:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9bdbef64e9f998ea",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Paula Deen brings Southern cooking to RFK Jr.’s MAHA Christmas special",
-      "snippet": "Celebrity chef Paula Deen joined Health and Human Services Secretary Robert F. Kennedy Jr. for a Christmas edition of The Real Food Show, making Southern comfort food with a healthier twist. “Well, we have the regular recipe, but then we’re",
-      "link": "https://www.washingtonexaminer.com/news/entertainment/4843079/paula-deen-southern-cooking-rfk-jr-maha-christmas-special/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T22:45:11.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
