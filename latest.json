@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-23T10:30:14.472Z",
+  "updatedAt": "2026-12-23T10:35:08.021Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.570Z"
+      "lastSuccess": "2026-12-23T10:35:08.233Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.642Z"
+      "lastSuccess": "2026-12-23T10:35:08.207Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T10:30:14.995Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T10:35:08.516Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:15.027Z"
+      "lastSuccess": "2026-12-23T10:35:08.244Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.742Z"
+      "lastSuccess": "2026-12-23T10:35:08.146Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.832Z"
+      "lastSuccess": "2026-12-23T10:35:08.170Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.668Z"
+      "lastSuccess": "2026-12-23T10:35:08.355Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.907Z"
+      "lastSuccess": "2026-12-23T10:35:08.328Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.724Z"
+      "lastSuccess": "2026-12-23T10:35:08.121Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.649Z"
+      "lastSuccess": "2026-12-23T10:35:08.107Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.823Z"
+      "lastSuccess": "2026-12-23T10:35:08.261Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.728Z"
+      "lastSuccess": "2026-12-23T10:35:08.148Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.747Z"
+      "lastSuccess": "2026-12-23T10:35:08.211Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.774Z"
+      "lastSuccess": "2026-12-23T10:35:08.303Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T10:30:14.854Z"
+      "lastErrorAt": "2026-12-23T10:35:08.360Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.874Z"
+      "lastSuccess": "2026-12-23T10:35:08.347Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.710Z"
+      "lastSuccess": "2026-12-23T10:35:08.215Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.861Z"
+      "lastSuccess": "2026-12-23T10:35:08.365Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.870Z"
+      "lastSuccess": "2026-12-23T10:35:08.351Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.934Z"
+      "lastSuccess": "2026-12-23T10:35:08.424Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:15.070Z"
+      "lastSuccess": "2026-12-23T10:35:08.500Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.955Z"
+      "lastSuccess": "2026-12-23T10:35:08.378Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:30:14.863Z"
+      "lastSuccess": "2026-12-23T10:35:08.309Z"
     }
   },
   "items": [
+    {
+      "id": "story_cb8529f90c9aa61a",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
+      "snippet": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions\nChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:23:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_46445b5a5b99d707",
       "source": "Fox News",
@@ -731,6 +743,32 @@
       "imageUrl": null,
       "publishedAt": "2026-12-23T09:00:29.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_995055967f56475e",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says - Reuters",
+      "snippet": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV19TUjNkWVhWT1d6UnVaY25aZTJoZjI3N2RWeVJjbVRoeWFuTFduSmJuVk9xbndLdzhlTHFOVVRHUU5pWS1OV2RNeGFJM091OXM1M0t4bnF6bkRzU0Q1eVh2bHBsWkZWWDdYQ0NXX1NyZEwtV3VTNHZYakVtRVUxMG9JWWVuajdCb3N5RFNrUmp0RG9BTXRWNERYOWlCRjVab2hmZlRNSXg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T08:58:57.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_abfcb60344568444",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "China fines Japanese companies over exports of critical mineral for military technology - AP News",
+      "snippet": "China fines Japanese companies over exports of critical mineral for military technology  AP News",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMTQ4bDNVRFBZcG5YZ1RJZGU5N0NBbEdBUWU3N1JNRGkxTWJPNERNdTNhRjdiOWZlRHlPejVrQXhBRzlqVE9VSUoyZlBXTkxucTVRVVNrU0lKSDFMTXJybk5SZVU0d3BGRU16MGlrdHg1TUtkYlpLdndCdjlWYXpCc3o3a0p0MlhudkFjX2tOY2dtbXBZT3lwblF2QnI3S2NwSFJXSk5tak52S3cwYmlr?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T08:50:00.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2656,45 +2694,6 @@
       "publishedAt": "2026-12-23T01:09:13.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_77b1dbb4795e37a0",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "snippet": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-      "link": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T01:08:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bad3f5eb792aaea1",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "SantaCon organizer pleads guilty to tax charge after he’s accused of taking $1.4M",
-      "snippet": "Stefan Pildes, the former organizer of the annual SantaCon bar crawl, on Tuesday pleaded guilty to filing a false tax return after he was accused of taking more than $1.4 million raised for charity between 2019 and 2024. Pildes made a plea ",
-      "link": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f11ce5a365d7.74633455-e1797985293345.jpeg?w=900",
-      "publishedAt": "2026-12-23T01:08:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_21a4923733d83226",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Former Oakland mayor Sheng Thao found guilty of bribery",
-      "snippet": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers\nThe former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East B",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T01:07:54.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
