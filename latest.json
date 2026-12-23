@@ -1,99 +1,99 @@
 {
-  "updatedAt": "2026-12-23T06:45:11.025Z",
+  "updatedAt": "2026-12-23T06:50:11.224Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.192Z"
+      "lastSuccess": "2026-12-23T06:50:11.349Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.219Z"
+      "lastSuccess": "2026-12-23T06:50:11.425Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.169Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T06:50:11.672Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.143Z"
+      "lastSuccess": "2026-12-23T06:50:11.685Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.148Z"
+      "lastSuccess": "2026-12-23T06:50:11.485Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.365Z"
+      "lastSuccess": "2026-12-23T06:50:11.570Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.246Z"
+      "lastSuccess": "2026-12-23T06:50:11.524Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.299Z"
+      "lastSuccess": "2026-12-23T06:50:11.508Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.286Z"
+      "lastSuccess": "2026-12-23T06:50:11.513Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.099Z"
+      "lastSuccess": "2026-12-23T06:50:11.447Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.346Z"
+      "lastSuccess": "2026-12-23T06:50:11.648Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.269Z"
+      "lastSuccess": "2026-12-23T06:50:11.440Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-23T06:45:11.346Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T06:50:11.548Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.320Z"
+      "lastSuccess": "2026-12-23T06:50:11.669Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T06:45:11.446Z"
+      "lastErrorAt": "2026-12-23T06:50:11.769Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.354Z"
+      "lastSuccess": "2026-12-23T06:50:11.544Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.266Z"
+      "lastSuccess": "2026-12-23T06:50:11.653Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.452Z"
+      "lastSuccess": "2026-12-23T06:50:11.777Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.252Z"
+      "lastSuccess": "2026-12-23T06:50:11.502Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.498Z"
+      "lastSuccess": "2026-12-23T06:50:11.795Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.424Z"
+      "lastSuccess": "2026-12-23T06:50:11.767Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.488Z"
+      "lastSuccess": "2026-12-23T06:50:11.806Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T06:45:11.348Z"
+      "lastSuccess": "2026-12-23T06:50:11.520Z"
     }
   },
   "items": [
@@ -263,6 +263,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-23T06:00:05.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_2a40a7cbdd0702f1",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Israel open to Syria dialogue, Israeli PM says after meeting Trump - Reuters",
+      "snippet": "Israel open to Syria dialogue, Israeli PM says after meeting Trump  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORGZoQmR6cWJmVlZPaFZzaWFOa1VRREZYU2NVOGVSWHJpbGdLSFpzallGWmFpR2NkSWtoWUl0c20tckdOcEJIMC1KM0MzOXY5aEpHd0NUWXduQUI3cjdHdk5haXp1SXFBQ1hPWlEyU0JtbDhST25fM0N6NHVZNHIyZDM3RV83ZG5IWFBFelBNQ0FVVWdXYW4tWDRLbHVabGlmSEZId1J1NUpvMFplRUFubVBlVzhrQkk?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T05:53:44.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -767,6 +780,19 @@
       "headline": "Eastwood: compassionate conservative who ditched Trump",
       "snippet": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
       "link": "https://www.france24.com/en/live-news/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+      "imageUrl": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
+      "publishedAt": "2026-12-23T02:41:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_311e0ffe6f0dd3f3",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Eastwood: compassionate conservative who ditched Trump",
+      "snippet": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
+      "link": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
       "imageUrl": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
       "publishedAt": "2026-12-23T02:41:34.000Z",
       "tier": "routine",
@@ -2668,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T22:55:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0b18fd82e902a1ad",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final - Reuters",
-      "snippet": "Isaksen double earns Lazio victory over Inter in Italian Super Cup final  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOa3J6ODJmN3pBVUpiNElXVUhWX3I3dlBUblNBNUZ1YmhtdmNsMDRvUkVTUFpCS3FyWnJTSndwTWdZajZObXZfNzZRZDRRRWhjeGRYWUhWRDhyNEhhOEMzd1lkVkFBTnp0ZkNOTHpOek84VEJndVRMYU1zWmxHSTJPZGluQXloNldqTXdnNzY5cVNSVWhiNGRVVTlVcWFPM0wzRTJJOF9VUC1sLWVfNjdWZDNVR3Q4VGdQU1dz?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T22:54:56.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_563281b72da770c7",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Mullin: DHS to begin removing ‘ALL’ Somali refugees who do not self-deport",
-      "snippet": "The Trump administration has warned thousands of Somali refugees who failed to obtain lawful permanent residence after entering the United States to leave the country voluntarily by mid-February 2027 or risk arrest by federal immigration of",
-      "link": "https://www.washingtonexaminer.com/policy/immigration/4842990/markwayne-mullin-dhs-to-remove-all-illegal-somali-refugees/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T22:52:51.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
