@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-23T10:10:11.106Z",
+  "updatedAt": "2026-12-23T10:15:09.863Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.143Z"
+      "lastSuccess": "2026-12-23T10:15:09.918Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.153Z"
+      "lastSuccess": "2026-12-23T10:15:09.899Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.569Z"
+      "lastSuccess": "2026-12-23T10:15:09.948Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.222Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T10:15:10.225Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.253Z"
+      "lastSuccess": "2026-12-23T10:15:10.006Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.260Z"
+      "lastSuccess": "2026-12-23T10:15:09.936Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.250Z"
+      "lastSuccess": "2026-12-23T10:15:10.008Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.273Z"
+      "lastSuccess": "2026-12-23T10:15:10.021Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.234Z"
+      "lastSuccess": "2026-12-23T10:15:09.997Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.185Z"
+      "lastSuccess": "2026-12-23T10:15:09.929Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.295Z"
+      "lastSuccess": "2026-12-23T10:15:10.055Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.225Z"
+      "lastSuccess": "2026-12-23T10:15:09.924Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-23T10:10:11.298Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T10:15:10.016Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.351Z"
+      "lastSuccess": "2026-12-23T10:15:10.067Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T10:10:11.307Z"
+      "lastErrorAt": "2026-12-23T10:15:10.041Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.301Z"
+      "lastSuccess": "2026-12-23T10:15:10.059Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.266Z"
+      "lastSuccess": "2026-12-23T10:15:10.026Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.315Z"
+      "lastSuccess": "2026-12-23T10:15:10.033Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.276Z"
+      "lastSuccess": "2026-12-23T10:15:10.030Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.421Z"
+      "lastSuccess": "2026-12-23T10:15:11.144Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.408Z"
+      "lastSuccess": "2026-12-23T10:15:10.099Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.471Z"
+      "lastSuccess": "2026-12-23T10:15:10.139Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:10:11.354Z"
+      "lastSuccess": "2026-12-23T10:15:10.027Z"
     }
   },
   "items": [
+    {
+      "id": "story_2101287164378aef",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Trump officials debate military action ahead of new Congress",
+      "snippet": "“There are a lot of people in the admin that want to get stuff done before the new Congress, and so we'll see if they do it,” said one administration official.",
+      "link": "https://www.semafor.com/article/12/23/2026/trump-officials-debate-military-action-ahead-of-new-congress",
+      "imageUrl": "https://img.semafor.com/c0f3ea25b4da6018e608304a466232234fa405e6-4518x3240.jpg",
+      "publishedAt": "2026-12-23T10:14:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_89589d9954768648",
       "source": "AP",
@@ -107,6 +120,32 @@
       "imageUrl": null,
       "publishedAt": "2026-12-23T10:08:39.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bd2e1f74930b63f1",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+      "snippet": "The Office of the Director of National Intelligence released a ruling finding FBI searches of intercepted communications broke FISA Section 702 rules.",
+      "link": "https://www.foxnews.com/politics/fbi-broke-section-702-domestic-surveillance-rules-newly-released-court-ruling-shows",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:08:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6ba1f0535f4ca6ae",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Regrets, Republicans Have a Few",
+      "snippet": "For their fealty to Mr. Trump, they gained nothing.",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/republicans-ernst-tillis-trump.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:03:31.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -132,6 +171,19 @@
       "link": "https://www.foxnews.com/opinion/midterm-success-gives-democrats-one-big-obstacle-fix-pricey-power-bills",
       "imageUrl": null,
       "publishedAt": "2026-12-23T10:00:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_93c0d69a135e047e",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Don’t Use Your Phone Speakers in Public",
+      "snippet": "Americans once banded together to attack secondhand smoke. Now, we must do the same to those who blast noise from their phones without headphones.",
+      "link": "https://www.nytimes.com/2026/12/23/opinion/phone-speaker-tiktok-loud-headphones.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:00:27.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -384,6 +436,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_ad310d4628af5bd2",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Trump and Eisenkot meet at Mar-a-Lago",
+      "snippet": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing a historic decline in",
+      "link": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+      "imageUrl": "https://s.france24.com/media/display/48fd67f6-feb4-11f1-b50b-dda51d11c6f2/w:1024/p:16x9/EN-20261223-100518-100703-CS.jpg",
+      "publishedAt": "2026-12-23T09:42:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_078a77279f9b04e4",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -397,6 +462,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_45bb2463faf49f75",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+      "snippet": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past 24 hours, killing and ",
+      "link": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+      "imageUrl": "https://s.france24.com/media/display/76417df6-feb4-11f1-b419-93f4f5b28d02/w:1024/p:16x9/EN-20261223-100810-100949-CS.jpg",
+      "publishedAt": "2026-12-23T09:39:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_bad7e34e46e1660a",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -405,6 +483,32 @@
       "link": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
       "imageUrl": null,
       "publishedAt": "2026-12-23T09:38:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_826741513e8a30eb",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Spain's El Gordo lottery awards €2.9 billion",
+      "snippet": "Spain’s highly anticipated El Gordo Christmas lottery took place on Tuesday, with the state-run lottery offering a record €2.9 billion in prize money. Spaniards spent an average of around €75 per person on tickets, hoping to win up to €400,",
+      "link": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+      "imageUrl": "https://s.france24.com/media/display/ccb5f426-feb1-11f1-a570-c96e65c7c051/w:1024/p:16x9/EN-20261223-092507-092650-CS.jpg",
+      "publishedAt": "2026-12-23T09:38:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_324e680e5875f6d0",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Clint Eastwood: From Hollywood to politics",
+      "snippet": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed presidential nominee Mitt Ro",
+      "link": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+      "imageUrl": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1024/p:16x9/EN-20261223-090512-090710-CS.jpg",
+      "publishedAt": "2026-12-23T09:36:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1086,6 +1190,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_b5b19406bd4ae726",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+      "snippet": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
+      "link": "https://www.france24.com/en/video/20261223-sports",
+      "imageUrl": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg",
+      "publishedAt": "2026-12-23T06:17:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c24ac840f4567ed9",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -1435,6 +1552,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_65191deb39f131f0",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWDB6S3dHcjJ4b2RXOHZ0RV9zbWtTT21keGNHX3F2RjVLQzM1TnAyTHR1a1duLTZVOGE2SWlxZGFRbXdRTDVUS09jR3l4VjRNUVNGOUZiSEd3QUk1bzNJRk1ra3djSUItY2Y1cGh5UEFQaUN5S2R1V0NPMUtwRDdrd0RHVVppZmR6T2htSXVXVGxXZGk5VERGdjNOYw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T04:36:41.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_f1ea774dc797fdae",
@@ -2564,136 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-23T00:48:21.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bda235693d37c895",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "SpaceX completes historic double-catch of orbital rocket",
-      "snippet": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:47:26.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_18538be660601826",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "If Victor Wembanyama is the next face of the NBA, the league has a big problem in America",
-      "snippet": "Plenty of Americans watched Victor Wembanyama play the Knicks for an NBA championship, but how many will go out of their way to see him on a Tuesday in February?",
-      "link": "https://www.foxnews.com/outkick-sports/victor-wembanyama-next-face-nba-league-big-problem-america",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:44:59.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0b6385d335751c56",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Chile charges Anglo American executives over copper mine river spill",
-      "snippet": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw\nChile has filed criminal charges against two executives of Anglo American’s local subsidiary and summoned the British mining",
-      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:44:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_96a3b2e19b85296c",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Trump addresses reporters after Eisenkot meeting",
-      "snippet": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
-      "link": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:44:27.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_0882b1f62a387a6d",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Refugee, immigrant rights groups sue Trump administration for targeting Somalis",
-      "snippet": "Several refugee and immigrant rights organizations filed a lawsuit Tuesday accusing the Trump administration of unlawfully targeting Somali refugees en masse based on their nationality. The legal challenge seeks to block federal immigration",
-      "link": "https://thehill.com/regulation/court-battles/6298473-groups-sue-trump-somali-refugees/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Zoom-In-Rubio_120926_AP_Rod-Lamkey-Jr.jpg?w=900",
-      "publishedAt": "2026-12-23T00:40:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d63bc2f661c61815",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-      "snippet": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime Minister Gadi Eisenkot",
-      "link": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-      "imageUrl": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
-      "publishedAt": "2026-12-23T00:39:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_94c3672738a030cd",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-      "snippet": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-      "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:39:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3f03a4b3f62cc925",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "ICE fires recruit who told family he was  involved in fatal Maine shooting",
-      "snippet": "David Brouillette was hired in 2025 and told others he fatally shot an immigrant in Maine. He was fired for improper use of an official database, a U.S. Department of Homeland Security official said.",
-      "link": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:39:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0b8c78a6664581ad",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Air Force veteran wages new battle for healthcare coverage",
-      "snippet": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” on the Pentagon’s healthcare program for military service members, veterans, and their families, Tricare. John Milan of Louisiana served for more than two decades but the",
-      "link": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:36:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9082a5a29896be57",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-      "snippet": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T00:36:26.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
