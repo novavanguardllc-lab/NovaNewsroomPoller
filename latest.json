@@ -1,99 +1,98 @@
 {
-  "updatedAt": "2026-12-23T22:50:09.319Z",
+  "updatedAt": "2026-12-23T22:55:06.945Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.388Z"
+      "lastSuccess": "2026-12-23T22:55:07.188Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.409Z"
+      "lastSuccess": "2026-12-23T22:55:07.131Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.398Z"
+      "lastSuccess": "2026-12-23T22:55:07.191Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.363Z"
+      "lastSuccess": "2026-12-23T22:55:07.310Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T22:50:09.819Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T22:55:07.472Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.397Z"
+      "lastSuccess": "2026-12-23T22:55:07.383Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.421Z"
+      "lastSuccess": "2026-12-23T22:55:07.344Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.520Z"
+      "lastSuccess": "2026-12-23T22:55:07.380Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.405Z"
+      "lastSuccess": "2026-12-23T22:55:07.287Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.589Z"
+      "lastSuccess": "2026-12-23T22:55:07.066Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.441Z"
+      "lastSuccess": "2026-12-23T22:55:07.088Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.446Z"
+      "lastSuccess": "2026-12-23T22:55:07.108Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.452Z"
+      "lastSuccess": "2026-12-23T22:55:07.394Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.582Z"
+      "lastSuccess": "2026-12-23T22:55:07.767Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.430Z"
+      "lastSuccess": "2026-12-23T22:55:07.247Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.592Z"
+      "lastSuccess": "2026-12-23T22:55:07.487Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.468Z"
+      "lastSuccess": "2026-12-23T22:55:07.452Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.714Z"
+      "lastSuccess": "2026-12-23T22:55:07.496Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.483Z"
+      "lastSuccess": "2026-12-23T22:55:07.425Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T22:50:09.521Z"
+      "lastErrorAt": "2026-12-23T22:55:07.507Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.587Z"
+      "lastSuccess": "2026-12-23T22:55:07.506Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:09.628Z"
+      "lastSuccess": "2026-12-23T22:55:07.552Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T22:50:11.293Z"
+      "lastSuccess": "2026-12-23T22:55:09.315Z"
     }
   },
   "items": [
@@ -106,6 +105,19 @@
       "link": "https://www.cbsnews.com/video/122326-48-hours-case-by-case-episode-36/",
       "imageUrl": null,
       "publishedAt": "2026-12-24T00:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_345d3cb2a4867437",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "SpaceX responsible for Ukraine Starlink restrictions",
+      "snippet": "{beacon} Defense &National Security Defense &National Security   The Big Story  SpaceX admits it limited Ukraine’s Starlink Elon Musk’s company SpaceX has made a stunning admission that it was behind restrictions on Ukraine’s access to the ",
+      "link": "https://thehill.com/newsletters/defense-national-security/6300629-spacex-responsible-for-ukraine-starlink-restrictions/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/10/Starlink_Shapero-Nazzaro_AP_MarkSchiefelbein.jpg?w=900",
+      "publishedAt": "2026-12-23T22:49:15.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -356,6 +368,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_5feccc1edc612a79",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Watch: Texas warehouse collapses with workers inside",
+      "snippet": "Video captures the moment a warehouse collapsed in seconds in Laredo, Texas. Several are dead and the injured have been taken to hospital. The cause of the collapse is unknown.",
+      "link": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T22:26:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_168672c23d59aa79",
@@ -768,6 +793,19 @@
       "snippet": "A former official with the National Oceanic and Atmospheric Administration (NOAA) has filed a scientific integrity complaint against Commerce Secretary Howard Lutnick over a video he posted denying that humans cause climate change. In the c",
       "link": "https://thehill.com/homenews/6300433-noaa-official-complains-lutnick/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/08/noaa_030325gn02_w.jpg?w=900",
+      "publishedAt": "2026-12-23T21:51:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_10a658aa7d72596a",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Ex-NOAA official files complaint against Lutnick over video denying human-caused climate change",
+      "snippet": "A former official with the National Oceanic and Atmospheric Administration (NOAA) has filed a scientific integrity complaint against Commerce Secretary Howard Lutnick over a video he posted denying that humans cause climate change. In the c",
+      "link": "https://thehill.com/policy/energy-environment/6300433-noaa-official-complains-lutnick/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2025/03/noaa_030325gn03_w.jpg?w=900",
       "publishedAt": "2026-12-23T21:51:22.000Z",
       "tier": "routine",
       "topic": "news",
@@ -2656,45 +2694,6 @@
       "publishedAt": "2026-12-23T18:40:18.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ee0a3a895ba7af25",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "snippet": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T18:39:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ae5bf4958212a20e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQV0hEanZjTTVOVVZUNkVmSVV2Q3NDa2pMdzBqTEJhVUZoMWsweFBPU3M1MGpnTXRYMHA2WlZWQ0JKMVhjdG1BY3l3VlhEZ2twSDlSY2hhWnRNbUFPc1VPNDVLbTlfWnNsSGtZZk9fSFUzdlNFamQydmJJanhGZDAtOUV5QWxBZUoxaXhKdmlXemJjczg1OE9jSm9YTQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T18:38:13.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cbc9e8380ceb5d28",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season - AP News",
-      "snippet": "4 divisions decided and 14 teams eliminated with 3 weeks to play in NFL season  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdXl4VjlrMnFrd2NTMGFFMnZ4WkI0Vi10YzFQNy1Ub2FXSnd5M1Vyb2hLX3pjd1pnQ04tdGVad25XSS11dS1tM0xnU2VQQVdnRWJTMlNveHlkLTMtaWdtdXlpeDJ3ZEU2T0xnYnNDY3g0WXN4ZF9sTGtyenVlNjFHTmh3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T18:36:00.000Z",
-      "tier": "major",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
