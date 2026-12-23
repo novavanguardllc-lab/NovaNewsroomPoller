@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-23T14:05:08.341Z",
+  "updatedAt": "2026-12-23T14:10:11.655Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.386Z"
+      "lastSuccess": "2026-12-23T14:10:11.709Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.423Z"
+      "lastSuccess": "2026-12-23T14:10:11.751Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.487Z"
+      "lastSuccess": "2026-12-23T14:10:11.694Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.398Z"
+      "lastSuccess": "2026-12-23T14:10:11.690Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.438Z"
+      "lastSuccess": "2026-12-23T14:10:11.746Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.483Z"
+      "lastSuccess": "2026-12-23T14:10:11.757Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.475Z"
+      "lastSuccess": "2026-12-23T14:10:11.858Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.602Z"
+      "lastSuccess": "2026-12-23T14:10:11.737Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.413Z"
+      "lastSuccess": "2026-12-23T14:10:11.868Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.453Z"
+      "lastSuccess": "2026-12-23T14:10:11.761Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.456Z"
+      "lastSuccess": "2026-12-23T14:10:11.802Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.546Z"
+      "lastSuccess": "2026-12-23T14:10:11.871Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.553Z"
+      "lastSuccess": "2026-12-23T14:10:11.773Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.673Z"
+      "lastSuccess": "2026-12-23T14:10:11.928Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.528Z"
+      "lastSuccess": "2026-12-23T14:10:11.851Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.605Z"
+      "lastSuccess": "2026-12-23T14:10:11.860Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.505Z"
+      "lastSuccess": "2026-12-23T14:10:11.881Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.450Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T14:10:12.121Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.533Z"
+      "lastSuccess": "2026-12-23T14:10:11.875Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T14:05:08.608Z"
+      "lastErrorAt": "2026-12-23T14:10:11.890Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.586Z"
+      "lastSuccess": "2026-12-23T14:10:11.889Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:08.696Z"
+      "lastSuccess": "2026-12-23T14:10:11.954Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:05:10.627Z"
+      "lastSuccess": "2026-12-23T14:10:11.945Z"
     }
   },
   "items": [
@@ -105,6 +106,32 @@
       "link": "https://www.cbsnews.com/video/122326-48-hours-case-by-case-episode-36/",
       "imageUrl": null,
       "publishedAt": "2026-12-24T00:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0364ce063794a631",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Former Oakland Mayor Sheng Thao found guilty on all counts in corruption case",
+      "snippet": "A federal jury indicted former Oakland Mayor Sheng Thao, her boyfriend, and two Oakland businessmen on multiple counts of bribery and fraud in a corruption case. The charges stem from allegations that Thao extended favorable contracts and p",
+      "link": "https://www.washingtonexaminer.com/news/justice/4843366/former-oakland-mayor-sheng-thao-guilty-all-counts-corruption-case/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T14:06:28.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_49d3e68fc0380392",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
+      "snippet": "Justin Timberlake says the Alisha Wainwright hand-holding photos in New Orleans were not what everyone claimed, as Jessica Biel addresses his drinking in the new docuseries.",
+      "link": "https://www.foxnews.com/entertainment/justin-timberlake-denies-romantic-moment-co-star-jessica-biel-admits-broke-heart",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T14:00:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -131,6 +158,19 @@
       "link": "https://www.semafor.com/article/12/23/2026/former-fbi-agent-on-jensen-huang-and-countering-china",
       "imageUrl": "https://img.semafor.com/94b38444bb0b4876eae4db7f4d6cbc9fdbdcc50e-3018x1702.png",
       "publishedAt": "2026-12-23T14:00:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_68dcf2e14ffa1bef",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+      "snippet": "Federal prosecutors probing the Dobbs leak face limits after the Supreme Court reportedly invoked judicial deliberative privilege in an October memo.",
+      "link": "https://www.foxnews.com/politics/latest-supreme-court-leak-probe-raises-question-who-decides-what-staff-can-tell-doj",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T14:00:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1800,6 +1840,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_589e988e4dc3828e",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Trump to sign first farm bill since 2018 at Mar-a-Lago - Reuters",
+      "snippet": "Trump to sign first farm bill since 2018 at Mar-a-Lago  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T11:49:19.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_2f19cfb944307300",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
@@ -2640,58 +2693,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-23T10:26:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cb8529f90c9aa61a",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "China reportedly considering rare earth export ban after US curbs on AI chips",
-      "snippet": "Beijing has shown it is willing to weaponise its dominance of critical minerals in face of Washington’s ⁠tech restrictions\nChina is reportedly considering new rare earth export restrictions, including a possible outright ban, in retaliation",
-      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T10:23:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_285fc822cc68824e",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Dozens killed in second deadly mudslide in Peru in a week",
-      "snippet": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
-      "link": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T10:18:51.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_98f217000375f45f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news - AP News",
-      "snippet": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRzI1cWNYQXV1UGhpRV80ZkkxQk5keDliWHNLNGRIVUJuZDlFTDJuUmJKTUxORkFMNEprTmt1TXdRZ05VZWIwd1V6YW1NZk5oN1FwdFM3cTBtWG5Od255TmRuelFORnd4WENqQ0pTc015Z3FaY3h6U1lNMHZWTmdzMVJzSzlmdlZqZ3lwTlhzZFRSWlViYnFSb2dMUHFfSmZkSUdtY0FEclZ2c2tJWGc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T10:17:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b9d172aac4bb6a9a",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "‘Our job is to say yes’: Democrats prepare to splinter Trump’s party with populism",
-      "snippet": "The ascendant majority is prepared to make life hellish for the establishment GOP by embracing economic proposals the president has favored.",
-      "link": "https://www.semafor.com/article/12/22/2026/our-job-is-to-say-yes-democrats-prepare-to-splinter-trumps-party-with-populism",
-      "imageUrl": "https://img.semafor.com/a3a93b4eb5e2e6c3b0ae37742a635b35b9333e09-1440x1080.png",
-      "publishedAt": "2026-12-23T10:14:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
