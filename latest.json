@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-23T02:45:10.977Z",
+  "updatedAt": "2026-12-23T02:50:09.740Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.068Z"
+      "lastSuccess": "2026-12-23T02:50:10.007Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.359Z"
+      "lastSuccess": "2026-12-23T02:50:09.853Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.146Z"
+      "lastSuccess": "2026-12-23T02:50:09.983Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.430Z"
+      "lastSuccess": "2026-12-23T02:50:09.892Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.244Z"
+      "lastSuccess": "2026-12-23T02:50:09.957Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.290Z"
+      "lastSuccess": "2026-12-23T02:50:10.028Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.192Z"
+      "lastSuccess": "2026-12-23T02:50:10.184Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.277Z"
+      "lastSuccess": "2026-12-23T02:50:10.293Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.209Z"
+      "lastSuccess": "2026-12-23T02:50:10.164Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.266Z"
+      "lastSuccess": "2026-12-23T02:50:10.124Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.343Z"
+      "lastSuccess": "2026-12-23T02:50:10.113Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.346Z"
+      "lastSuccess": "2026-12-23T02:50:10.009Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.204Z"
+      "lastSuccess": "2026-12-23T02:50:09.932Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.190Z"
+      "lastSuccess": "2026-12-23T02:50:09.924Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T02:45:11.381Z"
+      "lastErrorAt": "2026-12-23T02:50:10.193Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.456Z"
+      "lastSuccess": "2026-12-23T02:50:10.197Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.262Z"
+      "lastSuccess": "2026-12-23T02:50:09.944Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.370Z"
+      "lastSuccess": "2026-12-23T02:50:10.202Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.391Z"
+      "lastSuccess": "2026-12-23T02:50:10.249Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.444Z"
+      "lastSuccess": "2026-12-23T02:50:10.280Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.717Z"
+      "lastSuccess": "2026-12-23T02:50:10.406Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.466Z"
+      "lastSuccess": "2026-12-23T02:50:10.288Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T02:45:11.384Z"
+      "lastSuccess": "2026-12-23T02:50:10.191Z"
     }
   },
   "items": [
+    {
+      "id": "story_3ffb88434bbd89b5",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Film icon and Oscar-winning director Clint Eastwood dies at 96",
+      "snippet": "Clint Eastwood, a defining Hollywood actor, starred in roles as a TV cowboy, to then becoming a film icon and Academy Award-winning director and producer.",
+      "link": "https://abcnews.com/video/139136628/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T02:47:35.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 8
+    },
     {
       "id": "story_bdf26a623a32ba66",
       "source": "Wash Examiner",
@@ -2679,19 +2692,6 @@
       "link": "https://www.theguardian.com/science/2026/dec/22/spacex-starship-full-capture",
       "imageUrl": null,
       "publishedAt": "2026-12-22T21:31:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d721c71ce1699db1",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Dangerous object wrapped in tinfoil inside kneepads nabbed by TSA officers",
-      "snippet": "An officer with the Transportation Security Administration spotted a 3.5-inch knife taped inside kneepads and wrapped in tinfoil in a carry-on bag at BWI Airport, prompting police action.",
-      "link": "https://www.foxnews.com/travel/dangerous-object-wrapped-tinfoil-kneepads-nabbed-tsa-officers",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T21:30:34.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
