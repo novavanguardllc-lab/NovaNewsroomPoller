@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-23T07:25:07.952Z",
+  "updatedAt": "2026-12-23T07:30:16.751Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.019Z"
+      "lastSuccess": "2026-12-23T07:30:16.830Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:07.998Z"
+      "lastSuccess": "2026-12-23T07:30:16.950Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T07:25:08.311Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T07:30:17.220Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.403Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T07:30:17.207Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.037Z"
+      "lastSuccess": "2026-12-23T07:30:16.910Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.078Z"
+      "lastSuccess": "2026-12-23T07:30:16.992Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.042Z"
+      "lastSuccess": "2026-12-23T07:30:17.011Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.047Z"
+      "lastSuccess": "2026-12-23T07:30:17.049Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.032Z"
+      "lastSuccess": "2026-12-23T07:30:17.044Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.007Z"
+      "lastSuccess": "2026-12-23T07:30:16.888Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.111Z"
+      "lastSuccess": "2026-12-23T07:30:17.079Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.020Z"
+      "lastSuccess": "2026-12-23T07:30:16.904Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.058Z"
+      "lastSuccess": "2026-12-23T07:30:17.027Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.171Z"
+      "lastSuccess": "2026-12-23T07:30:17.190Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T07:25:08.243Z"
+      "lastErrorAt": "2026-12-23T07:30:17.079Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.126Z"
+      "lastSuccess": "2026-12-23T07:30:17.037Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.064Z"
+      "lastSuccess": "2026-12-23T07:30:16.965Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.242Z"
+      "lastSuccess": "2026-12-23T07:30:17.108Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.053Z"
+      "lastSuccess": "2026-12-23T07:30:17.031Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.286Z"
+      "lastSuccess": "2026-12-23T07:30:17.206Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.211Z"
+      "lastSuccess": "2026-12-23T07:30:17.170Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.393Z"
+      "lastSuccess": "2026-12-23T07:30:17.253Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T07:25:08.174Z"
+      "lastSuccess": "2026-12-23T07:30:17.029Z"
     }
   },
   "items": [
+    {
+      "id": "story_c74cf90df3babd60",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+      "snippet": "Buying American LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+      "link": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T07:23:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_c8c89011d6321abd",
       "source": "Al Jazeera",
@@ -2681,19 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-22T22:57:00.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_42312c020408a959",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Vaccine committee reshaped by RFK Jr. to restart in 2027 after legal disputes",
-      "snippet": "Members of a highly influential vaccine advisory panel selected by Health and Human Services Secretary Robert F. Kennedy Jr. are set to resume their work in 2027 despite a protracted legal battle over whether Kennedy overstepped his authori",
-      "link": "https://www.washingtonexaminer.com/policy/healthcare/4843131/vaccine-committee-rfk-jr-restart-2027/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T22:56:38.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
