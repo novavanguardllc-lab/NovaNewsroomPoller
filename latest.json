@@ -1,99 +1,98 @@
 {
-  "updatedAt": "2026-12-23T14:25:07.844Z",
+  "updatedAt": "2026-12-23T14:30:15.092Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.947Z"
+      "lastSuccess": "2026-12-23T14:30:15.140Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.964Z"
+      "lastSuccess": "2026-12-23T14:30:15.187Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.958Z"
+      "lastSuccess": "2026-12-23T14:30:15.275Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.039Z"
+      "lastSuccess": "2026-12-23T14:30:15.166Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-23T14:25:08.252Z"
+      "online": true,
+      "lastSuccess": "2026-12-23T14:30:15.148Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.991Z"
+      "lastSuccess": "2026-12-23T14:30:15.183Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.931Z"
+      "lastSuccess": "2026-12-23T14:30:15.219Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.985Z"
+      "lastSuccess": "2026-12-23T14:30:15.252Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.956Z"
+      "lastSuccess": "2026-12-23T14:30:15.201Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.004Z"
+      "lastSuccess": "2026-12-23T14:30:15.212Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.960Z"
+      "lastSuccess": "2026-12-23T14:30:15.204Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:07.994Z"
+      "lastSuccess": "2026-12-23T14:30:15.235Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.047Z"
+      "lastSuccess": "2026-12-23T14:30:15.211Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.179Z"
+      "lastSuccess": "2026-12-23T14:30:15.389Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.069Z"
+      "lastSuccess": "2026-12-23T14:30:15.336Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.115Z"
+      "lastSuccess": "2026-12-23T14:30:15.276Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.106Z"
+      "lastSuccess": "2026-12-23T14:30:15.345Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.485Z"
+      "lastSuccess": "2026-12-23T14:30:15.179Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.097Z"
+      "lastSuccess": "2026-12-23T14:30:15.348Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T14:25:08.082Z"
+      "lastErrorAt": "2026-12-23T14:30:15.255Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.087Z"
+      "lastSuccess": "2026-12-23T14:30:15.263Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.144Z"
+      "lastSuccess": "2026-12-23T14:30:15.421Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T14:25:08.195Z"
+      "lastSuccess": "2026-12-23T14:30:15.306Z"
     }
   },
   "items": [
@@ -106,6 +105,19 @@
       "link": "https://www.cbsnews.com/video/122326-48-hours-case-by-case-episode-36/",
       "imageUrl": null,
       "publishedAt": "2026-12-24T00:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e7851cc57a5fa4a4",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Holiday travel kicks off with a snowy start",
+      "snippet": "Airports are bracing for one of their busiest days as storms move across the country, threatening the millions set to travel home for the holidays over the next few days. Skyler Henry reports.",
+      "link": "https://www.cbsnews.com/video/holiday-travel-kicks-off-with-a-snowy-start/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T14:21:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -158,6 +170,19 @@
       "link": "https://www.dw.com/en/balochistan-attack-hits-pakistan-s-mineral-ambitions/a-80287877?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-23T14:15:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9da59fdf33b20d5a",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Deadly blast puts spotlight on problematic Serbia-Russia relations",
+      "snippet": "A US media report that western officials suspect Russia ordered a drone attack that blew up a Serbian explosives factory, killing at least 20 people, has cast an international spotlight on complicated Serb-Russia relations.",
+      "link": "https://www.france24.com/en/live-news/20261223-deadly-blast-puts-spotlight-on-problematic-serbia-russia-relations",
+      "imageUrl": "https://s.france24.com/media/display/09978ca0-fedb-11f1-9f6f-216aed18483f/w:1024/p:16x9/d1b67cf6ae7cf8fe31719461b74b1626b528aeed.jpg",
+      "publishedAt": "2026-12-23T14:13:34.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2670,32 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_2798a7701b1daeb5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Seven takeaways from our special report on Europe’s death toll from heat storms - Reuters",
-      "snippet": "Seven takeaways from our special report on Europe’s death toll from heat storms  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjItcXV5cDZoZElMemM4SmZnbDdFbGtWU2FOanRwbkdNVDNYOW9KeTRXTTlkS3VXMzZhOFdHT25CRGR2akdGdGlMMzRFNHVoLTg1TVppZmFSREtKRFdvVS1VLUNKbzRjSEx1c1dFOXI1OFI2YTdUbzA5TG5yRkJicXBtZzFzV01NU01VMWRWT0pGUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T11:00:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2751d19d40d69069",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-      "snippet": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T10:59:03.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
