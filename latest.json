@@ -1,101 +1,127 @@
 {
-  "updatedAt": "2026-12-23T09:40:10.878Z",
+  "updatedAt": "2026-12-23T09:45:11.704Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.915Z"
+      "lastSuccess": "2026-12-23T09:45:11.862Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.954Z"
+      "lastSuccess": "2026-12-23T09:45:11.830Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.380Z"
+      "lastSuccess": "2026-12-23T09:45:12.195Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.929Z"
+      "lastSuccess": "2026-12-23T09:45:12.083Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.004Z"
+      "lastSuccess": "2026-12-23T09:45:11.818Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.995Z"
+      "lastSuccess": "2026-12-23T09:45:11.804Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.032Z"
+      "lastSuccess": "2026-12-23T09:45:11.779Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.052Z"
+      "lastSuccess": "2026-12-23T09:45:11.789Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.030Z"
+      "lastSuccess": "2026-12-23T09:45:11.781Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.969Z"
+      "lastSuccess": "2026-12-23T09:45:11.814Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.092Z"
+      "lastSuccess": "2026-12-23T09:45:11.850Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.956Z"
+      "lastSuccess": "2026-12-23T09:45:11.865Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.041Z"
+      "lastSuccess": "2026-12-23T09:45:11.909Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.072Z"
+      "lastSuccess": "2026-12-23T09:45:11.928Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T09:40:11.103Z"
+      "lastErrorAt": "2026-12-23T09:45:11.990Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.098Z"
+      "lastSuccess": "2026-12-23T09:45:11.868Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:10.977Z"
+      "lastSuccess": "2026-12-23T09:45:11.810Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.143Z"
+      "lastSuccess": "2026-12-23T09:45:11.998Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.057Z"
+      "lastSuccess": "2026-12-23T09:45:11.884Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.157Z"
+      "lastSuccess": "2026-12-23T09:45:11.954Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.134Z"
+      "lastSuccess": "2026-12-23T09:45:11.986Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.212Z"
+      "lastSuccess": "2026-12-23T09:45:12.017Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T09:40:11.038Z"
+      "lastSuccess": "2026-12-23T09:45:11.897Z"
     }
   },
   "items": [
+    {
+      "id": "story_bd4eb70cf8cd4cfc",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Morning news brief",
+      "snippet": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:42:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bad7e34e46e1660a",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+      "snippet": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+      "link": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T09:38:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8d73c9b4cfaa2283",
       "source": "France24",
@@ -2669,32 +2695,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_00ee5eb8b824dd18",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "One 9-hour window is the absolute worst time to drive for Christmas this week",
-      "snippet": "Christmas traffic could be twice as bad in major metros like New York City and Houston, says AAA this year, as 108.4 million drivers hit the roads over 12 days.",
-      "link": "https://www.foxnews.com/travel/one-9-hour-window-absolute-worst-time-drive-christmas-week",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:52:55.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_061b44e09488becc",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Bears sign Super Bowl champion to practice squad and Caleb Williams is literally jumping for joy",
-      "snippet": "C.J. Gardner-Johnson joined the Chicago Bears practice squad as injuries ravage the secondary ahead of a Friday matchup with the Green Bay Packers.",
-      "link": "https://www.foxnews.com/outkick-sports/bears-sign-super-bowl-champion-practice-squad-caleb-williams-literally-jumping-joy",
-      "imageUrl": null,
-      "publishedAt": "2026-12-22T23:52:26.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
     }
   ]
 }
