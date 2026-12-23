@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-23T10:25:08.590Z",
+  "updatedAt": "2026-12-23T10:30:14.472Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.692Z"
+      "lastSuccess": "2026-12-23T10:30:14.570Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.768Z"
+      "lastSuccess": "2026-12-23T10:30:14.642Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-23T10:25:09.018Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-23T10:30:14.995Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.809Z"
+      "lastSuccess": "2026-12-23T10:30:15.027Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.792Z"
+      "lastSuccess": "2026-12-23T10:30:14.742Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.830Z"
+      "lastSuccess": "2026-12-23T10:30:14.832Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.897Z"
+      "lastSuccess": "2026-12-23T10:30:14.668Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.991Z"
+      "lastSuccess": "2026-12-23T10:30:14.907Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.942Z"
+      "lastSuccess": "2026-12-23T10:30:14.724Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.785Z"
+      "lastSuccess": "2026-12-23T10:30:14.649Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.882Z"
+      "lastSuccess": "2026-12-23T10:30:14.823Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.794Z"
+      "lastSuccess": "2026-12-23T10:30:14.728Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.922Z"
+      "lastSuccess": "2026-12-23T10:30:14.747Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.919Z"
+      "lastSuccess": "2026-12-23T10:30:14.774Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-23T10:25:08.986Z"
+      "lastErrorAt": "2026-12-23T10:30:14.854Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.950Z"
+      "lastSuccess": "2026-12-23T10:30:14.874Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.893Z"
+      "lastSuccess": "2026-12-23T10:30:14.710Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:09.009Z"
+      "lastSuccess": "2026-12-23T10:30:14.861Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.946Z"
+      "lastSuccess": "2026-12-23T10:30:14.870Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:11.049Z"
+      "lastSuccess": "2026-12-23T10:30:14.934Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:09.133Z"
+      "lastSuccess": "2026-12-23T10:30:15.070Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:09.060Z"
+      "lastSuccess": "2026-12-23T10:30:14.955Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-23T10:25:08.930Z"
+      "lastSuccess": "2026-12-23T10:30:14.863Z"
     }
   },
   "items": [
@@ -429,6 +430,19 @@
       "snippet": "Traditionally known as nonpartisan internal watchdogs, the offices of inspectors general have served as bulwarks against fraud and a refuge for whistleblowers within the federal government.",
       "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general",
       "imageUrl": null,
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f4a5bea5ee8c4c7d",
+      "source": "ProPublica",
+      "sourceColor": "#7A6A4A",
+      "headline": "One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable”",
+      "snippet": "The post One Year Later, the Devastation Dealt by ICE’s Operation Metro Surge Remains “Incalculable” appeared first on ProPublica.",
+      "link": "https://www.propublica.org/article/operation-metro-surge-minnesota-one-year-of-devastation",
+      "imageUrl": "https://www.propublica.org/wp-content/uploads/2026/12/Raul-Sermeno-05_preview_maxWidth_3000_maxHeight_3000_ppi_72_embedColorProfile_true_quality_95-1.jpg?w=1149",
       "publishedAt": "2026-12-23T10:00:00.000Z",
       "tier": "routine",
       "topic": "news",
@@ -1644,6 +1658,19 @@
       "corroboratedCount": 3
     },
     {
+      "id": "story_661d2ed2e2cae24f",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Indian shares subdued as oil rise dents sentiment - Reuters",
+      "snippet": "Indian shares subdued as oil rise dents sentiment  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T04:18:30.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_316933c82f64dac1",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2667,32 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-23T01:07:54.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c08cbb05b59ecde4",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "William Kennedy, Albany bard who won a Pulitzer for ‘Ironweed,’ dies at 98",
-      "snippet": "He chronicled his hometown in eight lyrical, loosely interconnected novels.",
-      "link": "https://www.washingtonpost.com/books/2026/12/22/william-kennedy-albany-bard-who-won-pulitzer-ironweed-dies-98/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T01:05:47.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_2a5caaf084c2eaa3",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion - AP News",
-      "snippet": "In Thailand, reggae finds harmony with Buddhist themes for a unique music fusion  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbEhITDI4WGlpaXJYTmdFcjctYkxkUEwxdFotMUQzcnJ1MS1MeWg5YzV6cTZkMlM5SExGTnUxc19laVY5WjZyc2xtNkgyejZacGxmUGdsaVNWQWVSZTQyN056ZlpkdTNtOWxCOEVrZFRBYUNPTUNfRHN2bktvS2YzWDhSbXZxTnpvMmViXy1udkpIQ2V1bVhiUDVWcFBheFdDWEs5dktwZ01WMjdwbFE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T01:05:00.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
