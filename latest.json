@@ -1,98 +1,99 @@
 {
-  "updatedAt": "2026-12-24T02:25:07.413Z",
+  "updatedAt": "2026-12-24T02:30:13.598Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.528Z"
+      "lastSuccess": "2026-12-24T02:30:13.682Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.641Z"
+      "lastSuccess": "2026-12-24T02:30:13.875Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.573Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-24T02:30:13.944Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.672Z"
+      "lastSuccess": "2026-12-24T02:30:13.958Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.721Z"
+      "lastSuccess": "2026-12-24T02:30:13.965Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.494Z"
+      "lastSuccess": "2026-12-24T02:30:13.758Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.594Z"
+      "lastSuccess": "2026-12-24T02:30:13.823Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.693Z"
+      "lastSuccess": "2026-12-24T02:30:13.881Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.748Z"
+      "lastSuccess": "2026-12-24T02:30:13.896Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.699Z"
+      "lastSuccess": "2026-12-24T02:30:13.973Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.598Z"
+      "lastSuccess": "2026-12-24T02:30:13.900Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.657Z"
+      "lastSuccess": "2026-12-24T02:30:13.936Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.737Z"
+      "lastSuccess": "2026-12-24T02:30:13.997Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.712Z"
+      "lastSuccess": "2026-12-24T02:30:13.978Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.756Z"
+      "lastSuccess": "2026-12-24T02:30:14.013Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:08.002Z"
+      "lastSuccess": "2026-12-24T02:30:14.503Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.806Z"
+      "lastSuccess": "2026-12-24T02:30:14.024Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T02:25:07.748Z"
+      "lastErrorAt": "2026-12-24T02:30:14.002Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.740Z"
+      "lastSuccess": "2026-12-24T02:30:13.962Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.696Z"
+      "lastSuccess": "2026-12-24T02:30:13.968Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.766Z"
+      "lastSuccess": "2026-12-24T02:30:14.006Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.797Z"
+      "lastSuccess": "2026-12-24T02:30:14.232Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T02:25:07.892Z"
+      "lastSuccess": "2026-12-24T02:30:14.165Z"
     }
   },
   "items": [
@@ -885,6 +886,19 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOM19oX1dmX09sMGFhQnczeEhsNHpIVFlQTUd4MWtLSzAwcjVwMDdjekh4NDg0Rk8yZExmQjhkcHZYcDFpOF9tNHJwOTFsNXJvUDlNRHhiNlNnMUVFRXRJNDJ6VzBaUFNqZGd1YVNDTklILW10Vy1zeUR4dzBrSldHSm8wcUxyVjlBcUltb0Y0cVA1Y0t5c04wT3FpMFhKTER5Yi1MVktaVjV4MVFvQXluLWJkZS1Odw?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-23T23:48:04.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0131f13776e051ac",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "South America battles deadly floods as El Niño threatens more heavy rain - Reuters",
+      "snippet": "South America battles deadly floods as El Niño threatens more heavy rain  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdENIZ3pjdVBTMmM1N2J5VUdkcXNxZWxTYlFvX3VWV3JuX1FSbTd1TndtWFNGRFVXcHEyaXRLZlRfS3pOMTlDYllxWkpaRlhKbTZCeXNheXowa3ppT1E3UTduSTZaS01Vd2EyYnNaa2dtVjB1WS1SZEJIQko0RTlMNnowS21QTDRZS3FveEFsRnhPUnFPSDBlVjcwWnozNzEwTmZfdjFHTkNpWkFSbVFfajlUdkg3d3V2amppcjJ3U25EdDQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T23:47:56.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2679,19 +2693,6 @@
       "link": "https://www.pbs.org/newshour/economy/ai-can-help-manage-your-finances-banks-have-concerns",
       "imageUrl": null,
       "publishedAt": "2026-12-23T21:23:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aadc6ceccddfbba9",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump administration appeals ruling blocking strict Medicaid work rules for ‘medically frail’",
-      "snippet": "The Trump administration is appealing a ruling from a federal judge that blocked the federal government from requiring states to force chronically ill Medicaid recipients to prove they are too sick to work.  The administration’s Tuesday not",
-      "link": "https://thehill.com/policy/healthcare/6300332-trump-appeals-medicaid-work-rule/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vance_jd_oz_mehmet_blanche_todd_12072026_AP26341664426571-2.jpg?w=900",
-      "publishedAt": "2026-12-23T21:22:53.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
