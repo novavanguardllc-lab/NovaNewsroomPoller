@@ -1,101 +1,167 @@
 {
-  "updatedAt": "2026-12-24T13:35:06.779Z",
+  "updatedAt": "2026-12-24T13:40:09.423Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.828Z"
+      "lastSuccess": "2026-12-24T13:40:09.489Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.314Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-24T13:40:09.808Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.861Z"
+      "lastSuccess": "2026-12-24T13:40:09.705Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.877Z"
+      "lastSuccess": "2026-12-24T13:40:09.712Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.872Z"
+      "lastSuccess": "2026-12-24T13:40:09.741Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.842Z"
+      "lastSuccess": "2026-12-24T13:40:09.568Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.869Z"
+      "lastSuccess": "2026-12-24T13:40:09.682Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.927Z"
+      "lastSuccess": "2026-12-24T13:40:09.792Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.832Z"
+      "lastSuccess": "2026-12-24T13:40:09.784Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.991Z"
+      "lastSuccess": "2026-12-24T13:40:09.729Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.845Z"
+      "lastSuccess": "2026-12-24T13:40:09.663Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.913Z"
+      "lastSuccess": "2026-12-24T13:40:09.694Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.988Z"
+      "lastSuccess": "2026-12-24T13:40:09.774Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.935Z"
+      "lastSuccess": "2026-12-24T13:40:09.797Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.013Z"
+      "lastSuccess": "2026-12-24T13:40:09.817Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.116Z"
+      "lastSuccess": "2026-12-24T13:40:12.393Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.970Z"
+      "lastSuccess": "2026-12-24T13:40:09.650Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T13:35:07.015Z"
+      "lastErrorAt": "2026-12-24T13:40:09.813Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.003Z"
+      "lastSuccess": "2026-12-24T13:40:09.807Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.124Z"
+      "lastSuccess": "2026-12-24T13:40:09.786Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:06.997Z"
+      "lastSuccess": "2026-12-24T13:40:09.782Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.149Z"
+      "lastSuccess": "2026-12-24T13:40:09.909Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T13:35:07.102Z"
+      "lastSuccess": "2026-12-24T13:40:09.892Z"
     }
   },
   "items": [
+    {
+      "id": "story_ca9990da45dd77cd",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
+      "snippet": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+      "link": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T13:37:12.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
+      "id": "story_2671d88f27d51fc1",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Panetta on idea of Cuba strikes: It ‘doesn’t make a hell of a lot of sense’",
+      "snippet": "Former Defense Secretary and CIA Director Leon Panetta blasted reports that the Trump administration is considering military strikes against Cuba, warning that an operation on the island would not be as straightforward as the raid to captur",
+      "link": "https://thehill.com/policy/defense/6301006-trump-plans-possible-cuba-invasion/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2024/03/panettaleon_013024gn02_w.jpg?w=900",
+      "publishedAt": "2026-12-24T13:35:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_394a13da4273f91f",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Did you know about these different ‘Capitals’ of Texas?",
+      "snippet": "Did you know about the many different \"capitals\" of Texas, from El Paso being the Boot Capital of Texas to Weslaco being the Citrus Capital of Texas.",
+      "link": "https://thehill.com/homenews/state-watch/6301004-texas-legislature-approved-city-designations/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/20261105-Todd-Bailey-Austin-Capitol-2.jpg?w=900",
+      "publishedAt": "2026-12-24T13:35:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d5e8ddeab2a10d89",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Live updates: Blanche faces Epstein records deadline",
+      "snippet": "Attorney General Todd Blanche faces a Thursday deadline for the Department of Justice (DOJ) to respond to the request for Epstein records under the new Epstein Files Transparency Act. The bill — that allows members of Congress, state attorn",
+      "link": "https://thehill.com/homenews/6300783-blanche-doj-epstein-files-deadline/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/blanchetodd_120726gn04_w.jpg?w=900",
+      "publishedAt": "2026-12-24T13:27:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3e190cd2b6f4d3a1",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Why a Baltimore imam carried a rifle during Friday prayer sermon",
+      "snippet": "The imam who went viral for holding a rifle as he delivered a sermon in Baltimore speak to Al Jazeera",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/why-a-baltimore-imam-carried-a-rifle-during-friday-prayer-sermon?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T13:24:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_7fe471690de5de94",
       "source": "CBS News",
@@ -105,6 +171,19 @@
       "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
       "imageUrl": null,
       "publishedAt": "2026-12-24T13:19:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9ea395d485af39be",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Huge fire rips through hundreds of homes in Cape Town",
+      "snippet": "A massive fire has torn through an informal settlement in Cape Town, South Africa, destroying hundreds of homes.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/huge-fire-rips-through-hundreds-of-homes-in-cape-town?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T13:18:14.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2151,6 +2230,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_440873416a16960d",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Nobel Peace Prize laureate discusses Christmas in Ukraine amid ongoing war",
+      "snippet": "NPR's Leila Fadel speaks with Nobel Peace Prize laureate Oleksandra Matviichuk about how Ukrainians are marking another Christmas under Russia's full-scale invasion.",
+      "link": "https://www.npr.org/2026/12/24/nx-s1-6089999/nobel-peace-prize-laureate-discusses-christmas-in-ukraine-amid-ongoing-war",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T09:46:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_80ae63c637433126",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -2601,97 +2693,6 @@
       "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-24T07:46:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e5cc8ff61e3c239e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects - AP News",
-      "snippet": "Afghanistan claims retaliatory overnight strikes on a Pakistani intelligence site; Islamabad rejects  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUW9YVzdGNGVrYkowVmdKZGZXSEpLNExGUzIxLXQtRGJodjdJV2JZTE41T1c1b1dpU1FvT3l6RENnazkzXzVTREtSUWRCSkZWY25yaGpvV0Y1VGlkWjFidUJRTzNPb2R3UkRTRDVidVdxVTBNYlpaajQyNHA2S1VmdnA5bDVPOEd4ZE9jMlhnb0FtVi1VM25rWURUSEIxc0laYjRQS0lzVk5xTmR1WXMzdXlTdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:44:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_155c2e2f6b88e1aa",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Bomb kills at least 10 people at funeral ceremony in northwestern Pakistan",
-      "snippet": "This is a breaking news story.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:41:07.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8ee89e73b5eb5d57",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Heavy rain and snow distrupts holiday air travel across the eastern US",
-      "snippet": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the busiest travel seasons",
-      "link": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
-      "imageUrl": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1024/p:16x9/AP26357482611643.jpg",
-      "publishedAt": "2026-12-24T07:39:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e4479bc28faf11ba",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
-      "snippet": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
-      "link": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:33:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d780752e84c47f1a",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger - AP News",
-      "snippet": "UN renews African Union peacekeeping mission in Somalia as funding doubts linger  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeVBnb19VMUlxcW9KQXBvQl9sMWNobjdxVVJBeFh0dEx6Tm9qWFFaZTQtTkQxSzhlOC1BZ3Y5SDhSeWRhNHhLMlZlbTFlR0NvMHFlQ2xSb2I5TVJpeTNndmtBVmNET2hrbk9tTDFsNF9uaXJIZGlURnBWVWxxS0lGVmNuQTRTNmJ1SXViZWtDbklUV2Q5aENnMEZLU2Y?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:30:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9d5df1e64961862a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says - Reuters",
-      "snippet": "Seoul court orders 28 months' jail for Unification Church leader, Yonhap says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOanRuTG1oU3VmX3kyNDVScy1Jd0tKS3R2dTRxc2FvNUZsbFFhWXNHcEpvSExMLWltOXJla2MwNTRfYUNmREVTR3pnSVNlcG5nbTJ0QWpPeUVFZFB5Ylc2UTdUUWZUZllZMTFTZWJqSEFNdXBPbUtkX1gzYmkxRTNENHJmSm1pRzNvZG51WUE0SWZJN0NTaVE3SFZ0c1RydFplVzloUXFxaHFVRXdhQnZuQm91Z3NNV3cxZ3lhcU95emczVFNpcV8wcTVzTDVQUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T07:25:31.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c1caf8fc0938cd0e",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "Sir Ben Wallace told he is set to appear in a Russian court today, Sky News understands",
-      "snippet": "Sir Ben Wallace has been scheduled for a military court hearing for his case in Moscow today, after Russia launched legal proceedings against him, Sky News understands",
-      "link": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440831.jpg?20261224073333",
-      "publishedAt": "2026-12-24T07:18:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
