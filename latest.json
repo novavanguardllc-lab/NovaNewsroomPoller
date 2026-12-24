@@ -1,102 +1,115 @@
 {
-  "updatedAt": "2026-12-24T22:10:09.603Z",
+  "updatedAt": "2026-12-24T22:15:08.903Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.765Z"
+      "lastSuccess": "2026-12-24T22:15:09.125Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.684Z"
+      "lastSuccess": "2026-12-24T22:15:09.010Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.691Z"
+      "lastSuccess": "2026-12-24T22:15:09.062Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.743Z"
+      "lastSuccess": "2026-12-24T22:15:09.162Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:10.029Z"
+      "lastSuccess": "2026-12-24T22:15:09.187Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.670Z"
+      "lastSuccess": "2026-12-24T22:15:09.012Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.848Z"
+      "lastSuccess": "2026-12-24T22:15:09.026Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.768Z"
+      "lastSuccess": "2026-12-24T22:15:09.175Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.751Z"
+      "lastSuccess": "2026-12-24T22:15:09.205Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.787Z"
+      "lastSuccess": "2026-12-24T22:15:09.170Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.826Z"
+      "lastSuccess": "2026-12-24T22:15:09.128Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.843Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-24T22:15:09.265Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.808Z"
+      "lastSuccess": "2026-12-24T22:15:09.264Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.865Z"
+      "lastSuccess": "2026-12-24T22:15:09.212Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.885Z"
+      "lastSuccess": "2026-12-24T22:15:09.310Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.868Z"
+      "lastSuccess": "2026-12-24T22:15:09.284Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.914Z"
+      "lastSuccess": "2026-12-24T22:15:09.306Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T22:10:09.908Z"
+      "lastErrorAt": "2026-12-24T22:15:09.323Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.985Z"
+      "lastSuccess": "2026-12-24T22:15:11.020Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.965Z"
+      "lastSuccess": "2026-12-24T22:15:09.367Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:09.869Z"
+      "lastSuccess": "2026-12-24T22:15:09.268Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-24T22:10:10.009Z"
+      "online": true,
+      "lastSuccess": "2026-12-24T22:15:09.466Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T22:10:10.008Z"
+      "lastSuccess": "2026-12-24T22:15:09.372Z"
     }
   },
   "items": [
+    {
+      "id": "story_88fb52eed270bb69",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Trump says he will sign bill curbing Chinese access to US chips",
+      "snippet": "Trump suggested the export controls could “cause lots of problems.”",
+      "link": "https://www.semafor.com/article/12/24/2026/trump-says-he-will-sign-export-controls-bill-curbing-chinese-access-to-us-chips",
+      "imageUrl": "https://img.semafor.com/c4bf5a0a47563cae42b3740d0722c2298b3ca8c1-5000x3571.jpg",
+      "publishedAt": "2026-12-24T22:14:04.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
+    },
     {
       "id": "story_1c73538f38f87546",
       "source": "ABC News",
@@ -109,6 +122,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_ad4f76092ac5979e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+      "snippet": "A new Christmas tree rises in Beirut's Martyrs' Square as Hezbollah pauses protests for Christmas and Lebanon's government orders a tougher crackdown.",
+      "link": "https://www.foxnews.com/world/beirut-replaces-burned-christmas-tree-hezbollah-pauses-protests-disarmament-standoff",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T22:04:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_df307aadcfa33984",
@@ -939,6 +965,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-24T19:50:52.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0ae9648ce7acd3e3",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Death toll from landslide in southern Peru climbs to 64 - Reuters",
+      "snippet": "Death toll from landslide in southern Peru climbs to 64  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONi1XY090WFE4a3hsNlVCU2t3b0wzaGFKNGZRYWZsVWd1bk5sZWRxVXNudWQ1RE1LZEJuTjNJbEUwQVZfYTB5NzdMMENOZlpRc3M0NFp2emRjVTJiUHJoa2RKd3gzVHFiNDQ5YV9tYnVpYkV3dm9ldlhSamVjLUpmRFdNSWk0LTBmSDk4WUdpUGdKaDR5NE9vb0gzS3lydTM1SFFv?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T19:48:19.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2656,45 +2695,6 @@
       "publishedAt": "2026-12-24T17:05:00.000Z",
       "tier": "major",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_745770737cb67765",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORWZ2V3RBMG0zZGlZa1BKSUtmQnZWZlNEMHFUWjVXNUFZZXRmV25fSGJDaWs5eUg1cVJscEdTeXJwN1k5alNfcHQ0eHVPRjBrT29CSDQ0dkwyQWZRSDk2Sl9kR3ZnV1R0ejc0aFJTSy1lNnpPUnVtc3pQT1U1WHNlaHpWeFR2clktMFRRbU90MmpJNTlSeWJGRlVacF96RV9aZjFNVF92MA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T17:04:33.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_69798d4c10e8cefe",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers - AP News",
-      "snippet": "Average US 30-year mortgage rate inches up to 7.21% this week, remaining a hurdle for homebuyers  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMEdCY2kyUXlVaEVibWEzX2dncV9EdVBWTkl6UlA3LWFQdHJvdU91YTZvczNSTkFpN0pCaG1hb3FBS0U3TTFoaFFkdko5TFp4SUc2WFA4Yl9MeWY4d3ktY1hYLW10RFNILTNab0hVMDlEQkRXZmpUOXVCZk50MWJ2RFYza0tkS3dwZUVGZzFTSGFNeDZUTl9xX1BzbDE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T17:04:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_94df07c8b630a642",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQV05URnVzYWtKRFR0a21qbFVJQXlUZGxNMkxhaGFYc0d0TnJxSGt0NXo4Z21vSVNRdnh0LVpZX2VKc21iUmhnTUVEVlE4b3R3QUpIWDlwYk9SaE5xR3ZpazRBSVlGbkNOUUZfeDloWFdNZUFoa3RFVEhSbFpjdnRoMFQtSzktZkNuTlp4RW9LT25odmhvb19ucEViUHdWRFBZUDd5UTlDYw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T17:03:44.000Z",
-      "tier": "major",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
