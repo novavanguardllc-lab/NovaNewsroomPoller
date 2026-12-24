@@ -1,101 +1,154 @@
 {
-  "updatedAt": "2026-12-24T06:00:17.563Z",
+  "updatedAt": "2026-12-24T06:05:08.039Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.646Z"
+      "lastSuccess": "2026-12-24T06:05:08.216Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-24T06:00:18.071Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-24T06:05:08.352Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:18.051Z"
+      "lastSuccess": "2026-12-24T06:05:08.168Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.853Z"
+      "lastSuccess": "2026-12-24T06:05:08.326Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.866Z"
+      "lastSuccess": "2026-12-24T06:05:08.304Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.754Z"
+      "lastSuccess": "2026-12-24T06:05:08.246Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.767Z"
+      "lastSuccess": "2026-12-24T06:05:08.229Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.814Z"
+      "lastSuccess": "2026-12-24T06:05:08.266Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.656Z"
+      "lastSuccess": "2026-12-24T06:05:08.114Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.848Z"
+      "lastSuccess": "2026-12-24T06:05:08.271Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.650Z"
+      "lastSuccess": "2026-12-24T06:05:08.306Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.887Z"
+      "lastSuccess": "2026-12-24T06:05:08.258Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.807Z"
+      "lastSuccess": "2026-12-24T06:05:08.290Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.898Z"
+      "lastSuccess": "2026-12-24T06:05:08.377Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.911Z"
+      "lastSuccess": "2026-12-24T06:05:08.335Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.970Z"
+      "lastSuccess": "2026-12-24T06:05:10.620Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.931Z"
+      "lastSuccess": "2026-12-24T06:05:08.300Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T06:00:17.911Z"
+      "lastErrorAt": "2026-12-24T06:05:08.326Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.893Z"
+      "lastSuccess": "2026-12-24T06:05:08.349Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.889Z"
+      "lastSuccess": "2026-12-24T06:05:08.329Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.851Z"
+      "lastSuccess": "2026-12-24T06:05:08.316Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:17.940Z"
+      "lastSuccess": "2026-12-24T06:05:08.411Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T06:00:18.036Z"
+      "lastSuccess": "2026-12-24T06:05:08.493Z"
     }
   },
   "items": [
+    {
+      "id": "story_ac769e7141ba6bb6",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "The Biggest Problem for Israel’s New Prime Minister? Democracy.",
+      "snippet": "From the founding of the state of Israel, several basic tenets of democracy were delayed.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/israel-eisenkot-democracy.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T06:00:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_98c40e02143a8550",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Brits Put Apple Crumble in a Sandwich and Call It Christmas. Why?",
+      "snippet": "While we may play with what goes in the middle, we remain committed to tradition: Our innovation must exist within the boundaries of bread.",
+      "link": "https://www.nytimes.com/2026/12/24/opinion/apple-crumble-sandwich-christmas-britain-food.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T06:00:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6c1c126fcb16d7bd",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
+      "snippet": "Phillip Loper allegedly tried to hire a hitman from jail to kill his wife, prosecutors say, and now faces solicitation of murder charges after his life sentence.",
+      "link": "https://www.foxnews.com/us/alabama-man-phillip-loper-alleged-hitman-plot",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T05:52:59.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a3fd1884a1cdd7c2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+      "snippet": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+      "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T05:45:04.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
     {
       "id": "story_3c706bfdb03c2b1a",
       "source": "CBS News",
@@ -638,6 +691,19 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-24T02:13:43.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e07c76292d76dac8",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument - AP News",
+      "snippet": "New York Liberty general manager arrested on charge of taking Amazon driver's phone after argument  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdnBpTDc4V1lvT3ExcHQzYVljUjYyaGZVdjd6bFhrREZoVFkwRXhJVDhnYVdPZ3ozbERWMTVTYUJyTjd0cDFNRzk3UVVLV0syQmdtOXc5Slk3ZjF1c2txMHAtVHVpVXRZOVViMlNjX0ZnMFVmR1dnemRpUTlXSjYyQjBaRFhwQ0NSTGQyN2x2RXktZ1dkMGRrblZqdXd1a1FNQUgzZmZPd0JzbEE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T02:13:00.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
@@ -2630,71 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_263fe94005bb5779",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released - AP News",
-      "snippet": "Venezuelan man who was shot by ICE officer in Texas and later pleaded guilty to assault is released  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZjY0ZjJ2V3pXVWRzbkdLVE1TUTkzOFhNVVlzbUNOcC16dGR2OG9wWmY3eHJZRk1Kbnk2OFRoaEdKM0FFYW1ZbXVqRGptVTRmRmsxOFRTQVpBME0yc09WOHdabWpOeHAxRGVxRy1IMzhObEJfRlNOZld2MnNpX1ZnTEJoODhXOWtUYTRoSG00OW93cDR1MndUb3NuNXFHWlE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:21:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_bece9d14ad194a65",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Why experts say Trump's plan to pay stay-at-home parents is a 'zero-sum game'",
-      "snippet": "Experts say the policy will primarily help parents already at home with children but note that single parents or families with two working parents will likely lose out.",
-      "link": "https://www.pbs.org/newshour/nation/why-experts-say-trumps-plan-to-pay-stay-at-home-parents-is-a-zero-sum-game",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:20:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0393cb359102233d",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Snow and heavy rains are making a mess of Christmas holiday travel - AP News",
-      "snippet": "Snow and heavy rains are making a mess of Christmas holiday travel  AP News",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdUN0OEpseFg1YTBBTUJ0N1pDMHppVUNqblUzRWZRNmNtY29yN2gxWmVNcnR2S2JKTlpMcUU3dXNoRl93d1JwQ3ZRbEx2cnV2TmxKRTlCWlg0UFBpNVg3QUNsR0k2X3hTemFCNlQxQ29ZbEc3R2p3c0FPdnNDbi0xbUpabWlVSkpWLXROSzZGU1hZMnZOZk1YcG5EYWxvLXluN0Y3MGtGck8wOHhL?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:18:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a3a9a2acb25abbcf",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  Tips for sticking to your new year resolution",
-      "snippet": "Motivational speaker Geo Derice shares how to set goals and stick to them and astrologer Kyle Thomas has more on what the stars are saying about 2027.",
-      "link": "https://abcnews.com/video/139154855/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-23T22:17:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b897f6f524bc19af",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump signs farm bill, food stamp fraud executive order",
-      "snippet": "President Trump signed the $1.4 trillion farm bill into law at Mar-a-Lago on Wednesday, reauthorizing farm programs for the next five years.  The law also delays the implementation of cuts to the Supplemental Nutrition Assistance Program (S",
-      "link": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357772536313-e1798062836577.jpg?w=900",
-      "publishedAt": "2026-12-23T22:17:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
