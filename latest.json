@@ -1,101 +1,141 @@
 {
-  "updatedAt": "2026-12-24T15:55:07.496Z",
+  "updatedAt": "2026-12-24T16:00:16.830Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.540Z"
+      "lastSuccess": "2026-12-24T16:00:16.968Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.557Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-24T16:00:17.372Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.569Z"
+      "lastSuccess": "2026-12-24T16:00:17.026Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.633Z"
+      "lastSuccess": "2026-12-24T16:00:17.074Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.617Z"
+      "lastSuccess": "2026-12-24T16:00:17.076Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.606Z"
+      "lastSuccess": "2026-12-24T16:00:17.006Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.587Z"
+      "lastSuccess": "2026-12-24T16:00:17.010Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.591Z"
+      "lastSuccess": "2026-12-24T16:00:17.090Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.546Z"
+      "lastSuccess": "2026-12-24T16:00:16.914Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.611Z"
+      "lastSuccess": "2026-12-24T16:00:17.070Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.548Z"
+      "lastSuccess": "2026-12-24T16:00:16.917Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.583Z"
+      "lastSuccess": "2026-12-24T16:00:17.055Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.687Z"
+      "lastSuccess": "2026-12-24T16:00:17.110Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.621Z"
+      "lastSuccess": "2026-12-24T16:00:17.159Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.671Z"
+      "lastSuccess": "2026-12-24T16:00:17.183Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.764Z"
+      "lastSuccess": "2026-12-24T16:00:20.341Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.647Z"
+      "lastSuccess": "2026-12-24T16:00:17.153Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T15:55:07.732Z"
+      "lastErrorAt": "2026-12-24T16:00:17.176Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.657Z"
+      "lastSuccess": "2026-12-24T16:00:17.173Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.629Z"
+      "lastSuccess": "2026-12-24T16:00:17.093Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.652Z"
+      "lastSuccess": "2026-12-24T16:00:17.166Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.813Z"
+      "lastSuccess": "2026-12-24T16:00:17.303Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T15:55:07.729Z"
+      "lastSuccess": "2026-12-24T16:00:17.229Z"
     }
   },
   "items": [
+    {
+      "id": "story_1d21dfdbfde2c3c2",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Why talk of US military action against Cuba is growing",
+      "snippet": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:55:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4268b720ef85ca67",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+      "snippet": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and drone fire. Our corres",
+      "link": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
+      "imageUrl": "https://s.france24.com/media/display/438e0414-ffaa-11f1-ba95-93f4f5b28d02/w:1024/p:16x9/EN-20261224-150058-150411-CS.jpg",
+      "publishedAt": "2026-12-24T15:54:34.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_2fe05d0d328b9fd4",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "How to navigate hot-button debates during the Christmas holidays",
+      "snippet": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the art of disagreeing wi",
+      "link": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
+      "imageUrl": "https://s.france24.com/media/display/94d853de-ffa9-11f1-b9fe-dda51d11c6f2/w:1024/p:16x9/EN-20261224-131816-132502-CS.jpg",
+      "publishedAt": "2026-12-24T15:53:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_ee203590ae77c105",
       "source": "UPI",
@@ -118,6 +158,45 @@
       "link": "https://www.france24.com/en/video/20261224-france-s-presidential-election-shorter-campaigns-favour-better-known-candidates",
       "imageUrl": "https://s.france24.com/media/display/79974e16-ffb0-11f1-8223-dda51d11c6f2/w:1024/p:16x9/EN-20261224-160608-161355-CS.jpg",
       "publishedAt": "2026-12-24T15:51:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_187746f639c7fb8e",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Winter weather and heavy rain threaten Christmas Eve travels across eastern U.S.",
+      "snippet": "Flight delays also were expected to persist across the eastern U.S. after thousands of delays Wednesday.",
+      "link": "https://www.pbs.org/newshour/nation/winter-weather-and-heavy-rain-threaten-christmas-eve-travels-across-eastern-u-s",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:51:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0a9179429243fad6",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
+      "snippet": "Morgan Wallen teased a studio version of his new song \"Don't Let Me\" on Instagram, and the viral clip racked up more than 281,000 likes in under 24 hours.",
+      "link": "https://www.foxnews.com/outkick-culture/morgan-wallen-new-music-tease-dont-let-me-goes-viral-fans-await-official-release",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:48:57.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bc31d61c7e391a0c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency",
+      "snippet": "Video shows a Miami Heat dancer collapse during a halftime performance at Kaseya Center, as teammates rushed to help and Miami Fire Rescue responded.",
+      "link": "https://www.foxnews.com/outkick-sports/miami-heat-dancer-collapses-court-halftime-performance-frightening-medical-emergency",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:48:24.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2614,84 +2693,6 @@
       "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
       "imageUrl": null,
       "publishedAt": "2026-12-24T11:00:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f1a717b59f1ea3c7",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
-      "snippet": "House Democrats tap litigator David O'Neil to lead their legal team, setting up investigations, subpoenas and litigation against the Trump White House.",
-      "link": "https://www.foxnews.com/politics/house-dems-show-hand-tap-lawyer-history-battling-trump-from-impeachment-sanctuary-cities",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8d22f0c8669002e4",
-      "source": "Politico",
-      "sourceColor": "#A65A2E",
-      "headline": "Poll: Americans are all over the place on who should run in 2028",
-      "snippet": "JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.",
-      "link": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e3a81ec65d6ddec2",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Burned by Iran, Trump still likely to attack Cuba",
-      "snippet": "President Donald Trump is ramping up the pressure on Cuba. The U.S. military is deploying hundreds of Marines to Guantanamo Bay in southeastern Cuba for “training” exercises. These deployments are plainly designed to pressure Cuba’s communi",
-      "link": "https://www.washingtonexaminer.com/in_focus/4839669/burned-by-iran-trump-still-likely-attack-cuba/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_47042e1ee4bb87d0",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "How Democrats plan to scrutinize Trump family’s crypto empire in next Congress",
-      "snippet": "Democrats preparing to take control of Congress in January are setting their sights on a cryptocurrency venture that brought the families of President Donald Trump and his Middle East envoy, Steve Witkoff, into business with one of the most",
-      "link": "https://www.washingtonexaminer.com/news/senate/4840255/democrats-scrutinize-trump-family-crypto-empire-next-congress/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_862a6e18b32d478f",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Giorgia Meloni stares down challenges from the Left and Right",
-      "snippet": "After more than a month of negotiations, the parties of Italy’s center-Left agreed this week on a common program to challenge Giorgia Meloni in the 2027 election, which could come as early as next May. The fight that had kept the parties ap",
-      "link": "https://www.washingtonexaminer.com/opinion/4843664/giorgia-meloni-stares-down-challenges-from-the-left-and-right/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8672fdb743e91bd7",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "GOP aides predict Republicans will back Democrats in blocking Trump’s Red Cross deal",
-      "snippet": "Senate Republican aides predict there will be strong GOP support for Democratic efforts to block what they’re calling President Trump’s “corrupt” plan to sell the American Red Cross headquarters to his presidential library foundation, setti",
-      "link": "https://thehill.com/homenews/senate/6300600-gop-to-block-trump-red-cross-sale/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/redcross_dc_122226gn11_w.jpg?w=900",
-      "publishedAt": "2026-12-24T11:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
