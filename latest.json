@@ -1,101 +1,128 @@
 {
-  "updatedAt": "2026-12-24T18:50:10.390Z",
+  "updatedAt": "2026-12-24T18:55:07.058Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.772Z"
+      "lastSuccess": "2026-12-24T18:55:07.116Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.775Z"
+      "lastSuccess": "2026-12-24T18:55:07.136Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.577Z"
+      "lastSuccess": "2026-12-24T18:55:07.199Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.709Z"
+      "lastSuccess": "2026-12-24T18:55:07.231Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.961Z"
+      "lastSuccess": "2026-12-24T18:55:07.592Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.814Z"
+      "lastSuccess": "2026-12-24T18:55:07.152Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.716Z"
+      "lastSuccess": "2026-12-24T18:55:07.395Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.895Z"
+      "lastSuccess": "2026-12-24T18:55:07.177Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.873Z"
+      "lastSuccess": "2026-12-24T18:55:07.240Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.795Z"
+      "lastSuccess": "2026-12-24T18:55:07.350Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.007Z"
+      "lastSuccess": "2026-12-24T18:55:07.372Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.553Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-24T18:55:07.381Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.939Z"
+      "lastSuccess": "2026-12-24T18:55:07.299Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.056Z"
+      "lastSuccess": "2026-12-24T18:55:07.422Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.086Z"
+      "lastSuccess": "2026-12-24T18:55:07.390Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.016Z"
+      "lastSuccess": "2026-12-24T18:55:07.375Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.127Z"
+      "lastSuccess": "2026-12-24T18:55:07.402Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T18:50:11.129Z"
+      "lastErrorAt": "2026-12-24T18:55:07.383Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:12.829Z"
+      "lastSuccess": "2026-12-24T18:55:07.417Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.200Z"
+      "lastSuccess": "2026-12-24T18:55:07.572Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.067Z"
+      "lastSuccess": "2026-12-24T18:55:07.406Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:10.635Z"
+      "lastSuccess": "2026-12-24T18:55:07.329Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T18:50:11.239Z"
+      "lastSuccess": "2026-12-24T18:55:07.433Z"
     }
   },
   "items": [
+    {
+      "id": "story_c7036cba40238a0a",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Delta plane slides off runway in snowy Minneapolis-St Paul",
+      "snippet": "A Delta Air Lines plane slid off the runway on Thursday amid snowy conditions at Minneapolis-Saint Paul International Airport.",
+      "link": "https://www.foxnews.com/us/delta-plane-slides-off-runway-snowy-minneapolis-st-paul",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T18:51:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c6b7acfa4e8ecc70",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "ICE agent who shot Renée Good given deadline to respond to lawsuit alleging unjustified use of deadly force",
+      "snippet": "Jonathan Ross, the ICE agent who fatally shot Renée Good during an altercation in Minneapolis, was given 60 days to respond to a lawsuit alleging he used excessive deadly force and violated her constitutional protections against unreasonabl",
+      "link": "https://www.washingtonexaminer.com/news/investigations/4844389/ice-agent-renee-good-lawsuit-unjustified-deadly-force/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T18:51:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_8612119ea9eb4dc9",
       "source": "CBS News",
@@ -110,6 +137,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_0ca52ee35e2a2dad",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
+      "snippet": "Stay up to date on the latest AI technology advancements and learn about the challenges and opportunities AI presents now and for the future.",
+      "link": "https://www.foxnews.com/tech/ai-newsletter-tech-leaders-doomsday-retreats",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T18:45:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c530c60593ccb297",
       "source": "Reuters",
       "sourceColor": "#3E76AD",
@@ -119,6 +159,19 @@
       "imageUrl": null,
       "publishedAt": "2026-12-24T18:42:23.000Z",
       "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_95e39dfe3d757e84",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
+      "snippet": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
+      "link": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T18:40:46.000Z",
+      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2643,58 +2696,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_1c02ac81f009ba2a",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
-      "snippet": "Both Ukraine and Russia alleged ceasefire violations during the first of three 48-hour holiday truces on Thursday, with the agreement broadly appearing to be holding.",
-      "link": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T14:02:15.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4
-    },
-    {
-      "id": "story_4d3e17ecbcd2b448",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
-      "snippet": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’\nA Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart ",
-      "link": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T14:01:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6a03546e1beae0b0",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
-      "snippet": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire\n\nGet our breaking news email, free app or daily news podcast\n\nA Melbourne developer’s Grand Theft Auto-esque gam",
-      "link": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T14:00:27.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ee4dc9226d96606",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "When will house prices stop falling in Australia? Your burning property questions, answered",
-      "snippet": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered\n\nGet our breaking news email, free app or daily news podcast\n\nAustralia",
-      "link": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T14:00:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
