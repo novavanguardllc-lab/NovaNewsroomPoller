@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-24T16:00:16.830Z",
+  "updatedAt": "2026-12-24T16:05:07.505Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:16.968Z"
+      "lastSuccess": "2026-12-24T16:05:07.580Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-24T16:00:17.372Z"
+      "online": true,
+      "lastSuccess": "2026-12-24T16:05:07.662Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.026Z"
+      "lastSuccess": "2026-12-24T16:05:07.614Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.074Z"
+      "lastSuccess": "2026-12-24T16:05:07.721Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.076Z"
+      "lastSuccess": "2026-12-24T16:05:07.688Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.006Z"
+      "lastSuccess": "2026-12-24T16:05:07.640Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.010Z"
+      "lastSuccess": "2026-12-24T16:05:07.627Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.090Z"
+      "lastSuccess": "2026-12-24T16:05:07.652Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:16.914Z"
+      "lastSuccess": "2026-12-24T16:05:07.619Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.070Z"
+      "lastSuccess": "2026-12-24T16:05:07.702Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:16.917Z"
+      "lastSuccess": "2026-12-24T16:05:07.586Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.055Z"
+      "lastSuccess": "2026-12-24T16:05:07.647Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.110Z"
+      "lastSuccess": "2026-12-24T16:05:07.677Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.159Z"
+      "lastSuccess": "2026-12-24T16:05:07.707Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.183Z"
+      "lastSuccess": "2026-12-24T16:05:07.740Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:20.341Z"
+      "lastSuccess": "2026-12-24T16:05:07.751Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.153Z"
+      "lastSuccess": "2026-12-24T16:05:07.698Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-24T16:00:17.176Z"
+      "lastErrorAt": "2026-12-24T16:05:07.735Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.173Z"
+      "lastSuccess": "2026-12-24T16:05:07.718Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.093Z"
+      "lastSuccess": "2026-12-24T16:05:07.709Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.166Z"
+      "lastSuccess": "2026-12-24T16:05:07.724Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.303Z"
+      "lastSuccess": "2026-12-24T16:05:07.785Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-24T16:00:17.229Z"
+      "lastSuccess": "2026-12-24T16:05:08.039Z"
     }
   },
   "items": [
+    {
+      "id": "story_e56d56b693943d81",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Inside a $2.6 million RV that expands when you park",
+      "snippet": "The 2027 LOKI Coach H3-45 expands with four motorized slides, drops a 55-inch TV from the ceiling and runs Starlink satellite internet for remote work.",
+      "link": "https://www.foxnews.com/tech/inside-2-6-million-rv-expands-when-you-park",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:55:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_1d21dfdbfde2c3c2",
       "source": "BBC",
@@ -106,6 +118,19 @@
       "link": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-24T15:55:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4209e07a807102e2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Jerusalem Cardinal delivers peace message on Christmas Eve",
+      "snippet": "Jerusalem's Latin Patriarch Cardinal Pierbattista Pizzaballa called for peace ahead of Christmas celebrations.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-cardinal-delivers-peace-message-on-christmas-eve?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T15:55:10.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2667,32 +2692,6 @@
       "link": "https://www.nytimes.com/2026/12/24/opinion/iran-war-trump-democrats.html",
       "imageUrl": null,
       "publishedAt": "2026-12-24T11:00:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_022e6d36d3e2f9e7",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "How Indiana's failed redistricting push may have helped Democrats",
-      "snippet": "As Democrats swept races across the country, they also made their first statewide gains in Indiana since 2012.",
-      "link": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_496c6efffac70702",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
-      "snippet": "Devon Wildlife Trust given first option to buy 50-hectare Muxworthy site in Exmoor national park, where it proposes to plant 39,000 trees\nA wooded ravine in Exmoor national park could become a temperate rainforest under plans to plant 39,00",
-      "link": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T11:00:04.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
