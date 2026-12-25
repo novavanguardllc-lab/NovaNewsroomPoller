@@ -1,101 +1,116 @@
 {
-  "updatedAt": "2026-12-25T01:25:07.545Z",
+  "updatedAt": "2026-12-25T01:30:14.290Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.600Z"
+      "lastSuccess": "2026-12-25T01:30:14.340Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.709Z"
+      "lastSuccess": "2026-12-25T01:30:14.396Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.624Z"
+      "lastSuccess": "2026-12-25T01:30:14.359Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.610Z"
+      "lastSuccess": "2026-12-25T01:30:14.386Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.588Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-25T01:30:14.576Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.620Z"
+      "lastSuccess": "2026-12-25T01:30:14.344Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.637Z"
+      "lastSuccess": "2026-12-25T01:30:14.434Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.703Z"
+      "lastSuccess": "2026-12-25T01:30:14.456Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.739Z"
+      "lastSuccess": "2026-12-25T01:30:14.394Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.729Z"
+      "lastSuccess": "2026-12-25T01:30:14.474Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.677Z"
+      "lastSuccess": "2026-12-25T01:30:14.432Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.705Z"
+      "lastSuccess": "2026-12-25T01:30:14.440Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.757Z"
+      "lastSuccess": "2026-12-25T01:30:14.490Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.660Z"
+      "lastSuccess": "2026-12-25T01:30:14.448Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.717Z"
+      "lastSuccess": "2026-12-25T01:30:14.464Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.761Z"
+      "lastSuccess": "2026-12-25T01:30:14.442Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.771Z"
+      "lastSuccess": "2026-12-25T01:30:14.501Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T01:25:07.765Z"
+      "lastErrorAt": "2026-12-25T01:30:14.440Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.824Z"
+      "lastSuccess": "2026-12-25T01:30:19.670Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.881Z"
+      "lastSuccess": "2026-12-25T01:30:14.542Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.798Z"
+      "lastSuccess": "2026-12-25T01:30:14.492Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.618Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-25T01:30:14.649Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T01:25:07.894Z"
+      "lastSuccess": "2026-12-25T01:30:14.562Z"
     }
   },
   "items": [
+    {
+      "id": "story_5be98e705ed17ddf",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Gaza’s Christians mark fourth Christmas amid genocide",
+      "snippet": "Palestinian Christians gathered for Christmas Eve Mass, praying for peace as the four year long genocide continues.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/gazas-christians-mark-fourth-christmas-amid-genocide?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T01:19:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_76b2228b38fe02d5",
       "source": "CBS News",
@@ -2679,19 +2694,6 @@
       "link": "https://www.nytimes.com/2026/12/22/weather/christmas-weather-storms-rain.html",
       "imageUrl": null,
       "publishedAt": "2026-12-24T18:30:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_18a2ef610277abb7",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief’s murder",
-      "snippet": "The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
-      "link": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T18:30:18.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
