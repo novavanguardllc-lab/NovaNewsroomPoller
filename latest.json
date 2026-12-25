@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-25T14:30:14.395Z",
+  "updatedAt": "2026-12-25T14:35:08.573Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.531Z"
+      "lastSuccess": "2026-12-25T14:35:08.625Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.633Z"
+      "lastSuccess": "2026-12-25T14:35:08.669Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.629Z"
+      "lastSuccess": "2026-12-25T14:35:08.698Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.664Z"
+      "lastSuccess": "2026-12-25T14:35:08.724Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.684Z"
+      "lastSuccess": "2026-12-25T14:35:08.710Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.588Z"
+      "lastSuccess": "2026-12-25T14:35:08.632Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.571Z"
+      "lastSuccess": "2026-12-25T14:35:08.771Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.765Z"
+      "lastSuccess": "2026-12-25T14:35:08.747Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.611Z"
+      "lastSuccess": "2026-12-25T14:35:08.734Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.805Z"
+      "lastSuccess": "2026-12-25T14:35:08.930Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.837Z"
+      "lastSuccess": "2026-12-25T14:35:08.748Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.550Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-25T14:35:08.777Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.744Z"
+      "lastSuccess": "2026-12-25T14:35:08.798Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.895Z"
+      "lastSuccess": "2026-12-25T14:35:08.758Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.853Z"
+      "lastSuccess": "2026-12-25T14:35:08.803Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.848Z"
+      "lastSuccess": "2026-12-25T14:35:08.767Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.843Z"
+      "lastSuccess": "2026-12-25T14:35:08.828Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T14:30:14.844Z"
+      "lastErrorAt": "2026-12-25T14:35:08.812Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.906Z"
+      "lastSuccess": "2026-12-25T14:35:08.917Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:15.065Z"
+      "lastSuccess": "2026-12-25T14:35:08.906Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.860Z"
+      "lastSuccess": "2026-12-25T14:35:08.774Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.694Z"
+      "lastSuccess": "2026-12-25T14:35:08.650Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:30:14.928Z"
+      "lastSuccess": "2026-12-25T14:35:08.955Z"
     }
   },
   "items": [
+    {
+      "id": "story_6bca8ec7cd3959c8",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Giving bikes to kids in need",
+      "snippet": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
+      "link": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:26:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2a598826e7e68f99",
       "source": "CBS News",
@@ -105,6 +119,19 @@
       "link": "https://www.cbsnews.com/video/adorable-pygmy-hippo-born-just-days-before-christmas-at-virginia-zoo/",
       "imageUrl": null,
       "publishedAt": "2026-12-25T14:22:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9d263c7c3e5d8799",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Vodka, MiGs & models: A Screencaps reader recounts a Russian defense trade show that reads like a novel",
+      "snippet": "Screencaps, America's Best Daily Column, revisits Brandon C.'s legendary Moscow Air Show email, from chalet vodka deals to Sukhoi jets and spy games.",
+      "link": "https://www.foxnews.com/outkick-sports/vodka-migs-models-screencaps-reader-recounts-russian-defense-trade-show-reads-like-novel",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:20:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2669,32 +2696,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 3
-    },
-    {
-      "id": "story_b22756cb77fc5ea8",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iraq’s prime minister says army to be deployed across country",
-      "snippet": "This is a breaking news story.",
-      "link": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T06:40:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_88730ec671a265a0",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters",
-      "snippet": "South Korea says suspected AI hack exposes data of 860,000 travellers  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T06:37:13.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
