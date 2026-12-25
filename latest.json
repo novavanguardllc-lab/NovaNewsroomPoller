@@ -1,101 +1,114 @@
 {
-  "updatedAt": "2026-12-25T00:25:06.828Z",
+  "updatedAt": "2026-12-25T00:30:14.472Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:06.983Z"
+      "lastSuccess": "2026-12-25T00:30:14.587Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.048Z"
+      "lastSuccess": "2026-12-25T00:30:14.666Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.045Z"
+      "lastSuccess": "2026-12-25T00:30:14.687Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:06.923Z"
+      "lastSuccess": "2026-12-25T00:30:14.654Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.075Z"
+      "lastSuccess": "2026-12-25T00:30:14.983Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:06.993Z"
+      "lastSuccess": "2026-12-25T00:30:14.553Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.144Z"
+      "lastSuccess": "2026-12-25T00:30:14.785Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.193Z"
+      "lastSuccess": "2026-12-25T00:30:14.748Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.094Z"
+      "lastSuccess": "2026-12-25T00:30:14.720Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.128Z"
+      "lastSuccess": "2026-12-25T00:30:14.712Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.210Z"
+      "lastSuccess": "2026-12-25T00:30:14.814Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.132Z"
+      "lastSuccess": "2026-12-25T00:30:14.819Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.185Z"
+      "lastSuccess": "2026-12-25T00:30:14.737Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.282Z"
+      "lastSuccess": "2026-12-25T00:30:14.794Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.270Z"
+      "lastSuccess": "2026-12-25T00:30:14.824Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.233Z"
+      "lastSuccess": "2026-12-25T00:30:14.812Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.260Z"
+      "lastSuccess": "2026-12-25T00:30:14.839Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T00:25:07.234Z"
+      "lastErrorAt": "2026-12-25T00:30:14.831Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.253Z"
+      "lastSuccess": "2026-12-25T00:30:14.865Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.421Z"
+      "lastSuccess": "2026-12-25T00:30:14.908Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.266Z"
+      "lastSuccess": "2026-12-25T00:30:14.816Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.068Z"
+      "lastSuccess": "2026-12-25T00:30:14.949Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T00:25:07.291Z"
+      "lastSuccess": "2026-12-25T00:30:14.924Z"
     }
   },
   "items": [
+    {
+      "id": "story_68d5a98affe6cebe",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Trump says he'll sign chip export control bill that Congress passed unanimously",
+      "snippet": "President Trump said Thursday that that he will sign the chip export control bill passed unanimously by Congress while fielding calls from children on Christmas Eve.",
+      "link": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T00:23:54.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_34d8c431f66ff075",
       "source": "The Hill",
@@ -1145,6 +1158,19 @@
       "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-24T20:56:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_02c2a06f17c12548",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Judge says man arrested by ICE on airport jetway can't be detained again",
+      "snippet": "The judge said Ricardo Larrondo Mendoza was unlawfully detained.",
+      "link": "https://abcnews.com/Politics/judge-man-arrested-ice-airport-jetway-detained/story?id=139172574",
+      "imageUrl": null,
+      "publishedAt": "2026-12-24T20:55:41.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2667,32 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-24T18:05:18.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5cc8eeab76e005dc",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "The top photos of the day by AP’s photojournalists - AP News",
-      "snippet": "The top photos of the day by AP’s photojournalists  AP News",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ3VRaU8tSmg0cGRJajZjQ19keDhuWjdjeUZveWJWbGU2VE42ZENCY3ZhNXZDRFNVTVFLUkQ2bXpWOHV6bkZUNkhnUlNsYVVGM3dTRjdiUDFhaHZDMmItakVGbzRPUU1CN3FwclJ6b0RrV3ZPanY0czVlUHRMejBWMzBMSHRpUTEwMTJ1SE9NM1dxNk9BcEtsSEU3YldiZGpCT2ZYWQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T18:03:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1fd0991ee24b6c8b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains - Reuters",
-      "snippet": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T18:02:45.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
