@@ -1,102 +1,114 @@
 {
-  "updatedAt": "2026-12-25T05:30:15.207Z",
+  "updatedAt": "2026-12-25T05:35:09.017Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.328Z"
+      "lastSuccess": "2026-12-25T05:35:09.170Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.338Z"
+      "lastSuccess": "2026-12-25T05:35:09.209Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.423Z"
+      "lastSuccess": "2026-12-25T05:35:09.227Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.418Z"
+      "lastSuccess": "2026-12-25T05:35:09.096Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.596Z"
+      "lastSuccess": "2026-12-25T05:35:09.564Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.487Z"
+      "lastSuccess": "2026-12-25T05:35:09.207Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.503Z"
+      "lastSuccess": "2026-12-25T05:35:09.328Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.484Z"
+      "lastSuccess": "2026-12-25T05:35:09.223Z"
     },
     "Politico": {
-      "online": false,
-      "lastError": "Status code 406",
-      "lastErrorAt": "2026-12-25T05:30:15.470Z"
+      "online": true,
+      "lastSuccess": "2026-12-25T05:35:09.204Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.555Z"
+      "lastSuccess": "2026-12-25T05:35:09.368Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.506Z"
+      "lastSuccess": "2026-12-25T05:35:09.245Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.499Z"
+      "lastSuccess": "2026-12-25T05:35:09.448Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.537Z"
+      "lastSuccess": "2026-12-25T05:35:09.325Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.512Z"
+      "lastSuccess": "2026-12-25T05:35:09.274Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.542Z"
+      "lastSuccess": "2026-12-25T05:35:09.343Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.558Z"
+      "lastSuccess": "2026-12-25T05:35:09.268Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.571Z"
+      "lastSuccess": "2026-12-25T05:35:09.420Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T05:30:15.564Z"
+      "lastErrorAt": "2026-12-25T05:35:09.370Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.611Z"
+      "lastSuccess": "2026-12-25T05:35:09.406Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.711Z"
+      "lastSuccess": "2026-12-25T05:35:09.555Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.644Z"
+      "lastSuccess": "2026-12-25T05:35:09.265Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.468Z"
+      "lastSuccess": "2026-12-25T05:35:09.464Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T05:30:15.624Z"
+      "lastSuccess": "2026-12-25T05:35:09.430Z"
     }
   },
   "items": [
+    {
+      "id": "story_9f564cc6e6245bda",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "snippet": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
+      "link": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T05:28:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_90d671ea6b40deb5",
       "source": "NYT",
@@ -627,6 +639,19 @@
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358810075290-e1798163608865.jpg?w=900",
       "publishedAt": "2026-12-25T02:05:23.000Z",
       "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b7590336af6226d6",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Europe News | Breaking European News Today - AP News",
+      "snippet": "Europe News | Breaking European News Today  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE8zbFZLTmlvQV92TXBRZ1JoakZqWFA1NGJTWGxTTGVvVmJWNVhnNmItd0VuOGpmb0Z4eUZ5REhnWURuelU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T02:03:35.000Z",
+      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     },
@@ -2668,32 +2693,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-24T20:29:25.000Z",
       "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_908169f170f71704",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
-      "snippet": "Body-camera footage shows the King County Sheriff's Office arrest a man in a full Santa suit after a snowy two-car crash in North Bend, Washington state.",
-      "link": "https://www.foxnews.com/us/man-full-santa-suit-arrested-suspected-dui-snowy-two-car-crash-washington",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T20:28:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e47277763b209bec",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
-      "snippet": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.",
-      "link": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T20:27:49.000Z",
-      "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
     }
