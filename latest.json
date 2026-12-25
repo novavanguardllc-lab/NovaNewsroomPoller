@@ -1,102 +1,166 @@
 {
-  "updatedAt": "2026-12-25T14:05:08.833Z",
+  "updatedAt": "2026-12-25T14:10:10.806Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.874Z"
+      "lastSuccess": "2026-12-25T14:10:10.851Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.011Z"
+      "lastSuccess": "2026-12-25T14:10:10.898Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.908Z"
+      "lastSuccess": "2026-12-25T14:10:10.904Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.903Z"
+      "lastSuccess": "2026-12-25T14:10:10.918Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-25T14:05:09.187Z"
+      "online": true,
+      "lastSuccess": "2026-12-25T14:10:11.229Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.883Z"
+      "lastSuccess": "2026-12-25T14:10:10.837Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.960Z"
+      "lastSuccess": "2026-12-25T14:10:10.949Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.893Z"
+      "lastSuccess": "2026-12-25T14:10:11.105Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.924Z"
+      "lastSuccess": "2026-12-25T14:10:10.925Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.031Z"
+      "lastSuccess": "2026-12-25T14:10:11.018Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.972Z"
+      "lastSuccess": "2026-12-25T14:10:10.956Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.992Z"
+      "lastSuccess": "2026-12-25T14:10:10.966Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.938Z"
+      "lastSuccess": "2026-12-25T14:10:10.946Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.000Z"
+      "lastSuccess": "2026-12-25T14:10:10.963Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.037Z"
+      "lastSuccess": "2026-12-25T14:10:10.979Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.966Z"
+      "lastSuccess": "2026-12-25T14:10:10.959Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.103Z"
+      "lastSuccess": "2026-12-25T14:10:10.997Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T14:05:08.970Z"
+      "lastErrorAt": "2026-12-25T14:10:10.973Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.982Z"
+      "lastSuccess": "2026-12-25T14:10:11.040Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.098Z"
+      "lastSuccess": "2026-12-25T14:10:11.099Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.985Z"
+      "lastSuccess": "2026-12-25T14:10:10.983Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:08.917Z"
+      "lastSuccess": "2026-12-25T14:10:11.261Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T14:05:09.140Z"
+      "lastSuccess": "2026-12-25T14:10:11.125Z"
     }
   },
   "items": [
+    {
+      "id": "story_90aff02431b9b9a7",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "China warns of global economic chaos over US chip law",
+      "snippet": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:01:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5222a687eb1bc088",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Italian town votes on granting rights to bees as sentient beings in European first",
+      "snippet": "Campaign launched in Peru to change ‘way humanity understands relationship’ with the insects goes global\nAn Italian town is on the brink of becoming the first municipality in Europe to assign rights to bees, marking a significant step forwa",
+      "link": "https://www.theguardian.com/environment/2026/dec/25/italy-town-votes-bees-rights-first-europe",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:00:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0a5aa0f3968beb4e",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
+      "snippet": "Datacentres, smartglasses and teens dodging the social media ban have kept the government on its digital toes this year\n\n Get our breaking news email, free app or daily news podcast\n\nAustralia earned a reputation globally of taking on big t",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:00:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bf36a1cff77e68b0",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Luka Doncic and the Los Angeles Lakers hold the edge over Philadelphia 76ers in NBA Christmas Day showdown",
+      "snippet": "Tyrese Maxey leads the Philadelphia 76ers into NBA Christmas games against Luka Doncic and the Lakers, with a first half betting edge favoring LA.",
+      "link": "https://www.foxnews.com/outkick-betting/luka-doncic-los-angeles-lakers-hold-edge-philadelphia-76ers-nba-christmas-day-showdown",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:00:37.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0b43fddddba134bb",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Angel Studios co-founder says no one is 'even close' to studio in faith films",
+      "snippet": "Beyond box office success, Angel Studios forces Hollywood to take note of demand for faith and family-friendly content preferred by half of the country",
+      "link": "https://www.foxnews.com/media/angel-studios-co-founder-says-no-one-even-close-studio-faith-films",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T14:00:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_95b630af54ef5dc5",
       "source": "Politico",
@@ -124,6 +188,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_927dd739a45e6448",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "‘Why would it be Russia?’: Trump questions cause of deadly Serbia blasts",
+      "snippet": "President Donald Trump has questioned suggestions that Russia was behind huge and deadly blasts at an explosives plant in Serbia this month, after reports that U.S. and allied intelligence agencies had found evidence tying Moscow to the inc",
+      "link": "https://www.nbcnews.com/world/europe/-russia-trump-questions-cause-deadly-serbia-blasts-rcna616391",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T13:59:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_389ff4cf93e5ea27",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -135,6 +212,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_c55a072645074f50",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Ndjili River overflows banks, causing landslides",
+      "snippet": "At least 115 people have been killed by severe flooding in the Democratic Republic of Congo’s capital, Kinshasa, this week, according to authorities. Torrential rain began on Monday and continued into Thursday, triggering landslides and ove",
+      "link": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides",
+      "imageUrl": "https://s.france24.com/media/display/ca8a872e-0065-11f2-a903-216aed18483f/w:1024/p:16x9/EN-20261225-140905-141022-CS.jpg",
+      "publishedAt": "2026-12-25T13:54:41.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_d6528775c28502f1",
@@ -158,6 +248,19 @@
       "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-25T13:34:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_95a6ef938012bc2b",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "snippet": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T13:26:26.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2589,110 +2692,6 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZXU0d2NyMWxtR2VaaUE1b09SbVg2QUo2d1UwUzlZOUp3Rm00RDRHQXlDRU9pREZLNWstRzdhQzRCdkRlUzhDUkVSSktDVEF2VF9TbTZvdjM1b2xEREZSbXF0OThTZklzSGVYS0lRUzRFNWpXUzN6SzF4Z1BqaXhNRFhjdUFCdw?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-25T05:57:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2272259d37612684",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-      "snippet": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
-      "link": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:55:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fcdafe9f27197190",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": " American fugitive on the run from FBI says he fled to Russia seeking protection",
-      "snippet": "A New Hampshire man wanted by the FBI who fled the United States for Russia is speaking publicly for the first time exclusively to ABC News.",
-      "link": "https://abcnews.com/US/andrew-mahn-claims-whistleblower-after-escaping-small-plane/story?id=139165232",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:52:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5284f276e1d1a6e6",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Detained former Ugandan military chief and opposition leader released - Reuters",
-      "snippet": "Detained former Ugandan military chief and opposition leader released  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVBTQjNaOHllbDVETWFJa1RDeDNTaFZiYTZ3ZV9HYXJtOGhUQVNXcTNiWFEyU1A1UlhPQXNlamFSalU1YWRNMHFmZXdNa2tjand0cVdPUnNpd0QtSWp6bkFIVTRyNENFZnhZQlZIdlN2QU5PS1RhY09QM19uNU5sQmJfdUlhNk4yck8yWm9ibjByMUcxRTlXeHRUUklIangyU3FoNWFMRjljMGliOHRGdF80d1c?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:51:47.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0c9da7e26da4d2d4",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "A Ukrainian soldier prays for peace on Christmas",
-      "snippet": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:47:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_655bf35650d47b63",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "EQT-backed AI services firm Straive files for IPO in India - Reuters",
-      "snippet": "EQT-backed AI services firm Straive files for IPO in India  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN2VDUjMzRWo0VEdvRWRaUlJITnA3OGlGVG1yM0lCQm9ibThtR3B5a0kwdHlrNlJlZ2dKVXJnZnN5YUJqOEp4RkdqdUNWM1RNV3JOaEE3cmNsd25qVlhQRk1uY3JTd3AwaGVndXRmNDFleEZ6TExNYlZsWVVHOTBsTnczWWlrNzdLQnJxbEM2aDE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:43:31.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4da339e6e83a4b89",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
-      "snippet": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint Petersburg and swims in an aqua",
-      "link": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
-      "imageUrl": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-      "publishedAt": "2026-12-25T05:42:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7bed17a28f2cdf12",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnVKWEhEVDlOTFo2YU1EbzBzUmNfcmZaMnhOUkFoZGFCYzR6N3VDNEJCWVJYeUVGUUdTUGhnNGV3aDBwU0ZSdWxHdkFOblhnYVVHbHFISkZsS2dMcjlkOGh2NmVXdnZ1aHlmd3ZNM3RyTjh1UEM2RVhlZzI1MTFUd05GTjN1NFltN3NzMExubmR1alFyNVFtMVF1OUJjUlFBa0NjWEptUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:36:39.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e9cc75e5dd9a066e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDMwQm9oaVJDNTc2T0Z5b05zRUNBZ19TdEY3VnRTY0REaTBEVWdFWnVxcXJ2U1dGemFaNTZXVjAzWTY0c3J3U3ZOWFpEajVOanVBcVRLT2NpbThDamlvR1N2dlFOckM1N1ByWGJJWjZUZ2VxV3BNeXpRZDBFQmdJLXA2b1JLQnJPSnJpWU5oVXJyVEdUdXliLXpxYkNpNHR6RnZqcWozVQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T05:33:25.000Z",
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
