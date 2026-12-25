@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-25T09:50:09.340Z",
+  "updatedAt": "2026-12-25T09:55:07.506Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.442Z"
+      "lastSuccess": "2026-12-25T09:55:07.600Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.573Z"
+      "lastSuccess": "2026-12-25T09:55:07.615Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.594Z"
+      "lastSuccess": "2026-12-25T09:55:07.760Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.516Z"
+      "lastSuccess": "2026-12-25T09:55:07.737Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.760Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-25T09:55:07.855Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.557Z"
+      "lastSuccess": "2026-12-25T09:55:07.754Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.763Z"
+      "lastSuccess": "2026-12-25T09:55:07.557Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.602Z"
+      "lastSuccess": "2026-12-25T09:55:07.640Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.636Z"
+      "lastSuccess": "2026-12-25T09:55:07.839Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.796Z"
+      "lastSuccess": "2026-12-25T09:55:07.827Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.719Z"
+      "lastSuccess": "2026-12-25T09:55:07.603Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.725Z"
+      "lastSuccess": "2026-12-25T09:55:07.885Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.694Z"
+      "lastSuccess": "2026-12-25T09:55:07.803Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.801Z"
+      "lastSuccess": "2026-12-25T09:55:07.899Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.806Z"
+      "lastSuccess": "2026-12-25T09:55:07.866Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.766Z"
+      "lastSuccess": "2026-12-25T09:55:07.869Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.818Z"
+      "lastSuccess": "2026-12-25T09:55:07.855Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-25T09:50:09.818Z"
+      "lastErrorAt": "2026-12-25T09:55:07.855Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.877Z"
+      "lastSuccess": "2026-12-25T09:55:07.938Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.927Z"
+      "lastSuccess": "2026-12-25T09:55:08.035Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.727Z"
+      "lastSuccess": "2026-12-25T09:55:07.871Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.614Z"
+      "lastSuccess": "2026-12-25T09:55:07.976Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-25T09:50:09.856Z"
+      "lastSuccess": "2026-12-25T09:55:07.892Z"
     }
   },
   "items": [
+    {
+      "id": "story_8a85acbb2299df20",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Morning news brief",
+      "snippet": "Storms disrupt holiday travel in parts of the country, U.S. and China extend trade truce for six months, a trio of winter viruses are on the rise.",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081712/morning-news-brief",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T09:47:36.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 6
+    },
     {
       "id": "story_1eb43dc94db5f5b5",
       "source": "France24",
@@ -2681,19 +2695,6 @@
       "publishedAt": "2026-12-24T23:02:27.000Z",
       "tier": "major",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e5ef793afeaf5c0d",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
-      "snippet": "Major League Baseball's letter to Congress claims the league lost money for seven seasons despite record revenues near $13 billion and a salary cap push.",
-      "link": "https://www.foxnews.com/outkick-sports/major-league-baseball-commissioner-rob-manfred-admits-they-dont-care-results-world-series",
-      "imageUrl": null,
-      "publishedAt": "2026-12-24T23:02:22.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
