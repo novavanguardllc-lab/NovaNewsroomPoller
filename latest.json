@@ -1,101 +1,115 @@
 {
-  "updatedAt": "2026-12-26T06:05:07.298Z",
+  "updatedAt": "2026-12-26T06:10:10.787Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.362Z"
+      "lastSuccess": "2026-12-26T06:10:10.853Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.383Z"
+      "lastSuccess": "2026-12-26T06:10:11.000Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.520Z"
+      "lastSuccess": "2026-12-26T06:10:10.912Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.615Z"
+      "lastSuccess": "2026-12-26T06:10:11.113Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.624Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-26T06:10:11.215Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.435Z"
+      "lastSuccess": "2026-12-26T06:10:11.041Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.619Z"
+      "lastSuccess": "2026-12-26T06:10:11.141Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.473Z"
+      "lastSuccess": "2026-12-26T06:10:10.994Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.395Z"
+      "lastSuccess": "2026-12-26T06:10:10.916Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.561Z"
+      "lastSuccess": "2026-12-26T06:10:11.133Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.644Z"
+      "lastSuccess": "2026-12-26T06:10:11.154Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.612Z"
+      "lastSuccess": "2026-12-26T06:10:11.060Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.638Z"
+      "lastSuccess": "2026-12-26T06:10:11.172Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.605Z"
+      "lastSuccess": "2026-12-26T06:10:11.100Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.657Z"
+      "lastSuccess": "2026-12-26T06:10:11.180Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.499Z"
+      "lastSuccess": "2026-12-26T06:10:11.200Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.775Z"
+      "lastSuccess": "2026-12-26T06:10:11.317Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.663Z"
+      "lastSuccess": "2026-12-26T06:10:11.253Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-26T06:05:07.647Z"
+      "lastErrorAt": "2026-12-26T06:10:11.233Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.582Z"
+      "lastSuccess": "2026-12-26T06:10:11.213Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.793Z"
+      "lastSuccess": "2026-12-26T06:10:11.329Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.693Z"
+      "lastSuccess": "2026-12-26T06:10:11.358Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-26T06:05:07.714Z"
+      "lastSuccess": "2026-12-26T06:10:11.162Z"
     }
   },
   "items": [
+    {
+      "id": "story_4914a03a1f3ab745",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Russia launches strikes on Kyiv shortly after Christmas ceasefire ends",
+      "snippet": "Russia ended its two-day Christmas ceasefire with Ukraine by bombarding the capital city of Kyiv with ballistic missiles early Saturday morning. The strikes came shortly after the ceasefire ended at 9:01 p.m. local time. Kyiv Mayor Vitali K",
+      "link": "https://www.washingtonexaminer.com/news/4844800/russia-launches-strikes-on-kyiv-shortly-after-christmas-ceasefire-ends/",
+      "imageUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/25aa.png",
+      "publishedAt": "2026-12-26T06:07:58.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_fbe1831ed330f79f",
       "source": "Al Jazeera",
@@ -654,6 +668,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_803e4d3e9ab39b92",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Christmas - AP News",
+      "snippet": "Christmas  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fb1BsTTVPem5nejBaUGc2dUxTUTNzczlwUjI1NERnODRJaW1MQ0pnYzE1ZERmVjZaU01MQTZ1ZXNNTDlkdU5v?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T03:35:29.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
     },
     {
       "id": "story_29f125940e3f9fa2",
@@ -1735,6 +1762,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_ba858c30a308c191",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Titon Holdings PLC (TITN.L) | Stock Price & Latest News - Reuters",
+      "snippet": "Titon Holdings PLC (TITN.L) | Stock Price & Latest News  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uakpvRXR1SHE1ZlFOQWkxQVNMNGhSMmFHVlVYWFRES0YzMjZlVUwyc0lRZzltTkJJbmUtNnZBRGhMQVJIXzliOXdfakhCRUFmQ2xyd09Pc1MtOG1BV1lJNkh0UGRXLUF1Z19z?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T23:59:44.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_52cc80a4c7c1afdb",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -2502,6 +2542,19 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_aac6b63d5230bc85",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "IBKK.LU - | Stock Price & Latest News - Reuters",
+      "snippet": "IBKK.LU - | Stock Price & Latest News  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeHE4ZjlxMnFaR0ZfUzZza0lkRXRxR0dwRmxyaVRSdkJ1TDhXYU9fYnk3RVlZV0lVa2xZYjlYRkdMd2JJMmQzVVZxajBhbVMxakRHUjI1eURlNmdrVWREenBnTm4wTWFlak5hdWM3T2RiRy1sUlFPQ250S19OcE1WWkZISFhIUQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-25T21:54:32.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_b64e26c5fd7ec3ce",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -2641,58 +2694,6 @@
       "imageUrl": null,
       "publishedAt": "2026-12-25T21:24:48.000Z",
       "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4a8762ee835bcc0d",
-      "source": "UPI",
-      "sourceColor": "#5A5A5A",
-      "headline": "China again threatens retaliation if Trump signs chip export bill",
-      "snippet": "China on Friday again threatened retaliation if U.S. President Donald Trump follows through on his pledge to sign an AI chip export control bill.",
-      "link": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243/",
-      "imageUrl": "https://cdnph.upi.com/ph/st/th/4261798231243/2026/upi/03e983e29b775a606ab9afbec557cbfa/v1.5/China-again-threatens-retaliation-if-Trump-signs-chip-export-bill.jpg",
-      "publishedAt": "2026-12-25T21:23:48.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f71cc0ae215bcc84",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout - Reuters",
-      "snippet": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T21:23:14.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b95add7cc141b604",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Xtrackers ETC PLC (XGDE.DE) | Stock Price & Latest News - Reuters",
-      "snippet": "Xtrackers ETC PLC (XGDE.DE) | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pYTdSUVN2Z1VJUDduQmNaOFQ1QktMc2o4Ump0ZGxqTlE2NXZsX1oyTEMxeGdKbnAzaFZuempRNkdqRkM1Nm5BcVhvelJFYlpodWJsMkpZcWpWTVJtZG8wZW1SOEV1eFdfWWxMUw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T21:22:34.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_ab9045104ad780ef",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Sudan's military and rival RSF battle near Ethiopian border - Reuters",
-      "snippet": "Sudan's military and rival RSF battle near Ethiopian border  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-25T21:20:09.000Z",
-      "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
     }
