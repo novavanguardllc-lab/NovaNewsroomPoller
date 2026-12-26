@@ -1,98 +1,98 @@
 {
-  "updatedAt": "2026-12-26T11:35:08.176Z",
+  "updatedAt": "2026-12-26T11:40:10.805Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.245Z"
+      "lastSuccess": "2026-12-26T11:40:10.845Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.315Z"
+      "lastSuccess": "2026-12-26T11:40:10.851Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.220Z"
+      "lastSuccess": "2026-12-26T11:40:10.861Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.395Z"
+      "lastSuccess": "2026-12-26T11:40:11.009Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.369Z"
+      "lastSuccess": "2026-12-26T11:40:10.918Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.304Z"
+      "lastSuccess": "2026-12-26T11:40:10.884Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.366Z"
+      "lastSuccess": "2026-12-26T11:40:10.877Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.270Z"
+      "lastSuccess": "2026-12-26T11:40:10.935Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.224Z"
+      "lastSuccess": "2026-12-26T11:40:10.879Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.339Z"
+      "lastSuccess": "2026-12-26T11:40:10.988Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.401Z"
+      "lastSuccess": "2026-12-26T11:40:10.958Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.267Z"
+      "lastSuccess": "2026-12-26T11:40:10.913Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.398Z"
+      "lastSuccess": "2026-12-26T11:40:11.011Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.392Z"
+      "lastSuccess": "2026-12-26T11:40:10.977Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.407Z"
+      "lastSuccess": "2026-12-26T11:40:11.018Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.281Z"
+      "lastSuccess": "2026-12-26T11:40:11.284Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.514Z"
+      "lastSuccess": "2026-12-26T11:40:11.056Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.426Z"
+      "lastSuccess": "2026-12-26T11:40:11.007Z"
     },
     "USA Today": {
       "online": false,
       "lastError": "Status code 402",
-      "lastErrorAt": "2026-12-26T11:35:08.413Z"
+      "lastErrorAt": "2026-12-26T11:40:11.014Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.298Z"
+      "lastSuccess": "2026-12-26T11:40:11.186Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.437Z"
+      "lastSuccess": "2026-12-26T11:40:11.070Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.446Z"
+      "lastSuccess": "2026-12-26T11:40:11.103Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-26T11:35:08.403Z"
+      "lastSuccess": "2026-12-26T11:40:10.962Z"
     }
   },
   "items": [
@@ -170,6 +170,19 @@
       "link": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
       "imageUrl": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
       "publishedAt": "2026-12-26T11:11:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_74fa006e08de40e6",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Good Advice",
+      "snippet": "Today, we close out the year with words of wisdom from Morning readers.",
+      "link": "https://www.nytimes.com/2026/12/26/briefing/good-advice.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-26T11:11:41.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2682,19 +2695,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_7d6d6debf4113b4c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US warship spotted off Cuba as fears of military strike mount - Reuters",
-      "snippet": "US warship spotted off Cuba as fears of military strike mount  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-26T04:44:53.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
