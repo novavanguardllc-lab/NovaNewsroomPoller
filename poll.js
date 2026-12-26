@@ -92,6 +92,20 @@ async function pollSource(source, state, existingIds) {
   }
 }
 
+// HTTP headers can't hold curly quotes, long dashes or other non-Latin characters:
+// fetch() throws and the alert is lost. The full headline still travels in the body.
+function headerSafe(text) {
+  return String(text || "")
+    .replace(/[\u2018\u2019\u201A\u2032]/g, "'")
+    .replace(/[\u201C\u201D\u201E\u2033]/g, '"')
+    .replace(/[\u2010-\u2015]/g, "-")
+    .replace(/\u2026/g, "...")
+    .normalize("NFKD")
+    .replace(/[^\x20-\x7E]/g, "")
+    .replace(/\s+/g, " ")
+    .trim() || "Nova NewsRoom";
+}
+
 async function pushToNtfy(item) {
   if (!NTFY_TOPIC) {
     console.warn("NTFY_TOPIC not set, skipping push");
@@ -102,7 +116,7 @@ async function pushToNtfy(item) {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "X-Title": item.tier === "major" ? "Major breaking" : item.headline.slice(0, 60),
+        "X-Title": item.tier === "major" ? "Major breaking" : headerSafe(item.headline).slice(0, 60),
         "X-Priority": item.tier === "major" ? "5" : item.tier === "developing" ? "4" : "3",
       },
       // Full item as JSON — the client parses the ntfy "message" field as
