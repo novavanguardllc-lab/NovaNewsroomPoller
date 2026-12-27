@@ -1,112 +1,178 @@
 {
-  "updatedAt": "2026-12-27T14:45:10.002Z",
+  "updatedAt": "2026-12-27T14:55:08.299Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.054Z"
+      "lastSuccess": "2026-12-27T14:55:08.370Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.060Z"
+      "lastSuccess": "2026-12-27T14:55:08.419Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.080Z"
+      "lastSuccess": "2026-12-27T14:55:08.382Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.185Z"
+      "lastSuccess": "2026-12-27T14:55:08.463Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.134Z"
+      "lastSuccess": "2026-12-27T14:55:08.537Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.131Z"
+      "lastSuccess": "2026-12-27T14:55:08.423Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.166Z"
+      "lastSuccess": "2026-12-27T14:55:08.432Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.110Z"
+      "lastSuccess": "2026-12-27T14:55:08.393Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.058Z"
+      "lastSuccess": "2026-12-27T14:55:08.420Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.160Z"
+      "lastSuccess": "2026-12-27T14:55:08.460Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.122Z"
+      "lastSuccess": "2026-12-27T14:55:08.464Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.155Z"
+      "lastSuccess": "2026-12-27T14:55:08.417Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.210Z"
+      "lastSuccess": "2026-12-27T14:55:08.482Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.151Z"
+      "lastSuccess": "2026-12-27T14:55:08.439Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.168Z"
+      "lastSuccess": "2026-12-27T14:55:08.480Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.375Z"
+      "lastSuccess": "2026-12-27T14:55:08.412Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.293Z"
+      "lastSuccess": "2026-12-27T14:55:08.566Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.188Z"
+      "lastSuccess": "2026-12-27T14:55:08.491Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.094Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-27T14:55:08.639Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.197Z"
+      "lastSuccess": "2026-12-27T14:55:08.471Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.262Z"
+      "lastSuccess": "2026-12-27T14:55:08.535Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.179Z"
+      "lastSuccess": "2026-12-27T14:55:08.501Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.169Z"
+      "lastSuccess": "2026-12-27T14:55:08.496Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.205Z"
+      "lastSuccess": "2026-12-27T14:55:08.500Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.436Z"
+      "lastSuccess": "2026-12-27T14:55:08.603Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:45:10.384Z"
+      "lastSuccess": "2026-12-27T14:55:08.598Z"
     }
   },
   "items": [
+    {
+      "id": "story_c1012be3bb7d81e9",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Jeffries says war ‘not the answer’ to Cuba’s humanitarian crisis",
+      "snippet": "House Minority Leader Hakeem Jeffries (D-NY) on Saturday opposed U.S. military intervention in Cuba after President Donald Trump floated military action against the communist island. Jeffries, who is set to take the speaker’s gavel when Dem",
+      "link": "https://www.washingtonexaminer.com/news/house/4845002/hakeem-jeffries-cuba-war-trump/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:48:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9f31f3939d425c7c",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "The year in review: 2026's most popular movies, music, and more",
+      "snippet": "\"Sunday Morning\" looks back at the tops in pop culture from the past year.",
+      "link": "https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:46:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a067c715208b68ae",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Scene cut from Bollywood blockbuster after protests from Hindu nationalists",
+      "snippet": "King – starring Shah Rukh Khan – has fight sequence removed that showed women dressed as goddess Durga\nControversy has hit the latest Bollywood blockbuster starring the Indian cinema idol Shah Rukh Khan, barely a week after its global premi",
+      "link": "https://www.theguardian.com/film/2026/dec/27/scene-cut-bollywood-shah-rukh-khan-king-protests-hindu-nationalists",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:46:18.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_452dacfe40d83308",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Look Back at 2026: The year's top movies",
+      "snippet": "\"Sunday Morning\" checks out the highest-grossing films of the past year.",
+      "link": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-movies/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:45:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4fa5dbab075e6897",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Look Back at 2026: The year's top books",
+      "snippet": "\"Sunday Morning\" checks out the bestselling fiction and non-fiction titles of the past year.",
+      "link": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-books/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:44:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_9f3603eeeb9b4a09",
       "source": "CBS News",
@@ -403,6 +469,19 @@
       "link": "https://www.theguardian.com/politics/2026/dec/27/reform-uk-reported-to-watchdog-amid-claims-of-data-harvesting-from-petitions",
       "imageUrl": null,
       "publishedAt": "2026-12-27T14:00:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dbb4185221b919f3",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Nobel Peace laureate Maria Ressa calls Mark Zuckerberg a ‘dictator’",
+      "snippet": "Nobel Peace Prize laureate and author of “The Fight Back” Maria Ressa sits down with Kristen Welker for a Meet the Moment conversation about her work standing up to former Philippine President Rodrigo Duterte and her perspective on tactics ",
+      "link": "https://www.nbcnews.com/meet-the-press/video/nobel-peace-laureate-maria-ressa-calls-mark-zuckerberg-a-dictator-275922501551",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:00:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2635,84 +2714,6 @@
       "publishedAt": "2026-12-27T07:44:09.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2976fa0630a387b6",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Lopez and Los Angeles take on the 76ers in non-conference play - AP News",
-      "snippet": "Lopez and Los Angeles take on the 76ers in non-conference play  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX3RTQkpOWmQzODhKV05jYWtjMWUzWks3X1l6Z1p4by00WldzSmlrelJKM2lZb193STNMTlo3ZWF3UTZJVjJiRl9aVl92T2tMREhtVTBRcTdFT1RHNWxJd0d1bXlyT2RGOTdiRVI4Wjl6MXV3UlpEOFBlc0w0T21rYlQzaGltanphUklGTGZIVkhseTVta1U1b2xtWk0xQkVFaE52QWZlSG11Ym9DRUwxZ0VmMVVENVd4Y0tpUWF0SlduUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:43:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_706be9c11187cb06",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Serbia votes in presidential election in the wake of deadly factory blasts",
-      "snippet": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
-      "link": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:31:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1bbe1205fb53b58f",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Russia says it struck cargo vessel near Ukraine's Odesa - Reuters",
-      "snippet": "Russia says it struck cargo vessel near Ukraine's Odesa  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2hsNVJlclpFZ25JdXZaa01xRmI4WFBRZVg5S3ZFQXhwMXliRWJsWE4wSE1fTTlMUVRhSEtJdWc0MEc0SjR1VmVVZ0Mxbkg4bGdIVFJKY3JsczhpMVQ0R2VJUExwQllRQzVBTGdvZ29LVVI4MXBIZENEdFZTQVhTRWFuNDFicTVzUzlSQl9ncUE4RDRUaEo4QXAyRm0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:27:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5e8cb34dbaebc3a5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "138040.ks - | Stock Price & Latest News - Reuters",
-      "snippet": "138040.ks - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVGNmNl80QkYxQkxKdzV6Rzl6QXo0OXp2Z09rblFxYnZ1R0J4N0dsemhiUW1tREhham1VandvTDhlYl9XQmlzSEtFZFJrZkZYRHlmVm9jX21GOUdhbTBUY2lYbnFTYXc1SVQwcG1ybmFEbjZNWlFMYzFSaUU2VzMxek9MY2llRTdF?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:24:30.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_98693552afb8209e",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "ACELol.NS - | Stock Price & Latest News - Reuters",
-      "snippet": "ACELol.NS - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWDlkVDRWU1UteGZvU0NGMlZvY0V3U3hwTUNPRUhvT3VkbTVORThVamJ4ZV91aEdhUDQxMmtwWXR3bmwxY1JySXFQLUlQSk1LZ2JNanBWM0ptYzkydS1yVGZVTWowX28wUmFQSkpESUVNbFVRVE9sT1otLUlFcWZXV2R1ODJzUjlp?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:24:20.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_4ee23689c01f715d",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "<a href='https://news.sky.com/video/more-than-20-us-aircraft-spotted-flying-to-florida-is-trump-getting-ready-to-attack-cuba-13627755'>More than 20 US aircraft seen flying to Florida: Is Trump getting ready to attack Cuba?</a>",
-      "snippet": "",
-      "link": "https://news.sky.com/story/more-than-20-us-aircraft-seen-flying-to-florida-is-trump-getting-ready-to-attack-cuba-13627778",
-      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-trump-flights_7442219.jpg?20261226224801",
-      "publishedAt": "2026-12-27T07:24:00.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
