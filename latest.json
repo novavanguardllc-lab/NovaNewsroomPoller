@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-27T21:40:10.689Z",
+  "updatedAt": "2026-12-27T21:45:09.791Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.743Z"
+      "lastSuccess": "2026-12-27T21:45:09.880Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.844Z"
+      "lastSuccess": "2026-12-27T21:45:09.928Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.765Z"
+      "lastSuccess": "2026-12-27T21:45:09.947Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.860Z"
+      "lastSuccess": "2026-12-27T21:45:09.910Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.900Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-27T21:45:10.044Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.806Z"
+      "lastSuccess": "2026-12-27T21:45:09.907Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.883Z"
+      "lastSuccess": "2026-12-27T21:45:09.901Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.807Z"
+      "lastSuccess": "2026-12-27T21:45:09.909Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.760Z"
+      "lastSuccess": "2026-12-27T21:45:09.966Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.960Z"
+      "lastSuccess": "2026-12-27T21:45:09.925Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.865Z"
+      "lastSuccess": "2026-12-27T21:45:09.922Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.784Z"
+      "lastSuccess": "2026-12-27T21:45:09.941Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.907Z"
+      "lastSuccess": "2026-12-27T21:45:10.006Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.803Z"
+      "lastSuccess": "2026-12-27T21:45:09.965Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.873Z"
+      "lastSuccess": "2026-12-27T21:45:09.982Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.781Z"
+      "lastSuccess": "2026-12-27T21:45:10.421Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.944Z"
+      "lastSuccess": "2026-12-27T21:45:10.098Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.874Z"
+      "lastSuccess": "2026-12-27T21:45:10.004Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.842Z"
+      "lastSuccess": "2026-12-27T21:45:09.950Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.964Z"
+      "lastSuccess": "2026-12-27T21:45:11.011Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.917Z"
+      "lastSuccess": "2026-12-27T21:45:10.073Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.869Z"
+      "lastSuccess": "2026-12-27T21:45:10.000Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.882Z"
+      "lastSuccess": "2026-12-27T21:45:10.043Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.906Z"
+      "lastSuccess": "2026-12-27T21:45:10.041Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:10.985Z"
+      "lastSuccess": "2026-12-27T21:45:10.837Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T21:40:11.023Z"
+      "lastSuccess": "2026-12-27T21:45:10.570Z"
     }
   },
   "items": [
@@ -368,6 +369,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_b015f6cfa301bf5b",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Serbia's student movement declares victory in presidential election",
+      "snippet": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+      "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T20:31:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_a7ee8d1e4354dd8e",
@@ -2706,19 +2720,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-27T15:05:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f904532cbb4872fb",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "snippet": "At least 10 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T15:04:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
