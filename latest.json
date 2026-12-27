@@ -1,112 +1,139 @@
 {
-  "updatedAt": "2026-12-27T14:20:09.336Z",
+  "updatedAt": "2026-12-27T14:25:07.601Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.414Z"
+      "lastSuccess": "2026-12-27T14:25:07.670Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.417Z"
+      "lastSuccess": "2026-12-27T14:25:07.722Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.394Z"
+      "lastSuccess": "2026-12-27T14:25:07.688Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.472Z"
+      "lastSuccess": "2026-12-27T14:25:07.766Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.502Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-27T14:25:07.753Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.463Z"
+      "lastSuccess": "2026-12-27T14:25:07.730Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.473Z"
+      "lastSuccess": "2026-12-27T14:25:07.725Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.422Z"
+      "lastSuccess": "2026-12-27T14:25:07.692Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.455Z"
+      "lastSuccess": "2026-12-27T14:25:07.718Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.498Z"
+      "lastSuccess": "2026-12-27T14:25:07.789Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.500Z"
+      "lastSuccess": "2026-12-27T14:25:07.768Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.469Z"
+      "lastSuccess": "2026-12-27T14:25:07.739Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.504Z"
+      "lastSuccess": "2026-12-27T14:25:07.762Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.493Z"
+      "lastSuccess": "2026-12-27T14:25:07.747Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.515Z"
+      "lastSuccess": "2026-12-27T14:25:07.780Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.442Z"
+      "lastSuccess": "2026-12-27T14:25:07.716Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.570Z"
+      "lastSuccess": "2026-12-27T14:25:07.854Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.538Z"
+      "lastSuccess": "2026-12-27T14:25:07.781Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.438Z"
+      "lastSuccess": "2026-12-27T14:25:07.680Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.523Z"
+      "lastSuccess": "2026-12-27T14:25:07.775Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.576Z"
+      "lastSuccess": "2026-12-27T14:25:07.860Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.544Z"
+      "lastSuccess": "2026-12-27T14:25:07.834Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.512Z"
+      "lastSuccess": "2026-12-27T14:25:07.794Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.534Z"
+      "lastSuccess": "2026-12-27T14:25:07.793Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.655Z"
+      "lastSuccess": "2026-12-27T14:25:07.906Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T14:20:09.695Z"
+      "lastSuccess": "2026-12-27T14:25:07.988Z"
     }
   },
   "items": [
+    {
+      "id": "story_218a3c5fe6ae7562",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Good news you may have missed in 2026",
+      "snippet": "There was much good news this past year that only managed to make smaller headlines. David Pogue catches us up on some of 2026's best underreported stories.",
+      "link": "https://www.cbsnews.com/news/good-news-you-may-have-missed-in-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:18:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b6b3c9344db5aee6",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Almanac: December 27",
+      "snippet": "\"Sunday Morning\" looks back at historical events on this date.",
+      "link": "https://www.cbsnews.com/video/almanac-december-27-2026/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:18:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_0214e85ab7903665",
       "source": "CBS News",
@@ -168,6 +195,19 @@
       "link": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
       "imageUrl": null,
       "publishedAt": "2026-12-27T14:08:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4520881fdf50bdc8",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Modest win streaks at stake as Pacers conclude trip at Nuggets - Reuters",
+      "snippet": "Modest win streaks at stake as Pacers conclude trip at Nuggets  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY0VhYnRvT1JHRThxU1M0QkY3NTYzcEtCVUx3dklrR0NBZ0cxcVVXVnNtS3UtNldYeTRMbmUwbjd0WUcybnYwSGEycG1sT2xxUGY4U2o3MGNwWjh1aGI5MVd5aHhIaEpSQjBtNDMzdUJTR0xpT0JteVFGZlR3X29nY0VIbWtleFY5YWN2QlM1ZkhhekJMb3FUR0N1RkF6VVAwVGlsblRnYkxBMUJ3emdhVF9R?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T14:06:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2671,45 +2711,6 @@
       "link": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
       "imageUrl": null,
       "publishedAt": "2026-12-27T07:02:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a1eeda6c5ad496fd",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
-      "snippet": "Draft legislation for ‘a transition to pen systems’ will be tabled next year along with proposals to ban hen cages and killing of male chicks\nThe practice of keeping mother pigs in crates that severely harm their health and welfare will be ",
-      "link": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:00:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0be1a47d04f41849",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "UK air traffic control boss: ‘99.9% of the time it doesn’t go wrong’",
-      "snippet": "Martin Rolfe rules out quitting ahead of the CAA’s new year review into September’s flight chaos \nThe boss of the UK’s main air traffic control service has ruled out resigning ahead of an independent review into its latest system failures l",
-      "link": "https://www.theguardian.com/world/2026/dec/27/uk-air-traffic-control-nats-bosscalls-to-quit-martin-rolfe-caa",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:00:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1b6c578c9739d5e5",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "The ‘problem-solving court’ that looks for ways to keep women out of prison",
-      "snippet": "Bristol court’s aim is to find kinder, more effective sentences and help stop people from reoffending\nA heavily pregnant woman was being told off by a judge. She was in court for stealing hundreds of pounds’ worth of wine from a shop in Bri",
-      "link": "https://www.theguardian.com/law/2026/dec/27/bristol-womens-court-prison-sentences-justice",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T07:00:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
