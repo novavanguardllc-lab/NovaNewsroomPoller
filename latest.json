@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-27T13:40:09.569Z",
+  "updatedAt": "2026-12-27T13:45:09.548Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.625Z"
+      "lastSuccess": "2026-12-27T13:45:09.602Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.657Z"
+      "lastSuccess": "2026-12-27T13:45:09.632Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.696Z"
+      "lastSuccess": "2026-12-27T13:45:09.630Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.761Z"
+      "lastSuccess": "2026-12-27T13:45:09.686Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.765Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-27T13:45:09.695Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.662Z"
+      "lastSuccess": "2026-12-27T13:45:09.689Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.758Z"
+      "lastSuccess": "2026-12-27T13:45:09.693Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.666Z"
+      "lastSuccess": "2026-12-27T13:45:09.660Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.639Z"
+      "lastSuccess": "2026-12-27T13:45:09.647Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.724Z"
+      "lastSuccess": "2026-12-27T13:45:09.709Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.763Z"
+      "lastSuccess": "2026-12-27T13:45:09.685Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.728Z"
+      "lastSuccess": "2026-12-27T13:45:09.682Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.798Z"
+      "lastSuccess": "2026-12-27T13:45:09.872Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.714Z"
+      "lastSuccess": "2026-12-27T13:45:09.678Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.810Z"
+      "lastSuccess": "2026-12-27T13:45:09.703Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.706Z"
+      "lastSuccess": "2026-12-27T13:45:09.908Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.846Z"
+      "lastSuccess": "2026-12-27T13:45:09.802Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.823Z"
+      "lastSuccess": "2026-12-27T13:45:09.739Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.702Z"
+      "lastSuccess": "2026-12-27T13:45:09.620Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.807Z"
+      "lastSuccess": "2026-12-27T13:45:09.720Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.857Z"
+      "lastSuccess": "2026-12-27T13:45:09.758Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.778Z"
+      "lastSuccess": "2026-12-27T13:45:09.805Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.780Z"
+      "lastSuccess": "2026-12-27T13:45:09.697Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.821Z"
+      "lastSuccess": "2026-12-27T13:45:09.726Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.942Z"
+      "lastSuccess": "2026-12-27T13:45:11.567Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-27T13:40:09.970Z"
+      "lastSuccess": "2026-12-27T13:45:10.390Z"
     }
   },
   "items": [
@@ -129,6 +130,19 @@
       "link": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
       "imageUrl": null,
       "publishedAt": "2026-12-27T13:34:51.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_592a876d217e282f",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "snippet": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T13:34:38.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -259,6 +273,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-27T13:07:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b44a67958b826bad",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Israel's bank governor Amir Yaron resigns - statement - Reuters",
+      "snippet": "Israel's bank governor Amir Yaron resigns - statement  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T13:06:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1696,6 +1723,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_f32cb38a22fb0604",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "ID1000095201.TRE%5EK19 - | Stock Price & Latest News - Reuters",
+      "snippet": "ID1000095201.TRE%5EK19 - | Stock Price & Latest News  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEU1cFQyWVhfVDgtNVlXcURPRktWeFpLZzFKM3pZSGx0SDlyNml0RzlEQmN3dHg1VzMzWkdNM1o1TlFRQXg0ckVqZVFlZjRaQ2dwU3F4SGN4TXFVM1dBZGpIM0N6ajRUdWdhNGVHRG14QTkzNWZScE8ya0VSb2ktbEZGSQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T09:23:19.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
       "id": "story_414eb72a6f0bb66f",
       "source": "NYT",
       "sourceColor": "#3E3E3E",
@@ -2669,45 +2709,6 @@
       "link": "https://www.nytimes.com/2026/12/27/opinion/the-year-2026-in-10-charts.html",
       "imageUrl": null,
       "publishedAt": "2026-12-27T06:00:11.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2442606b3a86f38d",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "India news: Texas couple held over child sexual abuse",
-      "snippet": "The American couple allegedly lured children to their Jaipur home and filmed sexually explicit videos that were circulated on Telegram. DW has the latest.",
-      "link": "https://www.dw.com/en/india-news-texas-couple-held-over-child-sexual-abuse/live-80296675?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T05:54:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dfd39ded9300cdcd",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports - Reuters",
-      "snippet": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T05:35:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_85b8c57df9487ac6",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing - AP News",
-      "snippet": "Fire in a town in Japan’s Hokkaido leaves two dead, three missing  AP News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMFJaWXJFejJRVlA4NWJRX2Y2Tnc0R25KVkh0V2F0cGMzOGZ1Vmo1TXRudkFPV0dNTl9aYkhfdGJvaWcxZ2pocjJMNi16bHhiaUpBVWhYQ0EzZkpldWF2XzVsZVJVOXdlNG8tVDVZdnBzdWd1X043RDl2bENlQzBHaUZvT2lQNGtTZ0ZacExZZw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T05:31:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
