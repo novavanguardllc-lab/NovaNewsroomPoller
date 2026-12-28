@@ -1,112 +1,154 @@
 {
-  "updatedAt": "2026-12-28T14:35:08.125Z",
+  "updatedAt": "2026-12-28T14:40:12.205Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.229Z"
+      "lastSuccess": "2026-12-28T14:40:12.331Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.236Z"
+      "lastSuccess": "2026-12-28T14:40:12.302Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.248Z"
+      "lastSuccess": "2026-12-28T14:40:12.292Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.216Z"
+      "lastSuccess": "2026-12-28T14:40:12.333Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.253Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T14:40:12.369Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.241Z"
+      "lastSuccess": "2026-12-28T14:40:12.321Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.221Z"
+      "lastSuccess": "2026-12-28T14:40:12.356Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.256Z"
+      "lastSuccess": "2026-12-28T14:40:12.297Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.243Z"
+      "lastSuccess": "2026-12-28T14:40:12.295Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.301Z"
+      "lastSuccess": "2026-12-28T14:40:12.390Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.213Z"
+      "lastSuccess": "2026-12-28T14:40:12.342Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.285Z"
+      "lastSuccess": "2026-12-28T14:40:12.317Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.329Z"
+      "lastSuccess": "2026-12-28T14:40:12.406Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.295Z"
+      "lastSuccess": "2026-12-28T14:40:12.352Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.305Z"
+      "lastSuccess": "2026-12-28T14:40:12.417Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.642Z"
+      "lastSuccess": "2026-12-28T14:40:12.311Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.419Z"
+      "lastSuccess": "2026-12-28T14:40:12.509Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.336Z"
+      "lastSuccess": "2026-12-28T14:40:12.420Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.233Z"
+      "lastSuccess": "2026-12-28T14:40:12.716Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:10.345Z"
+      "lastSuccess": "2026-12-28T14:40:15.264Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.353Z"
+      "lastSuccess": "2026-12-28T14:40:12.628Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.308Z"
+      "lastSuccess": "2026-12-28T14:40:12.394Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.307Z"
+      "lastSuccess": "2026-12-28T14:40:12.467Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.406Z"
+      "lastSuccess": "2026-12-28T14:40:12.412Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.476Z"
+      "lastSuccess": "2026-12-28T14:40:12.512Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T14:35:08.409Z"
+      "lastSuccess": "2026-12-28T14:40:12.611Z"
     }
   },
   "items": [
+    {
+      "id": "story_13817963a105806a",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "Deadly floods, extreme heat hit South America amid record El Niño",
+      "snippet": "Deadly floods, landslides and extreme heat disrupted South America's Christmas holiday, forcing tens of thousands from their homes amid El Niño.",
+      "link": "https://www.upi.com/Top_News/World-News/2026/12/28/latam-south-america-el-nino-floods/4771798467350/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/4771798467350/2026/upi_com/08307eb23c186fb978f579074f31bdc8/v1.5/Deadly-floods-extreme-heat-hit-South-America-amid-record-El-Nio.jpg",
+      "publishedAt": "2026-12-28T14:35:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_81786e098f61ef4e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "President Trump ordered strikes on Cuba. America’s bigger test now lies ahead",
+      "snippet": "I warned Sunday that limited strikes on Cuba could come, and Donald Trump's forces hit Havana military facilities as Miguel Díaz-Canel reports an injury.",
+      "link": "https://www.foxnews.com/opinion/president-trump-ordered-strikes-cuba-americas-bigger-test-lies-ahead",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:34:35.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
+    },
+    {
+      "id": "story_24a27d40c9efd6c1",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Mike Lee questions Cuba strikes, lack of congressional authorization",
+      "snippet": "Sen. Mike Lee (R-Utah) on Monday joined a growing group of lawmakers questioning U.S. strikes earlier in the morning against a Cuban naval target. Lee criticized the strikes for lacking congressional authorization. “Looking forward to being",
+      "link": "https://thehill.com/homenews/senate/6303809-lee-mace-criticize-unauthorized-attacks/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/leemike_091526gn01_w.jpg?w=900",
+      "publishedAt": "2026-12-28T14:33:53.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
+    },
     {
       "id": "story_b270435147cd02b0",
       "source": "The Hill",
@@ -121,6 +163,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_fdf72922a537ff92",
+      "source": "SCOTUSblog",
+      "sourceColor": "#7E8FB0",
+      "headline": "Trust in numbers (and in the Supreme Court)",
+      "snippet": "",
+      "link": "https://www.scotusblog.com/2026/12/trust-in-numbers-and-in-the-supreme-court/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:30:00.000Z",
+      "tier": "routine",
+      "topic": "legal",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_05ffd41976125729",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "WATCH LIVE: Trump holds news conference after U.S. military strike on Cuba",
+      "snippet": "Trump said the strikes aimed to \"eliminate\" the weapons initiative, which he said could threaten the U.S. — though it was not clear if Cuba has such capabilities.",
+      "link": "https://www.pbs.org/newshour/nation/watch-live-trump-holds-news-conference-after-u-s-military-strike-on-cuba",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:27:24.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
+    },
+    {
       "id": "story_b2b3a215aea33b12",
       "source": "Al Jazeera",
       "sourceColor": "#C99A2E",
@@ -129,6 +197,32 @@
       "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-28T14:25:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_1512a7422aea16e5",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "snippet": "Treasury decision to lift tax on free ‘innovative treatments’ comes as UK seeks to attract pharma investment\nThe drug company Bayer has said it will start accepting new patients again on a scheme to give free early access to medicines, afte",
+      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:22:56.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_679b33495c6abb4a",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "snippet": "Cuban exile community in Miami takes to the streets with Trump banners and chants to celebrate the US attack\n\nUS attacks Cuba – live updates\n\nThe Cuban exile community in Miami’s neighborhood known as Little Havana filled the streets early ",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:22:05.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2641,97 +2735,6 @@
       "link": "https://www.nytimes.com/2026/12/28/us/texas-legislature-republicans-democrats.html",
       "imageUrl": null,
       "publishedAt": "2026-12-28T10:02:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e4786038ea8d2e37",
-      "source": "Sky News",
-      "sourceColor": "#8A3E5C",
-      "headline": "Cricket: South Africa lead over England passes 150 after Bedingham ton",
-      "snippet": "",
-      "link": "https://news.sky.com/story/south-africa-lead-over-england-passes-150-after-bedingham-ton-13628037",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:02:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6b08dd76f0873e63",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "When Jim Carrey Was the Grinch, the Holidays Turned Hallucinatory",
-      "snippet": "Ron Howard’s “How the Grinch Stole Christmas” is a grotesque spectacle that showcases the untamed talents of its star.",
-      "link": "https://www.nytimes.com/2026/12/28/movies/jim-carrey-grinch-who-stole-christmas.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:01:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_620a51e925ee1d23",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US stock bull market under pressure as 2027 kicks off - Reuters",
-      "snippet": "US stock bull market under pressure as 2027 kicks off  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSzROOUlubE9NVTNCRWVGUms0MldxNU9qNVl6amc2QTJkMUYyVHVYdkd6MlROUW0xOXZYS0RXLVo4NWdYOHZmcF9SdFhUWS0tdm9BN21jNkRtV1pmMF9WZHBaS2hyX2JRaW5xOTZWdXRZd0RYemMwS2ZScGxQZjFLUVNnUnBCSzh2WnBzaUdkN21OWXpPLWFBVDhZXzFVYXJTMzhWNE1R?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:01:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_57f682f19155a711",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Artificial intelligence - AP News",
-      "snippet": "Artificial intelligence  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4Qi1oeTk1Z21hMnphRDg4Q3FlR1NuQmd0RUpidzBDU3A4YVRlVlZoMnZDbFVNSXA5bWVtUU55UkFqaXBVR1JqY29Sd0Q4NUZOOWtSNFJEWmVZUQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:01:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2f0357c2902d1e8d",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump says US destroyed Cuban military facility, shipyard in strike",
-      "snippet": "President Trump said early Monday morning that the U.S. military destroyed a military facility and naval shipyard in the Port of Havana, Cuba, after weeks of signaling intent to carry out an attack against the communist regime.  The preside",
-      "link": "https://thehill.com/policy/defense/6303450-us-military-strikes-cuba-facility/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b164e56aadbd7.78185761-e1798451573473.jpeg?w=900",
-      "publishedAt": "2026-12-28T10:00:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b8c8efab5a968ffc",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Americans make tons of time for Harry Potter. But what about the Bible?",
-      "snippet": "Only 17% of Americans surveyed have read the entire Bible, the American Bible Society found, even though Harry Potter fans finish more books and several movies.",
-      "link": "https://www.foxnews.com/opinion/americans-make-tons-time-harry-potter-bible",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:00:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_159373efee23db43",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "The five most important words in American politics in 2026 will lead us into 2027",
-      "snippet": "A Fox News poll found just 11% of voters felt they were getting ahead financially, as words like \"rigged\" and \"enough\" redefined American politics at 250.",
-      "link": "https://www.foxnews.com/opinion/five-most-important-words-american-politics-2026-lead-us-2027",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T10:00:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
