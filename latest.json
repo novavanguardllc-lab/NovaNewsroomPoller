@@ -1,112 +1,217 @@
 {
-  "updatedAt": "2026-12-28T21:05:07.705Z",
+  "updatedAt": "2026-12-28T21:10:11.174Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.776Z"
+      "lastSuccess": "2026-12-28T21:10:11.279Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.837Z"
+      "lastSuccess": "2026-12-28T21:10:11.269Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.814Z"
+      "lastSuccess": "2026-12-28T21:10:11.297Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.808Z"
+      "lastSuccess": "2026-12-28T21:10:11.347Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.838Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T21:10:11.322Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.983Z"
+      "lastSuccess": "2026-12-28T21:10:11.361Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.783Z"
+      "lastSuccess": "2026-12-28T21:10:11.321Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.835Z"
+      "lastSuccess": "2026-12-28T21:10:11.261Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.845Z"
+      "lastSuccess": "2026-12-28T21:10:11.387Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.867Z"
+      "lastSuccess": "2026-12-28T21:10:11.369Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.843Z"
+      "lastSuccess": "2026-12-28T21:10:11.350Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.832Z"
+      "lastSuccess": "2026-12-28T21:10:11.330Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.862Z"
+      "lastSuccess": "2026-12-28T21:10:11.353Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.828Z"
+      "lastSuccess": "2026-12-28T21:10:11.310Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.885Z"
+      "lastSuccess": "2026-12-28T21:10:11.381Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.791Z"
+      "lastSuccess": "2026-12-28T21:10:11.273Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.940Z"
+      "lastSuccess": "2026-12-28T21:10:11.410Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.871Z"
+      "lastSuccess": "2026-12-28T21:10:11.423Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.820Z"
+      "lastSuccess": "2026-12-28T21:10:11.288Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:10.497Z"
+      "lastSuccess": "2026-12-28T21:10:11.468Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.951Z"
+      "lastSuccess": "2026-12-28T21:10:11.473Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.886Z"
+      "lastSuccess": "2026-12-28T21:10:11.470Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.910Z"
+      "lastSuccess": "2026-12-28T21:10:11.385Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:07.945Z"
+      "lastSuccess": "2026-12-28T21:10:11.415Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:08.021Z"
+      "lastSuccess": "2026-12-28T21:10:11.564Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T21:05:08.188Z"
+      "lastSuccess": "2026-12-28T21:10:11.539Z"
     }
   },
   "items": [
+    {
+      "id": "story_c08d0c3599cfc7c3",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
+      "snippet": "Anthony Hill Jr bizarrely lined up behind Fernando Mendoza at the goal line, and his head coach said it was a deliberate offsides ploy – not a head injury.",
+      "link": "https://www.foxnews.com/outkick-sports/tennessee-titans-linebacker-stood-raiders-quarterback-spot-scary-scene-week-16-game",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T21:07:57.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_95b138250e44867b",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Cuba strikes have nothing to do with energy security",
+      "snippet": "Want to drive American attention toward a foreign policy issue? Link it to gas prices and the economy. This is politically logical. Where the link is genuine, it’s also absolutely necessary. Everyone suffers when it costs more to heat a hom",
+      "link": "https://www.washingtonexaminer.com/opinion/beltway-confidential/4845863/trump-cuba-strikes-energy-security/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T21:06:36.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cbea1ea98c34aa80",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "USC's Las Vegas Bowl hopes against Ole Miss in serious jeopardy as Luke Wafle reportedly considering transfer",
+      "snippet": "USC Trojans star freshman Luke Wafle did not travel to the Las Vegas Bowl against Ole Miss amid reports he is considering a transfer despite his contract.",
+      "link": "https://www.foxnews.com/outkick-sports/uscs-las-vegas-bowl-hopes-ole-miss-serious-jeopardy-luke-wafle-reportedly-considering-transfer",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T21:06:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d619b9862b86d3b7",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "Photos and videos show extent of damage from U.S. strikes on Cuba",
+      "snippet": "At least one building was destroyed and others damaged at the Havana Port, images show.",
+      "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T21:05:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cbc7e773f1b3b8ba",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "In Miami, joy over Trump’s Cuba strikes mixed with fear for the unknown ahead",
+      "snippet": "MIAMI — Cuban exiles and their sons, daughters and grandchildren filled the streets of Little Havana before sunrise Monday, celebrating what they hope will be the dawn of a new era in their ancestral homeland.",
+      "link": "https://www.nbcnews.com/news/us-news/miami-cuba-exiles-castro-trump-airstrike-whats-next-rcna616783",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T21:04:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8c5bb8c96c74e7f0",
+      "source": "NBC News",
+      "sourceColor": "#8A5A3E",
+      "headline": "Brother of New York man wrongly accused of rape had impersonated him and was the actual suspect, DA says",
+      "snippet": "A Brooklyn man was cleared of a rape charge after authorities learned his brother had impersonated him and was the actual suspect. A car crash killed both brothers.",
+      "link": "https://www.nbcnews.com/news/us-news/brother-new-york-man-wrongly-accused-rape-impersonated-was-actual-susp-rcna616804",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T20:59:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_30e452d2cb3f449f",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
+      "snippet": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday\n\nGet our breaking news email, free app or daily news podcast\n\nA New South Wales man has been charged with domestic violence murder after the body o",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T20:59:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c26b22acefc27bb7",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "A solar eclipse, a giant asteroid and rover moon landings: 2027 promises another big year in space",
+      "snippet": "The solar eclipse will traverse 10 countries, while the asteroid will pass close to — but harmlessly by — Earth.",
+      "link": "https://www.pbs.org/newshour/science/a-solar-eclipse-a-giant-asteroid-and-rover-moon-landings-2027-promises-another-big-year-in-space",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T20:59:03.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_edc7ae3229fc9323",
       "source": "Wash Examiner",
@@ -364,6 +469,19 @@
       "link": "https://www.nbcnews.com/select/shopping/best-ellipticals-rcna616807",
       "imageUrl": null,
       "publishedAt": "2026-12-28T20:15:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c212b16e6b618568",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Veteran DeMar DeRozan released from his contract with the Denver Nuggets, AP source says - AP News",
+      "snippet": "Veteran DeMar DeRozan released from his contract with the Denver Nuggets, AP source says  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3VCNEdyRmp3R251SVB4Q040Zm9vZm9aeEtVcWxKTFZjUGFMODV5N0liSzVNb3B5MnRUZ200U3BWeTFFTmxKVWs0b1N6TE4tWkYzSjNrZzkwOXZ1WTdjMm9SUGpaY1BiN0tncmg1UmFIc1l4T0k3N3VRNXN3WTI3VmRMNS1mWm9z?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T20:15:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1072,6 +1190,19 @@
       "link": "https://abcnews.com/video/139217350/",
       "imageUrl": null,
       "publishedAt": "2026-12-28T18:46:21.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_22bf21977828a34a",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
+      "snippet": "Zac Brown and Kendra Scott's relationship didn't last long ... because TMZ has learned they've called it quits ... just months after their ceremony in Greece.",
+      "link": "https://www.foxnews.com/entertainment/zac-brown-and-kendra-scott-split",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T18:46:04.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2600,136 +2731,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_0c8c6cedfe6ae77c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "President Kiir launches campaign in South Sudan's first national election - Reuters",
-      "snippet": "President Kiir launches campaign in South Sudan's first national election  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSFY5Ymo3VmlOUGFoSGFWdEs5ekowVnQ4VjVBMWdSd0tacm1Sa1E5Z2ZyRGNNYzQ5cXdueEd6cFdmTlNSdFpOR1hfNmVkQjUxOHItaUlpUU9GWFFqUE5CWG5sbVo3QXJzdEllQmxLMkV4M3dVZ1UzSW1qZGdYcFZkeXdCc2N3UXdvaFZkYUlsaEZEdE1yV2hTWkt6WVR3S1R3NXNpUDYtbWFKNGpxV1FHWllnMDZ2c01acmhEOHlfaF9iVEVCVERR?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T16:03:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5f6b6d75c9291316",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows - Reuters",
-      "snippet": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T16:02:18.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_642f32f7c27fc86e",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
-      "snippet": "The Democratic Socialists of America posted \"HANDS OFF CUBA!\" after U.S. F-35 jets struck Havana's port, sparking backlash from conservatives online.",
-      "link": "https://www.foxnews.com/politics/dsa-3-word-response-cuba-strike-sparks-online-blowback-conservatives-serve-important-reminder",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T16:00:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f5b6c72317c44b9f",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
-      "snippet": "The White House backs a uniform federal AI framework as states push their own rules, while Brad Carson demands mandatory safety standards and enforcement.",
-      "link": "https://www.foxnews.com/politics/federal-tech-rulebook-bring-clarity-ignite-new-oversight-fight",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T16:00:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c4b984e5c7749496",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump’s Latest Illegal and Undisciplined Military Attack",
-      "snippet": "The president’s chaotic foreign policy continues to undermine America’s national interest.",
-      "link": "https://www.nytimes.com/2026/12/28/opinion/cuba-attack-trump-congress.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T15:59:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0822a7a3cd439741",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump says no definitive proof of looming Cuban attack on US",
-      "snippet": "President Donald Trump said on Monday that there was no definitive proof that Cuba was planning an attack on the United States in the lead-up to the administration’s decision to strike a military facility and naval shipyard in the Port of H",
-      "link": "https://www.washingtonexaminer.com/news/white-house/4845462/trump-no-definitive-proof-looming-cuban-attack-us/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T15:58:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1a1a6a7c02b9743f",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "REPLAY - Trump hails \"flawless performance\" after US strikes on Cuba",
-      "snippet": "US President ​Donald Trump said on December 28 that he ​was ‌not \"finished\" ⁠with Cuba, suggesting that ‌additional attacks could take ⁠place if the island nation's leaders ​did not ‌capitulate to the administration's demands. \"We're not fi",
-      "link": "https://www.france24.com/en/video/20261228-replay-trump-hails-flawless-performance-after-us-strikes-on-cuba",
-      "imageUrl": "https://s.france24.com/media/display/b56f7b74-02d6-11f2-a5fa-dda51d11c6f2/w:1024/p:16x9/EN-20261228-154918-164052-CS.jpg",
-      "publishedAt": "2026-12-28T15:57:54.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_2b7ac5192c2af6f9",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump on Cuba: ‘We may go all the way’",
-      "snippet": "President Trump warned Cuba Monday that broader military attacks could be coming if discussions between governments don’t progress quickly. “Now we’ll be talking,” Trump said, adding that Secretary of State Marco Rubio “in particular” will ",
-      "link": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362541946365-e1798473055212.jpg?w=900",
-      "publishedAt": "2026-12-28T15:55:10.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 6
-    },
-    {
-      "id": "story_6ecc55db16e52168",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Incoming Senate Intelligence Committee chairman Warner demands legal justification for Cuba strikes",
-      "snippet": "Incoming Senate Intelligence Committee Chairman Mark Warner (D-VA) demanded an immediate explanation from the Trump administration Monday after the United States launched overnight strikes against a Cuban military facility and naval shipyar",
-      "link": "https://www.washingtonexaminer.com/policy/foreign-policy/4845422/senate-intelligence-committee-chairman-mark-warner-demands-legal-justification-cuba-strikes/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T15:54:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d0e78ed78f9562c1",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Trump’s Decision to Strike Cuba Draws Swift Rebukes From Congress",
-      "snippet": "The military operation, undertaken without congressional authorization, sets up another fight over presidential war powers just days before Democrats take control of Congress.",
-      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-gang-of-eight.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T15:53:08.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
