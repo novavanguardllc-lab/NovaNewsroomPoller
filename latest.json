@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-28T09:35:07.667Z",
+  "updatedAt": "2026-12-28T09:40:11.511Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.730Z"
+      "lastSuccess": "2026-12-28T09:40:11.733Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.712Z"
+      "lastSuccess": "2026-12-28T09:40:11.632Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.708Z"
+      "lastSuccess": "2026-12-28T09:40:11.707Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.781Z"
+      "lastSuccess": "2026-12-28T09:40:11.806Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.797Z"
+      "lastSuccess": "2026-12-28T09:40:11.789Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.777Z"
+      "lastSuccess": "2026-12-28T09:40:11.825Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.780Z"
+      "lastSuccess": "2026-12-28T09:40:11.792Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.792Z"
+      "lastSuccess": "2026-12-28T09:40:11.639Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.821Z"
+      "lastSuccess": "2026-12-28T09:40:11.623Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.814Z"
+      "lastSuccess": "2026-12-28T09:40:11.879Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.783Z"
+      "lastSuccess": "2026-12-28T09:40:11.811Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.787Z"
+      "lastSuccess": "2026-12-28T09:40:11.676Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.817Z"
+      "lastSuccess": "2026-12-28T09:40:11.835Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.809Z"
+      "lastSuccess": "2026-12-28T09:40:11.653Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.820Z"
+      "lastSuccess": "2026-12-28T09:40:11.859Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-28T09:35:08.009Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-28T09:40:12.086Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.873Z"
+      "lastSuccess": "2026-12-28T09:40:11.947Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.830Z"
+      "lastSuccess": "2026-12-28T09:40:11.849Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.744Z"
+      "lastSuccess": "2026-12-28T09:40:11.715Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:09.795Z"
+      "lastSuccess": "2026-12-28T09:40:11.870Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.885Z"
+      "lastSuccess": "2026-12-28T09:40:11.926Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.794Z"
+      "lastSuccess": "2026-12-28T09:40:11.808Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.836Z"
+      "lastSuccess": "2026-12-28T09:40:11.906Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.827Z"
+      "lastSuccess": "2026-12-28T09:40:11.857Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.928Z"
+      "lastSuccess": "2026-12-28T09:40:12.723Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T09:35:07.938Z"
+      "lastSuccess": "2026-12-28T09:40:11.968Z"
     }
   },
   "items": [
@@ -146,6 +147,19 @@
       "topic": "news",
       "corroboratedCount": 3,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_971aa6899e40b776",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says - Reuters",
+      "snippet": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T09:12:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_574d1101d31c6b49",
@@ -2715,19 +2729,6 @@
       "publishedAt": "2026-12-28T00:32:42.000Z",
       "tier": "routine",
       "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_07a99bc63de0f16b",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement - AP News",
-      "snippet": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFxcU5VY0pJbzZfNVBRamtNX01CZ0ZxdVYteGdnalJoSHljU1c4VFJuQUIxWFdoMnU3aVd0am5tbUZ2dk1nalNmbmxsdHVWYlVHQXBzbElJdzFxeDFZT3FTTHpnMmg2WWtpSTNXVUFYc1RnLWYtbWVwVjBtM3l1YmZNbHpEeFNZN01F?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T00:32:00.000Z",
-      "tier": "routine",
-      "topic": "sports",
       "corroboratedCount": 1
     }
   ]
