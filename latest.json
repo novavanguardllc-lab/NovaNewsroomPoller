@@ -1,112 +1,139 @@
 {
-  "updatedAt": "2026-12-28T18:35:07.382Z",
+  "updatedAt": "2026-12-28T18:40:11.236Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.462Z"
+      "lastSuccess": "2026-12-28T18:40:11.300Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.516Z"
+      "lastSuccess": "2026-12-28T18:40:11.364Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.487Z"
+      "lastSuccess": "2026-12-28T18:40:11.354Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.593Z"
+      "lastSuccess": "2026-12-28T18:40:11.415Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.481Z"
+      "lastSuccess": "2026-12-28T18:40:11.339Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.494Z"
+      "lastSuccess": "2026-12-28T18:40:11.533Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.469Z"
+      "lastSuccess": "2026-12-28T18:40:11.342Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.497Z"
+      "lastSuccess": "2026-12-28T18:40:11.344Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.479Z"
+      "lastSuccess": "2026-12-28T18:40:11.362Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.578Z"
+      "lastSuccess": "2026-12-28T18:40:11.380Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.528Z"
+      "lastSuccess": "2026-12-28T18:40:11.412Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.549Z"
+      "lastSuccess": "2026-12-28T18:40:11.358Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.595Z"
+      "lastSuccess": "2026-12-28T18:40:11.414Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.536Z"
+      "lastSuccess": "2026-12-28T18:40:11.376Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.606Z"
+      "lastSuccess": "2026-12-28T18:40:11.430Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.507Z"
+      "lastSuccess": "2026-12-28T18:40:11.335Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.663Z"
+      "lastSuccess": "2026-12-28T18:40:11.499Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.592Z"
+      "lastSuccess": "2026-12-28T18:40:11.472Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.514Z"
+      "lastSuccess": "2026-12-28T18:40:11.394Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.618Z"
+      "lastSuccess": "2026-12-28T18:40:11.438Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.677Z"
+      "lastSuccess": "2026-12-28T18:40:11.548Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.626Z"
+      "lastSuccess": "2026-12-28T18:40:11.444Z"
     },
     "DOJ": {
-      "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.591Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T18:40:11.418Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.698Z"
+      "lastSuccess": "2026-12-28T18:40:11.470Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.842Z"
+      "lastSuccess": "2026-12-28T18:40:11.544Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T18:35:07.887Z"
+      "lastSuccess": "2026-12-28T18:40:11.626Z"
     }
   },
   "items": [
+    {
+      "id": "story_abc6fd7330a987be",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
+      "snippet": "The island nation of Malta welcomed a record 4.02 million tourists in 2025, and now visitors face a nightly tourist tax hike of up to 10 euros for private rentals.",
+      "link": "https://www.foxnews.com/travel/popular-island-hikes-tourist-tax-up-567-locals-feel-crushed-overtourism",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T18:35:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c6259a8ecc253d91",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+      "snippet": "Cuban Ambassador Ernesto Soberon Guzman denies Cuba built weapons to strike the U.S., calls America the \"only aggressor,\" and demands emergency U.N. talks.",
+      "link": "https://www.foxnews.com/politics/cuba-denies-developing-drone-weapons-attack-us-calls-emergency-un-meeting",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T18:33:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_acb9b3535f1cc26b",
       "source": "Wash Examiner",
@@ -116,6 +143,19 @@
       "link": "https://www.washingtonexaminer.com/news/crime/4845642/racial-activists-say-minneapolis-gutted-police-reform-unit/",
       "imageUrl": null,
       "publishedAt": "2026-12-28T18:32:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5b177ce884bf90b7",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "AI guardrails and pet-custody disputes top list of new laws taking effect in states",
+      "snippet": "The start of a new year on Friday means hundreds of new laws are taking effect in states across the U.S. Some tackle the top trending issues, like AI.",
+      "link": "https://www.pbs.org/newshour/nation/ai-guardrails-and-pet-custody-disputes-top-list-of-new-laws-taking-effect-in-states",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T18:31:50.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1042,6 +1082,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_f0908f23b5f3df61",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say - Reuters",
+      "snippet": "Gunmen kill at least 18 in Nigeria village, lawmaker and residents say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZUlzdXVoT3BpZk9BbnVIeEdYNGhGTURZT2s1MXhMaHNaUXdwM1JzX2theE5XQ0NCUnVZNG5kM202R1VHWjF5UGhFRmxZWV9iMGRPZ0tlSTdnZGlxbVVHVjA0c3pqYkFPbDJZaEZJYWxwcGZIdHBXLW1mdXJqdmEyY3daQWE1WlJFZERZZy1FZlcyTTJDU1hDTTZ2dHhtUEozd2hTX1liRm9NTTVM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T16:36:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_fc012f5b32bc6ca3",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -1924,6 +1977,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_e459360adddf330b",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US goods trade deficit hits a record on AI-led imports surge - Reuters",
+      "snippet": "US goods trade deficit hits a record on AI-led imports surge  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSFBCc1J1bS11Y0dWbUNYVmJlYWxaMU1WQkF3WDRxM2RuRG82Ni1qLXM1QUNfb3pVckFXRjROQk8xUkdUNFk4WGNnUjBKVVNBWThxQ3pYc2YyZEJBQWI0N1FVSWttM3EtYjdfd2JBMmNoel9kU3RhOF9ZQ2dCSlB1T0d3SDNFSF9MMG10RjdwWEFzQjJxai0ycUFmRm9raU5TTkE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T15:13:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_a4bd01834de1396b",
       "source": "NBC News",
       "sourceColor": "#8A5A3E",
@@ -2670,73 +2736,6 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
       "imageUrl": null,
       "publishedAt": "2026-12-28T14:22:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_85ef8fa4e65bb54b",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "NASCAR driver who gave Dale Earnhardt a shot dies, fans stunned by owner's admission & race wife plays in snow",
-      "snippet": "NASCAR lost Henley Gray at 93, the independent owner who loaned his car to Dale Earnhardt for just the fourth Cup Series start of his legendary career.",
-      "link": "https://www.foxnews.com/outkick-sports/nascar-driver-gave-dale-earnhardt-shot-dies-fans-stunned-owner-admission-race-wife-plays-snow",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T14:21:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_52f20613ff27b3fa",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Sikh temple shooting in California leaves multiple injured",
-      "snippet": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T14:19:38.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_87fe205646995731",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "Why has the US launched an attack on Cuba?",
-      "snippet": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T14:19:07.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 4,
-      "alertedTier": "major"
-    },
-    {
-      "id": "story_8c9c35a8fcc065a6",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-      "snippet": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms\nFinancial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurrency is meant to be a store of valu",
-      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T14:15:21.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_68dacc7cc0d38160",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "5 ways to lower your credit card interest rate",
-      "snippet": "Knowing how to lower your credit card interest rate could save you hundreds or even thousands of dollars.",
-      "link": "https://www.cbsnews.com/news/ways-to-lower-credit-card-interest-rate/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T14:12:05.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
