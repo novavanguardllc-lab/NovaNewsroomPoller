@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-28T16:45:11.193Z",
+  "updatedAt": "2026-12-28T16:50:10.982Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.288Z"
+      "lastSuccess": "2026-12-28T16:50:11.095Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.328Z"
+      "lastSuccess": "2026-12-28T16:50:11.079Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.313Z"
+      "lastSuccess": "2026-12-28T16:50:11.050Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.292Z"
+      "lastSuccess": "2026-12-28T16:50:11.077Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.307Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T16:50:11.114Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.325Z"
+      "lastSuccess": "2026-12-28T16:50:11.111Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.295Z"
+      "lastSuccess": "2026-12-28T16:50:11.057Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.305Z"
+      "lastSuccess": "2026-12-28T16:50:11.087Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.326Z"
+      "lastSuccess": "2026-12-28T16:50:11.081Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.396Z"
+      "lastSuccess": "2026-12-28T16:50:11.157Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.300Z"
+      "lastSuccess": "2026-12-28T16:50:11.113Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.317Z"
+      "lastSuccess": "2026-12-28T16:50:11.061Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.364Z"
+      "lastSuccess": "2026-12-28T16:50:11.151Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.347Z"
+      "lastSuccess": "2026-12-28T16:50:11.075Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.334Z"
+      "lastSuccess": "2026-12-28T16:50:11.135Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.280Z"
+      "lastSuccess": "2026-12-28T16:50:11.442Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.431Z"
+      "lastSuccess": "2026-12-28T16:50:11.235Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.354Z"
+      "lastSuccess": "2026-12-28T16:50:11.146Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.667Z"
+      "lastSuccess": "2026-12-28T16:50:11.478Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.390Z"
+      "lastSuccess": "2026-12-28T16:50:12.829Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.506Z"
+      "lastSuccess": "2026-12-28T16:50:11.256Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.397Z"
+      "lastSuccess": "2026-12-28T16:50:11.196Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.371Z"
+      "lastSuccess": "2026-12-28T16:50:11.194Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:11.370Z"
+      "lastSuccess": "2026-12-28T16:50:11.161Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:12.516Z"
+      "lastSuccess": "2026-12-28T16:50:11.317Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T16:45:12.340Z"
+      "lastSuccess": "2026-12-28T16:50:11.338Z"
     }
   },
   "items": [
@@ -120,6 +121,19 @@
       "topic": "news",
       "corroboratedCount": 2,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_6124e22bbddd2bf6",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "snippet": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard in the port of Havana.",
+      "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T16:42:44.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_e315f06c0ff77738",
@@ -794,6 +808,19 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
+    },
+    {
+      "id": "story_1f4ea2d56ec3246e",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Standard Chartered hit by second online banking outage this month across Asia, Africa - Reuters",
+      "snippet": "Standard Chartered hit by second online banking outage this month across Asia, Africa  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T15:33:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_4a72767ec6dd4457",
@@ -2712,33 +2739,6 @@
       "link": "https://thehill.com/homenews/administration/6303604-trump-defends-cuba-military-strikes/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362456620125-e1798462118360.jpg?w=900",
       "publishedAt": "2026-12-28T12:54:11.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_a436c4c769abff7d",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Havana falls silent after US strikes target a Cuban naval shipyard - AP News",
-      "snippet": "Havana falls silent after US strikes target a Cuban naval shipyard  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSG9jR3hTYjA2U0c4S24zWFhrUjNfSWZybExqWUNfUkJWRTd6X3NXR1VWVjUwX3Uwa0d4LU5QZ09VTjRfcUFyS0VOT2lNSDN5UDZjTzItQkthNDUwTWxIbjM4MWkxY3JLNUlIR0JZUWZlbXBqYWVIR01fWFVmWDQ2VXRWWXg5R3JVMjdFdjR4c1VjczU4ZVotUXZDNjdtOEtzc0FuLS1RUV90czctdUhzbmZLU1l3VWJIZWZYSGRLazRHdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T12:54:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d61f870f642fea53",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Britain voices concern over US strikes on Cuba, urges respect for international law - Reuters",
-      "snippet": "Britain voices concern over US strikes on Cuba, urges respect for international law  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaDB5YmxRdF9yeV9Xc1g5YVdsX0VSUjdjN0ZINzlMbV9qWGx6OFZObGliTnF4WEVaZ2VUQzBfdUpnY09oRHJmTGhXQ04xbEJCdENDOFBXVWplZDUyVDlZSkpuRzBRY3d1c1NUclZnYkptd2w2bWZPNGxucGNxN1JPbkNFX0J0Y204bXpaeURDRjVHNk9BRlZVNXpLTmlQMkxUUk5LQndRUThvRUJoOUtMZHVmbXl6SUlMdEk1SkhSMExEOFg3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T12:53:35.000Z",
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2,
