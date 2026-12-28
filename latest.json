@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-28T08:00:18.813Z",
+  "updatedAt": "2026-12-28T08:05:07.375Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.884Z"
+      "lastSuccess": "2026-12-28T08:05:07.472Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.888Z"
+      "lastSuccess": "2026-12-28T08:05:07.502Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.900Z"
+      "lastSuccess": "2026-12-28T08:05:07.499Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.038Z"
+      "lastSuccess": "2026-12-28T08:05:07.526Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.918Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T08:05:07.490Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.908Z"
+      "lastSuccess": "2026-12-28T08:05:07.460Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.922Z"
+      "lastSuccess": "2026-12-28T08:05:07.452Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.923Z"
+      "lastSuccess": "2026-12-28T08:05:07.489Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.912Z"
+      "lastSuccess": "2026-12-28T08:05:07.479Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.927Z"
+      "lastSuccess": "2026-12-28T08:05:07.597Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.936Z"
+      "lastSuccess": "2026-12-28T08:05:07.500Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.906Z"
+      "lastSuccess": "2026-12-28T08:05:07.477Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.972Z"
+      "lastSuccess": "2026-12-28T08:05:07.528Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.949Z"
+      "lastSuccess": "2026-12-28T08:05:07.486Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.956Z"
+      "lastSuccess": "2026-12-28T08:05:07.546Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.218Z"
+      "lastSuccess": "2026-12-28T08:05:07.798Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.035Z"
+      "lastSuccess": "2026-12-28T08:05:07.643Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.970Z"
+      "lastSuccess": "2026-12-28T08:05:07.558Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.288Z"
+      "lastSuccess": "2026-12-28T08:05:07.467Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.015Z"
+      "lastSuccess": "2026-12-28T08:05:07.536Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.052Z"
+      "lastSuccess": "2026-12-28T08:05:07.607Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.953Z"
+      "lastSuccess": "2026-12-28T08:05:07.571Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:18.968Z"
+      "lastSuccess": "2026-12-28T08:05:07.561Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.024Z"
+      "lastSuccess": "2026-12-28T08:05:07.569Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.340Z"
+      "lastSuccess": "2026-12-28T08:05:07.786Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:00:19.254Z"
+      "lastSuccess": "2026-12-28T08:05:07.804Z"
     }
   },
   "items": [
+    {
+      "id": "story_d2c9b9ccf74ebf3d",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Trump announces ‘precision strike’ against Cuban military targets",
+      "snippet": "President Donald Trump said the United States launched a “precision strike” against Cuban missile and drone targets early Monday morning and threatened further strikes if Havana tries to build up its offensive military capabilities. “At my ",
+      "link": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T08:02:40.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 10
+    },
     {
       "id": "story_e76ebd50301d7514",
       "source": "UPI",
@@ -786,6 +800,19 @@
       "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
       "imageUrl": null,
       "publishedAt": "2026-12-28T05:01:38.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bba743d964938dd3",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen - AP News",
+      "snippet": "How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExDckxwSW1tNG5YVzZ3dmNqdGR0eThyWkdaUlhsM2Z5OTlsdTZWVXVnTWx3YWRMNXA4LXFEMmJnM2RXNTVkOEl0ZEdUZFMzdFdhTnNGZ195aVpUTzJuVnEtNEg0MDhhc2xtX2UxQnBRRW14NVlsRHRqdDdLY1U1Q2xfbXNtc1lYNFhCYjhteUI1VzhCNVJYRUs3UQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T05:01:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2691,32 +2718,6 @@
       "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
       "imageUrl": null,
       "publishedAt": "2026-12-27T23:39:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0324f21d0c03bc2c",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Kirk Cousins - AP News",
-      "snippet": "Kirk Cousins  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FRGZ1MVBXellkYWRaVW15Mm5oQnp0Vmg5bnhmejlMdlF2RE5BQl9vU3lwQlRlMjRROGRrY0R6UVlRN3l0Mmxja2Nocw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T23:38:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_366e6e982cb60104",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "IDZTF.PK%5EH09 - | Stock Price & Latest News - Reuters",
-      "snippet": "IDZTF.PK%5EH09 - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOd2pEWUpSemliUGEzM2hTVlhsbW92a0NjRF9sT0tRRFhyMFhUU1hkbTduVDZQOTNXUzFUMGhrRllqdzVGdjJTQUxEVXlZWGZId3d3T05nUU1qaDZUM2FxVDVjQzVVRHJDZmN3U0lxdVRObGszVlU3TmdvbkgzRVdSN3h0WGFOYWNfOEtxamJ3OA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T23:37:39.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
