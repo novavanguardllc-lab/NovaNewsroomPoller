@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-28T06:20:11.379Z",
+  "updatedAt": "2026-12-28T06:30:13.433Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.549Z"
+      "lastSuccess": "2026-12-28T06:30:13.526Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.529Z"
+      "lastSuccess": "2026-12-28T06:30:13.501Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.542Z"
+      "lastSuccess": "2026-12-28T06:30:13.545Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.480Z"
+      "lastSuccess": "2026-12-28T06:30:13.601Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.621Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T06:30:13.585Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.523Z"
+      "lastSuccess": "2026-12-28T06:30:13.564Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.485Z"
+      "lastSuccess": "2026-12-28T06:30:13.580Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.526Z"
+      "lastSuccess": "2026-12-28T06:30:13.604Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.527Z"
+      "lastSuccess": "2026-12-28T06:30:13.528Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.545Z"
+      "lastSuccess": "2026-12-28T06:30:13.646Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.503Z"
+      "lastSuccess": "2026-12-28T06:30:13.582Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.562Z"
+      "lastSuccess": "2026-12-28T06:30:13.679Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.559Z"
+      "lastSuccess": "2026-12-28T06:30:13.608Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.581Z"
+      "lastSuccess": "2026-12-28T06:30:13.600Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.564Z"
+      "lastSuccess": "2026-12-28T06:30:13.640Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.501Z"
+      "lastSuccess": "2026-12-28T06:30:13.839Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.645Z"
+      "lastSuccess": "2026-12-28T06:30:13.712Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.620Z"
+      "lastSuccess": "2026-12-28T06:30:13.713Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.506Z"
+      "lastSuccess": "2026-12-28T06:30:13.920Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.604Z"
+      "lastSuccess": "2026-12-28T06:30:13.703Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.708Z"
+      "lastSuccess": "2026-12-28T06:30:13.729Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.563Z"
+      "lastSuccess": "2026-12-28T06:30:13.685Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.565Z"
+      "lastSuccess": "2026-12-28T06:30:13.642Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.586Z"
+      "lastSuccess": "2026-12-28T06:30:13.682Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.680Z"
+      "lastSuccess": "2026-12-28T06:30:14.948Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T06:20:11.763Z"
+      "lastSuccess": "2026-12-28T06:30:15.774Z"
     }
   },
   "items": [
@@ -132,6 +133,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_407782f3bb739ef9",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh - Reuters",
+      "snippet": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T06:06:19.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_1785f038f44fc3a8",
@@ -224,6 +238,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_56b772a08ead2701",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down - AP News",
+      "snippet": "Asian shares and US futures slip, while oil prices rise as a tumultuous year winds down  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOT1U2UEJFbWU1aE84WHdrLU92S0lhZGloenZiZkE0ZzV1TnJFTl9nUnpMbFJwbXFrN19VVEJQemlOTEJoVDg5V3otX09DYUVIVXJiYnNsQmkxR2VLcTNCYW5INV9zWHVrRXZ0NlRoUjA3Ny1UV1VLN0tkUVE4dTFkbE5jMUdQN3pWa3N6Y2ExRnY?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T05:13:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_878793f7ef7b5296",
@@ -2685,32 +2712,6 @@
       "link": "https://www.foxnews.com/outkick-sports/college-football-money-game-takes-center-stage-south-carolina-starters-skip-bowl-game-amid-contract-talks",
       "imageUrl": null,
       "publishedAt": "2026-12-27T22:13:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8d1bb781131bda81",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Man arrested in 1970 killing of teen in Colorado - AP News",
-      "snippet": "Man arrested in 1970 killing of teen in Colorado  AP News",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONGhwUHZTV0xLZTRvdEl0dnBpV1Q5VTl5WVI5SC1URDI0M0l5WkktTUgxX19RRjFLbEdjSHhSVGprdmhFX2I5UXUycHVMMXlCN1E5LUwxT041NF80aVNPSDVELUFUYlMxbWlCdkJWenNtd0E0T0lKZ0dfakRiaDFiU1VkMDlXNm1fNm5RMGNFV1pGZ2cxOEE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T22:12:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8ca735b6cda643b3",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Russia blamed in spillover incidents",
-      "snippet": "Experts warned that the Russia-Ukraine war is increasingly expanding beyond those countries’ borders.",
-      "link": "https://www.semafor.com/article/12/27/2026/russia-blamed-in-spillover-incidents",
-      "imageUrl": "https://img.semafor.com/0ab953c680cea515ef17f2919c41b4a23933be55-2048x1367.jpg",
-      "publishedAt": "2026-12-27T22:11:36.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
