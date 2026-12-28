@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2026-12-28T08:05:07.375Z",
+  "updatedAt": "2026-12-28T08:10:10.331Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.472Z"
+      "lastSuccess": "2026-12-28T08:10:10.374Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.502Z"
+      "lastSuccess": "2026-12-28T08:10:10.408Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.499Z"
+      "lastSuccess": "2026-12-28T08:10:10.392Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.526Z"
+      "lastSuccess": "2026-12-28T08:10:10.456Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-28T08:05:07.490Z"
+      "online": true,
+      "lastSuccess": "2026-12-28T08:10:10.499Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.460Z"
+      "lastSuccess": "2026-12-28T08:10:10.472Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.452Z"
+      "lastSuccess": "2026-12-28T08:10:10.463Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.489Z"
+      "lastSuccess": "2026-12-28T08:10:10.411Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.479Z"
+      "lastSuccess": "2026-12-28T08:10:10.449Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.597Z"
+      "lastSuccess": "2026-12-28T08:10:10.477Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.500Z"
+      "lastSuccess": "2026-12-28T08:10:10.490Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.477Z"
+      "lastSuccess": "2026-12-28T08:10:10.468Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.528Z"
+      "lastSuccess": "2026-12-28T08:10:10.497Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.486Z"
+      "lastSuccess": "2026-12-28T08:10:10.488Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.546Z"
+      "lastSuccess": "2026-12-28T08:10:10.495Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.798Z"
+      "lastSuccess": "2026-12-28T08:10:10.401Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.643Z"
+      "lastSuccess": "2026-12-28T08:10:10.559Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.558Z"
+      "lastSuccess": "2026-12-28T08:10:10.549Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.467Z"
+      "lastSuccess": "2026-12-28T08:10:10.437Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.536Z"
+      "lastSuccess": "2026-12-28T08:10:10.533Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.607Z"
+      "lastSuccess": "2026-12-28T08:10:10.583Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.571Z"
+      "lastSuccess": "2026-12-28T08:10:10.492Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.561Z"
+      "lastSuccess": "2026-12-28T08:10:10.496Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.569Z"
+      "lastSuccess": "2026-12-28T08:10:10.507Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.786Z"
+      "lastSuccess": "2026-12-28T08:10:10.699Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T08:05:07.804Z"
+      "lastSuccess": "2026-12-28T08:10:10.776Z"
     }
   },
   "items": [
@@ -541,6 +540,19 @@
       "publishedAt": "2026-12-28T06:26:54.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_140ddc0aa07572f9",
+      "source": "Sky News",
+      "sourceColor": "#8A3E5C",
+      "headline": " 'If she returns, she'll be executed': Ousted Bangladeshi leader warned about crossing border",
+      "snippet": "Bangladesh's former prime minister Sheikh Hasina will be executed if she follows through with her attempt to return to her home country, a prosecutor has warned.",
+      "link": "https://news.sky.com/story/ousted-bangladeshi-leader-sheikh-hasina-will-be-executed-if-she-returns-home-prosecutor-says-13627998",
+      "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-sheikh-hasina-bangladesh_7442847.jpg?20261228073206",
+      "publishedAt": "2026-12-28T06:25:00.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2705,19 +2717,6 @@
       "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSFE3UU1aUTlBQmYzTnR1SzVEZkhpQkJfRV9nVGFEdjJjU0hfZFZrY0hzZjBUdVp2VHFQTkwxXzNiUDF4clN2RkpGbFhtR0dIREdfYUFtMkVjemEwVW9DUkVRVFRMcXlrUnh5T2E0U0tWUUdLVng1MTUydTJpaUNWRjFsNVd2ZVk?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-27T23:41:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9990bba9ab46c1e2",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Queensland tropical low downgraded and now ‘unlikely’ to form first cyclone of season",
-      "snippet": "Storm off far north coast still expected to bring heavy rainfall and the risk of flash flooding on Tuesday and possibly Wednesday\nA tropical low is now “unlikely” to form into Australia’s first cyclone of the season before crossing the Quee",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T23:39:54.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
