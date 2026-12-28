@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-28T10:25:08.570Z",
+  "updatedAt": "2026-12-28T10:30:14.766Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.640Z"
+      "lastSuccess": "2026-12-28T10:30:14.852Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.648Z"
+      "lastSuccess": "2026-12-28T10:30:14.846Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.689Z"
+      "lastSuccess": "2026-12-28T10:30:14.864Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.740Z"
+      "lastSuccess": "2026-12-28T10:30:14.893Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.709Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T10:30:14.897Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.645Z"
+      "lastSuccess": "2026-12-28T10:30:14.896Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.719Z"
+      "lastSuccess": "2026-12-28T10:30:14.866Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.672Z"
+      "lastSuccess": "2026-12-28T10:30:14.903Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.651Z"
+      "lastSuccess": "2026-12-28T10:30:14.900Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.698Z"
+      "lastSuccess": "2026-12-28T10:30:14.881Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.735Z"
+      "lastSuccess": "2026-12-28T10:30:14.908Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.670Z"
+      "lastSuccess": "2026-12-28T10:30:14.887Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.739Z"
+      "lastSuccess": "2026-12-28T10:30:14.930Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.733Z"
+      "lastSuccess": "2026-12-28T10:30:14.914Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.737Z"
+      "lastSuccess": "2026-12-28T10:30:14.946Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.684Z"
+      "lastSuccess": "2026-12-28T10:30:14.892Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.845Z"
+      "lastSuccess": "2026-12-28T10:30:15.007Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.780Z"
+      "lastSuccess": "2026-12-28T10:30:14.928Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.705Z"
+      "lastSuccess": "2026-12-28T10:30:14.857Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.792Z"
+      "lastSuccess": "2026-12-28T10:30:14.985Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.825Z"
+      "lastSuccess": "2026-12-28T10:30:14.992Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.725Z"
+      "lastSuccess": "2026-12-28T10:30:14.988Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.766Z"
+      "lastSuccess": "2026-12-28T10:30:14.941Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.785Z"
+      "lastSuccess": "2026-12-28T10:30:14.953Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.864Z"
+      "lastSuccess": "2026-12-28T10:30:16.090Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T10:25:08.859Z"
+      "lastSuccess": "2026-12-28T10:30:16.262Z"
     }
   },
   "items": [
@@ -1137,6 +1138,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_05604df32f6af3fd",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Germany news: Arms exports hit record high in 2026",
+      "snippet": "Preliminary government data suggests 2026 saw a massive 55% increase on the previous record for arms exports. Meanwhile, an apartment collapse in Leverkusen has turned deadly. Follow DW for the latest.",
+      "link": "https://www.dw.com/en/germany-news-arms-exports-hit-record-high-in-2026/live-80302889?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T07:41:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_a46d9c2610c4fe1a",
@@ -2718,19 +2732,6 @@
       "link": "https://www.theguardian.com/australia-news/2026/dec/28/extreme-heat-catastrophic-fire-danger-weather-forecast-australia",
       "imageUrl": null,
       "publishedAt": "2026-12-28T02:00:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_aa7be3b575a69fc3",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Euro set for worst year since 2015; yen on intervention watch - Reuters",
-      "snippet": "Euro set for worst year since 2015; yen on intervention watch  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T01:56:28.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
