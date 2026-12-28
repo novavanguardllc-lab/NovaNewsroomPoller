@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-28T15:25:07.596Z",
+  "updatedAt": "2026-12-28T15:30:15.016Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.697Z"
+      "lastSuccess": "2026-12-28T15:30:15.085Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.736Z"
+      "lastSuccess": "2026-12-28T15:30:15.113Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.689Z"
+      "lastSuccess": "2026-12-28T15:30:15.062Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.750Z"
+      "lastSuccess": "2026-12-28T15:30:15.128Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.665Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T15:30:15.160Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.670Z"
+      "lastSuccess": "2026-12-28T15:30:15.158Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.662Z"
+      "lastSuccess": "2026-12-28T15:30:15.132Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.701Z"
+      "lastSuccess": "2026-12-28T15:30:15.109Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.773Z"
+      "lastSuccess": "2026-12-28T15:30:15.205Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.708Z"
+      "lastSuccess": "2026-12-28T15:30:15.224Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.765Z"
+      "lastSuccess": "2026-12-28T15:30:15.160Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.723Z"
+      "lastSuccess": "2026-12-28T15:30:15.146Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.783Z"
+      "lastSuccess": "2026-12-28T15:30:15.154Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.732Z"
+      "lastSuccess": "2026-12-28T15:30:15.152Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.788Z"
+      "lastSuccess": "2026-12-28T15:30:15.169Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.714Z"
+      "lastSuccess": "2026-12-28T15:30:15.545Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.867Z"
+      "lastSuccess": "2026-12-28T15:30:15.232Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.786Z"
+      "lastSuccess": "2026-12-28T15:30:15.191Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:08.018Z"
+      "lastSuccess": "2026-12-28T15:30:15.106Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:09.649Z"
+      "lastSuccess": "2026-12-28T15:30:15.167Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.970Z"
+      "lastSuccess": "2026-12-28T15:30:15.270Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.817Z"
+      "lastSuccess": "2026-12-28T15:30:15.204Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.824Z"
+      "lastSuccess": "2026-12-28T15:30:15.284Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:07.821Z"
+      "lastSuccess": "2026-12-28T15:30:15.220Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:09.069Z"
+      "lastSuccess": "2026-12-28T15:30:16.343Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T15:25:08.029Z"
+      "lastSuccess": "2026-12-28T15:30:16.641Z"
     }
   },
   "items": [
+    {
+      "id": "story_5aecf0a620c22c2e",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Four Hills Tournament: Women jump for the first time",
+      "snippet": "​​​​​​​The 75th edition of the Four Hills Tournament is the first to feature women competing parallel to the men. However, the prize money they are being offered is a fraction of what the men stand to earn.",
+      "link": "https://www.dw.com/en/four-hills-tournament-women-jump-for-the-first-time/a-80308229?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T15:25:00.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_26256b0084f26510",
       "source": "Al Jazeera",
@@ -462,6 +476,19 @@
       "tier": "routine",
       "topic": "legal",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_fcbbf39635335b59",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Experts see US attack on Cuba as a violation of international law - AP News",
+      "snippet": "Experts see US attack on Cuba as a violation of international law  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPakxmbjlXYi1sU1c3OE1FM1Q5V1NHa0cxeGxSZ0FLR3FFRWdaV0Jpd0tfQWY4eEtwMWh4VGdKWDJMOGhQaWUwel9ES09OZGwtdWxDdThHYU9JY2R5RTNLX0ltVm5kTTNYN2lFZTFxb0UwU20zY1RfTXNUQWo4NGIzVHdkclBuQnZ5czNmR1EtaVBPTWM3X1hwUVJXdnJxS3NVRnBWNjZOVnM?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T14:58:49.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_fa8d6db9a4bb4d7e",
@@ -2716,32 +2743,6 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcldFVzFQSnVhWVBDYnV6ZUcxclMwbDhrb1ZGUTdBMzB3R1Y2OWdCa1U0R0JVT1JZVF9LZ1U5YVJxSDh6ZlVfUUV5S1RtUUcyQmt4TGcwNm16elVCclBxTUJIdl9kemdCMEVGTGduLVZMOWpFaHl5MDVxNEl2QWJTdU1wX1V5akIyX2h5RVhiYWplcWw4RWhzNFMyTGIwUXBFVDEyamNmd3ZlVGVudVY4eGxDNnJLMG1MWWc?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-28T11:04:39.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c4ca3454754d86a4",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Beau Greaves: History-making darts player aiming for world title",
-      "snippet": "Beau Greaves is making headlines at the 2027 World Darts Championship, progressing further than any woman has before. Where has the 22-year-old superstar come from?",
-      "link": "https://www.dw.com/en/beau-greaves-history-making-darts-player-aiming-for-world-title/a-80304458?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T11:04:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_82db5430bdecc172",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Oregon - AP News",
-      "snippet": "Oregon  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5KcnlkeDZHOFd1cUZ4d0Q0REFIUXNiZHNTejkwVUstQVBJRVdxd1NKaXM3a0l4TkUtbGlNWkk2cDUyZ00?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T11:03:16.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
