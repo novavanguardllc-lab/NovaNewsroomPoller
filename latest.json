@@ -1,112 +1,140 @@
 {
-  "updatedAt": "2026-12-28T11:50:11.423Z",
+  "updatedAt": "2026-12-28T11:55:08.084Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.513Z"
+      "lastSuccess": "2026-12-28T11:55:08.255Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.493Z"
+      "lastSuccess": "2026-12-28T11:55:08.286Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.523Z"
+      "lastSuccess": "2026-12-28T11:55:08.325Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.553Z"
+      "lastSuccess": "2026-12-28T11:55:08.354Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.516Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T11:55:08.336Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.527Z"
+      "lastSuccess": "2026-12-28T11:55:08.289Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.491Z"
+      "lastSuccess": "2026-12-28T11:55:08.296Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.529Z"
+      "lastSuccess": "2026-12-28T11:55:08.284Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.536Z"
+      "lastSuccess": "2026-12-28T11:55:08.333Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.551Z"
+      "lastSuccess": "2026-12-28T11:55:08.341Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.593Z"
+      "lastSuccess": "2026-12-28T11:55:08.417Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.541Z"
+      "lastSuccess": "2026-12-28T11:55:08.203Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.644Z"
+      "lastSuccess": "2026-12-28T11:55:08.493Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.568Z"
+      "lastSuccess": "2026-12-28T11:55:08.438Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.627Z"
+      "lastSuccess": "2026-12-28T11:55:08.412Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.483Z"
+      "lastSuccess": "2026-12-28T11:55:08.232Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.690Z"
+      "lastSuccess": "2026-12-28T11:55:08.542Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.609Z"
+      "lastSuccess": "2026-12-28T11:55:08.500Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.505Z"
+      "lastSuccess": "2026-12-28T11:55:08.274Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.617Z"
+      "lastSuccess": "2026-12-28T11:55:08.552Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.639Z"
+      "lastSuccess": "2026-12-28T11:55:08.555Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.570Z"
+      "lastSuccess": "2026-12-28T11:55:08.414Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.630Z"
+      "lastSuccess": "2026-12-28T11:55:08.460Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.634Z"
+      "lastSuccess": "2026-12-28T11:55:08.480Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.787Z"
+      "lastSuccess": "2026-12-28T11:55:08.615Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:50:11.798Z"
+      "lastSuccess": "2026-12-28T11:55:08.735Z"
     }
   },
   "items": [
+    {
+      "id": "story_d2382964dd2cdd84",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Cuba Strikes",
+      "snippet": "We look at this morning’s military action against Cuba.",
+      "link": "https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:48:01.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 9
+    },
+    {
+      "id": "story_c283edf02a1d11d1",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "MPs urge Andy Burnham to condemn US strike on Cuba",
+      "snippet": "Labour figures including Emily Thornberry and Lib Dem leader Ed Davey call on PM to speak out against Donald Trump’s attack \n\nUS attacks Cuba – latest updates\n\nMPs have urged Andy Burnham to condemn the US strike on Cuba, calling it a breac",
+      "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:45:15.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
+    },
     {
       "id": "story_4dde30b80c2f148b",
       "source": "Fox News",
@@ -132,6 +160,20 @@
       "tier": "routine",
       "topic": "sports",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_b19761b6476640e8",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Why has the US attacked Cuba, and what might happen next?",
+      "snippet": "News of a US military strike on a military facility in Havana follows year-long pressure campaign by Trump administration\n• US attacks Cuba - live updates\nDonald Trump has said the US military launched a “precision strike” against Cuba, mar",
+      "link": "https://www.theguardian.com/world/2026/dec/28/why-has-the-us-attacked-cuba-and-what-might-happen-next",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:42:22.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_1e07bb77add3554d",
@@ -226,6 +268,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_edafb72a69a554bf",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Plane thought to be carrying Russian man accused by West of spying lands in Moscow - Reuters",
+      "snippet": "Plane thought to be carrying Russian man accused by West of spying lands in Moscow  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcDZHUGFmNlJYMGJyWi0yeEw0YXEtY3FOUl9WU0NybXNKUGhuRWpvNFNid0hWZ2YyeXhqMldfOHhwZmRBS3cxaE84LWh2cjBOcDdhcXNUcUlhUFVhVmM2cnRiVEJ5d3BzSWtXZ3hQOWN5Uy1CWW01Yk1xY3FHMjVxSW9xdTVKcE1JWWVaNjNiZmYxS1pNQ1g4ZXZLVW5NOUlIWEJnbm5nenZhT1RnbC1aMkNPR0ZaWGhuRnluRUh6Q3VZZFU3?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:14:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_5e34f29c43df0116",
       "source": "Semafor",
       "sourceColor": "#4A6A8A",
@@ -278,6 +333,19 @@
       "topic": "news",
       "corroboratedCount": 2,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_ed0c6139821a9148",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy - Reuters",
+      "snippet": "Landslide win in Serbia's presidential vote underlines student movement's ascendancy  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYVVxMnpYczNGTThZbkttSGo2a21LSEVJUTZwMFVzaW16QVRTTjlHUWdCQ0lXX3F3ODhHRVhScWlNRENCdFFrc19mVFlsMkx2Qk5NSDFZOHUtM1d2S3FOWEM1X3UzM1FLYzIwYVpVOUR1S1F3MHlhaldjcDA5NmRkcklSdlpQeW1fTW9UTjNnMHhrVHdRMThxZWpBVjZ5a1IwN0tVVmVjNGtGQm5fZHB6TThmMkUzWEY5M2MtT2dn?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T11:06:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_ee6bb258c3ba8872",
@@ -644,6 +712,32 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_cda300f7a2c39549",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "What to know about how new US chip export curbs would impact China and the world - AP News",
+      "snippet": "What to know about how new US chip export curbs would impact China and the world  AP News",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T10:28:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_e35dc1e5e82ed6a1",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Trump Says U.S. Strike on Cuba Targeted ‘Large Accumulation’ of Weapons",
+      "snippet": "“We had to take it out,” President Trump told The New York Times. He said the strike did not involve ground troops, but he would not say what the longer-term goals of the operation were.",
+      "link": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T10:27:35.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_4c98bcf4462958bb",
@@ -1553,6 +1647,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_99b8e5c8bff9add9",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines - Reuters",
+      "snippet": "US-based Virtus secures $475 million financing for Congo copper, cobalt mines  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY24xdjMxeDBvaDBFMmV3WGw5NkM0QklmM3JvbUZ4Z0FmXzR1UHNxTHJCNWUwUVlON0kxcHlkbHcxODdSelBhem5sYXRVLTZ0M19BT0RWY09jWjdfSHk5Qkw5RF93RzRCdzJLcXhaWU9nQUF2YjRBOUsyU2J5T3B2ZWhWLU04aklaOU1wbXZld1lOR0t1SUNpczVWOWRTdlJlYjB4cHU2SGFpaVVMQ015aTV6M3RpMVdobnJ3Uw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T08:42:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_cd6ae69a63ccc831",
       "source": "DW",
       "sourceColor": "#B08A3E",
@@ -1854,6 +1961,19 @@
       "link": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-28T07:51:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b946c8e973b56153",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Belgium's French speaking region's government hit by major cybersecurity incident - Reuters",
+      "snippet": "Belgium's French speaking region's government hit by major cybersecurity incident  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOXzM1ZFNWTzNWMEdHa2pqZTBiR1dDcWZtRkoyN2M5RHNvNFFGU2hOQ1l4VENORXJpTE9BMWItRVlZSEJibjhFbzFQMVNsNHVnVmY3UFYxYmZXbE1DT1hodWpUYkFCWHItZFVqX2p2UTlUdUdlOXRsX29tYVZlRFJZZ2hoUFdLcTdWaU4tVFdtQVNZWHJXamEtaFM0X2xXNS1JOE4wNGZGX0QtaS1YTWtxckxJZWliT1NOckNmMHY0bmRQUEVuNDA5MHVTUTg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T07:47:14.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2615,123 +2735,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZDJEZ3RxVi1RSjd0aEZsTE9iRnhMMEdJSXBwNWZ3QmZoTGI5aGpRYlVUcVFhMHBqWi1KWF9tbEVXUEJqNGJxMEFieG1VSmQwU3Q3WWRRbTZuYlNOakV3N1ozZ0ltMDhCSUdabjktZlhtNEtYd095a0pxbUt4QTdBN0J5NV9qSVN4VmZoeE4wQzNsd1RTVTRfcFBDZWIzRVlBVVVSWENXYmY0UQ?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-28T05:07:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_878793f7ef7b5296",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Dak Prescott nearly pulls off a Sunday night miracle against Jaguars before Cowboys defense gives it away",
-      "snippet": "Dak Prescott threw for 287 yards and three touchdowns, but Dallas' defense allowed 20 points before halftime for a 22nd straight game against Jacksonville.",
-      "link": "https://www.foxnews.com/outkick-sports/dak-prescott-nearly-pulls-off-sunday-night-miracle-against-jaguars-before-cowboys-defense-gives-it-away",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:05:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5e7c0755f91d2930",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-      "snippet": "India's banking sector is facing mounting cybersecurity concerns. Saraswat Bank has suspended its digital services following a cyber incident, while Axis Bank has also reported a security breach. DW has more.",
-      "link": "https://www.dw.com/en/india-news-banks-face-cyberattacks-saraswat-bank-latest-hit/live-80302572?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:02:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ab8408955e863313",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-      "snippet": "Sheikh Hasina, who fled to India in 2024 following a student-led revolution, faces the death penalty if she returns to her homeland.",
-      "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:01:38.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_bba743d964938dd3",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen - AP News",
-      "snippet": "How Rosalía’s Grammy-nominated ‘Lux’ came together, from the people who made it happen  AP News",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUExDckxwSW1tNG5YVzZ3dmNqdGR0eThyWkdaUlhsM2Z5OTlsdTZWVXVnTWx3YWRMNXA4LXFEMmJnM2RXNTVkOEl0ZEdUZFMzdFdhTnNGZ195aVpUTzJuVnEtNEg0MDhhc2xtX2UxQnBRRW14NVlsRHRqdDdLY1U1Q2xfbXNtc1lYNFhCYjhteUI1VzhCNVJYRUs3UQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:01:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_894805bcfe209d4d",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Suicide prevention training could be mandatory for England’s social workers after parent-carer’s death",
-      "snippet": "Exclusive: Matilda Davis’s family campaign for change after she told professionals she was struggling before killing herself\nEngland’s 100,000 social workers will have mandatory suicide prevention training under plans being considered by mi",
-      "link": "https://www.theguardian.com/society/2026/dec/28/england-social-workers-mandatory-suicide-prevention-training-matilda-davis",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:00:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c26f67c7cc23efee",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
-      "snippet": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention\nTyres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat o",
-      "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T05:00:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7e29b0c8c87a7384",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Ukrainian drone strikes injure 9 in southern Russia, officials say - Reuters",
-      "snippet": "Ukrainian drone strikes injure 9 in southern Russia, officials say  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPR2FUQ1NCOVNVRWNEMEZ5dmNkUTNYYWxoM1RnTk9CVkhjbW5PZkJsQ1k2Z0pVZU91bmpnZ2dZVXNUNzQ4Nzc0VHBSeVo4RW50b3JLSU5TUGlkb1MyOTcwdEppR24zNTQ4WTV5WTVEcml3UlNubEg5TVQxdC1VTzlMN0tDdHR2bVZJZS1ZUmhpWU5qWDVma2c5WkpOUlNhM2xrUlNNaVZGTQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T04:55:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_20fef762801c8d6c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Trump calls Taiwan part of China in social media post - Reuters",
-      "snippet": "Trump calls Taiwan part of China in social media post  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYmtYd0VrRldMdk5kbUp0cUlrallhUE92N0lQdlppX0lHc1luZnN2YnBJZ3dUVG5lNzg0QWItaU50d1dkb3ZYMFRpNzlxeDJPUGlGQ1NOMVJxanVUX3pxeWJuQS0wMldYSEV6MTVYamN0TVZ0ZkFyeFdXV3FsS1VJT2FNdkdwNUJHZVpXQzYzYkFRbTREX1RWblJ6dw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T04:54:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cf8d5550a2c742ae",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Los Angeles Clippers - AP News",
-      "snippet": "Los Angeles Clippers  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtQ21GY0NydERxSHUzaXVBN0pXZ3UzSFJFY1pfYk85eTNsRThCUVRPZUo2OG4tV3R6V2FkTFhUc28zTGZGMUNmV3lLcXgyelo3amhKZjR3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T04:54:58.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
