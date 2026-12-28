@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2026-12-28T01:25:08.467Z",
+  "updatedAt": "2026-12-28T01:30:14.678Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.575Z"
+      "lastSuccess": "2026-12-28T01:30:14.728Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.586Z"
+      "lastSuccess": "2026-12-28T01:30:14.789Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.627Z"
+      "lastSuccess": "2026-12-28T01:30:14.807Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.633Z"
+      "lastSuccess": "2026-12-28T01:30:14.849Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.649Z"
+      "lastSuccess": "2026-12-28T01:30:14.831Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.672Z"
+      "lastSuccess": "2026-12-28T01:30:14.794Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.613Z"
+      "lastSuccess": "2026-12-28T01:30:14.792Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.540Z"
+      "lastSuccess": "2026-12-28T01:30:14.774Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.590Z"
+      "lastSuccess": "2026-12-28T01:30:14.785Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.639Z"
+      "lastSuccess": "2026-12-28T01:30:14.885Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.646Z"
+      "lastSuccess": "2026-12-28T01:30:14.811Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.552Z"
+      "lastSuccess": "2026-12-28T01:30:14.756Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.714Z"
+      "lastSuccess": "2026-12-28T01:30:14.838Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.607Z"
+      "lastSuccess": "2026-12-28T01:30:14.819Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.656Z"
+      "lastSuccess": "2026-12-28T01:30:14.829Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.918Z"
+      "lastSuccess": "2026-12-28T01:30:14.749Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.734Z"
+      "lastSuccess": "2026-12-28T01:30:14.894Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.667Z"
+      "lastSuccess": "2026-12-28T01:30:14.840Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2026-12-28T01:25:08.779Z"
+      "online": true,
+      "lastSuccess": "2026-12-28T01:30:14.769Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.773Z"
+      "lastSuccess": "2026-12-28T01:30:14.972Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.745Z"
+      "lastSuccess": "2026-12-28T01:30:14.913Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.694Z"
+      "lastSuccess": "2026-12-28T01:30:14.833Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.669Z"
+      "lastSuccess": "2026-12-28T01:30:14.848Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.698Z"
+      "lastSuccess": "2026-12-28T01:30:14.868Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.853Z"
+      "lastSuccess": "2026-12-28T01:30:15.058Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T01:25:08.927Z"
+      "lastSuccess": "2026-12-28T01:30:15.150Z"
     }
   },
   "items": [
@@ -1030,6 +1029,19 @@
       "link": "https://www.semafor.com/article/12/27/2026/cyberattack-wave-hits-china-japan",
       "imageUrl": "https://img.semafor.com/83506721a189528bd33267c498ac4ae7ff280fba-2048x1525.jpg",
       "publishedAt": "2026-12-27T22:19:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_69c5a0a254e27307",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "New York family killed in crash while driving son home from jail after his charges were dropped - AP News",
+      "snippet": "New York family killed in crash while driving son home from jail after his charges were dropped  AP News",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T22:18:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2704,19 +2716,6 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5LNEk2NkVhMkQ2dzB4UzF4Z1dxalZiY2ZkejNOSl82M2pJendaY0liMWJkYm1zNzdKblpKcEpnSU1TUDJHWVlxV0kwdW5Pd00?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-27T18:05:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_33c7c6815726b16b",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Ethiopia insists ‘RSF didn’t launch an attack from Ethiopia’s territory’",
-      "snippet": "Ethiopia’s Minister Advisor for East African Affairs, denies RSF forces launched attacks from Ethiopian territory.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/ethiopia-insists-rsf-didnt-launch-an-attack-from-ethiopias?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-27T18:04:36.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
