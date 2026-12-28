@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-28T11:25:07.371Z",
+  "updatedAt": "2026-12-28T11:30:16.364Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.434Z"
+      "lastSuccess": "2026-12-28T11:30:16.446Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.421Z"
+      "lastSuccess": "2026-12-28T11:30:16.428Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.463Z"
+      "lastSuccess": "2026-12-28T11:30:16.441Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.484Z"
+      "lastSuccess": "2026-12-28T11:30:16.477Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.423Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-28T11:30:16.474Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.443Z"
+      "lastSuccess": "2026-12-28T11:30:16.453Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.507Z"
+      "lastSuccess": "2026-12-28T11:30:16.483Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.445Z"
+      "lastSuccess": "2026-12-28T11:30:16.451Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.479Z"
+      "lastSuccess": "2026-12-28T11:30:16.424Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.503Z"
+      "lastSuccess": "2026-12-28T11:30:16.489Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.509Z"
+      "lastSuccess": "2026-12-28T11:30:16.491Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.470Z"
+      "lastSuccess": "2026-12-28T11:30:16.464Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.540Z"
+      "lastSuccess": "2026-12-28T11:30:16.511Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.478Z"
+      "lastSuccess": "2026-12-28T11:30:16.470Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.514Z"
+      "lastSuccess": "2026-12-28T11:30:16.507Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.487Z"
+      "lastSuccess": "2026-12-28T11:30:16.763Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.567Z"
+      "lastSuccess": "2026-12-28T11:30:16.524Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.524Z"
+      "lastSuccess": "2026-12-28T11:30:16.528Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.467Z"
+      "lastSuccess": "2026-12-28T11:30:16.460Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.532Z"
+      "lastSuccess": "2026-12-28T11:30:16.515Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.554Z"
+      "lastSuccess": "2026-12-28T11:30:16.577Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.515Z"
+      "lastSuccess": "2026-12-28T11:30:16.498Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.521Z"
+      "lastSuccess": "2026-12-28T11:30:16.526Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.539Z"
+      "lastSuccess": "2026-12-28T11:30:16.505Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.716Z"
+      "lastSuccess": "2026-12-28T11:30:17.869Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-28T11:25:07.664Z"
+      "lastSuccess": "2026-12-28T11:30:17.186Z"
     }
   },
   "items": [
@@ -422,6 +423,20 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_3c442ee91374db3c",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "snippet": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T10:58:53.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_8a24f0f76c0605c7",
@@ -2722,19 +2737,6 @@
       "publishedAt": "2026-12-28T04:11:51.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f7c335c55dc9261b",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Schumer and AOC join Democrats warning against Cuba action",
-      "snippet": "Rep. Alexandria Ocasio-Cortez (D-NY) and Sen. Chuck Schumer (D-NY) joined a bipartisan group of lawmakers advising against military action in Cuba on Sunday. “Donald Trump has proven himself the president of war and chaos over and over agai",
-      "link": "https://www.washingtonexaminer.com/news/world/4845187/schumer-aoc-join-democrats-warning-cuba-action/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T04:10:21.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
