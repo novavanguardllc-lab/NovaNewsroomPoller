@@ -1,112 +1,152 @@
 {
-  "updatedAt": "2026-12-29T06:45:11.183Z",
+  "updatedAt": "2026-12-29T06:50:11.908Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.324Z"
+      "lastSuccess": "2026-12-29T06:50:12.068Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.293Z"
+      "lastSuccess": "2026-12-29T06:50:12.036Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.412Z"
+      "lastSuccess": "2026-12-29T06:50:12.001Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.457Z"
+      "lastSuccess": "2026-12-29T06:50:12.085Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.355Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-29T06:50:12.016Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.374Z"
+      "lastSuccess": "2026-12-29T06:50:12.007Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.401Z"
+      "lastSuccess": "2026-12-29T06:50:11.993Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.387Z"
+      "lastSuccess": "2026-12-29T06:50:12.032Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.365Z"
+      "lastSuccess": "2026-12-29T06:50:12.069Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.397Z"
+      "lastSuccess": "2026-12-29T06:50:12.048Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.485Z"
+      "lastSuccess": "2026-12-29T06:50:12.092Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.439Z"
+      "lastSuccess": "2026-12-29T06:50:12.028Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.508Z"
+      "lastSuccess": "2026-12-29T06:50:12.110Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.434Z"
+      "lastSuccess": "2026-12-29T06:50:12.077Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.503Z"
+      "lastSuccess": "2026-12-29T06:50:12.127Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.701Z"
+      "lastSuccess": "2026-12-29T06:50:12.053Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.617Z"
+      "lastSuccess": "2026-12-29T06:50:12.249Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.536Z"
+      "lastSuccess": "2026-12-29T06:50:12.108Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.345Z"
+      "lastSuccess": "2026-12-29T06:50:12.059Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.575Z"
+      "lastSuccess": "2026-12-29T06:50:12.147Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.643Z"
+      "lastSuccess": "2026-12-29T06:50:12.174Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.504Z"
+      "lastSuccess": "2026-12-29T06:50:12.129Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.532Z"
+      "lastSuccess": "2026-12-29T06:50:12.115Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:11.551Z"
+      "lastSuccess": "2026-12-29T06:50:12.153Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:12.018Z"
+      "lastSuccess": "2026-12-29T06:50:12.345Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:45:12.122Z"
+      "lastSuccess": "2026-12-29T06:50:12.321Z"
     }
   },
   "items": [
+    {
+      "id": "story_af80b131ea4e137b",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "India news: Seven Naga men gunned down in Manipur",
+      "snippet": "The Tangkhul Naga community in Manipur has alleged that the Naga men's vehicles were shot at by Kuki militants. DW has more.",
+      "link": "https://www.dw.com/en/india-news-seven-naga-men-gunned-down-in-manipur/live-80311455?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T06:44:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_703d2d83c961ae79",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "snippet": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T06:37:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b5d7bd5da952287a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+      "snippet": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T06:31:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_5fdac20e6ec18fe6",
       "source": "NPR",
@@ -350,6 +390,19 @@
       "link": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-syria-reporting.html",
       "imageUrl": null,
       "publishedAt": "2026-12-29T05:01:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_983c984b8ba10026",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere - AP News",
+      "snippet": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFNvWEZYLU02b09POVhPOFgxLTgyeEd0U2ZIQXpVWkhIeVpLSDFIaDZtYmIwZVlFeU12UG4yZ19GcDZvU201ZUVVYWlEVGFKU05nU0phWC1rcWVhSlFQUHprUVZIWjgzUDdhVm1felVaTkNqYVhNaWRkWmVkNGNRYWg2MXNsbUdORjhUNW1rRm14cDFHR1MtRjViQWV6WEZ6MXN2eHI1MGY?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T05:01:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -979,6 +1032,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_fe0cd0b1649f26f2",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTG9rTE11WGNwSjIyUEJudFNINnJFV3M2WmFvLXVkX1lnWkdzQm9paTNXSFNtRW1BdkFmUXdtVzJ3RzVST2cyMWI0MjNzUFB6QVJuVTc2YnozWHNLcjY2ZWtuQlU4Y0lMUU4yWVQ4VkZHTzQ2VzBBWUt0UEdYTzFGZXpwYUpvZHhuTDBLSDhUZUFZM3lmdGtsLURWWXFidUxTUWREbE56VQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T02:07:18.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_1a6b8771ada8b675",
@@ -2648,73 +2714,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_f8871035395411f8",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
-      "snippet": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T21:59:32.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_420a330e67130d38",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Cuba vows defiance after U.S. military strikes",
-      "snippet": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or desires.",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T21:59:07.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_aafe55b719107a3b",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Five key takeaways from Donald Trump’s speech about the US strikes in Cuba",
-      "snippet": "Trump invokes Monroe Doctrine, asserts regional dominance and defends Cuba strikes as necessary for homeland security.",
-      "link": "https://www.aljazeera.com/news/2026/12/28/five-key-takeaways-from-donald-trumps-speech-about-the-us-strikes-in-cuba?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T21:57:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_28ac02a0e9ebe45c",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Military analyst calls U.S. strikes on Cuba 'reckless'",
-      "snippet": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T21:56:21.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3
-    },
-    {
-      "id": "story_a53a8f53d8f2c088",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "World reacts to US strikes on Cuba",
-      "snippet": "Protests have erupted around the world following US strikes on Cuba.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/world-reacts-to-us-strikes-on-cuba?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T21:54:37.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 9,
-      "alertedTier": "major"
     }
   ]
 }
