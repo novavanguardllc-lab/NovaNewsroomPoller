@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-29T02:50:11.094Z",
+  "updatedAt": "2026-12-29T02:55:07.157Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.163Z"
+      "lastSuccess": "2026-12-29T02:55:07.263Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.180Z"
+      "lastSuccess": "2026-12-29T02:55:07.301Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.169Z"
+      "lastSuccess": "2026-12-29T02:55:07.252Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.217Z"
+      "lastSuccess": "2026-12-29T02:55:07.247Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.274Z"
+      "lastSuccess": "2026-12-29T02:55:07.244Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.178Z"
+      "lastSuccess": "2026-12-29T02:55:07.274Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.206Z"
+      "lastSuccess": "2026-12-29T02:55:07.238Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.220Z"
+      "lastSuccess": "2026-12-29T02:55:07.303Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.207Z"
+      "lastSuccess": "2026-12-29T02:55:07.243Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.254Z"
+      "lastSuccess": "2026-12-29T02:55:07.280Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.216Z"
+      "lastSuccess": "2026-12-29T02:55:07.272Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.203Z"
+      "lastSuccess": "2026-12-29T02:55:07.315Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.276Z"
+      "lastSuccess": "2026-12-29T02:55:07.352Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.192Z"
+      "lastSuccess": "2026-12-29T02:55:07.297Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.241Z"
+      "lastSuccess": "2026-12-29T02:55:07.322Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.671Z"
+      "lastSuccess": "2026-12-29T02:55:07.257Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.326Z"
+      "lastSuccess": "2026-12-29T02:55:07.407Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.286Z"
+      "lastSuccess": "2026-12-29T02:55:07.325Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.196Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-29T02:55:07.494Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.403Z"
+      "lastSuccess": "2026-12-29T02:55:07.590Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.329Z"
+      "lastSuccess": "2026-12-29T02:55:07.424Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.267Z"
+      "lastSuccess": "2026-12-29T02:55:07.421Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.279Z"
+      "lastSuccess": "2026-12-29T02:55:07.374Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.313Z"
+      "lastSuccess": "2026-12-29T02:55:07.341Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:12.016Z"
+      "lastSuccess": "2026-12-29T02:55:07.538Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:50:11.501Z"
+      "lastSuccess": "2026-12-29T02:55:07.508Z"
     }
   },
   "items": [
@@ -1136,6 +1137,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_86c9edf511580749",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "12/28: CBS Evening News",
+      "snippet": "Trump calls Cuba's suspected weapons a \"direct threat\" to the U.S.; U.S. strikes Cuba, targeting a suspected drone and missile site.",
+      "link": "https://www.cbsnews.com/video/122826-cbs-evening-news/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-28T23:30:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_f1a3f3d544145a46",
@@ -2703,19 +2717,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_d0b27b8c82e1ab69",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Mamdani condemns Trump’s strikes against Cuba as ‘act of war’",
-      "snippet": "New York City Mayor Zohran Mamdani condemned President Donald Trump’s military strikes on Cuba as “a clear violation of international law,” on Monday, breaking from a president he’s cultivated a cordial relationship with. “Overnight, our fe",
-      "link": "https://www.washingtonexaminer.com/policy/foreign-policy/4845926/mamdani-condemns-trump-strikes-cuba-act-of-war/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T20:05:44.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3
     }
   ]
 }
