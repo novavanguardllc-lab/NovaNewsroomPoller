@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-29T06:00:17.742Z",
+  "updatedAt": "2026-12-29T06:05:07.834Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.822Z"
+      "lastSuccess": "2026-12-29T06:05:07.931Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.831Z"
+      "lastSuccess": "2026-12-29T06:05:07.949Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.844Z"
+      "lastSuccess": "2026-12-29T06:05:07.939Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.825Z"
+      "lastSuccess": "2026-12-29T06:05:08.034Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.876Z"
+      "lastSuccess": "2026-12-29T06:05:07.981Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.836Z"
+      "lastSuccess": "2026-12-29T06:05:07.957Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.823Z"
+      "lastSuccess": "2026-12-29T06:05:07.952Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.860Z"
+      "lastSuccess": "2026-12-29T06:05:07.959Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.875Z"
+      "lastSuccess": "2026-12-29T06:05:08.035Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.866Z"
+      "lastSuccess": "2026-12-29T06:05:08.017Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.859Z"
+      "lastSuccess": "2026-12-29T06:05:07.977Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.849Z"
+      "lastSuccess": "2026-12-29T06:05:07.966Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.891Z"
+      "lastSuccess": "2026-12-29T06:05:07.999Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.856Z"
+      "lastSuccess": "2026-12-29T06:05:07.974Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.879Z"
+      "lastSuccess": "2026-12-29T06:05:07.997Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.812Z"
+      "lastSuccess": "2026-12-29T06:05:08.505Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.956Z"
+      "lastSuccess": "2026-12-29T06:05:08.089Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.919Z"
+      "lastSuccess": "2026-12-29T06:05:08.019Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.816Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-29T06:05:08.363Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.936Z"
+      "lastSuccess": "2026-12-29T06:05:08.254Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.960Z"
+      "lastSuccess": "2026-12-29T06:05:08.096Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.880Z"
+      "lastSuccess": "2026-12-29T06:05:07.978Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.894Z"
+      "lastSuccess": "2026-12-29T06:05:08.045Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:17.902Z"
+      "lastSuccess": "2026-12-29T06:05:08.057Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:19.645Z"
+      "lastSuccess": "2026-12-29T06:05:08.381Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T06:00:19.820Z"
+      "lastSuccess": "2026-12-29T06:05:08.246Z"
     }
   },
   "items": [
+    {
+      "id": "story_d466b61949133e96",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Mark Kelly: Time to Stop This Reckless President",
+      "snippet": "Americans deserve more than Trump’s half-baked rationale for the attack on Cuba.",
+      "link": "https://www.nytimes.com/2026/12/29/opinion/trump-cuba-rubio-congress.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T06:00:04.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_f5fd289000c9cb86",
       "source": "Guardian",
@@ -2700,19 +2714,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-28T21:37:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_cf2c832a74d9d2f9",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Schumer calls for Rubio, Hegseth to testify under oath over Cuba strikes",
-      "snippet": "Democratic Senate Leader Chuck Schumer (D-N.Y.) is leading the call for Secretary of State Marco Rubio and Defense Secretary Pete Hegseth to testify before Congress while under oath about the reason the Trump administration chose to launch ",
-      "link": "https://thehill.com/homenews/senate/6304951-schumer-demands-rubio-hegseth-testimony/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/03/schumerchuck_030226gn04_w.jpg?w=900",
-      "publishedAt": "2026-12-28T21:37:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
