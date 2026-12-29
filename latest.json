@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-29T02:10:11.272Z",
+  "updatedAt": "2026-12-29T02:15:11.687Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.323Z"
+      "lastSuccess": "2026-12-29T02:15:11.744Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.385Z"
+      "lastSuccess": "2026-12-29T02:15:11.767Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.384Z"
+      "lastSuccess": "2026-12-29T02:15:11.790Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.411Z"
+      "lastSuccess": "2026-12-29T02:15:11.805Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.415Z"
+      "lastSuccess": "2026-12-29T02:15:11.810Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.392Z"
+      "lastSuccess": "2026-12-29T02:15:11.817Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.408Z"
+      "lastSuccess": "2026-12-29T02:15:11.799Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.348Z"
+      "lastSuccess": "2026-12-29T02:15:11.779Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.396Z"
+      "lastSuccess": "2026-12-29T02:15:11.766Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.422Z"
+      "lastSuccess": "2026-12-29T02:15:11.884Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.412Z"
+      "lastSuccess": "2026-12-29T02:15:11.801Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.390Z"
+      "lastSuccess": "2026-12-29T02:15:11.809Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.433Z"
+      "lastSuccess": "2026-12-29T02:15:11.876Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.430Z"
+      "lastSuccess": "2026-12-29T02:15:11.872Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.434Z"
+      "lastSuccess": "2026-12-29T02:15:11.877Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.344Z"
+      "lastSuccess": "2026-12-29T02:15:11.772Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.599Z"
+      "lastSuccess": "2026-12-29T02:15:11.900Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.445Z"
+      "lastSuccess": "2026-12-29T02:15:11.891Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.667Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-29T02:15:12.200Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:13.901Z"
+      "lastSuccess": "2026-12-29T02:15:12.011Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.549Z"
+      "lastSuccess": "2026-12-29T02:15:11.930Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.435Z"
+      "lastSuccess": "2026-12-29T02:15:11.879Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.438Z"
+      "lastSuccess": "2026-12-29T02:15:11.874Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.623Z"
+      "lastSuccess": "2026-12-29T02:15:11.866Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.641Z"
+      "lastSuccess": "2026-12-29T02:15:12.619Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-29T02:10:11.591Z"
+      "lastSuccess": "2026-12-29T02:15:12.606Z"
     }
   },
   "items": [
@@ -121,6 +122,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_39018ef03c417d0b",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "snippet": "Eastern Libya’s new military commander Saddam Haftar takes oath",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T01:57:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_3a26a773086ab00b",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -131,6 +145,19 @@
       "publishedAt": "2026-12-29T01:55:17.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a1b2aafd2644eb9d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "What does the US stand to gain from attacking Cuba?",
+      "snippet": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
+      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-29T01:54:56.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2693,33 +2720,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_31696da413ef6d7f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Cubans react to US strikes destroying naval site - AP News",
-      "snippet": "Cubans react to US strikes destroying naval site  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTC0xTWw0d3hOQmI2Y0FXNXpyVG5xZEh6eWc0Q2h5T3N0YWRWLXhwTzZ0cG92Y3RjZ0pDeVlXcjJwaFNCQnZjVFFrYU5LYVJ4ZXJtX2l4b1NwMDFWRk5Va29YdkhTWHA1OUZtNnhiZkpZUXNLUDVNZk9vdzlWczVRaTVEMVZOR3BxQUdGbElPVktDQm84dXZyZ3B5R3JFWVdDcWZjLUpaSHZIQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T19:35:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_26575ccf6ac0f9c0",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-      "snippet": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new level.",
-      "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-      "imageUrl": null,
-      "publishedAt": "2026-12-28T19:34:09.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
     }
   ]
 }
