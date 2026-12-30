@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-30T10:50:10.273Z",
+  "updatedAt": "2026-12-30T10:55:07.515Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.359Z"
+      "lastSuccess": "2026-12-30T10:55:07.579Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.372Z"
+      "lastSuccess": "2026-12-30T10:55:07.584Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.378Z"
+      "lastSuccess": "2026-12-30T10:55:07.595Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.367Z"
+      "lastSuccess": "2026-12-30T10:55:07.612Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.395Z"
+      "lastSuccess": "2026-12-30T10:55:07.650Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.553Z"
+      "lastSuccess": "2026-12-30T10:55:07.604Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.382Z"
+      "lastSuccess": "2026-12-30T10:55:07.611Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.409Z"
+      "lastSuccess": "2026-12-30T10:55:07.601Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.369Z"
+      "lastSuccess": "2026-12-30T10:55:07.615Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.449Z"
+      "lastSuccess": "2026-12-30T10:55:07.640Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.393Z"
+      "lastSuccess": "2026-12-30T10:55:07.655Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.405Z"
+      "lastSuccess": "2026-12-30T10:55:07.599Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.461Z"
+      "lastSuccess": "2026-12-30T10:55:07.658Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.421Z"
+      "lastSuccess": "2026-12-30T10:55:07.633Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.475Z"
+      "lastSuccess": "2026-12-30T10:55:07.663Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.766Z"
+      "lastSuccess": "2026-12-30T10:55:07.962Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.542Z"
+      "lastSuccess": "2026-12-30T10:55:07.718Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.502Z"
+      "lastSuccess": "2026-12-30T10:55:07.668Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.399Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-30T10:55:07.991Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.497Z"
+      "lastSuccess": "2026-12-30T10:55:09.500Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.505Z"
+      "lastSuccess": "2026-12-30T10:55:07.691Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.472Z"
+      "lastSuccess": "2026-12-30T10:55:07.733Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.499Z"
+      "lastSuccess": "2026-12-30T10:55:07.676Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.491Z"
+      "lastSuccess": "2026-12-30T10:55:07.685Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.612Z"
+      "lastSuccess": "2026-12-30T10:55:07.817Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T10:50:10.595Z"
+      "lastSuccess": "2026-12-30T10:55:07.811Z"
     }
   },
   "items": [
@@ -116,6 +117,19 @@
       "link": "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-30T10:46:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b5b52b40622d2676",
+      "source": "NPR",
+      "sourceColor": "#8D68B8",
+      "headline": "Five moments that defined the U.S.-Cuba relationship",
+      "snippet": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T10:45:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -798,6 +812,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_4d22aa46210bc9dd",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire - AP News",
+      "snippet": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire  AP News",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0NJaGNYblVVR1RYZ21GVFQyemd6ZlVWYUtDcDlJNmoxUmtyVHJEZ09DMzI1amNmQVJORHZNQW9ySERtX28waUE3VERqeVVTZkloaGhjYWhyQlA5X2VBbFZtVG14a3lfTFJ2eW1BRVFpU05McnhLNDRISDV0aFBZSkdtM1VtdlZ1MmhfMG9VVmdvN185Y2NOem1uYk1vMWltQkNrVzNqdEVPNGVsS0E?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T08:49:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_f2e289734ea7eafe",
@@ -2684,32 +2711,6 @@
       "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBid3FvSVgxLUEwQTFhU1ZOd3d6dzVBX0JfWEdtN2VWUEhfMkNsZmx4bWRtZXdCbEwyTkt0dm9QWnNkTHVh?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-30T01:11:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c7219d1937c08724",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Who's who among Cuba's most powerful figures - Reuters",
-      "snippet": "Who's who among Cuba's most powerful figures  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdkctWmhiNWs0SVJvamI4SzlFRUV4cFlXc3dxN0NFVnlLY3pPdnp3RVNKM3lWVFZKckw5YmF1YU9NLUpEWEp3MDhfV3JhYzJpcDRManBybXdhY0M0Yzl2VHNEOHNSNHhsdGhFN3F2MG5PR0J2SkZUemh2cmRqUHJXYnBISG1JSl9rSDlBUldkNl8tNWJoUGNvXw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T01:10:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8881b936cfba170d",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
-      "snippet": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbXczcnVJN3B5cjZwa1ZxaXlubUQya25tcFB2cmplV1RIRjFzUUt4ZXZBUXhGVXJpZDdHc0haT2wyQTNYT1Z2Z1Bqc24xZjAxV0kxTkJydXRka04xNC12dUVadmZDYk1acWlyMlptNzBOR1BoRVROUG9zd1hPQmJfaFJvSlFLLURESERaNGduT0huWDRSRnMzeWEtNTBxNVNsVHR5N1Zwdm5ucmIydjZFczZZWlVBT2c3cHRSbkhkeVI?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T01:07:41.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
