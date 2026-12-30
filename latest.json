@@ -1,112 +1,178 @@
 {
-  "updatedAt": "2026-12-30T15:20:09.654Z",
+  "updatedAt": "2026-12-30T15:25:07.573Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.776Z"
+      "lastSuccess": "2026-12-30T15:25:07.706Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.785Z"
+      "lastSuccess": "2026-12-30T15:25:07.857Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.762Z"
+      "lastSuccess": "2026-12-30T15:25:07.779Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.829Z"
+      "lastSuccess": "2026-12-30T15:25:07.830Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.783Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-30T15:25:07.828Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.746Z"
+      "lastSuccess": "2026-12-30T15:25:07.897Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.742Z"
+      "lastSuccess": "2026-12-30T15:25:07.915Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.778Z"
+      "lastSuccess": "2026-12-30T15:25:07.825Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.782Z"
+      "lastSuccess": "2026-12-30T15:25:07.782Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.918Z"
+      "lastSuccess": "2026-12-30T15:25:07.968Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.827Z"
+      "lastSuccess": "2026-12-30T15:25:07.920Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.756Z"
+      "lastSuccess": "2026-12-30T15:25:07.816Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.854Z"
+      "lastSuccess": "2026-12-30T15:25:07.963Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.770Z"
+      "lastSuccess": "2026-12-30T15:25:07.846Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.852Z"
+      "lastSuccess": "2026-12-30T15:25:07.978Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.739Z"
+      "lastSuccess": "2026-12-30T15:25:07.742Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.914Z"
+      "lastSuccess": "2026-12-30T15:25:08.014Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.859Z"
+      "lastSuccess": "2026-12-30T15:25:07.991Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:10.134Z"
+      "lastSuccess": "2026-12-30T15:25:07.677Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:10.047Z"
+      "lastSuccess": "2026-12-30T15:25:08.061Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.922Z"
+      "lastSuccess": "2026-12-30T15:25:08.099Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.894Z"
+      "lastSuccess": "2026-12-30T15:25:07.959Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.920Z"
+      "lastSuccess": "2026-12-30T15:25:08.020Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:09.884Z"
+      "lastSuccess": "2026-12-30T15:25:07.958Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:10.001Z"
+      "lastSuccess": "2026-12-30T15:25:07.995Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T15:20:10.156Z"
+      "lastSuccess": "2026-12-30T15:25:08.064Z"
     }
   },
   "items": [
+    {
+      "id": "story_4e5c7e90d573e2da",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Cuban insiders leaked weapons intelligence to US ahead of strike",
+      "snippet": "U.S. forces relied on intelligence gathered from inside Cuba ahead of Monday’s precision airstrikes targeting a naval shipyard and military facility in the Port of Havana. U.S. officials discovered that the Cuban regime was stockpiling a co",
+      "link": "https://www.washingtonexaminer.com/policy/national-security/4847643/cuba-insiders-leaked-weapon-intelligence-us/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T15:23:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e7092b7ba2f59b83",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "At Miami's Our Lady of Charity shrine, cheers for U.S. strikes mix with fears for relatives in Cuba",
+      "snippet": "Worshippers gathered at the most revered sanctuary for Cuban Americans in Miami with mixed emotions, supporting U.S. airstrikes on a naval shipyard in Cuba's capital while bearing new worries for their relatives on the communist-run island.",
+      "link": "https://www.pbs.org/newshour/nation/at-miamis-our-lady-of-charity-shrine-cheers-for-u-s-strikes-mix-with-fears-for-relatives-in-cuba",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T15:19:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_13fd10cf636c285f",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Arizona State pays tribute to Molly Miller with midseason fit check, Ali Larter in Cabo for holidays & sunsets",
+      "snippet": "Molly Miller has Arizona State's No. 24 Sun Devils basketball team undefeated in year two, and her sideline fashion shows have Forks Up all over Tempe.",
+      "link": "https://www.foxnews.com/outkick-sports/arizona-state-pays-tribute-molly-miller-midseason-fit-check-ali-larter-cabo-holidays-sunsets",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T15:18:10.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f7fb9593aed651ef",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
+      "snippet": "Incoming Michigan Senate Majority Leader Darrin Camilleri blasts Gov. Gretchen Whitmer's opt-in to Trump's voucher scheme as a threat to public schools.",
+      "link": "https://www.foxnews.com/politics/dem-governor-snubs-teachers-unions-draws-fire-joining-trump-backed-program",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T15:17:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_39b0f8b5e86d72dc",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Airline passenger burned after charger catches fire before takeoff",
+      "snippet": "A United Airlines flight scheduled to take passengers from Chicago O’Hare International Airport to Toronto returned to its gate before takeoff Tuesday after a passenger’s personal charging device caught fire inside the cabin. One passenger ",
+      "link": "https://thehill.com/policy/transportation/6307769-united-airlines-passenger-burned-delayed-flight-chicago/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25313599840856-e1798643702383.jpg?w=900",
+      "publishedAt": "2026-12-30T15:16:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_2bc540b2c111d285",
       "source": "DW",
@@ -446,6 +512,20 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_0593672720f4868a",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial - Reuters",
+      "snippet": "Lindsay Clancy returns to court as prosecutors seek to bar livestreaming March retrial  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZklHQWw5bTFjbGxoZ2k2bFlLeXNJRl9oR1BCSW5PSUlUdU1yWGs2QnE4dFV6clBlenFoTTN2a3BSbk9mX2VORWhWUEVRaU9Xb3BxZHZfaXY2ZEpVMWZrel82U0tzR3JnMmIzejgtOU1QQUljcEpacXZnZFRudm40YTZUNVhpbm9WcVlFa3E5M3NNQTRNVkpTVHRRV3oyaXI2VVhTb3ZCRTlWbFdXR1d3NWZGNjlmUzhvUnBoMTZoTTFmUm5UR3c4MWJn?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:35:43.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
+    },
+    {
       "id": "story_068ead51517996b4",
       "source": "DW",
       "sourceColor": "#B08A3E",
@@ -454,6 +534,19 @@
       "link": "https://www.dw.com/en/trump-has-strong-feeling-putin-wants-to-end-war-in-ukraine/live-80321708?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2026-12-30T14:33:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_231b2bc53f38a867",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement - Reuters",
+      "snippet": "Snap to pay up to $500 million, overhaul platform in US teen safety harm settlement  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPajIxeTRsMDd2QkdGWG9nc09mbjNscTZNQ01XenZJNU15V3ZLMnowTW1kRzBPRTlaMC1MQjc1bmhEaGc5ZUNiMldtalRZOU01c3N5RkVIRWR1YnVCb01TZ2xzenFCbTVVMUhMMThlVXdYUGNpbmFra0FXQmNkOUFSQ0M3WXNjeWw3cEVpNUN3RllldTNJSjg2TWdDQU1mTVBaMDFaN2p2TzZrRUQ5R0Z6amctN0pRY2s?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:32:40.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -695,6 +788,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_a3bab6b17ee5c6b4",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU241X2lXVW90R0dPS1dxUHJWVVZWUEtnWVVaYlpFcjFsdGhnMTc1UkRueFd0aTk0TGp4Y1NNMjVZY3Azc0haWFdwSzVJMllzMThKVjlPaWFKWDBLNU5HNUJFanprTnZhZHJVQjdaSXhwNUVBV09MaHpHMEs1X2Vod2xGV1BheGdnN2xRM3JrYVFzUzdBN0dGVm5jY0FZWHFuMHQ1RmlCWQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:09:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_884f5096dc2ec06f",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -706,6 +812,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 3
+    },
+    {
+      "id": "story_6e9de2771b36ada5",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbllEeGNlb3htamVkejFyQjJXTG9jY3oyRVBHT3pqQW8zMDVLM0hwaGppck5mdnB6X2xlay1BdHQ1bjczWG1ycHVLYlpQSU95QWxhNU9MeHpaNnFZS1JHQkgxaUhHVkk2aElsMHp4RmdIa1ctck9jUFlxd3ZpQWJpcVJvQm03SmVXVUpUWDcydlF1a19HbUVHZTZ0WGJIdVI2bmp1UUQ5MA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:08:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_c68cd401bb7528f7",
@@ -2596,123 +2715,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ1hsZVlWUlJFWUtRZEhVZEYydmxhMDFZQ1JOd0VodUViZDRvOWlYbHpxT05RUlpQTG5qbldTUjJIMGRxZGppZHNkanREU2RPMFdJZmF6a2Rod1N6MlhqdXQtUjd5ODhkbVd2MGhFOXB6RWQ1WnRZcTlTa2IwNU1lSERHTHZtWXRMYmRrUG5Zb3JRQVNjVHZSSnhvNzQ3Ry1ZcjRLM1JlZG1CRzdxM3c?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-30T11:10:35.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c21827784cf8933c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says - Reuters",
-      "snippet": "Ten people killed in Ukrainian attack on Russia's Kursk region, governor says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:10:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_66e6fa9984682d86",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "China moves to reduce its chip reliance on the US",
-      "snippet": "AI firm DeepSeek said this month it trained a new model in part with Huawei chips for the first time.",
-      "link": "https://www.semafor.com/article/12/30/2026/china-moves-to-reduce-its-chip-reliance-on-the-us",
-      "imageUrl": "https://img.semafor.com/953cc0808244a34eec8eef3d6f683e99a5ed2597-3576x2472.jpg",
-      "publishedAt": "2026-12-30T11:09:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9d572355979a730a",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVVJZZm55OGdVT3QzUmd4bXlyb3oyNEUyeU10cXJ3bURWMFRCYWgwZlJRNEdtWFhDYTl1eUUxekJMbUEyUFdJSldoaGRXSVdwVVY4dC1aYlVHRi1td25kZGp2UDB5T1ZnLS1odUZfanUxc1RKWkRCQzdmeVlOeXBBeEVRNVRjZ08wMUE3VmZFTDlCVFlQTGQ5ODFjYUtpTUxmX0ZwOXJfaw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:08:31.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_a2a3e1e27122a0b4",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Opposition to Washington's Cuba strikes grows",
-      "snippet": "Washington’s attack has been broadly rejected domestically, with almost two thirds of Americans opposing the strikes.",
-      "link": "https://www.semafor.com/article/12/30/2026/opposition-to-washingtons-cuba-strikes-grows",
-      "imageUrl": "https://img.semafor.com/d5a28ba4d85e4c43d108718ddd93ad4a86e5ad9f-6000x4000.jpg",
-      "publishedAt": "2026-12-30T11:05:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_57911f0aff9b6e33",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Fed minutes to detail debate over inflation, longer-term economic changes - Reuters",
-      "snippet": "Fed minutes to detail debate over inflation, longer-term economic changes  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:03:44.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1da5c130abff26bf",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Trump hails ‘extremely good’ Cuba talks",
-      "snippet": "US officials did not give details on who they were negotiating with in Cuba.",
-      "link": "https://www.semafor.com/article/12/30/2026/trump-hails-extremely-good-cuba-talks",
-      "imageUrl": "https://img.semafor.com/d7a08065d4c0814160e271c1f4e55c3c5f9e7d6a-1470x1016.jpg",
-      "publishedAt": "2026-12-30T11:03:42.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7ff3a7ad590f8214",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb - Reuters",
-      "snippet": "COMMENTARY: Super-sized global trade imbalances are a ticking time bomb  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbUFUbk1MeHFiZHpiMkxOX0xrNXJGXzMxTUNKeXZ4YzBSNEtkaW1YaUZXWW9wcmtBNkRFZHBoRXh5RGVybjJ0OTc1LWp1QUNnUEQxR0VMTm5EZVpBZU9tVl9nc3FyamtETEdGSzBOdGNJQWxBN05pU2ZUVVV4ei1iVjNBdWFDY1V5NTBPYld1OE0wcnM5aDhIMDJ3ZXBUMXJMM2x4NnRkRS1DZ2RHSFQxOGZKY3l6Ykg0cENjVWpsR3FvVC1i?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:01:14.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b22518a97ae4cb10",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "The College Football Playoff is back. Who will advance to the final four?",
-      "snippet": "The CFP quarterfinals begin Wednesday, as only eight teams remain in a quest to be crowned college football’s national champion.",
-      "link": "https://www.nbcnews.com/sports/college-football/college-football-playoff-results-texas-georgia-wake-forest-notre-dame-rcna616838",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:01:00.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e4733f34fbe32ae1",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
-      "snippet": "Tim Kaine says war powers resolutions on Iran, Venezuela and Cuba will land on Donald Trump's desk as Congress wields its power of the purse.",
-      "link": "https://www.foxnews.com/politics/democrats-prepare-flex-newfound-power-threat-defund-trump-wars",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T11:00:53.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
