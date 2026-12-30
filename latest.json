@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2026-12-30T11:10:10.665Z",
+  "updatedAt": "2026-12-30T11:15:09.777Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.776Z"
+      "lastSuccess": "2026-12-30T11:15:09.852Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.781Z"
+      "lastSuccess": "2026-12-30T11:15:09.886Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.763Z"
+      "lastSuccess": "2026-12-30T11:15:09.858Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.777Z"
+      "lastSuccess": "2026-12-30T11:15:09.926Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.854Z"
+      "lastSuccess": "2026-12-30T11:15:09.891Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.786Z"
+      "lastSuccess": "2026-12-30T11:15:09.885Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.806Z"
+      "lastSuccess": "2026-12-30T11:15:09.892Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.788Z"
+      "lastSuccess": "2026-12-30T11:15:09.888Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.810Z"
+      "lastSuccess": "2026-12-30T11:15:09.889Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.972Z"
+      "lastSuccess": "2026-12-30T11:15:09.899Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.793Z"
+      "lastSuccess": "2026-12-30T11:15:09.917Z"
     },
     "Politico": {
-      "online": false,
-      "lastError": "Status code 406",
-      "lastErrorAt": "2026-12-30T11:10:10.788Z"
+      "online": true,
+      "lastSuccess": "2026-12-30T11:15:09.874Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.882Z"
+      "lastSuccess": "2026-12-30T11:15:09.925Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.804Z"
+      "lastSuccess": "2026-12-30T11:15:09.924Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.838Z"
+      "lastSuccess": "2026-12-30T11:15:09.946Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:11.181Z"
+      "lastSuccess": "2026-12-30T11:15:09.863Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.913Z"
+      "lastSuccess": "2026-12-30T11:15:10.001Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.869Z"
+      "lastSuccess": "2026-12-30T11:15:09.980Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:11.173Z"
+      "lastSuccess": "2026-12-30T11:15:09.882Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.875Z"
+      "lastSuccess": "2026-12-30T11:15:09.935Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.955Z"
+      "lastSuccess": "2026-12-30T11:15:10.020Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.880Z"
+      "lastSuccess": "2026-12-30T11:15:09.973Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.878Z"
+      "lastSuccess": "2026-12-30T11:15:09.947Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.863Z"
+      "lastSuccess": "2026-12-30T11:15:09.943Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.986Z"
+      "lastSuccess": "2026-12-30T11:15:10.871Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:10:10.988Z"
+      "lastSuccess": "2026-12-30T11:15:10.911Z"
     }
   },
   "items": [
@@ -208,6 +207,19 @@
       "link": "https://www.nytimes.com/2026/12/30/opinion/trump-cuba-consequences.html",
       "imageUrl": null,
       "publishedAt": "2026-12-30T11:00:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_954ea34c542fc8c3",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "‘They treat us like animals’: ICE detainees accuse ‘Speedway Slammer’ prison of abuse",
+      "snippet": "Calls for intervention amid allegations of medical neglect and understaffing at facility in which two people have died\nA state prison in Indiana dubbed the “Speedway Slammer” by the Trump administration and used to detain immigrants in part",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T11:00:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -395,6 +407,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_d2ee7ba43512975e",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "New police unit set up in Normandy to intercept people-smuggling ‘taxi boats’",
+      "snippet": "Home Office says French unit will monitor wider stretches of Channel being used to smuggle people to UK\nA new French police unit is being set up in Normandy to try to stop people smugglers moving small boat crossings west along the Channel ",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T10:58:37.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_278f90c7bcc6a380",
       "source": "France24",
       "sourceColor": "#3E5C8A",
@@ -481,6 +506,19 @@
       "link": "https://www.nytimes.com/2026/12/30/weather/southern-califonia-rain-atmospheric-river-la.html",
       "imageUrl": null,
       "publishedAt": "2026-12-30T10:39:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d0aebe6de9617b1c",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNFR3NHFCTTJ6NTFUVGxrVlplNW5TTktyb0w5ZjVMRHhDSjctbXhobzFobFdqdXdCbDV5cG5faFN3QXNXczZKYkRmdmhwekJGYi1uTURTeUFUa3RoTUppMW9HZGgyc3BJdVdjalRxUWszRDRNTi1LQU51bHd3d3hxejhmLTFtcVMtaGNPa0oxSExnMEVxNFVMR3lPRzBQZE5XVXpSckFITQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T10:38:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1395,6 +1433,19 @@
       "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
       "imageUrl": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
       "publishedAt": "2026-12-30T08:16:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d841275cc80a55ab",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Samsung SDI to take full control of US battery venture with Stellantis - Reuters",
+      "snippet": "Samsung SDI to take full control of US battery venture with Stellantis  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T08:12:58.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2658,58 +2709,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQamFQQXh5dlRTNUtwR0F5ZUEwaGpWSU02VnpseGpvSzJyWUVNUmNFb3B3ci1iWmdENWRhU3dXc1pjQlZJVVVJSEg5dVdsQzM4bFczUlBaYnhjUWd4WmgzeVFXS0F0emRqbi1GcUdjbXRTdkxCTzQwZk56Z0ZOeXNGcFd4SlJyM3ZWMV9sR0lZY3MxcnNQREtmalg4WkVWNHk1YVJ6czNCNEVUbXZhaXlXMUNjeWk?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-30T02:47:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7b13ee58e340931f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnVqaUlLejFrMTdQdERrTFlyS3dCaFctT3o1aHNwa3pvcVhvclk0MFktN2hlZWNuNG05bDE4bnZOaGZvaFZrZVdwRXY1QVZwYktmV01aQ2xXemNQS0V5d29ldEFlZ0htU1AwYVRPWkRCd1pvNHZJeVNNbk1LSlRJaDBVbkVLUWxNb24tTFVaeXpxNm0yN0VIZG8zdDhQZURtTnc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T02:42:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_22278c5080785b3e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjFOcmRZOF9rT1czZDlfcWNRZEV0ekFGbHhLd3BHMW50NHczeThleENIRnIzUTFDdXBZX0FhN05uazdSejNkYzFySHZUYWtlMEFoQmJDRl8tSjFDbEU0ZDBuYUJXc3lQWGJEaHJ3UnVtUUt5QzhhT1U5akszMU1SRzZUdXVZSWpkSDNzRU9DREpiR2kwVUdBclJ0NGpiaDNtMlgxR2NvYw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T02:42:44.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9b4024173be54f5e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaTAxNnBuLUI0X3UzM1ExYngzLWhuOUdfTS00NTlFN0RUUGJ3ZmlnVmdpcW1IbVNMUndCbndhV3FfbmIxSG5MZmpkdU91c282SGI1Tlpjd3hCV1d3V0w5dXBJYURaU1RnckpTRy1OU000X3lkV0V1Nzc2Y196YWFhOFJENzR1aHJ0SnRxSlNHdkNfcTRnbVJvSXpqNkZwWlpFOGNTeHhSbw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T02:42:44.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_a16e15c5cf3b2b1e",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
-      "snippet": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
-      "link": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T02:42:19.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
