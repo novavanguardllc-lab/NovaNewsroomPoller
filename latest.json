@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-30T05:05:07.313Z",
+  "updatedAt": "2026-12-30T05:15:10.539Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.421Z"
+      "lastSuccess": "2026-12-30T05:15:10.614Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.416Z"
+      "lastSuccess": "2026-12-30T05:15:10.635Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.430Z"
+      "lastSuccess": "2026-12-30T05:15:10.620Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.425Z"
+      "lastSuccess": "2026-12-30T05:15:10.637Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.498Z"
+      "lastSuccess": "2026-12-30T05:15:10.679Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.433Z"
+      "lastSuccess": "2026-12-30T05:15:10.641Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.424Z"
+      "lastSuccess": "2026-12-30T05:15:10.643Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.440Z"
+      "lastSuccess": "2026-12-30T05:15:10.639Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.442Z"
+      "lastSuccess": "2026-12-30T05:15:10.631Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.463Z"
+      "lastSuccess": "2026-12-30T05:15:10.668Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.438Z"
+      "lastSuccess": "2026-12-30T05:15:10.647Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.413Z"
+      "lastSuccess": "2026-12-30T05:15:10.629Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.482Z"
+      "lastSuccess": "2026-12-30T05:15:10.682Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.458Z"
+      "lastSuccess": "2026-12-30T05:15:10.660Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.446Z"
+      "lastSuccess": "2026-12-30T05:15:10.698Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.814Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-30T05:15:10.859Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.520Z"
+      "lastSuccess": "2026-12-30T05:15:10.786Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.499Z"
+      "lastSuccess": "2026-12-30T05:15:10.678Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.718Z"
+      "lastSuccess": "2026-12-30T05:15:11.022Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.625Z"
+      "lastSuccess": "2026-12-30T05:15:10.724Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.553Z"
+      "lastSuccess": "2026-12-30T05:15:10.731Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.474Z"
+      "lastSuccess": "2026-12-30T05:15:10.683Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.437Z"
+      "lastSuccess": "2026-12-30T05:15:10.703Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.481Z"
+      "lastSuccess": "2026-12-30T05:15:10.694Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.564Z"
+      "lastSuccess": "2026-12-30T05:15:11.509Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T05:05:07.620Z"
+      "lastSuccess": "2026-12-30T05:15:11.440Z"
     }
   },
   "items": [
@@ -116,6 +117,32 @@
       "link": "https://www.nytimes.com/2026/12/30/world/americas/cuba-military-weaknesses.html",
       "imageUrl": null,
       "publishedAt": "2026-12-30T05:01:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_386320aef888e082",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Lebanon’s video game developers on a quest to remake their country",
+      "snippet": "A new generation hopes to kickstart a Lebanese indie games industry – and help the world discover more about their beleaguered nation\nA fog rolls over Beirut. The city’s downtown, usually thronged with traffic and joggers, is empty. A stree",
+      "link": "https://www.theguardian.com/world/2026/dec/30/lebanon-video-game-developers-quest-remake-happily-never-after-al-zaim",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T05:00:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f9dcf87838179074",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+      "snippet": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+      "link": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T04:59:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2686,32 +2713,6 @@
       "link": "https://thehill.com/homenews/senate/6306766-fetterman-senate-foreign-relations-committee/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2025/05/fettermanjohn_050825gn05_w.jpg?w=900",
       "publishedAt": "2026-12-29T21:45:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7b9bc3e3f49552ec",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "snippet": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-      "link": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T21:44:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8f89b408ea41d29c",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Trump plans to ban money transfers from the US to Somalia",
-      "snippet": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at the Yaoundé Military ",
-      "link": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-      "imageUrl": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
-      "publishedAt": "2026-12-29T21:44:47.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
