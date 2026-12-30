@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-30T11:40:11.235Z",
+  "updatedAt": "2026-12-30T11:45:10.652Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.356Z"
+      "lastSuccess": "2026-12-30T11:45:10.777Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.380Z"
+      "lastSuccess": "2026-12-30T11:45:10.797Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.379Z"
+      "lastSuccess": "2026-12-30T11:45:10.809Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.357Z"
+      "lastSuccess": "2026-12-30T11:45:10.769Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.430Z"
+      "lastSuccess": "2026-12-30T11:45:10.792Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.373Z"
+      "lastSuccess": "2026-12-30T11:45:10.820Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.337Z"
+      "lastSuccess": "2026-12-30T11:45:10.763Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.393Z"
+      "lastSuccess": "2026-12-30T11:45:10.830Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.449Z"
+      "lastSuccess": "2026-12-30T11:45:10.789Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.409Z"
+      "lastSuccess": "2026-12-30T11:45:10.853Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.439Z"
+      "lastSuccess": "2026-12-30T11:45:10.817Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.398Z"
+      "lastSuccess": "2026-12-30T11:45:10.814Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.474Z"
+      "lastSuccess": "2026-12-30T11:45:10.917Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.419Z"
+      "lastSuccess": "2026-12-30T11:45:10.889Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.472Z"
+      "lastSuccess": "2026-12-30T11:45:10.856Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.435Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-30T11:45:11.158Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.536Z"
+      "lastSuccess": "2026-12-30T11:45:10.936Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.489Z"
+      "lastSuccess": "2026-12-30T11:45:10.939Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.734Z"
+      "lastSuccess": "2026-12-30T11:45:10.916Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.543Z"
+      "lastSuccess": "2026-12-30T11:45:11.000Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.563Z"
+      "lastSuccess": "2026-12-30T11:45:10.972Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.437Z"
+      "lastSuccess": "2026-12-30T11:45:10.895Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.451Z"
+      "lastSuccess": "2026-12-30T11:45:10.850Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.509Z"
+      "lastSuccess": "2026-12-30T11:45:10.894Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.712Z"
+      "lastSuccess": "2026-12-30T11:45:11.161Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T11:40:11.593Z"
+      "lastSuccess": "2026-12-30T11:45:11.022Z"
     }
   },
   "items": [
+    {
+      "id": "story_a4cfc52640b7c21f",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": "WATCH:  Study documents all the bugs living in our homes",
+      "snippet": "A recent study has identified more than 2,000 uninvited species living indoors in the U.S. and Canada.",
+      "link": "https://abcnews.com/video/139256779/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T11:40:09.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_128806cdc28d0cc8",
       "source": "DW",
@@ -120,6 +134,19 @@
       "topic": "news",
       "corroboratedCount": 2,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_9b62a51c3d099e96",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "The Year in Photos",
+      "snippet": "We look back on some of the best images captured by Times photojournalists.",
+      "link": "https://www.nytimes.com/2026/12/30/briefing/the-year-in-photos.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T11:37:21.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
     },
     {
       "id": "story_da9fc1a42d30798f",
@@ -160,6 +187,20 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_afc08a7ef38fb5a6",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "snippet": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T11:29:11.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_2c9df32c03f1a417",
@@ -2672,45 +2713,6 @@
       "link": "https://www.bbc.co.uk/news/articles/cq999vg4y8lpo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-30T03:31:51.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2ed009c3fc6b0701",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "2026 Washington Midterm Election Results - AP News",
-      "snippet": "2026 Washington Midterm Election Results  AP News",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSa2QyWW5ad3dFUzk2UURQVGRoUWJ5NGJQUDVGbExBQWpWQzRSOWFqQnJaNjZrV3V6clBTbUE5QXVNY3p1eVBiaHd1dWdhRVk2c0hVVlZPNWlvUmtmc0VsTXRwUmtFUUppRFJPeXgtRQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T03:26:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3f51d565a08dd07c",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-      "snippet": "President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials. Follow our liveblog for th",
-      "link": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-      "imageUrl": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
-      "publishedAt": "2026-12-30T03:20:20.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_1a86c27c82112155",
-      "source": "ABC News",
-      "sourceColor": "#3E5A7A",
-      "headline": "WATCH:  AI hackers target governments in Maryland, Kansas\n",
-      "snippet": "ABC News’ Andrew Dymburt spoke with a cybersecurity reporter as a string of cyberattacks raises new questions about whether state governments are prepared for the growing threat of AI-powered hacking",
-      "link": "https://abcnews.com/video/139244605/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T03:18:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
