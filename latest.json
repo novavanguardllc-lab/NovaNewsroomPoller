@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-30T14:15:10.620Z",
+  "updatedAt": "2026-12-30T14:20:10.612Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.707Z"
+      "lastSuccess": "2026-12-30T14:20:10.712Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.737Z"
+      "lastSuccess": "2026-12-30T14:20:10.748Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.719Z"
+      "lastSuccess": "2026-12-30T14:20:10.698Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.824Z"
+      "lastSuccess": "2026-12-30T14:20:10.704Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.730Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-30T14:20:10.758Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.728Z"
+      "lastSuccess": "2026-12-30T14:20:10.692Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.711Z"
+      "lastSuccess": "2026-12-30T14:20:10.714Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.763Z"
+      "lastSuccess": "2026-12-30T14:20:10.726Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.770Z"
+      "lastSuccess": "2026-12-30T14:20:10.822Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.779Z"
+      "lastSuccess": "2026-12-30T14:20:10.774Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.797Z"
+      "lastSuccess": "2026-12-30T14:20:10.719Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.752Z"
+      "lastSuccess": "2026-12-30T14:20:10.746Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.835Z"
+      "lastSuccess": "2026-12-30T14:20:10.784Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.761Z"
+      "lastSuccess": "2026-12-30T14:20:10.742Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.823Z"
+      "lastSuccess": "2026-12-30T14:20:10.762Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.748Z"
+      "lastSuccess": "2026-12-30T14:20:11.105Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.888Z"
+      "lastSuccess": "2026-12-30T14:20:10.813Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.828Z"
+      "lastSuccess": "2026-12-30T14:20:10.770Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.741Z"
+      "lastSuccess": "2026-12-30T14:20:10.703Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:11.539Z"
+      "lastSuccess": "2026-12-30T14:20:12.710Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.942Z"
+      "lastSuccess": "2026-12-30T14:20:10.821Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.826Z"
+      "lastSuccess": "2026-12-30T14:20:10.875Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.834Z"
+      "lastSuccess": "2026-12-30T14:20:10.798Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:10.833Z"
+      "lastSuccess": "2026-12-30T14:20:10.857Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:13.755Z"
+      "lastSuccess": "2026-12-30T14:20:10.900Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T14:15:13.556Z"
+      "lastSuccess": "2026-12-30T14:20:10.897Z"
     }
   },
   "items": [
+    {
+      "id": "story_5b0f6be156141256",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Video shows moments after Oregon cop fatally shot unarmed woman",
+      "snippet": "A police officer shot and killed Katherine Timmerman, a woman who was on her way to see family for the holidays. Tom Hanson has more details.",
+      "link": "https://www.cbsnews.com/video/video-shows-moments-after-oregon-cop-fatally-shot-unarmed-woman/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:13:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_66a425ba76fb2926",
       "source": "France24",
@@ -147,6 +161,19 @@
       "corroboratedCount": 2
     },
     {
+      "id": "story_5bb03cac2ca7ab6a",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Air Force stuns Utah after one of the most bizarre buzzer-beater finishes you'll ever see in college hoops",
+      "snippet": "Kam Sanders' deep three forced Air Force past Utah in overtime, but Trey Campbell's half-court heave bounced off the shot clock and didn't count.",
+      "link": "https://www.foxnews.com/outkick-sports/air-force-stuns-utah-bizarre-buzzer-beater-college-hoops",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T14:07:21.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_798019ad27d5d40f",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -155,6 +182,19 @@
       "link": "https://www.cbsnews.com/video/battery-fire-on-plane-in-chicago-bomb-threat-cleared-at-new-york-city-airport/",
       "imageUrl": null,
       "publishedAt": "2026-12-30T14:05:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ba9a29b8e61851b5",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Mark Kelly: Cuba strikes ‘like Iran all over again’",
+      "snippet": "Sen. Mark Kelly (D-Ariz.) on Tuesday warned that the U.S. risks getting bogged down in another war following President Trump’s decision to strike Cuba, questioning what the administration hopes to accomplish after months of pressuring the c",
+      "link": "https://thehill.com/homenews/senate/6307487-mark-kelly-donald-trump-intelligence-cuba-strikes-iran-war-comparison/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/kellymark_121126gn15_w.jpg?w=900",
+      "publishedAt": "2026-12-30T14:02:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -494,6 +534,19 @@
       "link": "https://www.cbsnews.com/news/man-shot-ice-agent-san-antonio-suffers-stroke-hospital-laywers/",
       "imageUrl": null,
       "publishedAt": "2026-12-30T13:26:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c8bea9d5fc3d969d",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Building your own exercise playlist is sound advice, research shows - AP News",
+      "snippet": "Building your own exercise playlist is sound advice, research shows  AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMGdPWlprbUFzcTQzUzBoZFRQYlp3T0Y0d181OExXWWdFTkhNTWtMYXFHb0hsN1MyZDJMVjBoeUtpdDNNdjNfRENJMWs5V1BtZXBiUXlzYnJNLTNncW13NGFpLXZKM1NhNWRUOEZIUXc0c2VaY0ZfMnZnOU1RMEJmeHV1WHNkT0Z3djRSdy10N09PTEZtQzM0c2NSZw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T13:22:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2660,58 +2713,6 @@
       "link": "https://www.nytimes.com/2026/12/30/us/politics/adam-hamilton-senate-kansas-congress.html",
       "imageUrl": null,
       "publishedAt": "2026-12-30T10:01:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dfc85309e1df0b3d",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "A Far-Right Ascent in France Casts a Shadow Over the European Project",
-      "snippet": "The election of Marine Le Pen, the far-right front-runner for the French presidency, would pose one of the biggest tests yet to the idea of an integrated Europe.",
-      "link": "https://www.nytimes.com/2026/12/30/world/europe/france-europe-le-pen-eu.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T10:01:20.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_da40e95d36bfe815",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "What Just Happened? Wrapping Up a Pivotal Election Year.",
-      "snippet": "As 2026 comes to a close, a look at the key factors that handed Democrats control of both chambers of Congress.",
-      "link": "https://www.nytimes.com/2026/12/30/us/elections/what-happened-year.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T10:01:07.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1d6903a01e7ec221",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Joy Reid’s debate with AI chatbot shows the left’s anger when it can’t censor",
-      "snippet": "Joy Reid pressed AI chatbot Emma to call the so-called Gaza genocide \"wrong,\" claiming 70,000 Palestinians were killed, but the bot refused to take a side.",
-      "link": "https://www.foxnews.com/opinion/joy-reid-debate-ai-chatbot-shows-left-anger-when-it-cant-censor",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T10:00:51.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_198c9a1e86b2ce11",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Cuba's fight for freedom is a story I understand. I lived it in East Germany",
-      "snippet": "After the U.S. strike on Havana and Cuba cutting ties with Washington, a man who crossed Checkpoint Charlie in 1975 says removing a regime is not the same as building freedom.",
-      "link": "https://www.foxnews.com/opinion/cuba-fight-freedom-story-i-understand-i-lived-it-east-germany",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T10:00:18.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
