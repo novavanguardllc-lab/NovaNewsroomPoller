@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-30T13:15:10.696Z",
+  "updatedAt": "2026-12-30T13:20:11.279Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.800Z"
+      "lastSuccess": "2026-12-30T13:20:11.384Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.844Z"
+      "lastSuccess": "2026-12-30T13:20:11.359Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.784Z"
+      "lastSuccess": "2026-12-30T13:20:11.378Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.942Z"
+      "lastSuccess": "2026-12-30T13:20:11.401Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.816Z"
+      "lastSuccess": "2026-12-30T13:20:11.439Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.837Z"
+      "lastSuccess": "2026-12-30T13:20:11.417Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.821Z"
+      "lastSuccess": "2026-12-30T13:20:11.365Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.835Z"
+      "lastSuccess": "2026-12-30T13:20:11.414Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.818Z"
+      "lastSuccess": "2026-12-30T13:20:11.437Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.856Z"
+      "lastSuccess": "2026-12-30T13:20:11.422Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.915Z"
+      "lastSuccess": "2026-12-30T13:20:11.400Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.860Z"
+      "lastSuccess": "2026-12-30T13:20:11.436Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.976Z"
+      "lastSuccess": "2026-12-30T13:20:11.495Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.877Z"
+      "lastSuccess": "2026-12-30T13:20:11.429Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.934Z"
+      "lastSuccess": "2026-12-30T13:20:11.455Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.865Z"
+      "lastSuccess": "2026-12-30T13:20:11.396Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:11.005Z"
+      "lastSuccess": "2026-12-30T13:20:11.535Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.961Z"
+      "lastSuccess": "2026-12-30T13:20:11.474Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.841Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-30T13:20:11.663Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.964Z"
+      "lastSuccess": "2026-12-30T13:20:13.163Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.998Z"
+      "lastSuccess": "2026-12-30T13:20:11.649Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:11.177Z"
+      "lastSuccess": "2026-12-30T13:20:11.519Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.936Z"
+      "lastSuccess": "2026-12-30T13:20:11.444Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:10.940Z"
+      "lastSuccess": "2026-12-30T13:20:11.516Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:11.892Z"
+      "lastSuccess": "2026-12-30T13:20:11.599Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T13:15:11.747Z"
+      "lastSuccess": "2026-12-30T13:20:11.690Z"
     }
   },
   "items": [
@@ -116,6 +117,19 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/train-crashes-into-suv-stuck-on-railway-tracks-in-new-york?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-30T13:13:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8b9e90658ca535a4",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song",
+      "snippet": "Zach Bryan teased a new song titled \"Better Friends\" in an Instagram video captioned \"news soon,\" and later revealed he's expecting his first child.",
+      "link": "https://www.foxnews.com/outkick-culture/new-music-zach-bryan-appears-imminent-singer-shares-mysterious-teaser-upcoming-song",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T13:10:11.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -142,6 +156,32 @@
       "link": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
       "imageUrl": null,
       "publishedAt": "2026-12-30T13:02:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c1b82246105d0a1b",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "A Ukrainian's double life as a stage director and air defence volunteer",
+      "snippet": "Oleh Tokar divides his days and nights between working backstage and hunting down Russian drones bound for the capital.",
+      "link": "https://www.bbc.co.uk/news/videos/cr7443w7kyp7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T13:02:34.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7e54d1f938b99fcd",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+      "snippet": "At least nine regions of Ukraine reported major power cuts as Russia tried to break the backs of cities by shutting off heat and electricity.",
+      "link": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T13:02:18.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2677,45 +2717,6 @@
       "publishedAt": "2026-12-30T08:22:32.000Z",
       "tier": "routine",
       "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_77a3344d1edccb2a",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Hacker copied code for two Gemini AI models, Google says",
-      "snippet": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI cybersecurity risks have gr",
-      "link": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
-      "imageUrl": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
-      "publishedAt": "2026-12-30T08:16:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d841275cc80a55ab",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Samsung SDI to take full control of US battery venture with Stellantis - Reuters",
-      "snippet": "Samsung SDI to take full control of US battery venture with Stellantis  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS2xIUXBqUmNfcllWdzRIYjZ0ejZpTGdocldzOVpIVHN2WV8xVld5dFM3cWxMRElCajBUM0tNX0RYdlpHOEtEOEd1bXd2ZGNxaVQtOUxfVUZMQ203Tzd0X2FhTWx5cTR5dEZEMXZVdmZJdkRMQkFDMjRGQUlzR284Zk1hTnV0d285SlA2anpMekpzZEtqVVZ5c1pUUmZSZU5sSkdVejcxcllXdnFRSDFraHQ3b0RZRE1Ga1hv?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T08:12:58.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4346b4cc3af396ef",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWFFTmtTY095emFzbjhIdWE4anhhWEM4T0x1cWN6Y19fT0Z4RktjaDQ3VUJBRXNldUZMeHpsSU93NW92NWl0OE1fTlpiTUxkb3NSZ2x2NE4wd0pxc3YtR3YwSWtKLTZrZkVGWlBhZ2Vza202SlM2X2JIVlVVZEZUTzM1T3BhYTdzQlVDNHREWEdQVkVReVI3S0l2aWs2WElJenZJSGpjNA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T08:11:10.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
