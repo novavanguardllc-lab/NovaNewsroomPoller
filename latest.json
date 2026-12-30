@@ -1,112 +1,154 @@
 {
-  "updatedAt": "2026-12-30T22:25:07.279Z",
+  "updatedAt": "2026-12-30T22:30:16.324Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.375Z"
+      "lastSuccess": "2026-12-30T22:30:16.399Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.417Z"
+      "lastSuccess": "2026-12-30T22:30:16.467Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.415Z"
+      "lastSuccess": "2026-12-30T22:30:16.406Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.377Z"
+      "lastSuccess": "2026-12-30T22:30:16.492Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.482Z"
+      "lastSuccess": "2026-12-30T22:30:16.460Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.401Z"
+      "lastSuccess": "2026-12-30T22:30:16.457Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.657Z"
+      "lastSuccess": "2026-12-30T22:30:16.439Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.406Z"
+      "lastSuccess": "2026-12-30T22:30:16.434Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.398Z"
+      "lastSuccess": "2026-12-30T22:30:16.465Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.464Z"
+      "lastSuccess": "2026-12-30T22:30:16.505Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.457Z"
+      "lastSuccess": "2026-12-30T22:30:16.499Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.422Z"
+      "lastSuccess": "2026-12-30T22:30:16.446Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.553Z"
+      "lastSuccess": "2026-12-30T22:30:16.519Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.430Z"
+      "lastSuccess": "2026-12-30T22:30:16.480Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.484Z"
+      "lastSuccess": "2026-12-30T22:30:16.512Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.385Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-30T22:30:16.809Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.606Z"
+      "lastSuccess": "2026-12-30T22:30:16.580Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.507Z"
+      "lastSuccess": "2026-12-30T22:30:16.508Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.391Z"
+      "lastSuccess": "2026-12-30T22:30:16.421Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.549Z"
+      "lastSuccess": "2026-12-30T22:30:16.526Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.571Z"
+      "lastSuccess": "2026-12-30T22:30:16.543Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.467Z"
+      "lastSuccess": "2026-12-30T22:30:16.518Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.533Z"
+      "lastSuccess": "2026-12-30T22:30:16.560Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.496Z"
+      "lastSuccess": "2026-12-30T22:30:16.558Z"
     },
     "Bensky docket": {
-      "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.645Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-30T22:30:26.380Z"
     },
     "McGee docket": {
-      "online": true,
-      "lastSuccess": "2026-12-30T22:25:07.662Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-30T22:30:26.380Z"
     }
   },
   "items": [
+    {
+      "id": "story_45fefad3c983b2ea",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "SpaceX accused training AI model on Anthropic's Claude",
+      "snippet": "Anthropic suspended access to its models at SpaceX last month after determining that Elon Musk’s engineers were training their AI on Claude in a practice known as distillation, The New York Times reported.",
+      "link": "https://www.semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude",
+      "imageUrl": "https://img.semafor.com/b6252de5c85476d779a9bd07646529ad60ee8c7f-5500x3667.jpg",
+      "publishedAt": "2026-12-30T22:28:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a94210a18a328176",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Pentagon warns Chinese military buildup increases risk of Taiwan conflict",
+      "snippet": "The Pentagon warned that China’s rapid military buildup was increasing the risk of a showdown with the US over Taiwan but said that recent high-level purges of military leadership could inhibit Beijing’s combat readiness.",
+      "link": "https://www.semafor.com/article/12/30/2026/pentagon-warns-chinese-military-buildup-increases-risk-of-taiwan-conflict",
+      "imageUrl": "https://img.semafor.com/bca2e8c7c086e8864476ba4f5d962cde504c95e2-4910x3273.jpg",
+      "publishedAt": "2026-12-30T22:28:03.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_eebf3bde7a988719",
+      "source": "Semafor",
+      "sourceColor": "#4A6A8A",
+      "headline": "Fed signals more rate hikes",
+      "snippet": "US stocks fell Wednesday after the minutes from the Federal Reserve’s December meeting suggested the central bank would continue raising interest rates in 2027.",
+      "link": "https://www.semafor.com/article/12/30/2026/fed-signals-more-rate-hikes",
+      "imageUrl": "https://img.semafor.com/12c107d84a42d1c5eb3078b4ea906fee042f9c64-3500x2255.jpg",
+      "publishedAt": "2026-12-30T22:26:23.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_106ff6e39f87d06a",
       "source": "Semafor",
@@ -160,6 +202,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_e73ef8b46bf16df6",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Google says hackers stole code from its most advanced AI models",
+      "snippet": "Google says it's working with law enforcement to find the culprit who stole software code from the company's most advanced AI models. Puck AI correspondent Ian Krietzberg joins CBS News to discuss.",
+      "link": "https://www.cbsnews.com/video/hackers-steal-code-from-googles-most-advanced-ai-models/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T22:20:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_dc0e2419aa9e19cf",
       "source": "CBS News",
       "sourceColor": "#4A6FA5",
@@ -194,6 +249,19 @@
       "link": "https://www.foxnews.com/us/ex-lawyer-elite-firm-wilmerhale-targeted-us-officials-chinese-intelligence-whereabouts-unknown",
       "imageUrl": null,
       "publishedAt": "2026-12-30T22:12:40.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e50ccd7b9ce18ea3",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "America’s fabled Route 66, which turns 100 this year, wins historic designation",
+      "snippet": "Roadway that inspired songs and road trips becomes a national historic trail, as supporters say designation will boost diverse communities along the route\nFederal legislation aimed at recognizing and preserving Route 66 – one of America’s m",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/route-66-historic-designation",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T22:11:39.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -285,6 +353,19 @@
       "link": "https://www.washingtonexaminer.com/news/white-house/4848234/trump-informs-congress-cuba-strikes/",
       "imageUrl": null,
       "publishedAt": "2026-12-30T21:55:16.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e31888c0ff547c01",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
+      "snippet": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
+      "link": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T21:49:06.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2631,84 +2712,6 @@
       "link": "https://www.washingtonexaminer.com/policy/defense/4847712/china-military-taiwan-reunification-2025/",
       "imageUrl": null,
       "publishedAt": "2026-12-30T17:18:23.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7734c5bb84f80c85",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Hacker steals Google's powerful AI code, feds search for attacker",
-      "snippet": "Software that powers Gemini AI taken after Google employee credential were swiped in cyber attack",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:16:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f436681841f877e9",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "From Gucci to Abercrombie, corporate bosses' remarks that backfired - Reuters",
-      "snippet": "From Gucci to Abercrombie, corporate bosses' remarks that backfired  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSDBQWkRIUkdESTdCLUJlQTJTdS1QS3hBRnRKMnZZRTAxZy1UM0ZDZy1PdjJUVXhqNHozbDdjSHhxZzJqZWFUVU5NRGx2clhwaGpKMUNUVG5WNWduaDdBbjRyeGVkci12V1k2SWV2S1lZT2lYZlE3YWRua1hKSTFBeVZLQ3ZBYUFYbHBjVnMyTC1jVWZWZmd6V09KbDREcTVJWVZCcmhGXzRTbEZmX0VZT213R2hPS2haSWc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:16:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b475c86e6c802265",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Can one odd clue solve the mailbox murder of a beloved Ohio teacher?",
-      "snippet": "Michelle Long, a beloved Ohio teacher and mother of three, was found shot to death at her mailbox on a freezing night in 2023. Police had a person of interest in mind but struggled to tie anyone to the scene, until one curious clue caught t",
-      "link": "https://www.cbsnews.com/video/can-one-odd-clue-solve-the-mailbox-murder-of-a-beloved-ohio-teacher/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:15:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0e044ab2c3f22a0a",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Prosecutors request jury sequestration and ban on courtroom video for Lindsay Clancy’s retrial",
-      "snippet": "Massachusetts mom, accused of killing her three children, to be retried in March after mistrial earlier this year\nProsecutors preparing for the retrial of Lindsay Clancy, the Massachusetts mother accused of killing her three children in 202",
-      "link": "https://www.theguardian.com/us-news/2026/dec/30/lindsay-clancy-retrial-jury-sequestration-court",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:15:06.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5170d6606da2a573",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Aston Villa vs Liverpool LIVE: Premier League",
-      "snippet": "Follow updates from the Premier League clash, including the build-up, analysis, and live text commentary of the game.",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/30/aston-villa-vs-liverpool-live-premier-league?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:15:00.000Z",
-      "tier": "routine",
-      "topic": "sports",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_040b3222e8089c8b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says - Reuters",
-      "snippet": "US working on new round of Russia-Ukraine peace talks in January, Kremlin says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T17:11:43.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
