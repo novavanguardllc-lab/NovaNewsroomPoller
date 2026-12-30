@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-30T08:25:10.930Z",
+  "updatedAt": "2026-12-30T08:30:14.156Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.086Z"
+      "lastSuccess": "2026-12-30T08:30:14.237Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.059Z"
+      "lastSuccess": "2026-12-30T08:30:14.264Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.116Z"
+      "lastSuccess": "2026-12-30T08:30:14.261Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.191Z"
+      "lastSuccess": "2026-12-30T08:30:14.317Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.060Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-30T08:30:14.322Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.044Z"
+      "lastSuccess": "2026-12-30T08:30:14.279Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.026Z"
+      "lastSuccess": "2026-12-30T08:30:14.319Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.098Z"
+      "lastSuccess": "2026-12-30T08:30:14.277Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.062Z"
+      "lastSuccess": "2026-12-30T08:30:14.283Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.141Z"
+      "lastSuccess": "2026-12-30T08:30:14.327Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.096Z"
+      "lastSuccess": "2026-12-30T08:30:14.320Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.177Z"
+      "lastSuccess": "2026-12-30T08:30:14.298Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.190Z"
+      "lastSuccess": "2026-12-30T08:30:14.345Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.082Z"
+      "lastSuccess": "2026-12-30T08:30:14.338Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.198Z"
+      "lastSuccess": "2026-12-30T08:30:14.340Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.103Z"
+      "lastSuccess": "2026-12-30T08:30:14.626Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.276Z"
+      "lastSuccess": "2026-12-30T08:30:14.397Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.187Z"
+      "lastSuccess": "2026-12-30T08:30:14.376Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.427Z"
+      "lastSuccess": "2026-12-30T08:30:14.282Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.212Z"
+      "lastSuccess": "2026-12-30T08:30:14.366Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.226Z"
+      "lastSuccess": "2026-12-30T08:30:14.430Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.201Z"
+      "lastSuccess": "2026-12-30T08:30:14.412Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.200Z"
+      "lastSuccess": "2026-12-30T08:30:14.341Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.219Z"
+      "lastSuccess": "2026-12-30T08:30:14.359Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.411Z"
+      "lastSuccess": "2026-12-30T08:30:14.458Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T08:25:11.671Z"
+      "lastSuccess": "2026-12-30T08:30:14.623Z"
     }
   },
   "items": [
@@ -210,6 +211,20 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_1a81db235c558942",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says - AP News",
+      "snippet": "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says  AP News",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcmV5d2pJV2gxNTBtYUs0cmwxUGhKUndwemdzMy1ob1ZDQ0hMTUhaUzNrNzNUdVh6aWNBZHBxYXEzTUM4elk3QnNoTVYzRWpvWHJNYmw5OGZFMUtuY0VPdE1oTENsenl5LTdsNUpYSmlVWlM2SE1UMkNwdkdNVnExSTdSNnhGYVU?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T07:59:00.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_f5ada9749f6673d1",
@@ -2695,19 +2710,6 @@
       "link": "https://www.upi.com/Top_News/World-News/2026/12/29/mongolia-boy-becomes-bogd-buddhist-leader-in-mongolia/2911798585074/",
       "imageUrl": "https://cdnph.upi.com/ph/st/th/2911798585074/2026/upi/410040794a9fd2af28bbe260dc09c50c/v1.5/US-born-boy-11-becomes-Buddhist-leader-in-Mongolia.jpg",
       "publishedAt": "2026-12-29T23:14:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fbe342d9b6af6aff",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "A Houseboat Floated into Logan Airport in Boston",
-      "snippet": "The boat is lodged near the runways after floating in on high waters during an intense storm this week, but has not affected operations at the airport.",
-      "link": "https://www.nytimes.com/2026/12/29/us/houseboat-logan-airport-boston.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T23:12:59.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
