@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-30T04:55:07.140Z",
+  "updatedAt": "2026-12-30T05:00:18.916Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.227Z"
+      "lastSuccess": "2026-12-30T05:00:18.990Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.236Z"
+      "lastSuccess": "2026-12-30T05:00:19.002Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.257Z"
+      "lastSuccess": "2026-12-30T05:00:18.997Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.353Z"
+      "lastSuccess": "2026-12-30T05:00:19.092Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.272Z"
+      "lastSuccess": "2026-12-30T05:00:19.075Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.247Z"
+      "lastSuccess": "2026-12-30T05:00:19.040Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.234Z"
+      "lastSuccess": "2026-12-30T05:00:19.043Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.292Z"
+      "lastSuccess": "2026-12-30T05:00:19.022Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.424Z"
+      "lastSuccess": "2026-12-30T05:00:19.032Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.316Z"
+      "lastSuccess": "2026-12-30T05:00:19.102Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.341Z"
+      "lastSuccess": "2026-12-30T05:00:19.034Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.263Z"
+      "lastSuccess": "2026-12-30T05:00:19.007Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.357Z"
+      "lastSuccess": "2026-12-30T05:00:19.085Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.286Z"
+      "lastSuccess": "2026-12-30T05:00:19.019Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.355Z"
+      "lastSuccess": "2026-12-30T05:00:19.072Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.252Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2026-12-30T05:00:28.921Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.418Z"
+      "lastSuccess": "2026-12-30T05:00:19.144Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.366Z"
+      "lastSuccess": "2026-12-30T05:00:19.084Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.276Z"
+      "lastSuccess": "2026-12-30T05:00:18.984Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.396Z"
+      "lastSuccess": "2026-12-30T05:00:19.175Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.386Z"
+      "lastSuccess": "2026-12-30T05:00:19.161Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.342Z"
+      "lastSuccess": "2026-12-30T05:00:19.098Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.364Z"
+      "lastSuccess": "2026-12-30T05:00:19.080Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.376Z"
+      "lastSuccess": "2026-12-30T05:00:19.097Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.494Z"
+      "lastSuccess": "2026-12-30T05:00:21.215Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-30T04:55:07.493Z"
+      "lastSuccess": "2026-12-30T05:00:21.715Z"
     }
   },
   "items": [
@@ -534,6 +535,19 @@
       "publishedAt": "2026-12-30T02:23:34.000Z",
       "tier": "routine",
       "topic": "sports",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_97be2a39c3ab4a26",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "China holds naval, air patrols around disputed Scarborough Shoal - Reuters",
+      "snippet": "China holds naval, air patrols around disputed Scarborough Shoal  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T02:23:10.000Z",
+      "tier": "routine",
+      "topic": "news",
       "corroboratedCount": 1
     },
     {
@@ -2699,19 +2713,6 @@
       "link": "https://www.washingtonexaminer.com/news/world/4847273/putin-solidarity-cuba-diaz-canel-us-strikes/",
       "imageUrl": null,
       "publishedAt": "2026-12-29T21:35:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ce70a93896c9adc6",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Hungry owl tries to snatch a Chihuahua and ends up stuck in the grille of a parked car",
-      "snippet": "A barred owl in Newnan, Ga. swooped at a Chihuahua, missed and wedged itself in a car grille, until firefighters cut the bird free for wildlife rescue.",
-      "link": "https://www.foxnews.com/outkick-sports/hungry-owl-tries-snatch-chihuahua-ends-stuck-grille-parked-car",
-      "imageUrl": null,
-      "publishedAt": "2026-12-29T21:35:15.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
