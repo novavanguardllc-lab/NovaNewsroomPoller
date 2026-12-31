@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-31T05:10:10.257Z",
+  "updatedAt": "2026-12-31T05:15:10.038Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.340Z"
+      "lastSuccess": "2026-12-31T05:15:10.164Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.363Z"
+      "lastSuccess": "2026-12-31T05:15:10.223Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.347Z"
+      "lastSuccess": "2026-12-31T05:15:10.218Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.420Z"
+      "lastSuccess": "2026-12-31T05:15:10.300Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.455Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T05:15:10.420Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.360Z"
+      "lastSuccess": "2026-12-31T05:15:10.298Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.417Z"
+      "lastSuccess": "2026-12-31T05:15:10.377Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.364Z"
+      "lastSuccess": "2026-12-31T05:15:10.262Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.380Z"
+      "lastSuccess": "2026-12-31T05:15:10.277Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.434Z"
+      "lastSuccess": "2026-12-31T05:15:10.362Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.415Z"
+      "lastSuccess": "2026-12-31T05:15:10.384Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.402Z"
+      "lastSuccess": "2026-12-31T05:15:10.440Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.481Z"
+      "lastSuccess": "2026-12-31T05:15:10.463Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.388Z"
+      "lastSuccess": "2026-12-31T05:15:10.318Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.473Z"
+      "lastSuccess": "2026-12-31T05:15:10.419Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.375Z"
+      "lastSuccess": "2026-12-31T05:15:10.201Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.540Z"
+      "lastSuccess": "2026-12-31T05:15:10.577Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.484Z"
+      "lastSuccess": "2026-12-31T05:15:10.483Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.370Z"
+      "lastSuccess": "2026-12-31T05:15:10.241Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.582Z"
+      "lastSuccess": "2026-12-31T05:15:10.601Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.518Z"
+      "lastSuccess": "2026-12-31T05:15:10.619Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.436Z"
+      "lastSuccess": "2026-12-31T05:15:10.441Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.440Z"
+      "lastSuccess": "2026-12-31T05:15:10.381Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.506Z"
+      "lastSuccess": "2026-12-31T05:15:10.479Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.542Z"
+      "lastSuccess": "2026-12-31T05:15:11.062Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:10:10.601Z"
+      "lastSuccess": "2026-12-31T05:15:10.914Z"
     }
   },
   "items": [
@@ -207,6 +208,19 @@
       "link": "https://news.sky.com/story/iran-media-broadcasts-video-that-depicts-trumps-assassination-13628818",
       "imageUrl": "https://e3.365dm.com/26/12/1920x1080/skynews-president-donald-trump_7431809.jpg?20261213043851",
       "publishedAt": "2026-12-31T04:41:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_4cde75a1bd592a13",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Trump signs legislation to ban Chinese cars from US market",
+      "snippet": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T04:30:42.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -989,6 +1003,19 @@
       "link": "https://www.foxnews.com/outkick-sports/rose-parade-delayed-first-time-137-years-storm-texas-wake-forest-game-stays-tap",
       "imageUrl": null,
       "publishedAt": "2026-12-31T01:14:49.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_7a70788b90fce1d5",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes - Reuters",
+      "snippet": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T01:11:12.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2690,32 +2717,6 @@
       "link": "https://www.semafor.com/article/12/30/2026/russia-threatened-starlink-satellites-wsj-reports",
       "imageUrl": "https://img.semafor.com/5f52b707d09804263c12ce5869e7db8623c5687a-3810x2648.jpg",
       "publishedAt": "2026-12-30T22:21:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e73ef8b46bf16df6",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Google says hackers stole code from its most advanced AI models",
-      "snippet": "Google says it's working with law enforcement to find the culprit who stole software code from the company's most advanced AI models. Puck AI correspondent Ian Krietzberg joins CBS News to discuss.",
-      "link": "https://www.cbsnews.com/video/hackers-steal-code-from-googles-most-advanced-ai-models/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T22:20:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2856f33e27c1c8cc",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Flash floods and avalanches possible as California braces for multi-day storm system through New Year's Day - Reuters",
-      "snippet": "Flash floods and avalanches possible as California braces for multi-day storm system through New Year's Day  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVkdGTjJ5R1pTLUpISFFLUGIydy12dlpGSktfT3VLUWt2VERIU25UWGVPTm1hMGN5QXp0M2p1dmRhRWt0R1lQYjhMdFBBYnVDVC1fNlh2dXlZVVFKTERGVGVfMmRQSWJRVURnemwwemZ5VkkyMXdlQXJjc0l4a3hycDd5VkhTYU9Sb3drRWswck9udXY4bHE3NjBGdWFoOUlDZ1Qyb1JWQmdjV08td3NzNDM5cnpPMmpONjJmai0wSUs3TUc1Zmc2THVR?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T22:20:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
