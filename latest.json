@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-31T16:20:10.116Z",
+  "updatedAt": "2026-12-31T16:25:07.239Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.192Z"
+      "lastSuccess": "2026-12-31T16:25:07.320Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.259Z"
+      "lastSuccess": "2026-12-31T16:25:07.375Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.228Z"
+      "lastSuccess": "2026-12-31T16:25:07.351Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.195Z"
+      "lastSuccess": "2026-12-31T16:25:07.440Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.250Z"
+      "lastSuccess": "2026-12-31T16:25:07.339Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.243Z"
+      "lastSuccess": "2026-12-31T16:25:07.460Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.199Z"
+      "lastSuccess": "2026-12-31T16:25:07.331Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.246Z"
+      "lastSuccess": "2026-12-31T16:25:07.374Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.215Z"
+      "lastSuccess": "2026-12-31T16:25:07.426Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.263Z"
+      "lastSuccess": "2026-12-31T16:25:07.359Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.221Z"
+      "lastSuccess": "2026-12-31T16:25:07.364Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.257Z"
+      "lastSuccess": "2026-12-31T16:25:07.372Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.293Z"
+      "lastSuccess": "2026-12-31T16:25:07.448Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.240Z"
+      "lastSuccess": "2026-12-31T16:25:07.400Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.254Z"
+      "lastSuccess": "2026-12-31T16:25:07.402Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.204Z"
+      "lastSuccess": "2026-12-31T16:25:07.368Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.312Z"
+      "lastSuccess": "2026-12-31T16:25:07.493Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.276Z"
+      "lastSuccess": "2026-12-31T16:25:07.428Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.209Z"
+      "lastSuccess": "2026-12-31T16:25:07.345Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:12.461Z"
+      "lastSuccess": "2026-12-31T16:25:07.446Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.379Z"
+      "lastSuccess": "2026-12-31T16:25:07.515Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.265Z"
+      "lastSuccess": "2026-12-31T16:25:07.461Z"
     },
     "DOJ": {
-      "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.325Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T16:25:07.424Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.343Z"
+      "lastSuccess": "2026-12-31T16:25:07.432Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.425Z"
+      "lastSuccess": "2026-12-31T16:25:07.628Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:20:10.757Z"
+      "lastSuccess": "2026-12-31T16:25:07.533Z"
     }
   },
   "items": [
+    {
+      "id": "story_df125963a4483b96",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "US: Trump signs aviation safety bill after deadly midair collision",
+      "snippet": "The aviation safety bill is a direct response to a midair collision over the Potomac River near Washington in 2025 that killed all 67 people aboard the two aircraft.",
+      "link": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T16:18:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_540bce48d3a757ef",
       "source": "UPI",
@@ -2699,20 +2713,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_bec2e3917ade81da",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Avalanche kills at least 65 people in India's Kashmir region",
-      "snippet": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing an avalanche that has buried a village, killing dozens of people.",
-      "link": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:28:51.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
     }
   ]
 }
