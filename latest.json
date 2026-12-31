@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2026-12-31T05:15:10.038Z",
+  "updatedAt": "2026-12-31T05:20:10.698Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.164Z"
+      "lastSuccess": "2026-12-31T05:20:10.807Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.223Z"
+      "lastSuccess": "2026-12-31T05:20:10.839Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.218Z"
+      "lastSuccess": "2026-12-31T05:20:10.799Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.300Z"
+      "lastSuccess": "2026-12-31T05:20:10.817Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2026-12-31T05:15:10.420Z"
+      "online": true,
+      "lastSuccess": "2026-12-31T05:20:10.878Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.298Z"
+      "lastSuccess": "2026-12-31T05:20:10.837Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.377Z"
+      "lastSuccess": "2026-12-31T05:20:10.869Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.262Z"
+      "lastSuccess": "2026-12-31T05:20:10.819Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.277Z"
+      "lastSuccess": "2026-12-31T05:20:10.840Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.362Z"
+      "lastSuccess": "2026-12-31T05:20:10.883Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.384Z"
+      "lastSuccess": "2026-12-31T05:20:10.858Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.440Z"
+      "lastSuccess": "2026-12-31T05:20:10.860Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.463Z"
+      "lastSuccess": "2026-12-31T05:20:10.919Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.318Z"
+      "lastSuccess": "2026-12-31T05:20:10.867Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.419Z"
+      "lastSuccess": "2026-12-31T05:20:10.940Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.201Z"
+      "lastSuccess": "2026-12-31T05:20:10.896Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.577Z"
+      "lastSuccess": "2026-12-31T05:20:11.002Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.483Z"
+      "lastSuccess": "2026-12-31T05:20:10.921Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.241Z"
+      "lastSuccess": "2026-12-31T05:20:10.856Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.601Z"
+      "lastSuccess": "2026-12-31T05:20:11.034Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.619Z"
+      "lastSuccess": "2026-12-31T05:20:10.983Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.441Z"
+      "lastSuccess": "2026-12-31T05:20:10.900Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.381Z"
+      "lastSuccess": "2026-12-31T05:20:10.941Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.479Z"
+      "lastSuccess": "2026-12-31T05:20:10.958Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:11.062Z"
+      "lastSuccess": "2026-12-31T05:20:11.060Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T05:15:10.914Z"
+      "lastSuccess": "2026-12-31T05:20:11.041Z"
     }
   },
   "items": [
@@ -313,6 +312,19 @@
       "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-31T04:03:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ddf453671d81839b",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads - AP News",
+      "snippet": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads  AP News",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T04:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2704,19 +2716,6 @@
       "link": "https://www.foxnews.com/world/surrender-never-defiant-cuban-dictator-mocks-trump-claims-us-bombed-pots-pans",
       "imageUrl": null,
       "publishedAt": "2026-12-30T22:21:33.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dd9dc0464ceab685",
-      "source": "Semafor",
-      "sourceColor": "#4A6A8A",
-      "headline": "Russia threatened Starlink satellites, WSJ reports",
-      "snippet": "Russia reportedly warned Elon Musk earlier this year that it could begin targeting Starlink satellites because of Ukrainian troops’ use of the technology.",
-      "link": "https://www.semafor.com/article/12/30/2026/russia-threatened-starlink-satellites-wsj-reports",
-      "imageUrl": "https://img.semafor.com/5f52b707d09804263c12ce5869e7db8623c5687a-3810x2648.jpg",
-      "publishedAt": "2026-12-30T22:21:05.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
