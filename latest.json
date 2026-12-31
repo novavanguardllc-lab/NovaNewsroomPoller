@@ -1,112 +1,152 @@
 {
-  "updatedAt": "2026-12-31T16:05:07.382Z",
+  "updatedAt": "2026-12-31T16:10:10.737Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.492Z"
+      "lastSuccess": "2026-12-31T16:10:10.831Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.536Z"
+      "lastSuccess": "2026-12-31T16:10:10.858Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.516Z"
+      "lastSuccess": "2026-12-31T16:10:10.837Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.475Z"
+      "lastSuccess": "2026-12-31T16:10:10.819Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.519Z"
+      "lastSuccess": "2026-12-31T16:10:10.841Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.504Z"
+      "lastSuccess": "2026-12-31T16:10:10.862Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.476Z"
+      "lastSuccess": "2026-12-31T16:10:10.823Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.517Z"
+      "lastSuccess": "2026-12-31T16:10:10.859Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.510Z"
+      "lastSuccess": "2026-12-31T16:10:10.821Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.574Z"
+      "lastSuccess": "2026-12-31T16:10:10.895Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.500Z"
+      "lastSuccess": "2026-12-31T16:10:10.850Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.530Z"
+      "lastSuccess": "2026-12-31T16:10:10.874Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.581Z"
+      "lastSuccess": "2026-12-31T16:10:10.953Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.526Z"
+      "lastSuccess": "2026-12-31T16:10:10.883Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.512Z"
+      "lastSuccess": "2026-12-31T16:10:10.899Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.898Z"
+      "lastSuccess": "2026-12-31T16:10:10.868Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.610Z"
+      "lastSuccess": "2026-12-31T16:10:10.978Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.541Z"
+      "lastSuccess": "2026-12-31T16:10:10.919Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.483Z"
+      "lastSuccess": "2026-12-31T16:10:10.847Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:09.627Z"
+      "lastSuccess": "2026-12-31T16:10:12.801Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.648Z"
+      "lastSuccess": "2026-12-31T16:10:11.000Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.612Z"
+      "lastSuccess": "2026-12-31T16:10:10.987Z"
     },
     "DOJ": {
-      "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.712Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T16:10:10.916Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.534Z"
+      "lastSuccess": "2026-12-31T16:10:10.933Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.664Z"
+      "lastSuccess": "2026-12-31T16:10:11.045Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T16:05:07.638Z"
+      "lastSuccess": "2026-12-31T16:10:11.081Z"
     }
   },
   "items": [
+    {
+      "id": "story_da37a629ebffacf9",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Microsoft AI exec predicts ‘serious loss of control’ incident in 2027",
+      "snippet": "Microsoft AI chief Mustafa Suleyman is predicting self-sustaining agents (SSAs) or “rogue” AI agents will cause a major loss-of-control incident in 2027, while also bringing a decade of biology breakthroughs. Suleyman laid out 15 prediction",
+      "link": "https://thehill.com/policy/technology/6309710-microsoft-ai-chief-predicts-rogue-agents/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25296293275665-e1798732456530.jpg?w=900",
+      "publishedAt": "2026-12-31T16:08:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_d02fcd14f42b5ac0",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+      "snippet": "Iranian Foreign Minister Abbas Araghchi says Tehran is ready for war as Donald Trump reportedly weighs renewed military strikes against Iran.",
+      "link": "https://www.foxnews.com/world/iran-declares-its-ready-war-trump-reportedly-weighs-renewed-military-strikes",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T16:00:50.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
+    {
+      "id": "story_b16af5efb5c9ff4b",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Jelly Roll says he’s 'tired' of having 'man boobs’ as he recommits to weight loss journey after a setback",
+      "snippet": "Jelly Roll recommits to weight loss journey just weeks after he admitted he was \"disgusted\" after regaining weight, as other stars like Mindy Kaling and Camryn Manheim shared their own health journeys.",
+      "link": "https://www.foxnews.com/entertainment/jelly-roll-says-hes-tired-having-man-boobs-he-recommits-weight-loss-journey-after-setback",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T16:00:05.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_a43023d987ac5fc6",
       "source": "Wash Examiner",
@@ -160,6 +200,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_e0a414983f4b8101",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "USC Trojans football takes on Ole Miss Rebels in Las Vegas Bowl with key opt outs on both sides",
+      "snippet": "Happy New Year's Eve to bettors as the USC Trojans meet Ole Miss in the Las Vegas Bowl, with opt outs thinning both lines and the total on the rise.",
+      "link": "https://www.foxnews.com/outkick-betting/usc-trojans-football-takes-ole-miss-rebels-las-vegas-bowl-key-opt-outs-both-sides",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:58:25.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_76f61d4625a79398",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm",
+      "snippet": "Isaac TeSlaa revealed he overslept through his alarm, missing a Detroit Lions meeting and Dan Campbell's lineup for the win over the New York Giants.",
+      "link": "https://www.foxnews.com/outkick-sports/lions-wide-receiver-isaac-teslaa-benched-sleeping-through-alarm",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:56:52.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_b1612757ea949c15",
       "source": "PBS",
       "sourceColor": "#4A7A8C",
@@ -181,6 +247,19 @@
       "link": "https://www.upi.com/Top_News/World-News/2026/12/31/latam-dominican-republic-tourism-record/7911798730915/",
       "imageUrl": "https://cdnph.upi.com/ph/st/th/7911798730915/2026/upi_com/72f793666bc11e10c82a74677c38156c/v1.5/Dominican-Republic-sets-tourism-record-as-Caribbean-trends-diverge.jpg",
       "publishedAt": "2026-12-31T15:49:29.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c3def43dd99e1c3b",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
+      "snippet": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:49:08.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -238,6 +317,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_badc2bed23158537",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Palestinian-American detained by Israel on hunger strike, says family",
+      "snippet": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
+      "link": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:44:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_f6fea3f23a0ca865",
       "source": "The Hill",
       "sourceColor": "#5E7A3E",
@@ -272,6 +364,19 @@
       "link": "https://thehill.com/homenews/administration/6309784-us-imposes-refined-copper-tariffs/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2025/07/Leading-Trade_040225_AP_Fernando-Llano.jpg?w=900",
       "publishedAt": "2026-12-31T15:37:32.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_754d3ce54265897a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "US unemployment claims rise slightly as states recover from system breaches",
+      "snippet": "US jobless claims rise 6,000 to 188,000 while continuing claims remain at 1.6 million.",
+      "link": "https://www.aljazeera.com/economy/2026/12/31/us-unemployment-claims-rise-slightly-as-states-recover-from-system-breaches?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:36:57.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -562,6 +667,32 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_f367f1800eef213b",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbjNYaXdCdlZmeTgwQUk5RFNzRndtRWtpMmtXSnljVHduM0RRNFFJdU9jd0FBS3R2VlREOEZjSGdhbnEtS29lTUhhQmFXMmJVOVB3YjNYdUtETktTRTV0c2diREVJbkZ1Qk90TklDdGpiRERNQVRPb3dlcjhkS2tlR3o2ODZaT0p6T0dqTUFxMW5nVzVYR1ZseXVpYw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:00:52.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
+    },
+    {
+      "id": "story_7e26491b9743088d",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPU3hnU2RuT3I0c2g1ZmJhWnllWlV2V0RreURUZFhtc0NyT213V1lKRkVZaHFkVDRzaHRkemlEOWI2akwwM0xMaC1LXzRma1A0aFk2VThibTRVTXVzVFl6b3g1a3htc2pRM19xY3RVRkdSWUJpdDkycTVPTDRFOHJOZUVsdFFjLUdtaEx4MmEybzdJZHRQZGRyWGF4YVBST2ZxWXVtSmJGaw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T15:00:40.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_15591feb8b4d3495",
@@ -2581,137 +2712,6 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5",
       "imageUrl": null,
       "publishedAt": "2026-12-31T11:07:47.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ed08ba82fbaaf29b",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Emmanuel Macron to deliver final New Years's speech as french president",
-      "snippet": "French President Emmanuel Macron on Thursday evening will deliver his final New Year's address before the end of his second and final term. According to a source close to the French president, he is expected to address the \"major challenges",
-      "link": "https://www.france24.com/en/france/20261231-macron-expected-to-address-major-challenges-ahead-in-final-new-year-s-speech",
-      "imageUrl": "https://s.france24.com/media/display/54a17764-04b8-11f2-bf42-59ec80bf33d0/w:1024/p:16x9/381016e5186d72c98d85c6454b84aa0e59a3718d.jpg",
-      "publishedAt": "2026-12-31T11:07:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a532e94afb7639eb",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Uruguay offers migrants path to residency as neighbors tighten borders - Reuters",
-      "snippet": "Uruguay offers migrants path to residency as neighbors tighten borders  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdmF6TVViVFlUQjF5aHZxZWtDUEFVNjA5ZmZ6bFl1Unk5NTFpSy1RRi0zcjdYUk8tTHIyUF9mYTBsaDk1UjJlTTRTc3prY3JIX1I3VXM0LThaNVk4bE8tQ0lTemxtQXZQWnNlV1RKM2FQSjJKY2g5aGpzMnJtRTJXQmo2c2o5b2lXYU12S3dsZUlQMzRYejRCSVc4MXItQlZTOXFfYTRtRnpUeldKVDZMWFI2aEF2UQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:05:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_6ad1c26528a40efe",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
-      "snippet": "Prime minister, Péter Magyar, returns from holiday after attack by suspect believed to have made racist threats\nA 56-year-old man suspected of posting racist threats on social media shot and killed a nine-year-old Roma girl in Hungary, the ",
-      "link": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:05:31.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4b0f043650ab23e7",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "One Extraordinary Photo: A Dancer’s Poise - AP News",
-      "snippet": "One Extraordinary Photo: A Dancer’s Poise  AP News",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnlxMXI3dGNndUdldVYyaUp1QXdpbGRBSlNDdlJqaEs2Rnp2dy1uclh6WFVOSE02Y3lyZktRcTR1YnJiNVBvWW5vQWxzcDdlSWRrTnk3QlN3X2h6aDJDVHpmVmRQdGlHb20tLTlhSkJfNVh5djByQ2NaY3NtenBMeVlPUkc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:05:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_7aa1b6463cb775d5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks - Reuters",
-      "snippet": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:02:19.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fbdac60c64d65875",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "snippet": "An early salvo of the Israeli and American attack killed Ayatollah Ali Khamenei and top military officials. The regime turned to Plan 110.",
-      "link": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:01:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_798d89d9370d86c1",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "What happened to the year of peacemaking?",
-      "snippet": "Some world leaders expected 2026 to be a year of peacemaking. AJLabs tracks how instead it became a year of war.",
-      "link": "https://www.aljazeera.com/video/by-the-numbers-3/2026/12/31/what-happened-to-the-year-of-peacemaking?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:01:45.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_56d0ec3aec7e534f",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-      "snippet": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office\nA senior Republican congressman from south Florida has cast doubt on whether Donald Tru",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:00:49.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_74aa5d77c12e228f",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Key planning committee holds ‘special meeting’ to discuss Trump’s pet projects",
-      "snippet": "National Capital Planning Commission, made up of Trump-friendly members, to review proposals for Washington DC\nA federal commission that approves construction projects in and around Washington is meeting on New Year’s Eve to discuss several",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-construction-projects-special-meeting",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:00:48.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b4221301dabdf9cf",
-      "source": "Guardian",
-      "sourceColor": "#3E8A65",
-      "headline": "Conservationists optimistic Florida flamingos can flourish after long absence",
-      "snippet": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding\nWildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after a",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T11:00:48.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
