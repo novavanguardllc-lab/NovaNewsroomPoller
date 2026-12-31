@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-31T07:20:11.702Z",
+  "updatedAt": "2026-12-31T07:25:07.458Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.824Z"
+      "lastSuccess": "2026-12-31T07:25:07.514Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.797Z"
+      "lastSuccess": "2026-12-31T07:25:07.552Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.816Z"
+      "lastSuccess": "2026-12-31T07:25:07.529Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.889Z"
+      "lastSuccess": "2026-12-31T07:25:07.539Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.810Z"
+      "lastSuccess": "2026-12-31T07:25:07.567Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.833Z"
+      "lastSuccess": "2026-12-31T07:25:07.534Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.795Z"
+      "lastSuccess": "2026-12-31T07:25:07.561Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.865Z"
+      "lastSuccess": "2026-12-31T07:25:07.554Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.831Z"
+      "lastSuccess": "2026-12-31T07:25:07.555Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.852Z"
+      "lastSuccess": "2026-12-31T07:25:07.590Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.881Z"
+      "lastSuccess": "2026-12-31T07:25:07.610Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.848Z"
+      "lastSuccess": "2026-12-31T07:25:07.574Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.905Z"
+      "lastSuccess": "2026-12-31T07:25:07.630Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.861Z"
+      "lastSuccess": "2026-12-31T07:25:07.547Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.901Z"
+      "lastSuccess": "2026-12-31T07:25:07.633Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.829Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2026-12-31T07:25:07.991Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.964Z"
+      "lastSuccess": "2026-12-31T07:25:07.692Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.903Z"
+      "lastSuccess": "2026-12-31T07:25:07.666Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.804Z"
+      "lastSuccess": "2026-12-31T07:25:07.907Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.925Z"
+      "lastSuccess": "2026-12-31T07:25:07.658Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.971Z"
+      "lastSuccess": "2026-12-31T07:25:07.699Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.884Z"
+      "lastSuccess": "2026-12-31T07:25:07.616Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.935Z"
+      "lastSuccess": "2026-12-31T07:25:07.635Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:11.943Z"
+      "lastSuccess": "2026-12-31T07:25:07.651Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:12.048Z"
+      "lastSuccess": "2026-12-31T07:25:08.260Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T07:20:12.057Z"
+      "lastSuccess": "2026-12-31T07:25:07.865Z"
     }
   },
   "items": [
@@ -364,6 +365,19 @@
       "link": "https://www.theguardian.com/us-news/2026/dec/31/turning-point-usa-australia-offshoot-ntwnfb",
       "imageUrl": null,
       "publishedAt": "2026-12-31T06:18:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a99bc6e7d62f2f35",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist - Reuters",
+      "snippet": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T06:09:10.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2700,19 +2714,6 @@
       "link": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2026-12-30T23:17:53.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_3bdd810bd94d9668",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump signs bill banning prediction market bets on deaths and wars",
-      "snippet": "President Donald Trump signed a bipartisan bill into law this week to ban prediction markets from placing wagers related to war, terrorism, assassinations, U.S. military activities, or anyone’s death. The Discouraging Exploitative Assassina",
-      "link": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-30T23:14:56.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
