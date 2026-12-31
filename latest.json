@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-31T14:15:10.551Z",
+  "updatedAt": "2026-12-31T14:20:10.712Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.681Z"
+      "lastSuccess": "2026-12-31T14:20:10.805Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.734Z"
+      "lastSuccess": "2026-12-31T14:20:10.839Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.664Z"
+      "lastSuccess": "2026-12-31T14:20:10.797Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.644Z"
+      "lastSuccess": "2026-12-31T14:20:10.882Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.696Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T14:20:10.807Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.689Z"
+      "lastSuccess": "2026-12-31T14:20:10.817Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.646Z"
+      "lastSuccess": "2026-12-31T14:20:10.811Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.684Z"
+      "lastSuccess": "2026-12-31T14:20:10.841Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.651Z"
+      "lastSuccess": "2026-12-31T14:20:10.813Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.712Z"
+      "lastSuccess": "2026-12-31T14:20:10.874Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.702Z"
+      "lastSuccess": "2026-12-31T14:20:10.869Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.724Z"
+      "lastSuccess": "2026-12-31T14:20:10.831Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.810Z"
+      "lastSuccess": "2026-12-31T14:20:10.943Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.720Z"
+      "lastSuccess": "2026-12-31T14:20:10.860Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.744Z"
+      "lastSuccess": "2026-12-31T14:20:10.887Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.706Z"
+      "lastSuccess": "2026-12-31T14:20:10.827Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.802Z"
+      "lastSuccess": "2026-12-31T14:20:10.951Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.763Z"
+      "lastSuccess": "2026-12-31T14:20:10.884Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:11.125Z"
+      "lastSuccess": "2026-12-31T14:20:10.821Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.808Z"
+      "lastSuccess": "2026-12-31T14:20:12.996Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.817Z"
+      "lastSuccess": "2026-12-31T14:20:10.930Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.741Z"
+      "lastSuccess": "2026-12-31T14:20:10.959Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.729Z"
+      "lastSuccess": "2026-12-31T14:20:10.953Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:10.750Z"
+      "lastSuccess": "2026-12-31T14:20:10.898Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:11.526Z"
+      "lastSuccess": "2026-12-31T14:20:11.031Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T14:15:11.543Z"
+      "lastSuccess": "2026-12-31T14:20:11.022Z"
     }
   },
   "items": [
+    {
+      "id": "story_400479450d68dbd8",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
+      "snippet": "At least 1 million people are expected to pack Times Square on Thursday to watch the ball drop. Anna Schecter reports on how NYPD officers are preparing for this year's celebrations and speaks with CBS News law enforcement contributor Rodne",
+      "link": "https://www.cbsnews.com/video/how-nypd-is-preparing-for-new-years-eve-celebrations-in-times-square/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T14:07:54.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_1fcabad9bd5d0efe",
       "source": "The Hill",
@@ -562,6 +576,19 @@
       "link": "https://www.washingtonexaminer.com/opinion/4848318/nobody-raided-stole-social-security-trust-fund/",
       "imageUrl": null,
       "publishedAt": "2026-12-31T13:07:12.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e385b7e762bd0ed7",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "We got a copy of a scammer’s computer drive. This is what it revealed - AP News",
+      "snippet": "We got a copy of a scammer’s computer drive. This is what it revealed  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSXozUlh3RkZhZ0E4MVM2Wko0ZGxWOFM5OXNwM2cwaXktT2pVMFRIUENka3I3Z3A1MXhhcjZ0dm02LU5hYnlMRDJBcGlsWDlwdnJqVGM2SVJIVUVDY2puTmtKNUg0ZGMyeWFFY1JGc2IzSlVqMGNRaTJpSDFudUxXMVRYSjR2Zm9BcmFPSUc2RTNjZkUtV2hwVDVJNE0wYkJFN0phUUdxTHhaWjNKRVV5YlVoZw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T13:06:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2690,32 +2717,6 @@
       "link": "https://www.foxnews.com/opinion/heaven-or-right-next-door-why-stranger-could-be-your-angel",
       "imageUrl": null,
       "publishedAt": "2026-12-31T09:50:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a90c4e8a5f42f6f7",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-      "snippet": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
-      "link": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T09:50:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f1053fff8a3f2d06",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "Morning news brief",
-      "snippet": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T09:48:34.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
