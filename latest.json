@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2026-12-31T21:25:07.463Z",
+  "updatedAt": "2026-12-31T21:30:14.296Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.569Z"
+      "lastSuccess": "2026-12-31T21:30:14.399Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.618Z"
+      "lastSuccess": "2026-12-31T21:30:14.459Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.637Z"
+      "lastSuccess": "2026-12-31T21:30:14.377Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.552Z"
+      "lastSuccess": "2026-12-31T21:30:14.479Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.617Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T21:30:14.458Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.580Z"
+      "lastSuccess": "2026-12-31T21:30:14.493Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.557Z"
+      "lastSuccess": "2026-12-31T21:30:14.488Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.615Z"
+      "lastSuccess": "2026-12-31T21:30:14.416Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.695Z"
+      "lastSuccess": "2026-12-31T21:30:14.461Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.625Z"
+      "lastSuccess": "2026-12-31T21:30:14.476Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.583Z"
+      "lastSuccess": "2026-12-31T21:30:14.508Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.609Z"
+      "lastSuccess": "2026-12-31T21:30:14.406Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.716Z"
+      "lastSuccess": "2026-12-31T21:30:14.510Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.646Z"
+      "lastSuccess": "2026-12-31T21:30:14.456Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.666Z"
+      "lastSuccess": "2026-12-31T21:30:14.514Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.590Z"
+      "lastSuccess": "2026-12-31T21:30:14.357Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.846Z"
+      "lastSuccess": "2026-12-31T21:30:14.578Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.705Z"
+      "lastSuccess": "2026-12-31T21:30:14.518Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.599Z"
+      "lastSuccess": "2026-12-31T21:30:14.367Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.732Z"
+      "lastSuccess": "2026-12-31T21:30:14.526Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.744Z"
+      "lastSuccess": "2026-12-31T21:30:14.679Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.621Z"
+      "lastSuccess": "2026-12-31T21:30:14.515Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.688Z"
+      "lastSuccess": "2026-12-31T21:30:14.537Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.661Z"
+      "lastSuccess": "2026-12-31T21:30:14.504Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.770Z"
+      "lastSuccess": "2026-12-31T21:30:14.834Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T21:25:07.766Z"
+      "lastSuccess": "2026-12-31T21:30:15.907Z"
     }
   },
   "items": [
@@ -116,6 +117,32 @@
       "link": "https://www.washingtonexaminer.com/news/house/4849316/democrats-to-vote-reverse-medicaid-cuts-hakeem-jeffries/",
       "imageUrl": null,
       "publishedAt": "2026-12-31T21:23:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_8ff3263b88171f22",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "How raising the federal minimum wage could work and what it could change",
+      "snippet": "Some Democrats heading into the new Congress want to raise the federal minimum wage, which has been stuck at $7.25 for 17 years. How would a raise work, and what impact could it have, if any? Kelly O'Grady explains.",
+      "link": "https://www.cbsnews.com/video/how-raising-federal-minimum-wage-could-work-what-it-could-change/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T21:22:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c0b130b24d4b4237",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Trump names Zeldin acting UN ambassador in addition to EPA role",
+      "snippet": "In addition to his role as the Environmental Protection Agency (EPA) Administrator, Lee Zeldin will serve as acting U.S. ambassador to the United Nations, President Trump announced Thursday.  “I am pleased to announce that Lee Zeldin, in ad",
+      "link": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/05/zeldinlee_042826gn06_w.jpg?w=900",
+      "publishedAt": "2026-12-31T21:21:33.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2686,32 +2713,6 @@
       "link": "https://www.foxnews.com/outkick-betting/usc-trojans-football-takes-ole-miss-rebels-las-vegas-bowl-key-opt-outs-both-sides",
       "imageUrl": null,
       "publishedAt": "2026-12-31T15:58:25.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ca033cb443a42b5a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "France's ID agency suspends services after data breach - Reuters",
-      "snippet": "France's ID agency suspends services after data breach  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQS3J0MXJjSWF2OTZYaU5rdDlscU1iLU9lajh6dUZmbzlPbnd1cVFiNTVaR0NYYTZaOVp4aVRwOUliUTBvUDc2aG5NdGZubWdRREYzUGRsa1B3LWQxd0NZZ1pBVVB2VldGTElOUU1qS0VwYmdVR0RNM1RkYTRjVDc5RXpTWGptc2tuTFpYQnh3bDNZNDNDZGt4blR0NG9DamJQZUk1dGtQbEJ5UQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T15:57:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_76f61d4625a79398",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm",
-      "snippet": "Isaac TeSlaa revealed he overslept through his alarm, missing a Detroit Lions meeting and Dan Campbell's lineup for the win over the New York Giants.",
-      "link": "https://www.foxnews.com/outkick-sports/lions-wide-receiver-isaac-teslaa-benched-sleeping-through-alarm",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T15:56:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
