@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2026-12-31T20:10:10.911Z",
+  "updatedAt": "2026-12-31T20:15:10.452Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.003Z"
+      "lastSuccess": "2026-12-31T20:15:10.529Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.090Z"
+      "lastSuccess": "2026-12-31T20:15:10.599Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.086Z"
+      "lastSuccess": "2026-12-31T20:15:10.540Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:10.991Z"
+      "lastSuccess": "2026-12-31T20:15:10.534Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.046Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2026-12-31T20:15:10.584Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.186Z"
+      "lastSuccess": "2026-12-31T20:15:10.550Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:10.984Z"
+      "lastSuccess": "2026-12-31T20:15:10.545Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.044Z"
+      "lastSuccess": "2026-12-31T20:15:10.563Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.041Z"
+      "lastSuccess": "2026-12-31T20:15:10.574Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.105Z"
+      "lastSuccess": "2026-12-31T20:15:10.653Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.007Z"
+      "lastSuccess": "2026-12-31T20:15:10.571Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.013Z"
+      "lastSuccess": "2026-12-31T20:15:10.557Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.122Z"
+      "lastSuccess": "2026-12-31T20:15:10.673Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.038Z"
+      "lastSuccess": "2026-12-31T20:15:10.582Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.064Z"
+      "lastSuccess": "2026-12-31T20:15:10.629Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.323Z"
+      "lastSuccess": "2026-12-31T20:15:11.064Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.164Z"
+      "lastSuccess": "2026-12-31T20:15:10.754Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.111Z"
+      "lastSuccess": "2026-12-31T20:15:10.660Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.394Z"
+      "lastSuccess": "2026-12-31T20:15:11.075Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.129Z"
+      "lastSuccess": "2026-12-31T20:15:10.671Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.181Z"
+      "lastSuccess": "2026-12-31T20:15:10.831Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.091Z"
+      "lastSuccess": "2026-12-31T20:15:10.675Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.109Z"
+      "lastSuccess": "2026-12-31T20:15:10.719Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.139Z"
+      "lastSuccess": "2026-12-31T20:15:10.636Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.288Z"
+      "lastSuccess": "2026-12-31T20:15:11.003Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2026-12-31T20:10:11.296Z"
+      "lastSuccess": "2026-12-31T20:15:10.895Z"
     }
   },
   "items": [
+    {
+      "id": "story_d1ee1641295e7409",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "US to deport Cuban illegal immigrants to South Africa and South America, border czar says",
+      "snippet": "The Trump administration plans to remove Cuban illegal immigrants who have been ordered deported to third countries thousands of miles away rather than to Cuba, according to a senior White House official. The United States will no longer fl",
+      "link": "https://www.washingtonexaminer.com/policy/immigration/4848894/cubans-deportations-south-america-africa-homan/",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T20:10:15.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_53b81e81f3f3f891",
       "source": "Wash Examiner",
@@ -2700,19 +2714,6 @@
       "link": "https://www.theguardian.com/uk-news/2026/dec/31/mother-allegedly-killed-by-son-helped-women-flee-the-violence-of-men-say-family",
       "imageUrl": null,
       "publishedAt": "2026-12-31T15:02:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f1421b1f0265b052",
-      "source": "CBS News",
-      "sourceColor": "#4A6FA5",
-      "headline": "Exclusive discounts from CBS Mornings Deals",
-      "snippet": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-      "link": "https://www.cbsnews.com/video/cbs-mornings-deals-123126/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T15:01:44.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
