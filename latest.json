@@ -1,112 +1,126 @@
 {
-  "updatedAt": "2027-01-01T15:00:17.361Z",
+  "updatedAt": "2027-01-01T15:05:07.188Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.438Z"
+      "lastSuccess": "2027-01-01T15:05:07.298Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.460Z"
+      "lastSuccess": "2027-01-01T15:05:07.361Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.454Z"
+      "lastSuccess": "2027-01-01T15:05:07.341Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.439Z"
+      "lastSuccess": "2027-01-01T15:05:07.524Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.513Z"
+      "lastSuccess": "2027-01-01T15:05:07.380Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.464Z"
+      "lastSuccess": "2027-01-01T15:05:07.401Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.462Z"
+      "lastSuccess": "2027-01-01T15:05:07.377Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.468Z"
+      "lastSuccess": "2027-01-01T15:05:07.356Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.501Z"
+      "lastSuccess": "2027-01-01T15:05:07.363Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.491Z"
+      "lastSuccess": "2027-01-01T15:05:07.491Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.497Z"
+      "lastSuccess": "2027-01-01T15:05:07.494Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.487Z"
+      "lastSuccess": "2027-01-01T15:05:07.398Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.523Z"
+      "lastSuccess": "2027-01-01T15:05:07.505Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.483Z"
+      "lastSuccess": "2027-01-01T15:05:07.455Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.521Z"
+      "lastSuccess": "2027-01-01T15:05:07.522Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.473Z"
+      "lastSuccess": "2027-01-01T15:05:07.314Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.604Z"
+      "lastSuccess": "2027-01-01T15:05:07.563Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.515Z"
+      "lastSuccess": "2027-01-01T15:05:07.540Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.866Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-01T15:05:07.676Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.552Z"
+      "lastSuccess": "2027-01-01T15:05:07.608Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.752Z"
+      "lastSuccess": "2027-01-01T15:05:07.580Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.532Z"
+      "lastSuccess": "2027-01-01T15:05:07.496Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.560Z"
+      "lastSuccess": "2027-01-01T15:05:07.535Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:17.558Z"
+      "lastSuccess": "2027-01-01T15:05:07.516Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:21.821Z"
+      "lastSuccess": "2027-01-01T15:05:07.655Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T15:00:21.866Z"
+      "lastSuccess": "2027-01-01T15:05:07.645Z"
     }
   },
   "items": [
+    {
+      "id": "story_5982dcf181e31816",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Iran, Cuba conflicts threaten to create a munitions crisis",
+      "snippet": "Ramped-up new attacks on either Cuba or Iran will only make the military’s already difficult munitions and readiness situation that much worse.",
+      "link": "https://thehill.com/opinion/national-security/6309265-trump-iran-blockade-costs/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23107715959399.jpg?w=900",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "tier": "routine",
+      "topic": "sports",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_cd757636e75bdf68",
       "source": "Al Jazeera",
@@ -2703,20 +2717,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_2cff9792ab02b9b6",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "New year, new beginnings",
-      "snippet": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-beginnings",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T09:17:05.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 7,
-      "alertedTier": "major"
     }
   ]
 }
