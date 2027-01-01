@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-01T11:25:08.196Z",
+  "updatedAt": "2027-01-01T11:30:13.860Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.272Z"
+      "lastSuccess": "2027-01-01T11:30:13.913Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.303Z"
+      "lastSuccess": "2027-01-01T11:30:13.944Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.279Z"
+      "lastSuccess": "2027-01-01T11:30:13.920Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.363Z"
+      "lastSuccess": "2027-01-01T11:30:14.017Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.282Z"
+      "lastSuccess": "2027-01-01T11:30:14.001Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.292Z"
+      "lastSuccess": "2027-01-01T11:30:13.992Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.335Z"
+      "lastSuccess": "2027-01-01T11:30:14.002Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.306Z"
+      "lastSuccess": "2027-01-01T11:30:13.959Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.293Z"
+      "lastSuccess": "2027-01-01T11:30:13.985Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.381Z"
+      "lastSuccess": "2027-01-01T11:30:14.038Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.334Z"
+      "lastSuccess": "2027-01-01T11:30:14.041Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.309Z"
+      "lastSuccess": "2027-01-01T11:30:13.942Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.411Z"
+      "lastSuccess": "2027-01-01T11:30:14.071Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.302Z"
+      "lastSuccess": "2027-01-01T11:30:14.024Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.361Z"
+      "lastSuccess": "2027-01-01T11:30:14.051Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.670Z"
+      "lastSuccess": "2027-01-01T11:30:13.937Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.433Z"
+      "lastSuccess": "2027-01-01T11:30:14.087Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.396Z"
+      "lastSuccess": "2027-01-01T11:30:14.058Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2027-01-01T11:25:08.605Z"
+      "online": true,
+      "lastSuccess": "2027-01-01T11:30:13.953Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.401Z"
+      "lastSuccess": "2027-01-01T11:30:14.063Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.437Z"
+      "lastSuccess": "2027-01-01T11:30:14.148Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.352Z"
+      "lastSuccess": "2027-01-01T11:30:14.066Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.393Z"
+      "lastSuccess": "2027-01-01T11:30:14.055Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.405Z"
+      "lastSuccess": "2027-01-01T11:30:14.075Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.492Z"
+      "lastSuccess": "2027-01-01T11:30:15.992Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T11:25:08.523Z"
+      "lastSuccess": "2027-01-01T11:30:15.980Z"
     }
   },
   "items": [
@@ -117,6 +116,19 @@
       "link": "https://www.washingtonexaminer.com/premium/4845791/democrat-aligned-electoral-college-plan-within-striking-distance-of-2028/",
       "imageUrl": null,
       "publishedAt": "2027-01-01T11:20:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9f93b152bff55b8b",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Fox News Digital's News Quiz: January 1, 2027",
+      "snippet": "From the Trump administration's military action in the Caribbean to a high-stakes Massachusetts murder retrial, see how closely you followed the news this week.",
+      "link": "https://www.foxnews.com/lifestyle/fox-news-digitals-news-quiz-january-1-2027",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T11:19:01.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -469,6 +481,19 @@
       "link": "https://www.washingtonexaminer.com/premium/4845980/three-cheers-for-the-protect-college-sports-act-ncaa-enforcement-recruitment-coach-power/",
       "imageUrl": null,
       "publishedAt": "2027-01-01T10:50:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_89ec9faa76fb24e4",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "BYD posts weakest sales growth in six years as competition intensifies - Reuters",
+      "snippet": "BYD posts weakest sales growth in six years as competition intensifies  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSGVfSzZVNzl6RV9iT0FGVnJpUDkxaWszUmNEY1gwbkEyMGl6MlhsZ1liVmg5VW5NQlFfUTYzY0VlcGU2Ym1SOG9kT21SUlNsNmQ1M2tELThadDdWcGxER1JudXphY0sxRnEtdU5DTm5YcGZjTXk1VV9pSnJ5eVR2OXB4dXRQcDhBamlSRHdxdXprelN5SmZQNml3NW9iRWJZaHYxZm9PSU1yT2NESFdneDRibWlpUEZFNUE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T10:47:52.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2684,32 +2709,6 @@
       "link": "https://www.pbs.org/newshour/world/macron-says-history-will-judge-his-10-years-as-president-in-last-new-years-eve-address",
       "imageUrl": null,
       "publishedAt": "2027-01-01T01:37:12.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_c8f965ecf57e39da",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Carlson’s claim Trump watches ‘graphic war pornography’ draws president’s ire",
-      "snippet": "Conservative commentator Tucker Carlson recent claims that Defense Secretary Pete Hegseth ordered White House aide Natalie Harp to show President Trump “graphic war pornography” drew a sharp rebuke from the commander-in-chief Thursday.  “Si",
-      "link": "https://thehill.com/homenews/administration/6311229-trump-rebukes-carlson-claims-iran-war/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24306179120740-e1798767228525.jpg?w=900",
-      "publishedAt": "2027-01-01T01:35:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f3b31d0d0f1dd8c1",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Nigeria recalls UN ambassador over Cuba remarks",
-      "snippet": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T01:34:18.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
