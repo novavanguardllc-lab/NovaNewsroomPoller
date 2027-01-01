@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-01T08:40:09.913Z",
+  "updatedAt": "2027-01-01T08:45:10.305Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.045Z"
+      "lastSuccess": "2027-01-01T08:45:10.401Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.083Z"
+      "lastSuccess": "2027-01-01T08:45:10.388Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.063Z"
+      "lastSuccess": "2027-01-01T08:45:10.405Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.042Z"
+      "lastSuccess": "2027-01-01T08:45:10.445Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.073Z"
+      "lastSuccess": "2027-01-01T08:45:10.471Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.082Z"
+      "lastSuccess": "2027-01-01T08:45:10.421Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.031Z"
+      "lastSuccess": "2027-01-01T08:45:10.428Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.071Z"
+      "lastSuccess": "2027-01-01T08:45:10.422Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.168Z"
+      "lastSuccess": "2027-01-01T08:45:10.408Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.108Z"
+      "lastSuccess": "2027-01-01T08:45:10.444Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.065Z"
+      "lastSuccess": "2027-01-01T08:45:10.449Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.087Z"
+      "lastSuccess": "2027-01-01T08:45:10.469Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.144Z"
+      "lastSuccess": "2027-01-01T08:45:10.511Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.124Z"
+      "lastSuccess": "2027-01-01T08:45:10.464Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.127Z"
+      "lastSuccess": "2027-01-01T08:45:10.506Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.102Z"
+      "lastSuccess": "2027-01-01T08:45:10.487Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.239Z"
+      "lastSuccess": "2027-01-01T08:45:10.606Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.192Z"
+      "lastSuccess": "2027-01-01T08:45:10.509Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.091Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-01T08:45:10.626Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.207Z"
+      "lastSuccess": "2027-01-01T08:45:10.530Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.241Z"
+      "lastSuccess": "2027-01-01T08:45:10.582Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.145Z"
+      "lastSuccess": "2027-01-01T08:45:10.524Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.129Z"
+      "lastSuccess": "2027-01-01T08:45:10.510Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.166Z"
+      "lastSuccess": "2027-01-01T08:45:10.523Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.209Z"
+      "lastSuccess": "2027-01-01T08:45:11.816Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-01T08:40:10.210Z"
+      "lastSuccess": "2027-01-01T08:45:10.843Z"
     }
   },
   "items": [
@@ -116,6 +117,19 @@
       "link": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-all-1573-rdf",
       "imageUrl": null,
       "publishedAt": "2027-01-01T08:37:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c0d55c4f25e922d2",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Israeli attacks in Gaza kill 14, including two children",
+      "snippet": "The dead include seven members of the same family, who were cousins of a Gaza-based Al Jazeera correspondent.",
+      "link": "https://www.aljazeera.com/news/2027/1/1/israeli-attacks-in-gaza-kill-13-including-two-children?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T08:36:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -350,6 +364,19 @@
       "link": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
       "imageUrl": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
       "publishedAt": "2027-01-01T06:29:22.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0f7c6d1f6b9f04f2",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "snippet": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T06:13:43.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2691,32 +2718,6 @@
       "publishedAt": "2026-12-31T23:00:00.000Z",
       "tier": "routine",
       "topic": "legal",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_96c4fb0f413a1b34",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Bacon: ‘I think the president lives in a bubble’",
-      "snippet": "Rep. Don Bacon (R-Neb.) criticized President Trump after the U.S. struck Cuba on Monday, arguing that the island nation did not pose “an imminent threat,” and saying the president “lives in a bubble.” “Everything I heard, it didn’t add up t",
-      "link": "https://thehill.com/homenews/house/6311006-bacon-criticizes-trump-cuba-strikes/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/bacondon_090126gn02_w.jpg?w=900",
-      "publishedAt": "2026-12-31T22:58:07.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5c7a85a3440c0969",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump confirms he received Israeli intelligence that Cuban drones could hit Mar-a-Lago",
-      "snippet": "President Donald Trump confirmed on Thursday that he was briefed on Israeli intelligence that showed Cuban drones could target his Mar-a-Lago estate in Florida. Trump told NBC News during a phone interview on Thursday that the warning by Is",
-      "link": "https://www.washingtonexaminer.com/policy/national-security/4849397/trump-israel-intelligence-cuban-drones-mar-a-lago/",
-      "imageUrl": null,
-      "publishedAt": "2026-12-31T22:57:34.000Z",
-      "tier": "routine",
-      "topic": "news",
       "corroboratedCount": 1
     }
   ]
