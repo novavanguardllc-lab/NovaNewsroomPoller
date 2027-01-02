@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T10:05:07.034Z",
+  "updatedAt": "2027-01-02T10:10:09.562Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.152Z"
+      "lastSuccess": "2027-01-02T10:10:09.669Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.134Z"
+      "lastSuccess": "2027-01-02T10:10:09.653Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.112Z"
+      "lastSuccess": "2027-01-02T10:10:09.674Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.153Z"
+      "lastSuccess": "2027-01-02T10:10:09.654Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.144Z"
+      "lastSuccess": "2027-01-02T10:10:09.676Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.137Z"
+      "lastSuccess": "2027-01-02T10:10:09.695Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.115Z"
+      "lastSuccess": "2027-01-02T10:10:09.686Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.178Z"
+      "lastSuccess": "2027-01-02T10:10:09.697Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.193Z"
+      "lastSuccess": "2027-01-02T10:10:09.692Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.157Z"
+      "lastSuccess": "2027-01-02T10:10:09.721Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.197Z"
+      "lastSuccess": "2027-01-02T10:10:09.689Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.133Z"
+      "lastSuccess": "2027-01-02T10:10:09.700Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.233Z"
+      "lastSuccess": "2027-01-02T10:10:09.746Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.165Z"
+      "lastSuccess": "2027-01-02T10:10:09.709Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.230Z"
+      "lastSuccess": "2027-01-02T10:10:09.731Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.488Z"
+      "lastSuccess": "2027-01-02T10:10:09.662Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.268Z"
+      "lastSuccess": "2027-01-02T10:10:09.795Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.246Z"
+      "lastSuccess": "2027-01-02T10:10:09.761Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.119Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-02T10:10:10.019Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.242Z"
+      "lastSuccess": "2027-01-02T10:10:09.789Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.261Z"
+      "lastSuccess": "2027-01-02T10:10:09.815Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.224Z"
+      "lastSuccess": "2027-01-02T10:10:09.727Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.234Z"
+      "lastSuccess": "2027-01-02T10:10:09.729Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.228Z"
+      "lastSuccess": "2027-01-02T10:10:09.741Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.420Z"
+      "lastSuccess": "2027-01-02T10:10:09.839Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:05:07.372Z"
+      "lastSuccess": "2027-01-02T10:10:09.840Z"
     }
   },
   "items": [
@@ -116,6 +117,74 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e2b6ab337e2fdd51",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "California - AP News",
+      "snippet": "California  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lZElDblFaYWZwaTFzV095cEJ1SUZHUEVWRnIxSXJRS2t0NmY3MXhTR3phT3YzT3lCNkZEdFJ6TjdUNjQtMmhOUA?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:08:26.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3,
+      "alertedTier": "developing"
+    },
+    {
+      "id": "story_46f99d55ffbce6ea",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Michigan - AP News",
+      "snippet": "Michigan  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9BTWtOdGNlc2xxQVVTcnE5b0FuUy1HT056Xy1VWk5pQWJ6TEgwT2pkUnZaN2JIcEE3Z242STNLOGR0VjRIdFE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:08:26.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3,
+      "alertedTier": "developing"
+    },
+    {
+      "id": "story_3f35b4b9148d89b3",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Minnesota - AP News",
+      "snippet": "Minnesota  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1xN09ZUnVnbW1ScFVDRkt2TmFyM1VvV3hiVEJxMmwwZmlXLV9mTktrS3p0Mi1CVHBTSTZneEdsbWtCb3NUclJF?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:08:24.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3,
+      "alertedTier": "developing"
+    },
+    {
+      "id": "story_bff70f44e0b7bc51",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Dukes of Hazard: aristocratic drivers more likely to have UK penalty points",
+      "snippet": "Lords and ladies rack up motoring offences at twice the rate of commoners, DVLA figures show\nDrivers with aristocratic titles are far more likely than ordinary motorists to have UK penalty points on their licence, official data shows.\nAs th",
+      "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:00:46.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_dae4ed87e221fa77",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "As US, Israel resume strikes on Iran, what happens next?",
+      "snippet": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:00:45.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2666,71 +2735,6 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZWJKUGZUa1dOT1NHaVEyV2QzOW9EVVU4cUxrR1k0S3FtTmd2MnRiUGQ1MTF5bkZLWlV1MS1OQXZqVFo5NEtHekNzZ1JyR3hWSF9aZ0oxV0FXaWVxb3JHNjd3VUtBLWhONURiZmU4dnpzdV9JSjZmdWwzaFQ5aHZuTHR1VzU1Rl9ETlJua0YwZ0pxakt0d09rTXJsOWt3ZTU1Q2VkdW53T19meTlTNXc?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T01:31:28.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_af74d54dfbfcad3f",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Southern California Trojans football - AP News",
-      "snippet": "Southern California Trojans football  AP News",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JTURxTlRkZ3lkM2dXTzZDTVFLMmFmRTJxOGxOX2RPbXlXd0RmbV8yaHJ6MDNtQ1RNenl5MWhyc250R1dRaEZUS3V6LUJvenNoY2M1R3o4Vk84MFdSOFM0bnhwZVRham9SNEpN?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:31:10.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_28e9294cff5010ef",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-      "snippet": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:30:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_572b011dc08b2895",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says - Reuters",
-      "snippet": "People have been killed in attacks on Iraq Popular Mobilisation Forces, it says  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:29:32.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b26c846dca4d22d0",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "snippet": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:29:08.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4f000333838497d8",
-      "source": "Fox News",
-      "sourceColor": "#B4453F",
-      "headline": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
-      "snippet": "Intelligence on Iran's chemical weapons push and IRGC orders to weaponize agents drove Donald Trump's renewed strikes, officials say, with no end date set.",
-      "link": "https://www.foxnews.com/politics/very-serious-worrisome-intelligence-weeks-deliberations-preceded-trumps-new-iran-strikes",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:26:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
