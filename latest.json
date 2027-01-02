@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T13:35:06.882Z",
+  "updatedAt": "2027-01-02T13:40:09.770Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.975Z"
+      "lastSuccess": "2027-01-02T13:40:09.845Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.988Z"
+      "lastSuccess": "2027-01-02T13:40:09.883Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.998Z"
+      "lastSuccess": "2027-01-02T13:40:09.836Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.976Z"
+      "lastSuccess": "2027-01-02T13:40:09.872Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.030Z"
+      "lastSuccess": "2027-01-02T13:40:09.887Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.992Z"
+      "lastSuccess": "2027-01-02T13:40:09.905Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.980Z"
+      "lastSuccess": "2027-01-02T13:40:09.869Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.003Z"
+      "lastSuccess": "2027-01-02T13:40:09.854Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.023Z"
+      "lastSuccess": "2027-01-02T13:40:09.848Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.008Z"
+      "lastSuccess": "2027-01-02T13:40:09.914Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:06.964Z"
+      "lastSuccess": "2027-01-02T13:40:09.874Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.022Z"
+      "lastSuccess": "2027-01-02T13:40:09.892Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.046Z"
+      "lastSuccess": "2027-01-02T13:40:09.967Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.017Z"
+      "lastSuccess": "2027-01-02T13:40:09.934Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.050Z"
+      "lastSuccess": "2027-01-02T13:40:09.966Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.339Z"
+      "lastSuccess": "2027-01-02T13:40:09.881Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.095Z"
+      "lastSuccess": "2027-01-02T13:40:10.016Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.052Z"
+      "lastSuccess": "2027-01-02T13:40:09.950Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2027-01-02T13:35:07.286Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T13:40:09.866Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:08.935Z"
+      "lastSuccess": "2027-01-02T13:40:11.599Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.105Z"
+      "lastSuccess": "2027-01-02T13:40:09.994Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.054Z"
+      "lastSuccess": "2027-01-02T13:40:09.968Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.085Z"
+      "lastSuccess": "2027-01-02T13:40:09.999Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.044Z"
+      "lastSuccess": "2027-01-02T13:40:09.980Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.172Z"
+      "lastSuccess": "2027-01-02T13:40:10.148Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:35:07.186Z"
+      "lastSuccess": "2027-01-02T13:40:10.120Z"
     }
   },
   "items": [
@@ -627,6 +626,19 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T11:54:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e783c0d92399cb38",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "South Africa sweat on Mulder fitness for decisive test against England - Reuters",
+      "snippet": "South Africa sweat on Mulder fitness for decisive test against England  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYUJKNE5kaDRYbmZkcmt3cVAxd1VtOVBNMHgxMVZ5S0Zid1lEX2ptOWJmLWRLNzRZa3NxMmVWc2x0ZmRzMTlBeWUtam12WHI2SkJ1dEF3SXBSNlpRNHVHUC1CYi1DZ0wxMTJZVlR3VF9zaWlWWUpfZWxGOWJNdE01SXJUdTJIRDd4NmY1YVhWT0xSNzZUZDNFQUducFZTeFNieFE?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:45:27.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1311,6 +1323,19 @@
       "topic": "news",
       "corroboratedCount": 2,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_6bc1557febffff7e",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy - Reuters",
+      "snippet": "EU says escalation in the Middle East threatens global peace, urges return to diplomacy  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWXZHcUxZNHBHTUN6cG9xTk1OMDlOMmducGhSSE8yclNpaUtyN1R0b1lwaUFIUV9NbEtVUkJsUVdDQkJ3Z1J1enZMNFlPMXN5QXc0REtzdXhPNmFqaDhBV3hNcGpTYnM2X0ZwSkYxdGpoVVN0ajllMG5jS01qSF8ySi1iN2RNZUJNc3l5UVJ6UHdhM2h6djdJQll2SGhneXBQMkZIcUJZQkliblRFYnBGclFWZzR1NUU2MW12ek5vTWlpdDBHZ1J1R2ZR?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:30:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_4c4fb89e05c94b34",
@@ -2702,32 +2727,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T06:17:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a39f8e533a4a0fd2",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "IRGC announces prohibition on the docking of all oil tankers in Persian Gulf and Sea of Oman",
-      "snippet": "The Islamic Revolutionary Guard Corps announced a prohibition on the docking of all oil tankers in the Persian Gulf and the Sea of Oman, its biggest escalation against oil shipping since first closing the Strait of Hormuz at the beginning o",
-      "link": "https://www.washingtonexaminer.com/news/world/4850022/irgc-announces-prohibition-on-the-docking-of-all-oil-tankers-in-persian-gulf-and-sea-of-oman/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T06:17:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f1c3b5981812076c",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Thailand foreign tourist arrivals drop 3.9% in 2026 - Reuters",
-      "snippet": "Thailand foreign tourist arrivals drop 3.9% in 2026  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWdXWG1JLTI3N192N0RfbVhNaEZsV29OaVJYYWdBLWw4R2pWVUNnQkpic0xqVzgwaHZjdFUwc3hnLVlWOHdqUmV1UXR4d2d2eVoyV2xlQjFMTnBNYUtiaENoVEwzYjlvU04xeG9JTHdma3hSRmtoZlJNeHVLN09tSGpldWI4X0F2bVpuSUF3ZkVmbVBxVUpzcHE4TQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T06:03:17.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
