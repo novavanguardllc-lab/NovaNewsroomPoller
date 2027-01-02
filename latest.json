@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T10:55:07.257Z",
+  "updatedAt": "2027-01-02T11:00:16.649Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.353Z"
+      "lastSuccess": "2027-01-02T11:00:16.770Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.362Z"
+      "lastSuccess": "2027-01-02T11:00:16.949Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.349Z"
+      "lastSuccess": "2027-01-02T11:00:16.910Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.354Z"
+      "lastSuccess": "2027-01-02T11:00:16.990Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.364Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T11:00:16.929Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.361Z"
+      "lastSuccess": "2027-01-02T11:00:16.849Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.321Z"
+      "lastSuccess": "2027-01-02T11:00:16.922Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.365Z"
+      "lastSuccess": "2027-01-02T11:00:16.947Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.357Z"
+      "lastSuccess": "2027-01-02T11:00:16.951Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.385Z"
+      "lastSuccess": "2027-01-02T11:00:16.890Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.330Z"
+      "lastSuccess": "2027-01-02T11:00:17.011Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.375Z"
+      "lastSuccess": "2027-01-02T11:00:16.802Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.436Z"
+      "lastSuccess": "2027-01-02T11:00:17.033Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.340Z"
+      "lastSuccess": "2027-01-02T11:00:16.875Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.417Z"
+      "lastSuccess": "2027-01-02T11:00:17.026Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.394Z"
+      "lastSuccess": "2027-01-02T11:00:17.193Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.485Z"
+      "lastSuccess": "2027-01-02T11:00:17.154Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.460Z"
+      "lastSuccess": "2027-01-02T11:00:17.049Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.369Z"
+      "lastSuccess": "2027-01-02T11:00:16.827Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.433Z"
+      "lastSuccess": "2027-01-02T11:00:17.079Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.489Z"
+      "lastSuccess": "2027-01-02T11:00:17.085Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.380Z"
+      "lastSuccess": "2027-01-02T11:00:17.021Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.401Z"
+      "lastSuccess": "2027-01-02T11:00:17.060Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.415Z"
+      "lastSuccess": "2027-01-02T11:00:17.046Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.564Z"
+      "lastSuccess": "2027-01-02T11:00:18.127Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:55:07.586Z"
+      "lastSuccess": "2027-01-02T11:00:18.187Z"
     }
   },
   "items": [
@@ -119,6 +120,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_74c69e453201d5a7",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "Why have the US and Israel launched fresh strikes on Iran?",
+      "snippet": "New US-Israeli strikes on Iran have sparked a new wave of hostilities across the Gulf, as explosions have been in Dubai, Qatar, Bahrain, Saudi Arabia, while Israel, Jordan and Kuwait also say they are responding to missile threats",
+      "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:52:36.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 4
     },
     {
       "id": "story_01f0d4c07982ab27",
@@ -347,6 +361,58 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_6e6af82b08116ddb",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Trump Tried to Limit Voting by Mail. Voters Did Not Seem to Care.",
+      "snippet": "About 35 million voters returned an absentee ballot in the 2026 midterm elections. That was on pace with the totals from 2022.",
+      "link": "https://www.nytimes.com/2027/01/02/us/politics/mail-ballots-trump-2026-midterms.html",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:01:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e4f17cc8e3bc66c6",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Trump Accounts Have Parents Balancing Their Wallets and Their Politics",
+      "snippet": "Millions of Trump accounts remain unclaimed, even though they already contain funds.",
+      "link": "https://www.nytimes.com/2027/01/02/us/trump-accounts-parent-politics.html",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:01:20.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b46007651a6f5290",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Key Democrats of the New Congress: Chuck Schumer, Elizabeth Warren and More",
+      "snippet": "Long-serving lawmakers and a few newer faces will lead Democrats’ efforts to push through major policy changes and drive investigations of the Trump administration.",
+      "link": "https://www.nytimes.com/2027/01/02/us/politics/congress-key-democrats.html",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:01:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5fe9c9c2cd202c3b",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Among ICE’s New Hires, Dozens With Red Flags, Including Agent in N.Y. Shooting",
+      "snippet": "A New York Times analysis identified 44 officers with troubling backgrounds. One was Jason Delgado, the agent who shot an immigrant in New York in October.",
+      "link": "https://www.nytimes.com/2027/01/02/us/ice-agent-hiring-problems.html",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:00:50.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_bff70f44e0b7bc51",
       "source": "Guardian",
       "sourceColor": "#3E8A65",
@@ -368,6 +434,19 @@
       "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T10:00:45.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f750fd4f594d7cc1",
+      "source": "NYT",
+      "sourceColor": "#3E3E3E",
+      "headline": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
+      "snippet": "The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.",
+      "link": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:00:34.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2302,6 +2381,19 @@
       "alertedTier": "developing"
     },
     {
+      "id": "story_14e6cd5d9091cf91",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOW5Ib1hMQUF0ZTZhZlp2dW52cHhGMllKMUJGbkN5Y09FdHVHYmRoRDFiU2UxZUxfYmlLeG0yYUlqcTA1VHVWSmJYVEY4eldsWjd4X1JUdVhpX1RlTXBiMjR6REtjLUttanBNdjZVYUZrMnRrTzdGV1JPcmNfdzZJTW9fWWZqWllLZzFPbHdBbEg5bWpWd3lORV9DQ0xuYXJGdnFxc0Zpaw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T02:55:58.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_cbd2a137282fbb7d",
       "source": "Fox News",
       "sourceColor": "#B4453F",
@@ -2641,98 +2733,6 @@
       "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
       "imageUrl": null,
       "publishedAt": "2027-01-02T02:24:40.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_58db113d981bdb6f",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "GOP’s Cotton, Thune jump to defend New Year’s Day strikes against Iran ",
-      "snippet": "Senate Armed Services Committee Chair Tom Cotton (R-Ark.) was among the first of a group of GOP lawmakers to come to President Trump’s defense shortly after the administration confirmed it had resumed major combat operations against Iran on",
-      "link": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_091526gn04_w.jpg?w=900",
-      "publishedAt": "2027-01-02T02:18:50.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_5445fa75ab5144fd",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "CENTCOM releases video showing U.S. fighter jets launching from an aircraft carrier - AP News",
-      "snippet": "CENTCOM releases video showing U.S. fighter jets launching from an aircraft carrier  AP News",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNX3BkNWlaaTNDSzFSbU80cThLaWZtZ095NEVKQ192a2ExR1V2NDFuc2xJOXRkc0c1TUpidERFajZ1RVpQakpKRzgtSHk5MGllVjFmay11a1pVb0d4Zy05dkQ1QUZyWHlLMWtEOS11bnl1LWt4eXRaUWxERlZUcUxYR294U2xKc0FlYmtRaXFhVFg5Wl9YTlA5UUpsV1ZqUldhWW5kVkF4NzdQbnVuMC12Qk1UMy03UjFxTjlQS2dNVHQxek40eXA0c2RjNTBlVTEyUjZ0TThMVQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:09:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_890b877a7c0a49ea",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Wild score 4 unanswered goals to hand Penguins fifth straight loss - Reuters",
-      "snippet": "Wild score 4 unanswered goals to hand Penguins fifth straight loss  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMWExdW9faG1JR3pXZjBIYjVZZkt0S2JNZS1tVE0xWGZfUGhqS2xVZHl0bHk3YW5GVGFvdDZRQ2hDLVZjdkxwbzZ2YzFWQURla2RYOVJZMFpIVVphYVVrLWRPaGNDU2VOQVpfUGpDWjJtYlJZaGdmMzhUUEJPdWpEdlBtNzFjTTNiN0d1cGdCT2xZUXlPYkF5ZjZZc295SWJNZUxNMGFGQlFTeHdFZGticmhscEUzdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:06:15.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_de72b932b3471279",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "7877.JSD - | Stock Price & Latest News - Reuters",
-      "snippet": "7877.JSD - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcE4wOG5UeHBod0lNWXBJVHFKMUV0NDlYNEVIMXR5S21KWW0ta3pOQnZlMXpvRnlkLV9tYlNGWDlrRWV5aUMzUkE4WEJyS2sySXJ0cGZuYm80WUJ6M0k3cWtJSlRJZDlFM21pMWNmUVFCcFd4RTY1NlFwdXFldEVqdjZPM1YtNnM?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:06:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_b624b4f4109b6d15",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-      "snippet": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:06:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4f0cbd8da1432117",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US and Israel launch strikes on Iran, Tehran responds with missiles",
-      "snippet": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are reported across the region and fears mou",
-      "link": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles",
-      "imageUrl": "https://s.france24.com/media/display/ccca6762-0645-11f2-83e7-b345180e84f4/w:1024/p:16x9/AP27002024196837.jpg",
-      "publishedAt": "2027-01-02T02:04:40.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_9b4616cb51e94819",
-      "source": "NBC News",
-      "sourceColor": "#8A5A3E",
-      "headline": "Trump alleges that Iran was trying to develop chemical weapons",
-      "snippet": "President Trump alleges that that Iran was trying to rapidly develop chemical weapons and planning terrorist attacks. NBC News' Gabe Gutierrez discusses the questions that Democrats in Congress will bring in response to the president's just",
-      "link": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:01:03.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
