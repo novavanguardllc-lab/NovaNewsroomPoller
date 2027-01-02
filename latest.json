@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T13:40:09.770Z",
+  "updatedAt": "2027-01-02T13:45:09.799Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.845Z"
+      "lastSuccess": "2027-01-02T13:45:09.909Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.883Z"
+      "lastSuccess": "2027-01-02T13:45:09.933Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.836Z"
+      "lastSuccess": "2027-01-02T13:45:09.921Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.872Z"
+      "lastSuccess": "2027-01-02T13:45:09.924Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.887Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T13:45:09.925Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.905Z"
+      "lastSuccess": "2027-01-02T13:45:09.931Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.869Z"
+      "lastSuccess": "2027-01-02T13:45:09.887Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.854Z"
+      "lastSuccess": "2027-01-02T13:45:09.937Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.848Z"
+      "lastSuccess": "2027-01-02T13:45:09.912Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.914Z"
+      "lastSuccess": "2027-01-02T13:45:09.995Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.874Z"
+      "lastSuccess": "2027-01-02T13:45:09.923Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.892Z"
+      "lastSuccess": "2027-01-02T13:45:09.954Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.967Z"
+      "lastSuccess": "2027-01-02T13:45:10.023Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.934Z"
+      "lastSuccess": "2027-01-02T13:45:09.972Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.966Z"
+      "lastSuccess": "2027-01-02T13:45:09.998Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.881Z"
+      "lastSuccess": "2027-01-02T13:45:09.900Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:10.016Z"
+      "lastSuccess": "2027-01-02T13:45:10.057Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.950Z"
+      "lastSuccess": "2027-01-02T13:45:10.014Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.866Z"
+      "lastSuccess": "2027-01-02T13:45:09.895Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:11.599Z"
+      "lastSuccess": "2027-01-02T13:45:10.037Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.994Z"
+      "lastSuccess": "2027-01-02T13:45:10.039Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.968Z"
+      "lastSuccess": "2027-01-02T13:45:10.000Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.999Z"
+      "lastSuccess": "2027-01-02T13:45:10.018Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:09.980Z"
+      "lastSuccess": "2027-01-02T13:45:10.008Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:10.148Z"
+      "lastSuccess": "2027-01-02T13:45:10.222Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:40:10.120Z"
+      "lastSuccess": "2027-01-02T13:45:10.204Z"
     }
   },
   "items": [
@@ -116,6 +117,33 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_25bd0a00051071dc",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "WATCH LIVE: Trump gives update on new US-Israel strikes on Iran",
+      "snippet": "President Donald Trump is holding a press conference at Mar-a-Lago at 9 a.m. on Saturday, hours after the United States and Israel conducted new military strikes in Iran. On Friday night, Trump said his administration would provide an updat",
+      "link": "https://www.washingtonexaminer.com/policy/defense/4850111/watch-live-trump-update-new-us-israel-strike-iran/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T13:41:55.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3,
+      "alertedTier": "developing"
+    },
+    {
+      "id": "story_eaf859b3d60e343c",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Trump cites threat of chemical weapons and aerosolized fentanyl in justifying new Iran strikes",
+      "snippet": "President Donald Trump partially justified a return to major military operations against Iran on Friday by accusing Tehran of undertaking \"a rapid development of chemical weapons\" and having plans to use \"aerosolized fentanyl over large pop",
+      "link": "https://www.pbs.org/newshour/world/trump-cites-threat-of-chemical-weapons-and-aerosolized-fentanyl-in-justifying-new-iran-strikes",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T13:39:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2701,32 +2729,6 @@
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3h1VnpkdUhMeWV6NDJyeXVzeDlyYWQ3VjltYjNzWk1iQTRyNXNJMTZ0ano4b2s2S3dNdVAwYkgyV2haekFQRzJoRGJKRkZVNVVCakNRUGpVVzB3MGtjV1lnOEI2TEhEMTBJNXREbUE3dlZsNUpjYWVOVDV4bGR1bjRDWlhsanN6cU92Z3o3ZGNkUHZCUkg3RlFQTDVRRkpXZjdxZEpWUHhfUXh2Z1l6TTF1bTI?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T06:34:24.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2ddba383f4448eed",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "What we know about US and Israel's latest strikes on Iran",
-      "snippet": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-      "link": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T06:21:36.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_4cdf524901ebdc46",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "UN watchdog IAEA seeks nuclear safety information from Iran - Reuters",
-      "snippet": "UN watchdog IAEA seeks nuclear safety information from Iran  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T06:17:46.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
