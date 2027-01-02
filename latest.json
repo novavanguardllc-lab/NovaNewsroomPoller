@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T08:20:11.006Z",
+  "updatedAt": "2027-01-02T08:25:07.359Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.164Z"
+      "lastSuccess": "2027-01-02T08:25:07.447Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.182Z"
+      "lastSuccess": "2027-01-02T08:25:07.481Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.158Z"
+      "lastSuccess": "2027-01-02T08:25:07.441Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.137Z"
+      "lastSuccess": "2027-01-02T08:25:07.524Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.185Z"
+      "lastSuccess": "2027-01-02T08:25:07.483Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.141Z"
+      "lastSuccess": "2027-01-02T08:25:07.461Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.117Z"
+      "lastSuccess": "2027-01-02T08:25:07.457Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.184Z"
+      "lastSuccess": "2027-01-02T08:25:07.482Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.166Z"
+      "lastSuccess": "2027-01-02T08:25:07.502Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.199Z"
+      "lastSuccess": "2027-01-02T08:25:07.508Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.122Z"
+      "lastSuccess": "2027-01-02T08:25:07.539Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.208Z"
+      "lastSuccess": "2027-01-02T08:25:07.502Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.219Z"
+      "lastSuccess": "2027-01-02T08:25:07.558Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.205Z"
+      "lastSuccess": "2027-01-02T08:25:07.499Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.218Z"
+      "lastSuccess": "2027-01-02T08:25:07.544Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.187Z"
+      "lastSuccess": "2027-01-02T08:25:07.478Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.301Z"
+      "lastSuccess": "2027-01-02T08:25:07.604Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.242Z"
+      "lastSuccess": "2027-01-02T08:25:07.649Z"
     },
     "Reuters": {
-      "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.492Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-02T08:25:07.853Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.304Z"
+      "lastSuccess": "2027-01-02T08:25:07.564Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.317Z"
+      "lastSuccess": "2027-01-02T08:25:07.660Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.223Z"
+      "lastSuccess": "2027-01-02T08:25:07.580Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.178Z"
+      "lastSuccess": "2027-01-02T08:25:07.559Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.238Z"
+      "lastSuccess": "2027-01-02T08:25:07.584Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.317Z"
+      "lastSuccess": "2027-01-02T08:25:07.676Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:20:11.305Z"
+      "lastSuccess": "2027-01-02T08:25:07.674Z"
     }
   },
   "items": [
@@ -118,6 +119,45 @@
       "publishedAt": "2027-01-02T17:01:14.000Z",
       "tier": "routine",
       "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_3593836693b45e6c",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "US-Israeli strikes hit cities across Iran as casualties mount",
+      "snippet": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:13:06.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_19c6654b1d0c37bd",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "January transfer window 2027: Targets, clubs, dates and more",
+      "snippet": "Al Jazeera Sport breaks down the key details of the winter transfer window in the 2026–27 football season.",
+      "link": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:10:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_f07413eac52cfd33",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+      "snippet": "As Baghdad and Beirut try to bring weapons under state control, how much can Tehran still ask of its armed allies?",
+      "link": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:09:05.000Z",
+      "tier": "routine",
+      "topic": "sports",
       "corroboratedCount": 1
     },
     {
@@ -185,6 +225,20 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_20db709705bd7a53",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Latest news - AP News",
+      "snippet": "Latest news  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5VTmszLTZ2Z0NXaUtTRlVld2thUHQ0OXRaYXV0cGlMNGE1b1EyN3JoajJfeWR6ZEVESG5sLWd1dFpjZXZiUzlqb0ln?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:02:32.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_eabfe628005f355d",
@@ -601,6 +655,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_f6c9f6088ba63532",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Colorado - AP News",
+      "snippet": "Colorado  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE55NzRWcFFacl9yS3lkM2R2SjRkYlZqa2E1QUYzOGdQU0V5US1OdlA5c1U3RmZyM0kzOGswNkVzNjhCem9OX1E?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T05:49:46.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_c41eb783e8ac09f3",
@@ -2664,71 +2731,6 @@
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0EtSk51aFVwUTlmcFFER0Mzb2pDODk5SmJYWUNfbzd5QkFoTjkxMkhPb0JrXzB1eUhiUzduZUJhV0xsUk1fY3B6di1fcmlQc1hvZnZYdXQ1aHdob0Fvb3FWZjdmTTZJM1F6VnlBRkw4aVFWdGRSa1Bhc05ucWswU3pnTElNZlZSUUQ5cWlDYUhseU9zYzVUWHh3?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-01T23:42:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9b5b33c37fa6e03b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "IGQTF.PK%5EB06 - | Stock Price & Latest News - Reuters",
-      "snippet": "IGQTF.PK%5EB06 - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSEE1VUhpM2FlX1JjRnYzdUNLcWppZEtpeFJzWVBwSDB0bWk1a1dmUWhXY2c5U0YwYTNiM1p5SFZjR25CbnFxUW50cWRZeVB6OUo3akJJNFg5cFhnWVlkdlp5TEJzSEY4TWQ2VE1vUF92ekk3aTFfbVQyRkVJU3pHYmNWanpac0Mtd1l1ZDlySQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:41:54.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e6c749323907173b",
-      "source": "PBS",
-      "sourceColor": "#4A7A8C",
-      "headline": "Congress gets generational makeover as new members take office",
-      "snippet": "When the new Congress convenes this Sunday, it will put Democrats in charge of both chambers and also bring sweeping generational change. Lisa Desjardins reports on who's coming, who's leaving, and what it could mean for how Washington work",
-      "link": "https://www.pbs.org/newshour/show/congress-gets-generational-makeover-as-new-members-take-office",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:40:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e18aca3093241f07",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "BELJ.LAS - | Stock Price & Latest News - Reuters",
-      "snippet": "BELJ.LAS - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRDVGbFFNV3A1NUswREczOXpmUVIyUmpOMFF1aHdLdDdCS21yclVHV0JtN3VIWEp1bWVzTWdBdE5mTURERkVOLXQwT01rN0VGanVOMkU1bjlPSGh3aExvUTdGbHVjc25tbV9ab2liQWpQTEI4UHZkNkdxaktLWmJEU3U4NlhJelk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:39:04.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1587d934538dbf38",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "121850S.KQ - | Stock Price & Latest News - Reuters",
-      "snippet": "121850S.KQ - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQaWV1dzM3bDA1eGo5b3NoWHdyTUF0S3dNcXZpelAwYkVha0VSMjZvcjgxVm5EYUREd1hueDhDMmlRV0F5TjlrTXdmcV9XMkZ4dXNDN05vMExGa08ycDNrRFdtQzdjNk5VVjBZQ3h0cmJ5RVNUNDdiZVZIV0VTc3dKYkdDM2VORk9WTWc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:37:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f2224ab3d19299e5",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "snippet": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-      "link": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:37:25.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
