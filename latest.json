@@ -1,112 +1,152 @@
 {
-  "updatedAt": "2027-01-02T18:00:16.600Z",
+  "updatedAt": "2027-01-02T18:05:07.251Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.784Z"
+      "lastSuccess": "2027-01-02T18:05:07.341Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.774Z"
+      "lastSuccess": "2027-01-02T18:05:07.372Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.796Z"
+      "lastSuccess": "2027-01-02T18:05:07.336Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.719Z"
+      "lastSuccess": "2027-01-02T18:05:07.420Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.734Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T18:05:07.355Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.757Z"
+      "lastSuccess": "2027-01-02T18:05:07.361Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.720Z"
+      "lastSuccess": "2027-01-02T18:05:07.356Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.760Z"
+      "lastSuccess": "2027-01-02T18:05:07.379Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.737Z"
+      "lastSuccess": "2027-01-02T18:05:07.381Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.780Z"
+      "lastSuccess": "2027-01-02T18:05:07.415Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.722Z"
+      "lastSuccess": "2027-01-02T18:05:07.424Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.754Z"
+      "lastSuccess": "2027-01-02T18:05:07.376Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.840Z"
+      "lastSuccess": "2027-01-02T18:05:07.534Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.804Z"
+      "lastSuccess": "2027-01-02T18:05:07.399Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.805Z"
+      "lastSuccess": "2027-01-02T18:05:07.438Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.777Z"
+      "lastSuccess": "2027-01-02T18:05:07.353Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.859Z"
+      "lastSuccess": "2027-01-02T18:05:07.494Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.836Z"
+      "lastSuccess": "2027-01-02T18:05:07.432Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:17.052Z"
+      "lastSuccess": "2027-01-02T18:05:07.734Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.897Z"
+      "lastSuccess": "2027-01-02T18:05:09.268Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.932Z"
+      "lastSuccess": "2027-01-02T18:05:07.683Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.837Z"
+      "lastSuccess": "2027-01-02T18:05:07.461Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.815Z"
+      "lastSuccess": "2027-01-02T18:05:07.496Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:16.834Z"
+      "lastSuccess": "2027-01-02T18:05:07.453Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:19.127Z"
+      "lastSuccess": "2027-01-02T18:05:07.679Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:00:19.749Z"
+      "lastSuccess": "2027-01-02T18:05:07.634Z"
     }
   },
   "items": [
+    {
+      "id": "story_48a331c5354cd495",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Book excerpt: \"Nothing to Fix\" by Robert Waldinger, M.D.",
+      "snippet": "The psychiatrist and Zen teacher writes about how the pursuit of happiness can sometimes lead to unhappiness, if we fail to engage with the process of living as full and engaging a life as possible.",
+      "link": "https://www.cbsnews.com/news/book-excerpt-nothing-to-fix-by-robert-waldinger-m-d/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T18:04:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_527c7daf0b22954f",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Meet the freshmen: Who to watch in the 120th Congress",
+      "snippet": "The newest members of Congress won’t take the oath until Jan. 3, but several are already making their mark: one has signed a book deal, another rewrote his caucus’s rules so freshmen can land its most powerful committee seats, and a third h",
+      "link": "https://www.washingtonexaminer.com/news/house/4848591/meet-house-freshmen-who-to-watch-120th-congress/",
+      "imageUrl": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26063223980833.jpg?w=1024",
+      "publishedAt": "2027-01-02T18:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_18f827020ba7b357",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Millions of Americans are lying to their partners about money",
+      "snippet": "According to a recent Talker Research survey, close to 60 percent of adults with romantic partners in the U.S. keep at least one financial secret from their partner.",
+      "link": "https://thehill.com/opinion/finance/6311913-americans-hide-financial-secrets/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP26103675997126.jpg?w=900",
+      "publishedAt": "2027-01-02T18:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
     {
       "id": "story_bb3d159376f5815a",
       "source": "The Hill",
@@ -119,6 +159,32 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_21256e4c0cf25b86",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Jim Jordan prepares to lead a Republican House minority that's looking for a fighter",
+      "snippet": "Passing bills has never been Ohio Rep. Jim Jordan's thing. Attacking Democratic priorities and sparring with the lawmakers who promote them have been.",
+      "link": "https://www.pbs.org/newshour/politics/jim-jordan-prepares-to-lead-a-republican-house-minority-thats-looking-for-a-fighter",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T17:53:39.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a268b769a161f2bd",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "What the new Congress means for Donald Trump",
+      "snippet": "Al Jazeera’s Ahmed Ghoneim explains how the new US Congress could reshape Donald Trump’s final two years in office.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/what-the-new-congress-means-for-donald-trump?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T17:49:02.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_39c3a1d27a5bbd2c",
@@ -2663,72 +2729,6 @@
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkQ5UlA3aWdyQXlxWnZCU3ZuVUZNeEFrVk5OaHZiZk9VX0pKMXFyYTFDcXB2eWF4cS04ZXF0VmVXRlV4dklGaS1fSWxoQWE2YnJ2eE9RWEJSenJZcVB5T1VNTmNnVGhxTjFvcUlxVnU1d1Rsb1ByQzNJQTF0c1AzMFdkdzBKUTRld20wUUM4dm51QzFKdDUyVlRfcFo2SFU5Z3ZpR0ZSdkRkVHRuZVRoXy1SN1d6QQ?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T12:26:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1027fbdf15336e2a",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Middle East ports order vessels to leave after Iran threats - Reuters",
-      "snippet": "Middle East ports order vessels to leave after Iran threats  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:19:43.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8e626a40ee0e0b70",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Smoke rises from US embassy compound in Iraq after reported strikes - Reuters",
-      "snippet": "Smoke rises from US embassy compound in Iraq after reported strikes  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmbXdfREdiWk1hZXBWTGpiLTBDb0VGeDlrN3B1YVFqYmk4TldLRWVWZnRibTM3em9JYjFJaGR5dzFBbG4yLThpOFplaC1CZXFoelIwbVZ0Q0pvYVN5R3dVcGF5Y2MzVk0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:19:16.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e1efb28b8a8fda05",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Airlines cancel flights after US-Israeli strikes on Iran - Reuters",
-      "snippet": "Airlines cancel flights after US-Israeli strikes on Iran  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1htOWtST0FNTUgwaUVLZ0FiazRPTV9xQkxwQkZwUjg0YXlYMXhVaG5RTDh1QVgtZmhRbDRSZUtjV2JWM3NOZUFxSnRDRmd5cF9FUC1pQXpfLVNIWk1pZ0FlLVptMFRZWTVFNGR1R294U1JvSENxUkQtay1lbmoxWjNaaTlmMzJnZ3RwckdLN1FiZDBUTVZid2FveV9uSG54NGNQZFRlM0toVjQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:16:52.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_f645c2b198dad3ca",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Photos: Aftermath of US-Israeli strikes on Iran",
-      "snippet": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
-      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:08:01.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_090ed442dc852013",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Rafa Benítez hired as manager of Ipswich with club in relegation battle - AP News",
-      "snippet": "Rafa Benítez hired as manager of Ipswich with club in relegation battle  AP News",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYTcyeFc4NS1uLU9MblZzRmZ5R3JTQzlwSXVyTTFLQlotc0E0VmxCM3BjUU5IRnY3c2l6c3FHY1NsODR5WFJuZmpmSmU2dEN5NGEtRlBlaHZtTWp4OVhSS1VlVzdrdkxGdWc5dk1yVjd3VnZzY21uOXNFTzVTZW04R0lHOXBNaUY3UDZrTVFBRzJkQQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:04:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
