@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T11:55:06.885Z",
+  "updatedAt": "2027-01-02T12:00:17.074Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.949Z"
+      "lastSuccess": "2027-01-02T12:00:17.140Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.970Z"
+      "lastSuccess": "2027-01-02T12:00:17.163Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.969Z"
+      "lastSuccess": "2027-01-02T12:00:17.155Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.007Z"
+      "lastSuccess": "2027-01-02T12:00:17.253Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.006Z"
+      "lastSuccess": "2027-01-02T12:00:17.208Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.974Z"
+      "lastSuccess": "2027-01-02T12:00:17.172Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.021Z"
+      "lastSuccess": "2027-01-02T12:00:17.166Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.972Z"
+      "lastSuccess": "2027-01-02T12:00:17.176Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.978Z"
+      "lastSuccess": "2027-01-02T12:00:17.164Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.048Z"
+      "lastSuccess": "2027-01-02T12:00:17.181Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.051Z"
+      "lastSuccess": "2027-01-02T12:00:17.242Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.025Z"
+      "lastSuccess": "2027-01-02T12:00:17.170Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.092Z"
+      "lastSuccess": "2027-01-02T12:00:17.290Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.992Z"
+      "lastSuccess": "2027-01-02T12:00:17.195Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.059Z"
+      "lastSuccess": "2027-01-02T12:00:17.260Z"
     },
     "AP": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2027-01-02T11:55:07.370Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T12:00:17.145Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.112Z"
+      "lastSuccess": "2027-01-02T12:00:17.306Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.074Z"
+      "lastSuccess": "2027-01-02T12:00:17.255Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:06.961Z"
+      "lastSuccess": "2027-01-02T12:00:17.186Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.083Z"
+      "lastSuccess": "2027-01-02T12:00:17.272Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.105Z"
+      "lastSuccess": "2027-01-02T12:00:17.292Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.066Z"
+      "lastSuccess": "2027-01-02T12:00:17.317Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.061Z"
+      "lastSuccess": "2027-01-02T12:00:17.275Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.070Z"
+      "lastSuccess": "2027-01-02T12:00:17.279Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.219Z"
+      "lastSuccess": "2027-01-02T12:00:18.589Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:55:07.927Z"
+      "lastSuccess": "2027-01-02T12:00:18.822Z"
     }
   },
   "items": [
@@ -117,6 +116,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b08c32290424f41d",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+      "snippet": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:54:55.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2718,20 +2730,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_47e68c84d7c085ee",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Trump’s Iran strikes set up showdown with incoming Democratic Congress",
-      "snippet": "President Trump’s decision to launch new strikes against Iran less than 48 hours before new Democratic majorities take power in Washington is as much a message to the new congressional majorities as it is to Tehran. The strikes, undertaken ",
-      "link": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2025/09/trumpdonald_schumercharles_jeffrieshakeem_092425gn01_w.jpg?w=900",
-      "publishedAt": "2027-01-02T03:08:00.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
     }
   ]
 }
