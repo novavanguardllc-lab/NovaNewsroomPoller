@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T12:00:17.074Z",
+  "updatedAt": "2027-01-02T12:05:06.908Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.140Z"
+      "lastSuccess": "2027-01-02T12:05:07.011Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.163Z"
+      "lastSuccess": "2027-01-02T12:05:07.046Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.155Z"
+      "lastSuccess": "2027-01-02T12:05:07.018Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.253Z"
+      "lastSuccess": "2027-01-02T12:05:06.988Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.208Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T12:05:07.050Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.172Z"
+      "lastSuccess": "2027-01-02T12:05:07.034Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.166Z"
+      "lastSuccess": "2027-01-02T12:05:06.986Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.176Z"
+      "lastSuccess": "2027-01-02T12:05:07.049Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.164Z"
+      "lastSuccess": "2027-01-02T12:05:07.188Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.181Z"
+      "lastSuccess": "2027-01-02T12:05:07.064Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.242Z"
+      "lastSuccess": "2027-01-02T12:05:07.020Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.170Z"
+      "lastSuccess": "2027-01-02T12:05:07.044Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.290Z"
+      "lastSuccess": "2027-01-02T12:05:07.072Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.195Z"
+      "lastSuccess": "2027-01-02T12:05:07.029Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.260Z"
+      "lastSuccess": "2027-01-02T12:05:07.067Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.145Z"
+      "lastSuccess": "2027-01-02T12:05:07.040Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.306Z"
+      "lastSuccess": "2027-01-02T12:05:07.123Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.255Z"
+      "lastSuccess": "2027-01-02T12:05:07.089Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.186Z"
+      "lastSuccess": "2027-01-02T12:05:07.003Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.272Z"
+      "lastSuccess": "2027-01-02T12:05:09.306Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.292Z"
+      "lastSuccess": "2027-01-02T12:05:07.137Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.317Z"
+      "lastSuccess": "2027-01-02T12:05:07.086Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.275Z"
+      "lastSuccess": "2027-01-02T12:05:07.083Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:17.279Z"
+      "lastSuccess": "2027-01-02T12:05:07.131Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:18.589Z"
+      "lastSuccess": "2027-01-02T12:05:07.198Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:00:18.822Z"
+      "lastSuccess": "2027-01-02T12:05:07.204Z"
     }
   },
   "items": [
@@ -116,6 +117,58 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ac1b80c4b0c9aa6e",
+      "source": "CBS News",
+      "sourceColor": "#4A6FA5",
+      "headline": "Extended interview: Outgoing Speaker Mike Johnson",
+      "snippet": "Outgoing House Speaker Mike Johnson reflects on his \"wild ride\" leading the House, shares why he believes history will be kind to President Trump, and previews the priorities of the new Congress and the future of the GOP.",
+      "link": "https://www.cbsnews.com/video/extended-interview-outgoing-speaker-mike-johnson/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T12:00:07.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cc24f7a5e5a77985",
+      "source": "Politico",
+      "sourceColor": "#A65A2E",
+      "headline": "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
+      "snippet": "White nationalist Nick Fuentes’ supporters have seized on young men’s disillusionment with the GOP and Trump administration this year.",
+      "link": "https://www.politico.com/news/2027/01/02/groypers-fuentes-gop-young-men-2028-01231672",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_df675070798e3639",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Millennials on the rise in Senate after midterm blue wave",
+      "snippet": "The Senate is about to get noticeably younger after the midterm elections ushered in the largest freshman class in decades. About 1 in 5 senators will be new in January, an unusual degree of turnover that is doubling the number of members i",
+      "link": "https://www.washingtonexaminer.com/news/senate/4841045/senate-millennial-ranks-grow-midterm-blue-wave/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T12:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_097ded1f6a9a3a95",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Republicans divided over which Democrat they want to face in 2028",
+      "snippet": "Republican strategists have not yet coalesced around a Democratic presidential nominee whom they would prefer their party to face in 2028. Some Republicans contend their party would benefit from Democrats anointing their most liberal candid",
+      "link": "https://www.washingtonexaminer.com/news/campaigns/presidential/4841515/republicans-divided-over-which-democrat-they-want-to-face-in-2028/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T12:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2677,59 +2730,6 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
-    },
-    {
-      "id": "story_71164679c1b5e65c",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Incoming House Intelligence panel chair worried about ‘crazy’ Iran response after US strikes",
-      "snippet": "Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, asymmetric” ways after the U.S. and Israel earlier in the evening resumed major combat operations agai",
-      "link": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/07/hill_nation_071526gn130_w.jpg?w=900",
-      "publishedAt": "2027-01-02T03:13:13.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_c0105dde383c7076",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "O3241O.T - | Stock Price & Latest News - Reuters",
-      "snippet": "O3241O.T - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXJ4eHhwOGdCWjFmTWFfRnJXSVl4bk84OVlDS1o5X01wcm5TVzdVWHJHWjhvajZYeU01NUFFR1FjN1U1VGpXaEVreUE2OE5xbmxSbTY0YWNDVTlmZzJROFJHR091RlN6alVtOUtzOURhaG9YaG9QTGFUMFd0R2xmTkVjUEgyRlhfdHEyNkhUclFEdw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T03:12:56.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a6d3c6f41898e6b4",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "2112.JSFx - | Stock Price & Latest News - Reuters",
-      "snippet": "2112.JSFx - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNazhyMVR3eUFrcUZsZ3h0ZDBlN0NCeWg3OFZ1R1lxcjNSeVBMR1dhU0lQVDhSX3pySGE3cFNCRWc1cjl6cjdIM0treU5wUmVUMmxBTVV2QzhRcVo1TndwQzNWVmtZaC1MdS1jM21taVcwS0k1QXBJWmNOY2NWN20tX05oMzhobm9B?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T03:10:09.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_e17e96c09f32a1b6",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Anthony Davis eager to get going right away with Warriors alongside Stephen Curry after trade - AP News",
-      "snippet": "Anthony Davis eager to get going right away with Warriors alongside Stephen Curry after trade  AP News",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2JETTRqVWFod0s3azNpeFNpZTBWbktEMVVaUGtyYkpfNV8wbFlrMVpQN1FGMkNHMnAtbzRuNlhIZktMcXJfUkxIcWI3SDlCdDhib2R6WmZrQzVrclBTcVhjV2RjRmR3NnBvUGZJbUlhV2JrNFFobXl6dHMzVlN6YzI1bFlrcFpvcy1rRUNWRGpJY2FLbEtNSDBkdjI?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T03:10:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
