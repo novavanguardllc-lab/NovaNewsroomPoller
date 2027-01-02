@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T13:05:07.771Z",
+  "updatedAt": "2027-01-02T13:10:10.563Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.869Z"
+      "lastSuccess": "2027-01-02T13:10:10.800Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.871Z"
+      "lastSuccess": "2027-01-02T13:10:10.760Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.860Z"
+      "lastSuccess": "2027-01-02T13:10:10.818Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.847Z"
+      "lastSuccess": "2027-01-02T13:10:10.886Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.889Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T13:10:10.888Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.886Z"
+      "lastSuccess": "2027-01-02T13:10:10.823Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.853Z"
+      "lastSuccess": "2027-01-02T13:10:10.880Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.888Z"
+      "lastSuccess": "2027-01-02T13:10:10.764Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.880Z"
+      "lastSuccess": "2027-01-02T13:10:10.861Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.973Z"
+      "lastSuccess": "2027-01-02T13:10:10.870Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.932Z"
+      "lastSuccess": "2027-01-02T13:10:10.884Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.929Z"
+      "lastSuccess": "2027-01-02T13:10:10.902Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.967Z"
+      "lastSuccess": "2027-01-02T13:10:10.948Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.906Z"
+      "lastSuccess": "2027-01-02T13:10:10.914Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.969Z"
+      "lastSuccess": "2027-01-02T13:10:10.944Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:08.274Z"
+      "lastSuccess": "2027-01-02T13:10:10.708Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:08.055Z"
+      "lastSuccess": "2027-01-02T13:10:11.122Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.989Z"
+      "lastSuccess": "2027-01-02T13:10:10.973Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.895Z"
+      "lastSuccess": "2027-01-02T13:10:10.740Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.979Z"
+      "lastSuccess": "2027-01-02T13:10:10.982Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:08.023Z"
+      "lastSuccess": "2027-01-02T13:10:11.025Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.933Z"
+      "lastSuccess": "2027-01-02T13:10:10.940Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.957Z"
+      "lastSuccess": "2027-01-02T13:10:11.069Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:07.965Z"
+      "lastSuccess": "2027-01-02T13:10:10.966Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:08.036Z"
+      "lastSuccess": "2027-01-02T13:10:11.125Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T13:05:08.097Z"
+      "lastSuccess": "2027-01-02T13:10:11.127Z"
     }
   },
   "items": [
@@ -134,6 +135,32 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_a87bf4b16cb1761e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Stepping away from alcohol for a month can unlock major benefits, expert says",
+      "snippet": "Even moderate drinkers may gain better sleep and liver health from Dry January, experts say, though heavy drinkers should consult a doctor first.",
+      "link": "https://www.foxnews.com/health/stepping-away-alcohol-month-unlock-major-benefits-expert-says",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T13:00:53.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b0a5a07ae29c39d0",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Bank of England faces biggest credibility test among G7 central banks, former officials warn",
+      "snippet": "Four ex-policymakers voice concerns over UK’s record on tackling inflation amid forecasts it could reach 5% next year\n\nSteady growth or rough landing? What City and Wall Street analysts are predicting for 2027\n\nThe Bank of England is facing",
+      "link": "https://www.theguardian.com/business/2027/jan/02/bank-of-england-g7-inflation",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T13:00:48.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_c86c0522ef05a730",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -154,6 +181,19 @@
       "snippet": "President Trump is holding a press conference Saturday following the U.S. and Israel’s joint New Year’s Day strikes against Iran, bringing major military action back into a conflict that had gone several months without significant attacks. ",
       "link": "https://thehill.com/homenews/administration/6312494-live-updates-trump-iran-strikes-new-congress/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27002380695691-e1798891289530.jpg?w=900",
+      "publishedAt": "2027-01-02T13:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_02b9e1a5475cff68",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Democrats ran on affordability. But some governors are sticking parents with the bills",
+      "snippet": "Maryland Gov. Wes Moore says regulatory uncertainty and fraud concerns drove his decision to reject the federal education tax credit for 2027 scholarships.",
+      "link": "https://www.foxnews.com/opinion/democrats-ran-affordability-governors-sticking-parents-bills",
+      "imageUrl": null,
       "publishedAt": "2027-01-02T13:00:00.000Z",
       "tier": "routine",
       "topic": "news",
@@ -2688,45 +2728,6 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZHFLbWxiLTlsU2t2WmRuWVZMbko0SnlBd2RWZzVXdmhZYlhTV2JxZEtGSC1Tc3dZUll4NW5odUpJNWpNejdackZoc1pOOVk4enJLRHptcW9STmliMFpVbHdyMHZVdk9pa1VLazhBZmtaVGQwUklZTEZXbkEzeHNJMUpWYjlUU081ejN3WXFhOHlIU0tmQmRCV3drZXFSR3NBSDV3N3pVazlTZGxkckFMTXpUcjJ3dW5hQVdNQUU4LWRZNndWSGc?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T05:35:37.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d212ed60e82a047f",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "India news: US-Israel strikes on Iran raise concerns for India",
-      "snippet": "A conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
-      "link": "https://www.dw.com/en/india-news-us-israel-strikes-on-iran-raise-concerns-for-india/live-80334337?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T05:35:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_fef3219923089c4c",
-      "source": "DW",
-      "sourceColor": "#B08A3E",
-      "headline": "Modi calls de-escalation as India braces for renewed Iran war impact",
-      "snippet": "PM Narendra Modi called for restrain as a conflict in the Middle East could raise energy costs, threaten millions of migrant workers and hit key export industries in one of the world's largest economies. DW has more.",
-      "link": "https://www.dw.com/en/modi-calls-de-escalation-as-india-braces-for-renewed-iran-war-impact/live-80334337?maca=en-rss-en-all-1573-rdf",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T05:35:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e7256f7543a09a81",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Paul George stars but gets hurt as streaking Celtics top Jazz - Reuters",
-      "snippet": "Paul George stars but gets hurt as streaking Celtics top Jazz  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGViQ2xhUkJudEREeFE0UncwWVlMeVlSd1NFa1hvUWpFS1g3cHd6Sk5PekEyNEU5aU10MHE1dEpDM09Wdm1Fa1ZMQ205UmRoU3VoUzg3MVA2eHNqS3ZDSWdzSGlQZnk5Y19GcnF4alZpandKQjFGRC1ENkc1cjZTZjM3eGlvQVc5dmhGOVFFMnF5ZWtyNmx4YXh2OEctdDg0RFpveGJKcWM0TnhwSFdYSmp0bw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T05:20:10.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
