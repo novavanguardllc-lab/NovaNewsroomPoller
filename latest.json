@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T16:45:10.564Z",
+  "updatedAt": "2027-01-02T16:50:09.759Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.663Z"
+      "lastSuccess": "2027-01-02T16:50:09.837Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.696Z"
+      "lastSuccess": "2027-01-02T16:50:09.872Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.681Z"
+      "lastSuccess": "2027-01-02T16:50:09.829Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.642Z"
+      "lastSuccess": "2027-01-02T16:50:09.839Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2027-01-02T16:45:10.699Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T16:50:09.869Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.702Z"
+      "lastSuccess": "2027-01-02T16:50:09.861Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.649Z"
+      "lastSuccess": "2027-01-02T16:50:09.842Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.709Z"
+      "lastSuccess": "2027-01-02T16:50:09.882Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.698Z"
+      "lastSuccess": "2027-01-02T16:50:09.840Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.736Z"
+      "lastSuccess": "2027-01-02T16:50:09.866Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.645Z"
+      "lastSuccess": "2027-01-02T16:50:09.885Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.685Z"
+      "lastSuccess": "2027-01-02T16:50:09.880Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.717Z"
+      "lastSuccess": "2027-01-02T16:50:09.948Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.694Z"
+      "lastSuccess": "2027-01-02T16:50:09.904Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.706Z"
+      "lastSuccess": "2027-01-02T16:50:09.920Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.655Z"
+      "lastSuccess": "2027-01-02T16:50:09.849Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.848Z"
+      "lastSuccess": "2027-01-02T16:50:09.991Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.761Z"
+      "lastSuccess": "2027-01-02T16:50:09.944Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.939Z"
+      "lastSuccess": "2027-01-02T16:50:10.283Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.771Z"
+      "lastSuccess": "2027-01-02T16:50:11.732Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.800Z"
+      "lastSuccess": "2027-01-02T16:50:09.998Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.776Z"
+      "lastSuccess": "2027-01-02T16:50:09.918Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.740Z"
+      "lastSuccess": "2027-01-02T16:50:09.951Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:10.722Z"
+      "lastSuccess": "2027-01-02T16:50:09.942Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:11.646Z"
+      "lastSuccess": "2027-01-02T16:50:10.073Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:45:11.088Z"
+      "lastSuccess": "2027-01-02T16:50:10.095Z"
     }
   },
   "items": [
@@ -117,6 +116,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5e2f98ddd4143461",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "US uncertain of Khamenei’s status after attempted assassination",
+      "snippet": "The U.S. does not have confirmation whether Iran’s Supreme Leader Ayatollah Mojtaba Khamenei is alive or dead, the White House said Saturday. The top leader of the Islamic Republic was targeted for assassination as part of major joint U.S.-",
+      "link": "https://thehill.com/policy/international/6312900-mojtaba-khamenei-status-unconfirmed-waltz/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001471451475_570b20-e1798846199638.jpg?w=900",
+      "publishedAt": "2027-01-02T16:42:37.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -198,6 +210,20 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_936af912bc287a23",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Attacks across Iraq kill at least 42 as US-Israeli war on Iran resumes",
+      "snippet": "Civilians and security personnel were among the casualties of attacks in 10 provinces, Iraqi army said.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/attacks-across-iraq-kill-at-least-42-as-us-israeli-war-on-iran-resumes?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T16:28:14.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
     },
     {
       "id": "story_52a5637298101e3f",
@@ -2697,32 +2723,6 @@
       "headline": "Five ways Trump, congressional GOP, and Janeese Lewis George could clash over DC’s future",
       "snippet": "Mayor-elect Janeese Lewis George is set to take the helm of Washington, D.C., in January. Her inauguration will usher in a new era of leadership, succeeding Mayor Muriel Bowser, who led the nation’s capital for nearly 12 years. Lewis George",
       "link": "https://www.washingtonexaminer.com/news/white-house/4838531/five-ways-trump-janeese-lewis-george-clash-dc-future/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_45202e4d3a32300c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "The liberal media’s renewed war on JK Rowling",
-      "snippet": "It’s 2026, and the media are still trying to cancel JK Rowling. They’re back on the warpath against the British author because HBO has released its Harry Potter remake, and it is already a smash hit. There’s a robust debate about the merits",
-      "link": "https://www.washingtonexaminer.com/in_focus/4849785/liberal-media-renewed-war-jk-rowling/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0324223a062b6cb6",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "This British promoter helped organize the 1985 Live Aid benefit concert",
-      "snippet": "Rock music promoter Harvey Goldsmith worked with artists including the Who and Paul McCartney over a six-decade career.",
-      "link": "https://www.washingtonpost.com/obituaries/2027/01/02/this-british-promoter-helped-organize-1985-live-aid-benefit-concert/",
       "imageUrl": null,
       "publishedAt": "2027-01-02T11:00:00.000Z",
       "tier": "routine",
