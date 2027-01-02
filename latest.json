@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T10:35:08.613Z",
+  "updatedAt": "2027-01-02T10:40:09.638Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.719Z"
+      "lastSuccess": "2027-01-02T10:40:09.731Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.735Z"
+      "lastSuccess": "2027-01-02T10:40:09.747Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.680Z"
+      "lastSuccess": "2027-01-02T10:40:09.737Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.720Z"
+      "lastSuccess": "2027-01-02T10:40:09.743Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.691Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T10:40:09.763Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.699Z"
+      "lastSuccess": "2027-01-02T10:40:09.749Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.693Z"
+      "lastSuccess": "2027-01-02T10:40:09.717Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.736Z"
+      "lastSuccess": "2027-01-02T10:40:09.764Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.739Z"
+      "lastSuccess": "2027-01-02T10:40:09.751Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.707Z"
+      "lastSuccess": "2027-01-02T10:40:09.755Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.687Z"
+      "lastSuccess": "2027-01-02T10:40:09.715Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.724Z"
+      "lastSuccess": "2027-01-02T10:40:09.759Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.789Z"
+      "lastSuccess": "2027-01-02T10:40:09.808Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.731Z"
+      "lastSuccess": "2027-01-02T10:40:09.776Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.749Z"
+      "lastSuccess": "2027-01-02T10:40:09.783Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.712Z"
+      "lastSuccess": "2027-01-02T10:40:10.085Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.815Z"
+      "lastSuccess": "2027-01-02T10:40:09.860Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.771Z"
+      "lastSuccess": "2027-01-02T10:40:09.826Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:09.069Z"
+      "lastSuccess": "2027-01-02T10:40:10.053Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.786Z"
+      "lastSuccess": "2027-01-02T10:40:09.831Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.826Z"
+      "lastSuccess": "2027-01-02T10:40:09.876Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.889Z"
+      "lastSuccess": "2027-01-02T10:40:09.827Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.797Z"
+      "lastSuccess": "2027-01-02T10:40:09.769Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.794Z"
+      "lastSuccess": "2027-01-02T10:40:09.792Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.930Z"
+      "lastSuccess": "2027-01-02T10:40:09.935Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T10:35:08.951Z"
+      "lastSuccess": "2027-01-02T10:40:09.929Z"
     }
   },
   "items": [
@@ -116,6 +117,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_9c0839f111b06623",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "New book revisits J.R.R. Tolkien, C.S. Lewis, and the other Inklings",
+      "snippet": "“The Lord of the Rings / Is one of those things: / if you like you do: / if you don’t, then you boo!” So reads a short poem John Ronald Reuel Tolkien jotted down after his expansive trilogy had finally been published and given uneven review",
+      "link": "https://www.washingtonexaminer.com/premium/4845094/tolkien-inklings-men-of-the-west-bradley-birzer-book-review/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T10:35:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2719,19 +2733,6 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcTdtX0ZZTU5UX1gwZ2cwUHRQNFJ0WDRjT3lHVE1VVE8zczQ0V0tFekJHQTdkOUhkTmVMak9CdVFUcVI5T1ZRblFTbmlWZFZEemM4LUlRWWIxVFB1dktMN3BYam12VGF4VmU1R09rLUZuU2JUT1ZZSGtOcmdpTVlPTmpCU0xCckpZd3d1RGgtSGt4bV8wT19KMg?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T01:42:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_a3f2da9bb45e7f65",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Cuba government - AP News",
-      "snippet": "Cuba government  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RVGl6U2hrckJtU1RnQmVLN2p5SDVCSmtpc2Y0emdLb1FhM1ZxVDY4ZzRXQUYyUzBxM1JvUnU3YW0wSDFGTEdpaTFTQ2ZxZFE?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:41:49.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
