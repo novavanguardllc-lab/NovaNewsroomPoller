@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T14:05:06.938Z",
+  "updatedAt": "2027-01-02T14:10:10.085Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.013Z"
+      "lastSuccess": "2027-01-02T14:10:10.152Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.023Z"
+      "lastSuccess": "2027-01-02T14:10:10.183Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.002Z"
+      "lastSuccess": "2027-01-02T14:10:10.181Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.034Z"
+      "lastSuccess": "2027-01-02T14:10:10.199Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2027-01-02T14:05:07.042Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T14:10:10.257Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.029Z"
+      "lastSuccess": "2027-01-02T14:10:10.211Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.043Z"
+      "lastSuccess": "2027-01-02T14:10:10.201Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.032Z"
+      "lastSuccess": "2027-01-02T14:10:10.189Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.030Z"
+      "lastSuccess": "2027-01-02T14:10:10.160Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.051Z"
+      "lastSuccess": "2027-01-02T14:10:10.241Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.053Z"
+      "lastSuccess": "2027-01-02T14:10:10.253Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.038Z"
+      "lastSuccess": "2027-01-02T14:10:10.195Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.118Z"
+      "lastSuccess": "2027-01-02T14:10:10.220Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.073Z"
+      "lastSuccess": "2027-01-02T14:10:10.235Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.097Z"
+      "lastSuccess": "2027-01-02T14:10:10.283Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.019Z"
+      "lastSuccess": "2027-01-02T14:10:10.616Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.145Z"
+      "lastSuccess": "2027-01-02T14:10:10.315Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.133Z"
+      "lastSuccess": "2027-01-02T14:10:10.296Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.397Z"
+      "lastSuccess": "2027-01-02T14:10:10.172Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:09.795Z"
+      "lastSuccess": "2027-01-02T14:10:10.303Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.150Z"
+      "lastSuccess": "2027-01-02T14:10:10.354Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.121Z"
+      "lastSuccess": "2027-01-02T14:10:10.258Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.117Z"
+      "lastSuccess": "2027-01-02T14:10:10.284Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.094Z"
+      "lastSuccess": "2027-01-02T14:10:10.293Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.258Z"
+      "lastSuccess": "2027-01-02T14:10:10.342Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T14:05:07.326Z"
+      "lastSuccess": "2027-01-02T14:10:10.381Z"
     }
   },
   "items": [
@@ -117,6 +116,58 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_588d34048377b6a1",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Why Trump’s Cuba and Iran strikes are one fight",
+      "snippet": "Four days after President Donald Trump ordered military strikes against Cuba, the United States and Israel launched renewed military operations against Iran. While much of the world is examining these developments as separate conflicts, doi",
+      "link": "https://www.washingtonexaminer.com/op-eds/4850077/cuba-iran-strikes-are-one-fight/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T14:06:42.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_579c904bd31265f6",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Iranians brace for wider war as US, Israel strike",
+      "snippet": "Iranians tell DW of a sleepless night and fears of further destruction but also hopes that renewed fighting could finally bring an end to months of uncertainty.",
+      "link": "https://www.dw.com/en/iranians-brace-for-wider-war-as-us-israel-strike/a-80335544?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T14:03:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_a8d87734cc9032e0",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "EU condemns ‘escalation’ after US strikes Iran: ‘A threat to peace and stability’",
+      "snippet": "European leaders condemned the “dramatic escalation” after the United States resumed military strikes against Iran on Friday, calling for diplomatic negotiations to address the Islamic nation’s nuclear program. “The dramatic escalation in t",
+      "link": "https://thehill.com/policy/defense/6312714-us-resumed-iran-strikes/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2024/05/vonderLeyen_ursula_european_union_eu_03212024_GettyImages-2095079014.jpg?w=900",
+      "publishedAt": "2027-01-02T14:02:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_544bfa56045871fc",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Crackdown on employers short-changing UK workers over holiday pay",
+      "snippet": "Move by the new Fair Work Agency comes after questions raised over treatment of agency staff\nThe UK’s new Fair Work Agency is launching a 2027 assault on employers suspected of withholding holiday pay, in an attempt to limit the apparent sh",
+      "link": "https://www.theguardian.com/business/2027/jan/02/employers-uk-holiday-pay-move-by-the-new-fair-work-agency",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T14:00:51.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -169,6 +220,19 @@
       "link": "https://www.washingtonexaminer.com/op-eds/4850080/iran-cuba-ties-us-national-security/",
       "imageUrl": null,
       "publishedAt": "2027-01-02T13:49:01.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ecd63b4b4d436267",
+      "source": "BBC",
+      "sourceColor": "#6A57B8",
+      "headline": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
+      "snippet": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
+      "link": "https://www.bbc.co.uk/news/articles/cx7vv79ge32yo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T13:42:07.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2667,71 +2731,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_fb0687617c6e7002",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade - Reuters",
-      "snippet": "India's Modi urges restraint in the Middle East, warns of risks to energy security, trade  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXBQT050RkxLQkNpTmZJWmZSaTB0dFZyLWxtaFlUcU5WT0ZGMHlYaGxucVVycEdWN04wdXJvemh6SExzMVdQdFpQb1k0WmR3d1JjMEFzVTZTYVc2d2QtdTJzVlI5V29oQmdQdDVEVHVBeGpIb3U0a3gxRVlqekJtNVh5YndaaC1GZ1JHeWJhMGF5WWo1a0ZaRmxnWnY0S05xek1ibzJvM0l2QUVJN1FXMDlHNVZ3aGVHWFJjZU1B?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T07:07:49.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_1a514a04eb28416b",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Air raid sirens sound amid sense of 'massive attack' across Israel",
-      "snippet": "As Iran responded to joint Israeli-US strikes on Saturday, air raid sirens sounded across Israel giving the sense that a \"massive attack\" was underway said FRANCE 24's Jerusalem correspondent Noga Tarnopolsky.",
-      "link": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
-      "imageUrl": "https://s.france24.com/media/display/0d4ea6dc-0690-11f2-b0fd-59ec80bf33d0/w:1024/p:16x9/2027-01-02T084243Z-990554046-RC28KPAXJIVR-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
-      "publishedAt": "2027-01-02T07:01:22.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_9f949f7b1cedfd22",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "SIBNPTEQ.MMV%5EL24 - | Stock Price & Latest News - Reuters",
-      "snippet": "SIBNPTEQ.MMV%5EL24 - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3A3Z3dUTG50UGxkU1hpTUZod2g1WlhTMVZoYXZLRGRGcGVhd1hWTTVEeXk3SzJoamRWZ3BtbnRVOTlLS1lWZEx1TmoycThQeHUwcEgwZTlaRF9QWmRIZy1PajVWYTZOejhKUTU2R3gtVGNMZ2o3eHBGVnUtZG1Fd3pWSTY0S0E?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T07:01:11.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_4a78d1d770fbc859",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
-      "snippet": "Mojtaba Khamenei succeeded his father, Ayatollah Ali Khamenei, who was assassinated in joint US-Israeli attacks.",
-      "link": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T07:00:26.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_54b51bc1bbba9251",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "6482.JAX - | Stock Price & Latest News - Reuters",
-      "snippet": "6482.JAX - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3pHVXJkUUlUd05MUlR4TEpwb1hQZFlzVllrc01SdDc5eVhzelNJZ3NXb3FLdHpHUVAtZ2pSTW42WU13LW90M0I3OXJxejNKZk5rNXNzbUc0cVhIZkZrWjFkUjladEF5LUZqVnYyc0hzVFR2V21xdFEtSnJ5R01WZWNOV256MDg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T07:00:07.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
