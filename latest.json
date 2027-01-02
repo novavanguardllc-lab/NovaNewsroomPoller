@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T12:55:07.741Z",
+  "updatedAt": "2027-01-02T13:00:17.885Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.828Z"
+      "lastSuccess": "2027-01-02T13:00:17.963Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.844Z"
+      "lastSuccess": "2027-01-02T13:00:18.012Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.819Z"
+      "lastSuccess": "2027-01-02T13:00:17.973Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.869Z"
+      "lastSuccess": "2027-01-02T13:00:18.027Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.843Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T13:00:17.992Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.880Z"
+      "lastSuccess": "2027-01-02T13:00:17.996Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.871Z"
+      "lastSuccess": "2027-01-02T13:00:17.976Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.850Z"
+      "lastSuccess": "2027-01-02T13:00:17.998Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.848Z"
+      "lastSuccess": "2027-01-02T13:00:18.000Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.899Z"
+      "lastSuccess": "2027-01-02T13:00:18.018Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.885Z"
+      "lastSuccess": "2027-01-02T13:00:18.049Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.866Z"
+      "lastSuccess": "2027-01-02T13:00:17.985Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.944Z"
+      "lastSuccess": "2027-01-02T13:00:18.100Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.862Z"
+      "lastSuccess": "2027-01-02T13:00:18.009Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.905Z"
+      "lastSuccess": "2027-01-02T13:00:18.088Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.833Z"
+      "lastSuccess": "2027-01-02T13:00:18.408Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.994Z"
+      "lastSuccess": "2027-01-02T13:00:18.111Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.943Z"
+      "lastSuccess": "2027-01-02T13:00:18.081Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.839Z"
+      "lastSuccess": "2027-01-02T13:00:17.990Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.954Z"
+      "lastSuccess": "2027-01-02T13:00:18.086Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.997Z"
+      "lastSuccess": "2027-01-02T13:00:18.123Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.939Z"
+      "lastSuccess": "2027-01-02T13:00:18.062Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.960Z"
+      "lastSuccess": "2027-01-02T13:00:18.093Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:07.949Z"
+      "lastSuccess": "2027-01-02T13:00:18.097Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:08.094Z"
+      "lastSuccess": "2027-01-02T13:00:18.684Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T12:55:08.088Z"
+      "lastSuccess": "2027-01-02T13:00:20.176Z"
     }
   },
   "items": [
@@ -116,6 +117,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6bf221f0a252014c",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "What a credit freeze can’t protect you from",
+      "snippet": "Kurt \"CyberGuy\" Knutsson explains why a credit freeze won't stop criminals from draining your bank account, hijacking your phone number or tricking you.",
+      "link": "https://www.foxnews.com/tech/what-credit-freeze-cant-protect-you",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T12:47:29.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2717,19 +2731,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_99b7da064168922b",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "PGAS.MU%5EK07 - | Stock Price & Latest News - Reuters",
-      "snippet": "PGAS.MU%5EK07 - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUXI2VUVxNDhCOWtpcGhNYVlISDdfT3dlUlZ0bUg4WFlpU05rb2U1Y2o1MGVtbGlwRDlYN3Y1dW1FeThkclRNc1dHRnF6OG9jNlNJMUNqRmtPc2E1TDl6elE0SHV4aXpQNk4zZ041d1pZd0RQRnFmaVVBYjBkSjV1Rg?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T05:00:29.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
     }
   ]
 }
