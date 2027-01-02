@@ -1,112 +1,152 @@
 {
-  "updatedAt": "2027-01-02T17:05:07.790Z",
+  "updatedAt": "2027-01-02T17:10:09.818Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.895Z"
+      "lastSuccess": "2027-01-02T17:10:09.933Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.923Z"
+      "lastSuccess": "2027-01-02T17:10:09.947Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.868Z"
+      "lastSuccess": "2027-01-02T17:10:09.939Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.965Z"
+      "lastSuccess": "2027-01-02T17:10:09.908Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.886Z"
+      "lastSuccess": "2027-01-02T17:10:09.950Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.884Z"
+      "lastSuccess": "2027-01-02T17:10:09.942Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.871Z"
+      "lastSuccess": "2027-01-02T17:10:09.911Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.901Z"
+      "lastSuccess": "2027-01-02T17:10:09.955Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.898Z"
+      "lastSuccess": "2027-01-02T17:10:09.991Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.930Z"
+      "lastSuccess": "2027-01-02T17:10:09.999Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.967Z"
+      "lastSuccess": "2027-01-02T17:10:09.913Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.912Z"
+      "lastSuccess": "2027-01-02T17:10:09.926Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.019Z"
+      "lastSuccess": "2027-01-02T17:10:09.989Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.946Z"
+      "lastSuccess": "2027-01-02T17:10:09.964Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.988Z"
+      "lastSuccess": "2027-01-02T17:10:09.966Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.906Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-02T17:10:10.144Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.051Z"
+      "lastSuccess": "2027-01-02T17:10:10.031Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.987Z"
+      "lastSuccess": "2027-01-02T17:10:09.980Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.916Z"
+      "lastSuccess": "2027-01-02T17:10:10.352Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.993Z"
+      "lastSuccess": "2027-01-02T17:10:09.995Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.094Z"
+      "lastSuccess": "2027-01-02T17:10:10.047Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.033Z"
+      "lastSuccess": "2027-01-02T17:10:10.052Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:07.996Z"
+      "lastSuccess": "2027-01-02T17:10:10.008Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.006Z"
+      "lastSuccess": "2027-01-02T17:10:10.007Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.163Z"
+      "lastSuccess": "2027-01-02T17:10:10.119Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T17:05:08.108Z"
+      "lastSuccess": "2027-01-02T17:10:10.118Z"
     }
   },
   "items": [
+    {
+      "id": "story_11dcd0b63d4c5d1b",
+      "source": "ABC News",
+      "sourceColor": "#3E5A7A",
+      "headline": " Whole Earth Catalog founder, counterculture hero Stewart Brand dies at age 88",
+      "snippet": "He co-founded The WELL, a computer-based forum that preceded the internet.",
+      "link": "https://abcnews.com/Health/wireStory/earth-catalog-founder-counterculture-hero-stewart-brand-dies-139315356",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T17:05:43.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_45d3a91d82f5eef5",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "More storms threaten flood-stricken California as holiday travelers head home",
+      "snippet": "In Pasadena, the 138th Rose Parade and Rose Bowl Game were scheduled to take place Saturday after severe weather forced the first postponements in the history of both New Year's Day traditions.",
+      "link": "https://www.pbs.org/newshour/nation/more-storms-threaten-flood-stricken-california-as-holiday-travelers-head-home",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T17:03:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_696af1eeb50cd53e",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Trump defends Iran strikes: ‘We’re not dropping any war’",
+      "snippet": "President Trump aggressively defended the resumption of U.S. strikes in Iran at a news conference on Saturday, laying out a number of arguments in an effort to justify the major escalation in military action.  “A lot of people say you’re go",
+      "link": "https://thehill.com/homenews/administration/6312920-trump-defends-iran-strikes/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27002560156728-e1798909044623.jpg?w=900",
+      "publishedAt": "2027-01-02T17:03:04.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 3
+    },
     {
       "id": "story_cfefd9d9b2079d7a",
       "source": "Fox News",
@@ -116,6 +156,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e9f59faf4d94edab",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "Claudia Schiffer, Jessica Alba and more Hollywood stars turn heads with their mini-me daughters in 2026",
+      "snippet": "Claudia Schiffer, Sienna Miller and more make iconic mom-daughter duos with their children. The stylish team turned heads in the year 2026.",
+      "link": "https://www.foxnews.com/entertainment/claudia-schiffer-jessica-alba-more-hollywood-stars-turn-heads-mini-me-daughters-2026",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T17:00:04.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -172,6 +225,19 @@
       "topic": "news",
       "corroboratedCount": 2,
       "alertedTier": "developing"
+    },
+    {
+      "id": "story_51f7df118fd5e507",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Republicans slow to back new Iran strikes as Democrats set to lead Congress",
+      "snippet": "Trump's party increasingly divided over renewed strikes as Democrats pledge to challenge president's military campaign.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/republicans-slow-to-back-new-iran-strikes-as-democrats-set-to-lead-congress?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T16:47:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_3924ae5159515f5f",
@@ -2661,72 +2727,6 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9WcHBEVnZQT09NdUZCbkkyckY1eGdmWHVBV1lUN19wa1ZuU3l6ZmlxNWhxZnVKLXYycHNnd1JuWjNmbkZ2RndKWVh2OA?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T11:07:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_66cb3f01041ca7c8",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "GBU-43: What is the 'mother of all bombs' used in Iran?",
-      "snippet": "Weighing nearly 10 tonnes and capable of causing widespread destruction within a 150-metre radius, the GBU-43 is the largest non-nuclear bomb in the US arsenal. Developed in the early 2000s, the weapon was dropped on an Iranian island on Sa",
-      "link": "https://www.france24.com/en/middle-east/20270102-gbu-43-what-is-the-mother-of-all-bombs-used-in-iran",
-      "imageUrl": "https://s.france24.com/media/display/e6118002-0695-11f2-b69f-b345180e84f4/w:1024/p:16x9/AFP-20260201-STK109888M-v1-HighRes-AMassiveOrdnanceAirBlastMoabWeaponIsPrepared.jpg",
-      "publishedAt": "2027-01-02T11:05:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_469e75620c3ab1c3",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Looking ahead to religion and politics in 2027",
-      "snippet": "As the 120th Congress convenes and the Supreme Court continues its 2026-27 term, several developments in the relationship between religion and public life will shape debates in the months ahead. These include pending religious liberty cases",
-      "link": "https://www.washingtonexaminer.com/premium/4846403/faith-on-the-docket-in-the-chamber/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T11:05:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_e282d8655ce9b4ff",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
-      "snippet": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T11:04:59.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_0eddcf3488bcece1",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "The war in Iran reignites with \"very intensive strikes\" by the US and Israel",
-      "snippet": "Paymon Azmoudeh, specialist in Middle Eastern geopolitical, governance and civil society issues, gives us more.",
-      "link": "https://www.france24.com/en/the-war-in-iran-reignites-with-very-intensive-strikes-by-the-us-and-israel",
-      "imageUrl": "https://s.france24.com/media/display/aad6053a-069a-11f2-b462-595a5dbdf734/w:1024/p:16x9/EN-20270102-110820-111811-CS.jpg",
-      "publishedAt": "2027-01-02T11:03:28.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 3,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_25e507ec6d08e9b5",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Domestic News - AP News",
-      "snippet": "Domestic News  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBkbTJuVG9sUVRuSjB1SWFfWTVGODE3OXFabWxIZXV2SUNKZ3hKQnZ3OWt6V1RKSDFhbDhVNmNTRHJLM2F6ZGY0d3IwVjk?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T11:03:02.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
