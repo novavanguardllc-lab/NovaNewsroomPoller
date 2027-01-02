@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T09:45:10.321Z",
+  "updatedAt": "2027-01-02T09:50:09.694Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.420Z"
+      "lastSuccess": "2027-01-02T09:50:09.809Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.442Z"
+      "lastSuccess": "2027-01-02T09:50:09.846Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.412Z"
+      "lastSuccess": "2027-01-02T09:50:09.818Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.421Z"
+      "lastSuccess": "2027-01-02T09:50:09.779Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.428Z"
+      "lastSuccess": "2027-01-02T09:50:09.796Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.426Z"
+      "lastSuccess": "2027-01-02T09:50:09.802Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.404Z"
+      "lastSuccess": "2027-01-02T09:50:09.775Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.444Z"
+      "lastSuccess": "2027-01-02T09:50:09.824Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.441Z"
+      "lastSuccess": "2027-01-02T09:50:09.825Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.463Z"
+      "lastSuccess": "2027-01-02T09:50:09.831Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.423Z"
+      "lastSuccess": "2027-01-02T09:50:09.777Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.448Z"
+      "lastSuccess": "2027-01-02T09:50:09.794Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.479Z"
+      "lastSuccess": "2027-01-02T09:50:09.880Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.456Z"
+      "lastSuccess": "2027-01-02T09:50:09.841Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.466Z"
+      "lastSuccess": "2027-01-02T09:50:09.843Z"
     },
     "AP": {
-      "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.783Z"
+      "online": false,
+      "lastError": "Status code 429",
+      "lastErrorAt": "2027-01-02T09:50:10.239Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.548Z"
+      "lastSuccess": "2027-01-02T09:50:09.918Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.483Z"
+      "lastSuccess": "2027-01-02T09:50:09.886Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.761Z"
+      "lastSuccess": "2027-01-02T09:50:10.143Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.506Z"
+      "lastSuccess": "2027-01-02T09:50:09.902Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.538Z"
+      "lastSuccess": "2027-01-02T09:50:09.930Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.528Z"
+      "lastSuccess": "2027-01-02T09:50:09.833Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.486Z"
+      "lastSuccess": "2027-01-02T09:50:09.834Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:10.536Z"
+      "lastSuccess": "2027-01-02T09:50:09.877Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:11.362Z"
+      "lastSuccess": "2027-01-02T09:50:09.956Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T09:45:11.266Z"
+      "lastSuccess": "2027-01-02T09:50:09.973Z"
     }
   },
   "items": [
@@ -116,6 +117,32 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_bc3e4108a9980ae3",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Colombia’s president says strike on drug trafficking group kills 31",
+      "snippet": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T09:48:13.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_6bb412753395581a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+      "snippet": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T09:43:48.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -700,6 +727,19 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T07:57:35.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_5869c52c0b3a2454",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+      "snippet": "US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the Senate and they are alrea",
+      "link": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+      "imageUrl": "https://s.france24.com/media/display/102cce64-0691-11f2-968f-dda51d11c6f2/w:1024/p:16x9/2027-01-02T031130Z-345891150-RC21KPALTZTL-RTRMADP-3-IRAN-CRISIS-WASHINGTON.jpg",
+      "publishedAt": "2027-01-02T07:48:09.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2696,45 +2736,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_1b0e3b74f3d7e763",
-      "source": "BBC",
-      "sourceColor": "#6A57B8",
-      "headline": "How Pepsi lost its fizz in the soda wars",
-      "snippet": "The brand faces the loss of major contracts, a shift in consumer habits and household cost of living pressures.",
-      "link": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:07:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_d5149438be8260e8",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "California hit by flash floods on New Year’s Day",
-      "snippet": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:07:09.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2efff79b69a1ef3e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "US and Israel launch new joint strikes against Iran, in photos - AP News",
-      "snippet": "US and Israel launch new joint strikes against Iran, in photos  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeDBTVlUwQzBzbk80dG9vNXNkVzViTm82aGdYZGVzMk9XZTMtWkVFcmZJN1hPa2RBN3phQ1F5U1JIR0tDc3FRU2x0TXd6VXBnOEhyNVh6TjFCYzhHUXJvNHI1THNkRTNENnc3WGVCM3VHaTh1aGVHazFyQWloZTZVREYxekswVGpPZTlOMWJDZW0tSnQ2TUFSLUVOZDFLdVIzQjdTNE8zUm5Ra2E5RUJwX0oxYUZ2djBw?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T01:05:00.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
     }
   ]
 }
