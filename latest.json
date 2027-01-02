@@ -1,112 +1,152 @@
 {
-  "updatedAt": "2027-01-02T18:15:09.509Z",
+  "updatedAt": "2027-01-02T18:20:10.148Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.615Z"
+      "lastSuccess": "2027-01-02T18:20:10.296Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.674Z"
+      "lastSuccess": "2027-01-02T18:20:10.312Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.619Z"
+      "lastSuccess": "2027-01-02T18:20:10.307Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.598Z"
+      "lastSuccess": "2027-01-02T18:20:10.269Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.655Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T18:20:10.277Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.658Z"
+      "lastSuccess": "2027-01-02T18:20:10.275Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.596Z"
+      "lastSuccess": "2027-01-02T18:20:10.265Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.656Z"
+      "lastSuccess": "2027-01-02T18:20:10.314Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.594Z"
+      "lastSuccess": "2027-01-02T18:20:10.349Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.669Z"
+      "lastSuccess": "2027-01-02T18:20:10.325Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.634Z"
+      "lastSuccess": "2027-01-02T18:20:10.287Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.653Z"
+      "lastSuccess": "2027-01-02T18:20:10.311Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.731Z"
+      "lastSuccess": "2027-01-02T18:20:10.387Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.650Z"
+      "lastSuccess": "2027-01-02T18:20:10.334Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.690Z"
+      "lastSuccess": "2027-01-02T18:20:10.367Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:10.020Z"
+      "lastSuccess": "2027-01-02T18:20:10.653Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.757Z"
+      "lastSuccess": "2027-01-02T18:20:10.427Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.753Z"
+      "lastSuccess": "2027-01-02T18:20:10.347Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.633Z"
+      "lastSuccess": "2027-01-02T18:20:10.707Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.770Z"
+      "lastSuccess": "2027-01-02T18:20:12.038Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.811Z"
+      "lastSuccess": "2027-01-02T18:20:10.450Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.732Z"
+      "lastSuccess": "2027-01-02T18:20:10.428Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.729Z"
+      "lastSuccess": "2027-01-02T18:20:10.327Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:09.727Z"
+      "lastSuccess": "2027-01-02T18:20:10.352Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:10.788Z"
+      "lastSuccess": "2027-01-02T18:20:10.478Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T18:15:10.540Z"
+      "lastSuccess": "2027-01-02T18:20:10.459Z"
     }
   },
   "items": [
+    {
+      "id": "story_dee7c9ce55429045",
+      "source": "UPI",
+      "sourceColor": "#5A5A5A",
+      "headline": "France, Italy, Greece sent ships to defend Cyprus after failed attack",
+      "snippet": "France, Italy and Greece are sending war ships to Cyprus, an EU member, after explosions were heard near the area amid new fighting in Iran.",
+      "link": "https://www.upi.com/Top_News/World-News/2027/01/02/cyprus-france-italy-greece-send-ships/4391798913185/",
+      "imageUrl": "https://cdnph.upi.com/ph/st/th/4391798913185/2027/upi_com/7dd788bf42dc11507b78429ee3ab7a6f/v1.5/France-Italy-Greece-sent-ships-to-defend-Cyprus-after-failed-attack.jpg",
+      "publishedAt": "2027-01-02T18:16:30.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_acdb4f7f917a1979",
+      "source": "PBS",
+      "sourceColor": "#4A7A8C",
+      "headline": "Gov. Deb Haaland takes office with focus on affordability after historic New Mexico election",
+      "snippet": "Deb Haaland was sworn into office Friday as New Mexico's governor, making history as the first Native American woman to lead a U.S. state and promising to put \"money back into people's pockets in every way we can.\"",
+      "link": "https://www.pbs.org/newshour/politics/gov-deb-haaland-takes-office-with-focus-on-affordability-after-historic-new-mexico-election",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T18:09:31.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_ea668d633567412a",
+      "source": "Al Jazeera",
+      "sourceColor": "#C99A2E",
+      "headline": "Mojtaba Khamenei: Iran’s supreme leader Trump claims ‘killed’ by US, Israel",
+      "snippet": "Iran has yet to confirm the death of Iran's supreme leader after US President Donald Trump said he was killed in strike.",
+      "link": "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T18:05:07.000Z",
+      "tier": "major",
+      "topic": "news",
+      "corroboratedCount": 5
+    },
     {
       "id": "story_48a331c5354cd495",
       "source": "CBS News",
@@ -600,6 +640,19 @@
       "link": "https://thehill.com/opinion/campaign/6310767-gop-ellectoral-math-texas/",
       "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-1368403159.jpg?w=900",
       "publishedAt": "2027-01-02T17:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c3aa99bc495cf8bd",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws - Reuters",
+      "snippet": "Anthropic's Amodei says new China chip curbs should ease concerns over strong US AI safety laws  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVm9IYW5pRVA1RlZrRGFmcFphek5CX25zbFB4VHFWdVVTdHBKdlgxZlg5UmVWWkl1Z0JrMWlJam1MbmRJNlk0U2s1b1JyaXJUWlFYWjJMOEpTdWRXQWhQZlpORTUzX1lLa09ieEhZUjB0QXBRbzlnUWNSRzNqMWdsbUQyM3lHbzM1TnJ6M3kxenFNQUFlZEgwaEo0c3N0YlFnWnd2NjltaTFtSVlIdmRTYldKVEtabmpobG9RSTVn?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T16:59:45.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -1303,6 +1356,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_935b5e265fa9b31b",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Iran intends to rebuild nuclear weapon facilities, CIA director says - Reuters",
+      "snippet": "Iran intends to rebuild nuclear weapon facilities, CIA director says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNFlhY2R1b212OFQxbWRja1ZvNl8zLTBlSE5pdjFSbl9PTUdqZ3pKVzhqSzhvcll2SU51ZHNOZHhOVVdFM0k3aFVVTV96Vk91bjhLd3NVZ05ZVWZUdHFBc0QtRXlFdHlIUldyR0VzRHBPR1hhalhWdW5vclVSSXl3blFxMlllb3JzZ1lKU0h3czRtVE1KMXp0UWVER0tabUNJc2ZmTmo1UnRBWE9wdm82T0dva1FlWmQ4Rmc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T15:39:55.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_61e37b95a63e4ff4",
@@ -2661,71 +2727,6 @@
       "link": "https://www.foxnews.com/tech/what-credit-freeze-cant-protect-you",
       "imageUrl": null,
       "publishedAt": "2027-01-02T12:47:29.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_2e1fe3f610a10fc5",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "North Carolina strives to continue winning ways vs. BC - Reuters",
-      "snippet": "North Carolina strives to continue winning ways vs. BC  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNekhiX3Jaa2lWN3NMZl9aZ2FldkRaVEZVcVlNWTYwQ1ZBdjdQckxOdUhELWlTSndjNnUyeXZVTGtNYzZVTjR3QWgxWmpoRHhoM1dFUEEtMl9HYXRBWkU4S2pSZS1zUzU2SGhYaXVVam5IZmNUdDVZR054X2RBZktrbXVWQmhmNFczeTlQNkRrMkE4ZWhBakJrWFNod2dzYlFiNmo1cnl3NE9CS3dnOGc?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:43:57.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f42bc4a2a027feb1",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
-      "snippet": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
-      "link": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:39:03.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_777b7ce408c2261e",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "This year’s transfer of power in Congress will be peaceful. Fears for the future remain - AP News",
-      "snippet": "This year’s transfer of power in Congress will be peaceful. Fears for the future remain  AP News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZml5Yk9PZWF3SFN6RDlCYTBUVUpCdDFjUGxkQS1INnFLSF9veEFhWUtZZGE2UUprYjNWWDhzSE1WNjJwSDdvdlBvbnlZdmFtOExxMl9TMjJObWk3US1NS2o3RzF4OC1XZldmOW92bTJfME5aaERfMnFyVFNWQ1J5TFJzYXlvN0xqSEdvMGd1eGU0Mkd5YjR5OTE1OEprMDk5SUZobUpKMHJmcllSandWUzlPRQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:39:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_573926decb586d3d",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": "Relatives of people affected by avalanche in Kashmir share their experiences - AP News",
-      "snippet": "Relatives of people affected by avalanche in Kashmir share their experiences  AP News",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYUlyVFdjZjU3WHhucjRzNTREOUxPRXNNd0tDaXdsajUyVUFLaDNubDJXVXU4MGpHQjRJS2l4U3BtR29qSTRIU0RfbFlfdnZMOUZRM1ZPcFZOVWFhSzN0a1RFVG14dHdKUW50VElVblVpZmJzMnJJbFdqQjJoRkJoZmlVNDRmcUtqakpycmd2Ym9ETG8tVmdEZjAzcXBWckFfUENLWFJZbnlHU1lENjkwZE9HVTZVWEtmTFQzeUNNNmJodW41MmhOS2lyUUtSYU0?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:38:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_abf16765d608d33a",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
-      "snippet": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
-      "link": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T12:36:43.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
