@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T11:05:06.729Z",
+  "updatedAt": "2027-01-02T11:10:10.091Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.818Z"
+      "lastSuccess": "2027-01-02T11:10:10.163Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.924Z"
+      "lastSuccess": "2027-01-02T11:10:10.177Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.834Z"
+      "lastSuccess": "2027-01-02T11:10:10.173Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.849Z"
+      "lastSuccess": "2027-01-02T11:10:10.201Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.916Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T11:10:10.257Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.865Z"
+      "lastSuccess": "2027-01-02T11:10:10.192Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.914Z"
+      "lastSuccess": "2027-01-02T11:10:10.216Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.922Z"
+      "lastSuccess": "2027-01-02T11:10:10.194Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.920Z"
+      "lastSuccess": "2027-01-02T11:10:10.178Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.929Z"
+      "lastSuccess": "2027-01-02T11:10:10.222Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.889Z"
+      "lastSuccess": "2027-01-02T11:10:10.256Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.887Z"
+      "lastSuccess": "2027-01-02T11:10:10.213Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.947Z"
+      "lastSuccess": "2027-01-02T11:10:10.291Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.911Z"
+      "lastSuccess": "2027-01-02T11:10:10.253Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.904Z"
+      "lastSuccess": "2027-01-02T11:10:10.289Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.872Z"
+      "lastSuccess": "2027-01-02T11:10:10.200Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:07.005Z"
+      "lastSuccess": "2027-01-02T11:10:10.337Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.964Z"
+      "lastSuccess": "2027-01-02T11:10:10.300Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.809Z"
+      "lastSuccess": "2027-01-02T11:10:10.208Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.992Z"
+      "lastSuccess": "2027-01-02T11:10:10.327Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:07.044Z"
+      "lastSuccess": "2027-01-02T11:10:10.340Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.993Z"
+      "lastSuccess": "2027-01-02T11:10:10.258Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.976Z"
+      "lastSuccess": "2027-01-02T11:10:10.281Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:06.986Z"
+      "lastSuccess": "2027-01-02T11:10:10.298Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:07.078Z"
+      "lastSuccess": "2027-01-02T11:10:10.411Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T11:05:07.082Z"
+      "lastSuccess": "2027-01-02T11:10:10.385Z"
     }
   },
   "items": [
@@ -121,6 +122,33 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_469e75620c3ab1c3",
+      "source": "Wash Examiner",
+      "sourceColor": "#6A5A3E",
+      "headline": "Looking ahead to religion and politics in 2027",
+      "snippet": "As the 120th Congress convenes and the Supreme Court continues its 2026-27 term, several developments in the relationship between religion and public life will shape debates in the months ahead. These include pending religious liberty cases",
+      "link": "https://www.washingtonexaminer.com/premium/4846403/faith-on-the-docket-in-the-chamber/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:05:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_487528cdf1e322b4",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "snippet": "Reaction to renewed US and Israeli strikes on Iran  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:01:43.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2,
+      "alertedTier": "developing"
+    },
+    {
       "id": "story_c92eda8ed01b8683",
       "source": "AP",
       "sourceColor": "#2A8F89",
@@ -129,6 +157,32 @@
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aUE95RnBsNG43aExLc2FpVnVpRDlBdi1RWE9ISWxnNUdlbzNUajk2c04yMVlrTHEtOEV0NEFOVlZwMUNWeWNsZDJZOUI?oc=5",
       "imageUrl": null,
       "publishedAt": "2027-01-02T11:01:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_b6f56f833d476b16",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Republicans controlled Congress – but Trump’s leadership vacuum led to chaos",
+      "snippet": "‘We did some good things, made the tax cuts permanent, but in the end, I give us a D,’ congressman Don Bacon says\nWhen Donald Trump returned to the White House, Congress’s Republican majorities appeared primed to work hand-in-hand with him ",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/trump-republicans-leadership",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:00:47.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_e71eaf2efb06883d",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Doctors aim to build ‘living heart’ to help babies born with cardiac defects",
+      "snippet": "US-funded project plans to create tissue to repair or replace parts of organ and end need for repeated operations\nDoctors have begun a highly ambitious project to build a living heart in the laboratory in the hope of producing tissues and u",
+      "link": "https://www.theguardian.com/science/2027/jan/02/project-living-heart-laboratory-cardiac-defects-children",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:00:46.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -167,6 +221,32 @@
       "snippet": "It’s 2026, and the media are still trying to cancel JK Rowling. They’re back on the warpath against the British author because HBO has released its Harry Potter remake, and it is already a smash hit. There’s a robust debate about the merits",
       "link": "https://www.washingtonexaminer.com/in_focus/4849785/liberal-media-renewed-war-jk-rowling/",
       "imageUrl": null,
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_0324223a062b6cb6",
+      "source": "Washington Post",
+      "sourceColor": "#5A3E3E",
+      "headline": "This British promoter helped organize the 1985 Live Aid benefit concert",
+      "snippet": "Rock music promoter Harvey Goldsmith worked with artists including the Who and Paul McCartney over a six-decade career.",
+      "link": "https://www.washingtonpost.com/obituaries/2027/01/02/this-british-promoter-helped-organize-1985-live-aid-benefit-concert/",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_aabe8619b5a6cbd4",
+      "source": "The Hill",
+      "sourceColor": "#5E7A3E",
+      "headline": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
+      "snippet": "As Democrats prepare to take control of Congress next week, they face an approaching debt ceiling fight that highlights how both parties have failed to tackle America’s ballooning deficit.  The looming fiscal cliff adds another item to lawm",
+      "link": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
+      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/GettyImages-2290685141-e1797951549688.jpg?w=900",
       "publishedAt": "2027-01-02T11:00:00.000Z",
       "tier": "routine",
       "topic": "news",
@@ -2653,85 +2733,6 @@
       "link": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T02:33:52.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_8bbf7d88bfd1d2a6",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Israel says Iran assault will take time - Reuters",
-      "snippet": "Israel says Iran assault will take time  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:33:43.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2,
-      "alertedTier": "developing"
-    },
-    {
-      "id": "story_01992804ab73206c",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Iran hits Israel and the UAE in retaliatory strikes",
-      "snippet": "The Islamic Revolutionary Guard Corps launched a large retaliation against Israel and the United Arab Emirates after massive joint U.S.-Israeli strikes on Iran. Shortly after the first round of U.S.-Israeli strikes against Iran, the Guard a",
-      "link": "https://www.washingtonexaminer.com/news/world/4849922/iran-hits-israel-uae-retaliatory-strikes-air-defense-system-detected-threat/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:32:09.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 5
-    },
-    {
-      "id": "story_18d645d6d4ccb142",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM0Y5Q0JJX2NMV3JPWW1RaW5MNXVJQUdpYnUyaU9BVE9JTGFaN25QSGdYVUNjX0oxcDh0YUlJLVZPWmVEcHhVLWZod2lIZmd4Z3VveVNpamFjRzV6S3R6S3hFdDcwcThiRzB2TDVGbWdqNVJGdnRzLUN2Q3FBX3pDY000YndWckUtV3FSQURNa00tYm5tYkJqLVNOTGh0MnBwZ2c?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:29:32.000Z",
-      "tier": "developing",
-      "topic": "news",
-      "corroboratedCount": 2
-    },
-    {
-      "id": "story_ccaa2b421828509b",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "US and Israel launch strikes on Iran",
-      "snippet": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
-      "link": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-      "imageUrl": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
-      "publishedAt": "2027-01-02T02:29:23.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 9
-    },
-    {
-      "id": "story_25dc1df82a73ce74",
-      "source": "AP",
-      "sourceColor": "#2A8F89",
-      "headline": " - AP News",
-      "snippet": "AP News",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcGR3VlhXYVdwdzF5bmZMWkNsUnB0TGhkM3pUczlzYUJBS0NQWU5OUVZpX1otWmFycGVRWHBpNjJJN1J2N0VjeE52ZkhYaDRIQ0VQcEwwa2JoWjR1ZE9GU2tsd3ZKc1JNdjZJd2Y5S0FIaTJJd1J2T1BnREowQjZ3M3U4dHdHcm56emljQi1qT0V3aFdoeEMtNmJHdlZZUnlLWlUzOU9pMA?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:28:35.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_82211d4e24a7ddf1",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Democrats vow to take action to end the war in Iran",
-      "snippet": "Incoming House Speaker Hakeem Jeffries (D-NY) plans to introduce legislation as early as next week to stop the war in Iran amid the Trump administration’s renewed strikes on Tehran. “We will deploy every tool available to stop this endless ",
-      "link": "https://www.washingtonexaminer.com/news/4849910/democrats-vow-to-take-action-to-end-the-war-in-iran/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T02:28:22.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
