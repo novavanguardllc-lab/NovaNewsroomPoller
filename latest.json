@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T08:10:09.798Z",
+  "updatedAt": "2027-01-02T08:15:09.746Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.924Z"
+      "lastSuccess": "2027-01-02T08:15:09.904Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.903Z"
+      "lastSuccess": "2027-01-02T08:15:09.882Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.945Z"
+      "lastSuccess": "2027-01-02T08:15:09.897Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.897Z"
+      "lastSuccess": "2027-01-02T08:15:09.860Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.905Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T08:15:09.922Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.969Z"
+      "lastSuccess": "2027-01-02T08:15:09.907Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.899Z"
+      "lastSuccess": "2027-01-02T08:15:09.881Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.937Z"
+      "lastSuccess": "2027-01-02T08:15:09.917Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.904Z"
+      "lastSuccess": "2027-01-02T08:15:09.905Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.045Z"
+      "lastSuccess": "2027-01-02T08:15:09.939Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.888Z"
+      "lastSuccess": "2027-01-02T08:15:09.863Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.966Z"
+      "lastSuccess": "2027-01-02T08:15:09.926Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.983Z"
+      "lastSuccess": "2027-01-02T08:15:09.942Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.963Z"
+      "lastSuccess": "2027-01-02T08:15:09.946Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.958Z"
+      "lastSuccess": "2027-01-02T08:15:09.922Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.254Z"
+      "lastSuccess": "2027-01-02T08:15:09.850Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.020Z"
+      "lastSuccess": "2027-01-02T08:15:09.965Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.047Z"
+      "lastSuccess": "2027-01-02T08:15:09.982Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.941Z"
+      "lastSuccess": "2027-01-02T08:15:09.858Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.063Z"
+      "lastSuccess": "2027-01-02T08:15:10.001Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.094Z"
+      "lastSuccess": "2027-01-02T08:15:10.056Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.956Z"
+      "lastSuccess": "2027-01-02T08:15:09.883Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.971Z"
+      "lastSuccess": "2027-01-02T08:15:09.919Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:09.981Z"
+      "lastSuccess": "2027-01-02T08:15:09.958Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.058Z"
+      "lastSuccess": "2027-01-02T08:15:10.097Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:10:10.105Z"
+      "lastSuccess": "2027-01-02T08:15:10.108Z"
     }
   },
   "items": [
@@ -195,6 +196,19 @@
       "link": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T08:01:11.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_da6b8817292eb6ce",
+      "source": "Guardian",
+      "sourceColor": "#3E8A65",
+      "headline": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "snippet": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis\nA global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by row",
+      "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:00:45.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2719,19 +2733,6 @@
       "tier": "major",
       "topic": "news",
       "corroboratedCount": 5
-    },
-    {
-      "id": "story_2dbe159b85be1e15",
-      "source": "Wash Examiner",
-      "sourceColor": "#6A5A3E",
-      "headline": "Trump touts last year’s accomplishments in New Year’s Day message",
-      "snippet": "President Donald Trump, in a New Year’s Day message, touted his administration’s accomplishments from last year, including actions on foreign, energy, and immigration policy. “Incomes are at an all-time high. Poverty is at an all-time low, ",
-      "link": "https://www.washingtonexaminer.com/news/4849867/trump-touts-last-years-accomplishments-in-new-years-day-message/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:35:02.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
     }
   ]
 }
