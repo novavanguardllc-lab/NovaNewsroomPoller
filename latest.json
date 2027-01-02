@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T15:55:08.537Z",
+  "updatedAt": "2027-01-02T16:00:17.007Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.618Z"
+      "lastSuccess": "2027-01-02T16:00:17.069Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.643Z"
+      "lastSuccess": "2027-01-02T16:00:17.158Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.625Z"
+      "lastSuccess": "2027-01-02T16:00:17.078Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.620Z"
+      "lastSuccess": "2027-01-02T16:00:17.170Z"
     },
     "France24": {
-      "online": false,
-      "lastError": "Status code 403",
-      "lastErrorAt": "2027-01-02T15:55:08.712Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T16:00:17.156Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.634Z"
+      "lastSuccess": "2027-01-02T16:00:17.104Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.605Z"
+      "lastSuccess": "2027-01-02T16:00:17.100Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.640Z"
+      "lastSuccess": "2027-01-02T16:00:17.096Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.711Z"
+      "lastSuccess": "2027-01-02T16:00:17.106Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.680Z"
+      "lastSuccess": "2027-01-02T16:00:17.128Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.667Z"
+      "lastSuccess": "2027-01-02T16:00:17.176Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.686Z"
+      "lastSuccess": "2027-01-02T16:00:17.114Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.700Z"
+      "lastSuccess": "2027-01-02T16:00:17.229Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.654Z"
+      "lastSuccess": "2027-01-02T16:00:17.121Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.694Z"
+      "lastSuccess": "2027-01-02T16:00:17.181Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:09.042Z"
+      "lastSuccess": "2027-01-02T16:00:17.088Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.730Z"
+      "lastSuccess": "2027-01-02T16:00:17.261Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.735Z"
+      "lastSuccess": "2027-01-02T16:00:17.193Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.602Z"
+      "lastSuccess": "2027-01-02T16:00:17.443Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.767Z"
+      "lastSuccess": "2027-01-02T16:00:17.227Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.757Z"
+      "lastSuccess": "2027-01-02T16:00:17.286Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.710Z"
+      "lastSuccess": "2027-01-02T16:00:17.213Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.697Z"
+      "lastSuccess": "2027-01-02T16:00:17.202Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.720Z"
+      "lastSuccess": "2027-01-02T16:00:17.206Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.799Z"
+      "lastSuccess": "2027-01-02T16:00:18.138Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T15:55:08.861Z"
+      "lastSuccess": "2027-01-02T16:00:18.755Z"
     }
   },
   "items": [
@@ -117,6 +116,58 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cf0a8a60db094dba",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Ligue 1: Marseille kick off 2027 in Brest",
+      "snippet": "After a three-week break, Ligue 1 returns on Saturday. Marseille kick off Matchday 15 with a trip to Brest. Second in the table, OM will be looking to secure a sixth consecutive away win in Brittany",
+      "link": "https://www.france24.com/en/ligue-1-marseille-kick-off-2027-in-brest",
+      "imageUrl": "https://s.france24.com/media/display/bca3f31a-06c4-11f2-bc7f-c96e65c7c051/w:1024/p:16x9/capture-42cb2756.jpg",
+      "publishedAt": "2027-01-02T15:55:24.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_88914140652fce87",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "Director of US National Intelligence Jay Clayton speaks on Iran",
+      "snippet": "Israel and the United States launched joint strikes against Iran, marking a return to major operations in the more than 10-month-old war that has upended the global economy.",
+      "link": "https://www.france24.com/en/director-of-us-national-intelligence-jay-clayton-speaks-on-iran",
+      "imageUrl": "https://s.france24.com/media/display/140e0b42-06c3-11f2-9682-595a5dbdf734/w:1024/p:16x9/EN-20270102-162145-162855-CS.jpg",
+      "publishedAt": "2027-01-02T15:53:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_817fb4b40c651c3f",
+      "source": "DW",
+      "sourceColor": "#B08A3E",
+      "headline": "Venezuela's oil industry one year after Nicolas Maduro's capture",
+      "snippet": "After US forces captured President Nicolas Maduro, Venezuela opened its oil industry to foreign investors. Production has risen, but aging infrastructure and political uncertainty threaten its recovery.",
+      "link": "https://www.dw.com/en/venezuela-s-oil-industry-one-year-after-nicolas-maduro-s-capture/a-80306867?maca=en-rss-en-all-1573-rdf",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T15:52:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_cd84252e8ee87344",
+      "source": "France24",
+      "sourceColor": "#3E5C8A",
+      "headline": "US military says struck more than 1,000 targets across Iran",
+      "snippet": "The US military struck more than 1,000 targets in waves of strikes targeting Iran, chairman of the US Joint Chiefs of Staff, General Dan Caine, said Saturday.",
+      "link": "https://www.france24.com/en/us-military-says-struck-more-than-1-000-targets-across-iran",
+      "imageUrl": "https://s.france24.com/media/display/ef71ba36-06c2-11f2-828b-b345180e84f4/w:1024/p:16x9/EN-20270102-160730-161428-CS.jpg",
+      "publishedAt": "2027-01-02T15:50:14.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -760,6 +811,19 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss",
       "imageUrl": null,
       "publishedAt": "2027-01-02T14:29:26.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_85a2a248f7983b52",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": " - AP News",
+      "snippet": "AP News",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1IwNjFQU1dsaV9aNTlsczRrSzFiaTVEMXlZZFcwUEV4SGxpR25vV09UdWQ1dHYxc0VSZmV2dF9XaU53QmlXbEVRMjBzaGJaSG81Z1JpM3RHR294blFsbUZaUXJDNlFJcVBmTDBJNDg3U0dmTmtZalgwUjdZazZKLWtwY3RqUzFBdlY2N2o1SlZHZmFHRFJNNHhZMVFxZ1poR09fTWUzRQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T14:29:12.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2661,71 +2725,6 @@
       "link": "https://www.theguardian.com/world/2027/jan/02/aristocratic-drivers-more-likely-to-have-uk-penalty-points",
       "imageUrl": null,
       "publishedAt": "2027-01-02T10:00:46.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_dae4ed87e221fa77",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "As US, Israel resume strikes on Iran, what happens next?",
-      "snippet": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
-      "link": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T10:00:45.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f750fd4f594d7cc1",
-      "source": "NYT",
-      "sourceColor": "#3E3E3E",
-      "headline": "Denis Villeneuve Says Goodbye to Paul Atreides and Hello to Bond",
-      "snippet": "The director is “at peace” with the “Dune” trilogy, even if he thinks it isn’t perfect. He admits his heart is still with Arrakis as he heads to 007.",
-      "link": "https://www.nytimes.com/2027/01/02/movies/denis-villeneuves-dune-james-bond.html",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T10:00:34.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_13e673f402aecb5c",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "The FDA says estrogen patches are available. Women hunting for them beg to differ",
-      "snippet": "For months now, women have been having trouble trying to fill prescriptions for estrogen patches to treat menopause symptoms. Increased demand and a limited number of drugmakers fuel the problem.",
-      "link": "https://www.npr.org/2027/01/02/nx-s1-6097375/estrogen-patch-estradiol-menopause-fda-shortage",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_133c02f1bc3ef072",
-      "source": "NPR",
-      "sourceColor": "#8D68B8",
-      "headline": "What to do if you're having trouble getting your estrogen patch",
-      "snippet": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
-      "link": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T10:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_873a73a0b52b5ae8",
-      "source": "Washington Post",
-      "sourceColor": "#5A3E3E",
-      "headline": "Tejano Grammy winner heads to Congress seeking centrist path on immigration",
-      "snippet": "Bobby Pulido wants laws that promote border security but also create a legal pathway for millions of immigrants to stay in the U.S.",
-      "link": "https://www.washingtonpost.com/immigration/2027/01/02/tejano-grammy-winner-heads-congress-seeking-centrist-path-immigration/",
-      "imageUrl": null,
-      "publishedAt": "2027-01-02T10:00:00.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
