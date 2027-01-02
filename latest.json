@@ -1,109 +1,110 @@
 {
-  "updatedAt": "2027-01-02T16:40:10.513Z",
+  "updatedAt": "2027-01-02T16:45:10.564Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.567Z"
+      "lastSuccess": "2027-01-02T16:45:10.663Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.600Z"
+      "lastSuccess": "2027-01-02T16:45:10.696Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.580Z"
+      "lastSuccess": "2027-01-02T16:45:10.681Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.674Z"
+      "lastSuccess": "2027-01-02T16:45:10.642Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.654Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T16:45:10.699Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.608Z"
+      "lastSuccess": "2027-01-02T16:45:10.702Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.618Z"
+      "lastSuccess": "2027-01-02T16:45:10.649Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.602Z"
+      "lastSuccess": "2027-01-02T16:45:10.709Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.603Z"
+      "lastSuccess": "2027-01-02T16:45:10.698Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.623Z"
+      "lastSuccess": "2027-01-02T16:45:10.736Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.676Z"
+      "lastSuccess": "2027-01-02T16:45:10.645Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.615Z"
+      "lastSuccess": "2027-01-02T16:45:10.685Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.703Z"
+      "lastSuccess": "2027-01-02T16:45:10.717Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.684Z"
+      "lastSuccess": "2027-01-02T16:45:10.694Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.697Z"
+      "lastSuccess": "2027-01-02T16:45:10.706Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.597Z"
+      "lastSuccess": "2027-01-02T16:45:10.655Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.775Z"
+      "lastSuccess": "2027-01-02T16:45:10.848Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.707Z"
+      "lastSuccess": "2027-01-02T16:45:10.761Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.593Z"
+      "lastSuccess": "2027-01-02T16:45:10.939Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:12.602Z"
+      "lastSuccess": "2027-01-02T16:45:10.771Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.760Z"
+      "lastSuccess": "2027-01-02T16:45:10.800Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.720Z"
+      "lastSuccess": "2027-01-02T16:45:10.776Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.678Z"
+      "lastSuccess": "2027-01-02T16:45:10.740Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.724Z"
+      "lastSuccess": "2027-01-02T16:45:10.722Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.852Z"
+      "lastSuccess": "2027-01-02T16:45:11.646Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T16:40:10.861Z"
+      "lastSuccess": "2027-01-02T16:45:11.088Z"
     }
   },
   "items": [
@@ -145,6 +146,19 @@
       "tier": "developing",
       "topic": "news",
       "corroboratedCount": 2
+    },
+    {
+      "id": "story_da748ff26ae3268e",
+      "source": "Fox News",
+      "sourceColor": "#B4453F",
+      "headline": "College football has reached the absolute dumbest part of its season, and fans are rightfully furious",
+      "snippet": "Texas and Wake Forest cap Rose Bowl Saturday in the College Football Playoff quarterfinals, but a brutal postseason schedule has angry fans fuming.",
+      "link": "https://www.foxnews.com/outkick-sports/college-football-reached-absolute-dumbest-part-season-fans-rightfully-furious",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T16:31:21.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
     },
     {
       "id": "story_5b63a267942ce044",
@@ -2402,6 +2416,19 @@
       "corroboratedCount": 1
     },
     {
+      "id": "story_af0bcbf587d0edef",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "IDF spokesperson states Israel \"targeted the Iranian Supreme Leader Mojtaba Khamenei\" during strikes - AP News",
+      "snippet": "IDF spokesperson states Israel \"targeted the Iranian Supreme Leader Mojtaba Khamenei\" during strikes  AP News",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMFM4SnZ6aVNhZWNvZDFPX0phV1lrTks0d3lzT3JSSTUxLU93RnBZdUZVd2t1c05GNldBR1llMkFvXy1nYWRNSUlsSlpnY3hOalNYSmpxX0Q5d0pBem8waWloXzEwWV8tVDI1eWtaNjYxZllTeUhRSFdWZEZYNTZnS2o4N21ZWVRJdENaQWoxYTBjcHJfQk5qUlAtTGFtUXNjRGVMN0tsdzM0WkMyTm9weXExdXVWMFdFODdMalZnNlRJODNpMHJvY1BYeFdIZDY3VU94SkJWaERlaHBvV0ZtT0hxNjBQbjhia29STw?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T11:16:00.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
       "id": "story_91164c2766ea1632",
       "source": "Wash Examiner",
       "sourceColor": "#6A5A3E",
@@ -2701,33 +2728,6 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
-    },
-    {
-      "id": "story_aabe8619b5a6cbd4",
-      "source": "The Hill",
-      "sourceColor": "#5E7A3E",
-      "headline": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
-      "snippet": "As Democrats prepare to take control of Congress next week, they face an approaching debt ceiling fight that highlights how both parties have failed to tackle America’s ballooning deficit.  The looming fiscal cliff adds another item to lawm",
-      "link": "https://thehill.com/business/6296867-democrats-face-impending-debt-ceiling/",
-      "imageUrl": "https://thehill.com/wp-content/uploads/sites/2/2026/09/GettyImages-2290685141-e1797951549688.jpg?w=900",
-      "publishedAt": "2027-01-02T11:00:00.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_f96890b09a6d82cc",
-      "source": "France24",
-      "sourceColor": "#3E5C8A",
-      "headline": "Israel and the United States launched joint strikes against Iran",
-      "snippet": "Ershad Alijani, observers journalist for France 24, joins us on set.",
-      "link": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
-      "imageUrl": "https://s.france24.com/media/display/255507bc-069a-11f2-a203-c96e65c7c051/w:1024/p:16x9/EN-20270102-110338-110821-CS.jpg",
-      "publishedAt": "2027-01-02T10:59:19.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 3,
-      "alertedTier": "major"
     }
   ]
 }
