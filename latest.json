@@ -1,110 +1,109 @@
 {
-  "updatedAt": "2027-01-02T08:25:07.359Z",
+  "updatedAt": "2027-01-02T08:30:14.383Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.447Z"
+      "lastSuccess": "2027-01-02T08:30:14.509Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.481Z"
+      "lastSuccess": "2027-01-02T08:30:14.540Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.441Z"
+      "lastSuccess": "2027-01-02T08:30:14.521Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.524Z"
+      "lastSuccess": "2027-01-02T08:30:14.478Z"
     },
     "France24": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.483Z"
+      "lastSuccess": "2027-01-02T08:30:14.498Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.461Z"
+      "lastSuccess": "2027-01-02T08:30:14.500Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.457Z"
+      "lastSuccess": "2027-01-02T08:30:14.479Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.482Z"
+      "lastSuccess": "2027-01-02T08:30:14.502Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.502Z"
+      "lastSuccess": "2027-01-02T08:30:14.487Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.508Z"
+      "lastSuccess": "2027-01-02T08:30:14.600Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.539Z"
+      "lastSuccess": "2027-01-02T08:30:14.481Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.502Z"
+      "lastSuccess": "2027-01-02T08:30:14.606Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.558Z"
+      "lastSuccess": "2027-01-02T08:30:14.627Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.499Z"
+      "lastSuccess": "2027-01-02T08:30:14.528Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.544Z"
+      "lastSuccess": "2027-01-02T08:30:14.621Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.478Z"
+      "lastSuccess": "2027-01-02T08:30:14.609Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.604Z"
+      "lastSuccess": "2027-01-02T08:30:14.641Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.649Z"
+      "lastSuccess": "2027-01-02T08:30:14.620Z"
     },
     "Reuters": {
-      "online": false,
-      "lastError": "Status code 429",
-      "lastErrorAt": "2027-01-02T08:25:07.853Z"
+      "online": true,
+      "lastSuccess": "2027-01-02T08:30:14.603Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.564Z"
+      "lastSuccess": "2027-01-02T08:30:14.707Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.660Z"
+      "lastSuccess": "2027-01-02T08:30:14.697Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.580Z"
+      "lastSuccess": "2027-01-02T08:30:14.612Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.559Z"
+      "lastSuccess": "2027-01-02T08:30:14.597Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.584Z"
+      "lastSuccess": "2027-01-02T08:30:14.625Z"
     },
     "Bensky docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.676Z"
+      "lastSuccess": "2027-01-02T08:30:17.108Z"
     },
     "McGee docket": {
       "online": true,
-      "lastSuccess": "2027-01-02T08:25:07.674Z"
+      "lastSuccess": "2027-01-02T08:30:17.214Z"
     }
   },
   "items": [
@@ -117,6 +116,19 @@
       "link": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
       "imageUrl": null,
       "publishedAt": "2027-01-02T17:01:14.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_da6fff138b206a28",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "One killed, 12 injured by debris from air defence interception in Dubai, media office says - Reuters",
+      "snippet": "One killed, 12 injured by debris from air defence interception in Dubai, media office says  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQm9DQUt2cXpNd01HcUlTcXJWS3pOQWtEMW81OTAyT01yUDc5M2pXSXRyQkhra1VWMFgtYUxpS3p6dTZSNFgwZW9NSTNoQWg4S3c5MVFOYUcwa1VyZFBHR3NtbnFhTGtqTzkwcjlBNFRWbzM3YXM5bGhrSGVtWnh1Y00xSURPd1RRMEFyRUE2d2NCZHYwaDRjb244dU4zcVRlUG92VWlzVVVLTEVZU2F3am8xczRudlByUjJFLWNYR1RGY05sdk56a2QxVGJXOVFv?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T08:24:32.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -954,6 +966,19 @@
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
+    },
+    {
+      "id": "story_1a2287145da486d6",
+      "source": "AP",
+      "sourceColor": "#2A8F89",
+      "headline": "Basketball - AP News",
+      "snippet": "Basketball  AP News",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBDNWRRb1FwY3VXUFZKUV8tTFZsR0Z5R0pZMFNINnc2dGhCcEJSSGxlaHh1MnA4MUV3Vzdra09CWmJ5ZlQ1ODVpOQ?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T04:15:44.000Z",
+      "tier": "developing",
+      "topic": "news",
+      "corroboratedCount": 2
     },
     {
       "id": "story_e298ff4ac1640f3f",
@@ -2705,32 +2730,6 @@
       "link": "https://www.pbs.org/newshour/show/its-a-bailout-college-basketball-player-criticizes-protect-college-sports-act",
       "imageUrl": null,
       "publishedAt": "2027-01-01T23:45:05.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_48ac70c1c111ec65",
-      "source": "Al Jazeera",
-      "sourceColor": "#C99A2E",
-      "headline": "Trump says US and Israel have resumed strikes on Iran",
-      "snippet": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:42:40.000Z",
-      "tier": "major",
-      "topic": "news",
-      "corroboratedCount": 8
-    },
-    {
-      "id": "story_8cfe56001ab929fe",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "2614V.TW%5EA00 - | Stock Price & Latest News - Reuters",
-      "snippet": "2614V.TW%5EA00 - | Stock Price & Latest News  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNa0EtSk51aFVwUTlmcFFER0Mzb2pDODk5SmJYWUNfbzd5QkFoTjkxMkhPb0JrXzB1eUhiUzduZUJhV0xsUk1fY3B6di1fcmlQc1hvZnZYdXQ1aHdob0Fvb3FWZjdmTTZJM1F6VnlBRkw4aVFWdGRSa1Bhc05ucWswU3pnTElNZlZSUUQ5cWlDYUhseU9zYzVUWHh3?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T23:42:13.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
