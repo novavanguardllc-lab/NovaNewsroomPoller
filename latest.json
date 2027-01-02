@@ -1,109 +1,112 @@
 {
-  "updatedAt": "2027-01-02T05:25:07.493Z",
+  "updatedAt": "2027-01-02T05:30:13.196Z",
   "sourceStatus": {
     "Fox News": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.575Z"
+      "lastSuccess": "2027-01-02T05:30:13.256Z"
     },
     "Al Jazeera": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.597Z"
+      "lastSuccess": "2027-01-02T05:30:13.262Z"
     },
     "Guardian": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.563Z"
+      "lastSuccess": "2027-01-02T05:30:13.330Z"
     },
     "Sky News": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.653Z"
+      "lastSuccess": "2027-01-02T05:30:13.297Z"
     },
     "France24": {
-      "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.634Z"
+      "online": false,
+      "lastError": "Status code 403",
+      "lastErrorAt": "2027-01-02T05:30:13.298Z"
     },
     "UPI": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.617Z"
+      "lastSuccess": "2027-01-02T05:30:13.271Z"
     },
     "CBS News": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.609Z"
+      "lastSuccess": "2027-01-02T05:30:13.291Z"
     },
     "PBS": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.621Z"
+      "lastSuccess": "2027-01-02T05:30:13.310Z"
     },
     "NPR": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.615Z"
+      "lastSuccess": "2027-01-02T05:30:13.264Z"
     },
     "DW": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.632Z"
+      "lastSuccess": "2027-01-02T05:30:13.353Z"
     },
     "NYT": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.655Z"
+      "lastSuccess": "2027-01-02T05:30:13.357Z"
     },
     "Politico": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.614Z"
+      "lastSuccess": "2027-01-02T05:30:13.295Z"
     },
     "BBC": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.679Z"
+      "lastSuccess": "2027-01-02T05:30:13.368Z"
     },
     "ProPublica": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.643Z"
+      "lastSuccess": "2027-01-02T05:30:13.337Z"
     },
     "Wash Examiner": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.690Z"
+      "lastSuccess": "2027-01-02T05:30:13.377Z"
     },
     "AP": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.591Z"
+      "lastSuccess": "2027-01-02T05:30:13.605Z"
     },
     "Semafor": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.744Z"
+      "lastSuccess": "2027-01-02T05:30:13.455Z"
     },
     "ABC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.717Z"
+      "lastSuccess": "2027-01-02T05:30:13.372Z"
     },
     "Reuters": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.896Z"
+      "lastSuccess": "2027-01-02T05:30:13.275Z"
     },
     "The Hill": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.755Z"
+      "lastSuccess": "2027-01-02T05:30:14.130Z"
     },
     "NBC News": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.758Z"
+      "lastSuccess": "2027-01-02T05:30:13.460Z"
     },
     "Washington Post": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.674Z"
+      "lastSuccess": "2027-01-02T05:30:13.414Z"
     },
     "DOJ": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.695Z"
+      "lastSuccess": "2027-01-02T05:30:13.394Z"
     },
     "SCOTUSblog": {
       "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.702Z"
+      "lastSuccess": "2027-01-02T05:30:13.412Z"
     },
     "Bensky docket": {
-      "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.805Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2027-01-02T05:30:23.220Z"
     },
     "McGee docket": {
-      "online": true,
-      "lastSuccess": "2027-01-02T05:25:07.820Z"
+      "online": false,
+      "lastError": "Request timed out after 10000ms",
+      "lastErrorAt": "2027-01-02T05:30:23.222Z"
     }
   },
   "items": [
@@ -129,6 +132,19 @@
       "link": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-strikes-end-game.html",
       "imageUrl": null,
       "publishedAt": "2027-01-02T05:03:33.000Z",
+      "tier": "routine",
+      "topic": "news",
+      "corroboratedCount": 1
+    },
+    {
+      "id": "story_c345bec324ecf47f",
+      "source": "Reuters",
+      "sourceColor": "#3E76AD",
+      "headline": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say - Reuters",
+      "snippet": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say  Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+      "imageUrl": null,
+      "publishedAt": "2027-01-02T04:59:34.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
@@ -2723,19 +2739,6 @@
       "link": "https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/",
       "imageUrl": null,
       "publishedAt": "2027-01-01T22:08:13.000Z",
-      "tier": "routine",
-      "topic": "news",
-      "corroboratedCount": 1
-    },
-    {
-      "id": "story_ed69acd2fda71626",
-      "source": "Reuters",
-      "sourceColor": "#3E76AD",
-      "headline": "Dune: Part Three UK premiere in London - Reuters",
-      "snippet": "Dune: Part Three UK premiere in London  Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUWpIVmtTVTVENUd3YjN2algxbU9iTGRyVVZtUkJSMzVfSE9rY1dsZGlqS3VKOXFicjFPWDRrSG4za09za1V6YThXV010VExZd3hTRlphZmVqR016enl0Wmo0WmtZT0x3eDNMNkJfcUkzN1dEVzk1WnJkNDdYeW9iXzEySklBSXBaekJEdG00bHhHRzkzeVBqWWxtRQ?oc=5",
-      "imageUrl": null,
-      "publishedAt": "2027-01-01T22:07:54.000Z",
       "tier": "routine",
       "topic": "news",
       "corroboratedCount": 1
